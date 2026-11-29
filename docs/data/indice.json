@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T11:01+00:00",
+ "atualizado": "2026-11-29T12:02+00:00",
  "hoje": "2026-11-29",
  "dias": [
   "2026-10-30",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 1,
+  "https://www.dn.pt/feed": 4,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,13 +53,12 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-11-29T10:10+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-11-29T10:41+00:00",
    "motivos": {
     "secção do jornal": 2,
-    "endereço": 1,
-    "sem palavras de nenhuma categoria": 1
+    "endereço": 1
    },
    "exemplos_fora": [
     {
@@ -76,11 +75,6 @@
      "titulo": "Morreu Mike Love, cofundador e vocalista dos Beach Boys. Tinha 85 anos",
      "motivo": "secção do jornal: eua",
      "link": "https://www.publico.pt/2026/11/29/culturaipsilon/noticia/mike-love-cofundador-vocalista-beach-boys-morre-85-anos-2196696"
-    },
-    {
-     "titulo": "Estudo em ratinhos revela como a covid-19 provoca espirros e tosse",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/11/29/ciencia/noticia/estudo-ratinhos-revela-covid19-provoca-espirros-tosse-2194853"
     }
    ]
   },
@@ -88,15 +82,30 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 21,
-   "aceites": 29,
-   "mais_recente": "2026-11-29T10:00+00:00",
+   "sem_categoria": 23,
+   "aceites": 27,
+   "mais_recente": "2026-11-29T11:06+00:00",
    "motivos": {
-    "secção do jornal": 15,
-    "sem palavras de nenhuma categoria": 2,
+    "sem palavras de nenhuma categoria": 3,
+    "secção do jornal": 16,
     "outro país": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Morreu Mike Love, dos Beach Boys",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/noticias/2026-11-29-morreu-mike-love-dos-beach-boys-c7278a9c"
+    },
+    {
+     "titulo": "Sánchez vê \"mobilização histórica e épica\" e Feijóo pede voto \"sem medo e com memória\"",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-11-29-sanchez-ve-mobilizacao-historica-e-epica-e--feijoo-pede-voto-sem-medo-e-com-memoria-933c0ffb"
+    },
+    {
+     "titulo": "PP e Vox podem vir a governar Espanha? Nas regiões onde já estão coligados é a extrema-direita quem mais capitaliza",
+     "motivo": "outro país: espanha",
+     "link": "https://expresso.pt/espanha/2026-11-29-pp-e-vox-podem-vir-a-governar-espanha--nas-regioes-onde-ja-estao-coligados-e-a-extrema-direita-quem-mais-capitaliza-8a60cd63"
+    },
     {
      "titulo": "Inimigo Público: Movimento das Mulheres Conservadoras felicita Miranda Sarmento por voltar aos défices públicos tradicionais",
      "motivo": "secção do jornal: inimigo publico",
@@ -106,48 +115,23 @@
      "titulo": "Europeus vão decidir se querem ir sozinhos ao espaço",
      "motivo": "secção do jornal: internacional",
      "link": "https://expresso.pt/internacional/2026-11-29-europeus-vao-decidir-se-querem-ir-sozinhos-ao-espaco-afb4b607"
-    },
-    {
-     "titulo": "Valério Romão: “O ‘Autismo’ foi um livro que comecei a escrever para catalisar a minha experiência, que fazia um certo contraponto com a ide",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/andas-a-dormir-com-quem-/2026-11-29-o-autismo-foi-um-livro-que-comecei-a-escrever-para-catalisar-a-minha-propria-experiencia-32446540"
-    },
-    {
-     "titulo": "Diretor da Organização Mundial de Saúde pede fim de sanções dos Estados Unidos a Cuba",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-11-29-diretor-da-organizacao-mundial-de-saude-pede-fim-de-sancoes-dos-estados-unidos-a-cuba-6c3583ed"
-    },
-    {
-     "titulo": "Ataques aéreos do Governo na Birmânia deixam 40 mortos",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-11-29-ataques-aereos-do-governo-na-birmania-deixam-40-mortos-6e27fd4e"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 31,
-   "sem_categoria": 1,
+   "antigas": 32,
+   "sem_categoria": 0,
    "aceites": 18,
-   "mais_recente": "2026-11-29T08:20+00:00",
-   "motivos": {
-    "secção do jornal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Zelensky admite que ataques na costa da Líbia foram \"muito perigosos\"",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/zelensky-admite-que-ataques-na-costa-da-libia-foram-muito-perigosos_n1782011"
-    }
-   ]
+   "mais_recente": "2026-11-29T08:20+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 29,
+   "antigas": 32,
    "sem_categoria": 3,
-   "aceites": 18,
+   "aceites": 15,
    "mais_recente": "2026-11-29T09:42+00:00",
    "motivos": {
     "outro país": 3
@@ -173,18 +157,18 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 26,
+   "antigas": 27,
    "sem_categoria": 0,
-   "aceites": 24,
+   "aceites": 23,
    "mais_recente": "2026-11-28T22:52+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 38,
+   "antigas": 37,
    "sem_categoria": 2,
-   "aceites": 10,
-   "mais_recente": "2026-11-29T10:31+00:00",
+   "aceites": 11,
+   "mais_recente": "2026-11-29T11:02+00:00",
    "motivos": {
     "outro país": 1,
     "título": 1
@@ -208,7 +192,7 @@
    "antigas": 0,
    "sem_categoria": 4,
    "aceites": 16,
-   "mais_recente": "2026-11-29T10:22+00:00",
+   "mais_recente": "2026-11-29T11:00+00:00",
    "motivos": {
     "secção do jornal": 1,
     "outro país": 3
@@ -240,14 +224,24 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 4,
-   "mais_recente": "2026-11-29T10:53+00:00",
+   "sem_categoria": 7,
+   "aceites": 3,
+   "mais_recente": "2026-11-29T11:55+00:00",
    "motivos": {
-    "outro país": 5,
+    "outro país": 6,
     "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Rial cai para novo mínimo histórico face à pressão económica dos EUA",
+     "motivo": "outro país: eua",
+     "link": "https://jornaleconomico.sapo.pt/noticias/rial-cai-para-novo-minimo-historico-face-a-pressao-economica-dos-eua/"
+    },
+    {
+     "titulo": "Sánchez vê mobilização histórica e épica” e apela ao voto",
+     "motivo": "outro país: sanchez",
+     "link": "https://jornaleconomico.sapo.pt/noticias/sanchez-ve-mobilizacao-historica-e-epica-e-apela-ao-voto/"
+    },
     {
      "titulo": "Jornal ucraniano acusa Governo e serviços secretos de pressionar jornalistas",
      "motivo": "outro país: ucraniano",
@@ -262,26 +256,16 @@
      "titulo": "PP prepara vitória eleitoral, mas não desfaz tabu sobre governação",
      "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/pp-prepara-vitoria-eleitoral-mas-nao-desfaz-tabu-sobre-governacao-2/"
-    },
-    {
-     "titulo": "“A Arte da Guerra”: “Uma derrota do PSOE é uma vitória dos Estados Unidos”",
-     "motivo": "outro país: estados unidos",
-     "link": "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-uma-derrota-do-psoe-e-uma-vitoria-dos-estados-unidos/"
-    },
-    {
-     "titulo": "Israel: Netanyahu vai reunir-se domingo com opositor para formação de governo rotativo",
-     "motivo": "outro país: israel",
-     "link": "https://jornaleconomico.sapo.pt/noticias/israel-netanyahu-vai-reunir-se-domingo-com-opositor-para-formacao-de-governo-rotativo/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 1,
+   "recebidas": 4,
    "antigas": 0,
    "sem_categoria": 1,
-   "aceites": 0,
-   "mais_recente": "2026-11-29T08:52+00:00",
+   "aceites": 3,
+   "mais_recente": "2026-11-29T11:35+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -299,7 +283,7 @@
    "antigas": 663,
    "sem_categoria": 1,
    "aceites": 36,
-   "mais_recente": "2026-11-29T10:14+00:00",
+   "mais_recente": "2026-11-29T11:47+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -314,12 +298,12 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 645,
-   "sem_categoria": 9,
-   "aceites": 46,
+   "antigas": 655,
+   "sem_categoria": 7,
+   "aceites": 38,
    "mais_recente": "2026-11-29T09:43+00:00",
    "motivos": {
-    "outro país": 9
+    "outro país": 7
    },
    "exemplos_fora": [
     {
@@ -353,16 +337,26 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 39,
-   "aceites": 11,
-   "mais_recente": "2026-11-29T10:52+00:00",
+   "sem_categoria": 36,
+   "aceites": 14,
+   "mais_recente": "2026-11-29T11:48+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 18,
-    "outro país": 19,
+    "outro país": 17,
+    "sem palavras de nenhuma categoria": 17,
     "endereço": 1,
     "título": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Netanyahu e Eisenkot estiveram reunidos: \"É uma semana decisiva em Israel\"",
+     "motivo": "outro país: israel",
+     "link": "https://cnnportugal.iol.pt/videos/netanyahu-e-eisenkot-estiveram-reunidos-e-uma-semana-decisiva-em-israel/6b0c06460cf22114c912957c"
+    },
+    {
+     "titulo": "Há quem vá ao ginásio para lidar com o luto. Mas será que resulta?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/luto/exercicio-fisico/ha-quem-va-ao-ginasio-para-lidar-com-o-luto-mas-sera-que-resulta/20261129/6af0cd63d34e5a653d73369e"
+    },
     {
      "titulo": "Livro de Rivera Garza sobre feminicídio da irmã que venceu o Pulitzer chega a Portugal",
      "motivo": "sem palavras de nenhuma categoria",
@@ -376,17 +370,7 @@
     {
      "titulo": "Feijóo: \"Irei a Ceuta todas as vezes que considerar oportunas\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/feijoo-irei-a-ceuta-todas-as-vezes-que-considerar-oportunas/6b0bfccb0cf2c0fc744b802c"
-    },
-    {
-     "titulo": "\"Sánchez está sempre em contraponto com o pensamento europeu. Uma entrada de Feijóo irá moderar o comportamento de Espanha\"",
-     "motivo": "outro país: espanha",
-     "link": "https://cnnportugal.iol.pt/videos/sanchez-esta-sempre-em-contraponto-com-o-pensamento-europeu-uma-entrada-de-feijoo-ira-moderar-o-comportamento-de-espanha/6b0bf66a0cf29f111c0f5147"
-    },
-    {
-     "titulo": "Ucrânia teme que ‘Starlink russo’ possa fazer pender a guerra a favor do Kremlin",
-     "motivo": "outro país: russo",
-     "link": "https://cnnportugal.iol.pt/ucrania/russia/ucrania-teme-que-starlink-russo-possa-fazer-pender-a-guerra-a-favor-do-kremlin/20261129/6b0bfbd20cf29f111c0f514b"
+     "link": "https://cnnportugal.iol.pt/videos/feijoo-irei-a-ceuta-todas-as-vezes-que-considerar-oportunas/6b0c06ed0cf2c0fc744b803a"
     }
    ]
   }
