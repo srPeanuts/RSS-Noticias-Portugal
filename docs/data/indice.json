@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T10:01+00:00",
+ "atualizado": "2026-11-29T11:01+00:00",
  "hoje": "2026-11-29",
  "dias": [
   "2026-10-30",
@@ -55,31 +55,32 @@
    "antigas": 0,
    "sem_categoria": 4,
    "aceites": 6,
-   "mais_recente": "2026-11-29T08:41+00:00",
+   "mais_recente": "2026-11-29T10:10+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 3,
-    "outro país": 1
+    "secção do jornal": 2,
+    "endereço": 1,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Ataques russos matam dez civis na Ucrânia e Moscovo diz ter abatido 1246 drones",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.publico.pt/2026/11/29/mundo/noticia/ataques-russos-matam-dez-civis-ucrania-moscovo-abatido-1246-drones-2196697"
+    },
+    {
+     "titulo": "FC Porto-Sporting: um quer retomar a melhor versão, o outro descobri-la",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/11/29/desporto/noticia/fc-portosporting-quer-retomar-melhor-versao-descobrila-2196692"
+    },
+    {
+     "titulo": "Morreu Mike Love, cofundador e vocalista dos Beach Boys. Tinha 85 anos",
+     "motivo": "secção do jornal: eua",
+     "link": "https://www.publico.pt/2026/11/29/culturaipsilon/noticia/mike-love-cofundador-vocalista-beach-boys-morre-85-anos-2196696"
+    },
     {
      "titulo": "Estudo em ratinhos revela como a covid-19 provoca espirros e tosse",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://www.publico.pt/2026/11/29/ciencia/noticia/estudo-ratinhos-revela-covid19-provoca-espirros-tosse-2194853"
-    },
-    {
-     "titulo": "Espanha: o fim de um ciclo político?",
-     "motivo": "outro país: espanha",
-     "link": "https://www.publico.pt/2026/11/29/opiniao/opiniao/espanha-fim-ciclo-politico-2196688"
-    },
-    {
-     "titulo": "Robin DiAngelo: “A supremacia branca é a água em que todos nadamos”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/11/29/sociedade/noticia/robin-diangelo-supremacia-branca-agua-nadamos-2194839"
-    },
-    {
-     "titulo": "É o fim do Sapo Blogs. Foi “uma fase muito viva” da Internet em Portugal",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/11/29/p3/noticia/fim-sapo-blogs-fase-viva-internet-portugal-2196606"
     }
    ]
   },
@@ -89,13 +90,28 @@
    "antigas": 0,
    "sem_categoria": 21,
    "aceites": 29,
-   "mais_recente": "2026-11-29T08:45+00:00",
+   "mais_recente": "2026-11-29T10:00+00:00",
    "motivos": {
-    "secção do jornal": 14,
-    "outro país": 5,
-    "sem palavras de nenhuma categoria": 2
+    "secção do jornal": 15,
+    "sem palavras de nenhuma categoria": 2,
+    "outro país": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Inimigo Público: Movimento das Mulheres Conservadoras felicita Miranda Sarmento por voltar aos défices públicos tradicionais",
+     "motivo": "secção do jornal: inimigo publico",
+     "link": "https://expresso.pt/inimigo-publico/2026-11-29-inimigo-publico-movimento-das-mulheres-conservadoras-felicita-miranda-sarmento-por-voltar-aos-defices-publicos-tradicionais-d87c15eb"
+    },
+    {
+     "titulo": "Europeus vão decidir se querem ir sozinhos ao espaço",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-11-29-europeus-vao-decidir-se-querem-ir-sozinhos-ao-espaco-afb4b607"
+    },
+    {
+     "titulo": "Valério Romão: “O ‘Autismo’ foi um livro que comecei a escrever para catalisar a minha experiência, que fazia um certo contraponto com a ide",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/andas-a-dormir-com-quem-/2026-11-29-o-autismo-foi-um-livro-que-comecei-a-escrever-para-catalisar-a-minha-propria-experiencia-32446540"
+    },
     {
      "titulo": "Diretor da Organização Mundial de Saúde pede fim de sanções dos Estados Unidos a Cuba",
      "motivo": "secção do jornal: internacional",
@@ -105,21 +121,6 @@
      "titulo": "Ataques aéreos do Governo na Birmânia deixam 40 mortos",
      "motivo": "secção do jornal: internacional",
      "link": "https://expresso.pt/internacional/2026-11-29-ataques-aereos-do-governo-na-birmania-deixam-40-mortos-6e27fd4e"
-    },
-    {
-     "titulo": "Ataques russos matam 10 civis na Ucrânia",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://expresso.pt/guerra-ucrania/2026-11-29-ataques-russos-matam-10-civis-na-ucrania-67b8787a"
-    },
-    {
-     "titulo": "Hugo Van Der Ding sobre o que os mortos deixam aos vivos no podcast “Temos Tempo Para Morrer”: veja o episódio completo",
-     "motivo": "secção do jornal: video",
-     "link": "https://expresso.pt/multimedia/video/2026-11-29-video-hugo-van-der-ding-sobre-o-que-os-mortos-deixam-aos-vivos-no-podcast-temos-tempo-para-morrer-veja-o-episodio-completo-e08633c0"
-    },
-    {
-     "titulo": "Sabotagens russas na Europa aumentaram exponencialmente nos últimos dois anos",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-11-28-sabotagens-russas-na-europa-aumentaram-exponencialmente-nos-ultimos-dois-anos-a2149141"
     }
    ]
   },
@@ -172,18 +173,18 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 25,
+   "antigas": 26,
    "sem_categoria": 0,
-   "aceites": 25,
+   "aceites": 24,
    "mais_recente": "2026-11-28T22:52+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 37,
+   "antigas": 38,
    "sem_categoria": 2,
-   "aceites": 11,
-   "mais_recente": "2026-11-29T09:36+00:00",
+   "aceites": 10,
+   "mais_recente": "2026-11-29T10:31+00:00",
    "motivos": {
     "outro país": 1,
     "título": 1
@@ -205,13 +206,24 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-11-28T21:00+00:00",
+   "sem_categoria": 4,
+   "aceites": 16,
+   "mais_recente": "2026-11-29T10:22+00:00",
    "motivos": {
+    "secção do jornal": 1,
     "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Sánchez vê “mobilização histórica”. Feijóo pede que se vote “sem medo”",
+     "motivo": "secção do jornal: europa",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/detalhe/sanchez-ve-mobilizacao-historica-feijoo-pede-que-se-vote-sem-medo"
+    },
+    {
+     "titulo": "Quanto dinheiro deve ter em casa no caso de ciberataque? No Reino Unido já há uma corrida aos bancos",
+     "motivo": "outro país: reino unido",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/quanto-dinheiro-deve-ter-em-casa-no-caso-de-ciberataque-no-reino-unido-ja-ha-uma-corrida-aos-bancos"
+    },
     {
      "titulo": "Angola ganha primeira fábrica de fertilizantes no maior investimento não petrolífero",
      "motivo": "outro país: angola",
@@ -221,11 +233,6 @@
      "titulo": "Tribunal Supremo da China condena multinacional sueca Tetra Pak a indemnização recorde",
      "motivo": "outro país: china",
      "link": "https://www.jornaldenegocios.pt/empresas/detalhe/tribunal-supremo-da-china-condena-multinacional-sueca-tetra-pak-a-indemnizacao-recorde"
-    },
-    {
-     "titulo": "S&P imita Fitch e Moody's e corta \"outlook\" de França para negativo",
-     "motivo": "outro país: franca",
-     "link": "https://www.jornaldenegocios.pt/mercados/obrigacoes/detalhe/s-p-imita-fitch-e-moody-s-e-corta-outlook-de-franca-para-negativo"
     }
    ]
   },
@@ -233,14 +240,24 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-11-29T10:00+00:00",
+   "sem_categoria": 6,
+   "aceites": 4,
+   "mais_recente": "2026-11-29T10:53+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 3
+    "outro país": 5,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Jornal ucraniano acusa Governo e serviços secretos de pressionar jornalistas",
+     "motivo": "outro país: ucraniano",
+     "link": "https://jornaleconomico.sapo.pt/noticias/jornal-ucraniano-acusa-governo-e-servicos-secretos-de-pressionar-jornalistas/"
+    },
+    {
+     "titulo": "Diretor da Organização Mundial de Saúde pede fim de sanções dos EUA a Cuba",
+     "motivo": "outro país: eua",
+     "link": "https://jornaleconomico.sapo.pt/noticias/diretor-da-organizacao-mundial-de-saude-pede-fim-de-sancoes-dos-eua-a-cuba/"
+    },
     {
      "titulo": "PP prepara vitória eleitoral, mas não desfaz tabu sobre governação",
      "motivo": "secção do jornal: mundo",
@@ -255,11 +272,6 @@
      "titulo": "Israel: Netanyahu vai reunir-se domingo com opositor para formação de governo rotativo",
      "motivo": "outro país: israel",
      "link": "https://jornaleconomico.sapo.pt/noticias/israel-netanyahu-vai-reunir-se-domingo-com-opositor-para-formacao-de-governo-rotativo/"
-    },
-    {
-     "titulo": "Agência de rating corta perspetiva de França para “negativa”",
-     "motivo": "outro país: franca",
-     "link": "https://jornaleconomico.sapo.pt/noticias/agencia-de-rating-corta-perspetiva-de-franca-para-negativa/"
     }
    ]
   },
@@ -284,10 +296,10 @@
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 664,
+   "antigas": 663,
    "sem_categoria": 1,
-   "aceites": 35,
-   "mais_recente": "2026-11-28T20:32+00:00",
+   "aceites": 36,
+   "mais_recente": "2026-11-29T10:14+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -302,9 +314,9 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 641,
+   "antigas": 645,
    "sem_categoria": 9,
-   "aceites": 50,
+   "aceites": 46,
    "mais_recente": "2026-11-29T09:43+00:00",
    "motivos": {
     "outro país": 9
@@ -341,40 +353,40 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 37,
-   "aceites": 13,
-   "mais_recente": "2026-11-29T09:54+00:00",
+   "sem_categoria": 39,
+   "aceites": 11,
+   "mais_recente": "2026-11-29T10:52+00:00",
    "motivos": {
-    "outro país": 20,
-    "sem palavras de nenhuma categoria": 15,
+    "sem palavras de nenhuma categoria": 18,
+    "outro país": 19,
     "endereço": 1,
     "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Netanyahu e Eisenkot reúnem-se em Telavive para procurar fórmulas para um governo conjunto",
-     "motivo": "outro país: netanyahu",
-     "link": "https://cnnportugal.iol.pt/israel/benjamin-netanyahu/netanyahu-e-eisenkot-reunem-se-em-telavive-para-procurar-formulas-para-um-governo-conjunto/20261129/6b0bf6390cf29f111c0f5146"
-    },
-    {
-     "titulo": "À espera de nova sentença, Sarkozy acumula duas condenações definitivas. E tem outras frentes judiciais em aberto",
+     "titulo": "Livro de Rivera Garza sobre feminicídio da irmã que venceu o Pulitzer chega a Portugal",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/sarkozy/nicolas-sarkozy/a-espera-de-nova-sentenca-sarkozy-acumula-duas-condenacoes-definitivas-e-tem-outras-frentes-judiciais-em-aberto/20261129/6b0bf5780cf22114c9129569"
+     "link": "https://cnnportugal.iol.pt/cristina-rivera-garza/livro/livro-de-rivera-garza-sobre-feminicidio-da-irma-que-venceu-o-pulitzer-chega-a-portugal/20261129/6b0c027d0cf29f111c0f5154"
     },
     {
-     "titulo": "Na sua primeira carta aberta ao Reino Unido, Camila diz qual o “melhor presente” para as crianças",
-     "motivo": "outro país: reino unido",
-     "link": "https://cnnportugal.iol.pt/camila/reino-unido/na-sua-primeira-carta-aberta-ao-reino-unido-camila-diz-qual-o-melhor-presente-para-as-criancas/20261129/6b0bf4bc0cf294b9345ec216"
+     "titulo": "Luisa Casati, a marquesa italiana que foi uma influencer muito antes das redes sociais",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/luisa-casati/20261129/luisa-casati-a-marquesa-italiana-que-foi-uma-influencer-muito-antes-das-redes-sociais/20261129/6b0bfdf00cf2c0fc744b8030"
     },
     {
-     "titulo": "Pedro Sánchez sublinha a importância de votar: \"Quanto maior por essa mobilização melhor se refletirão o sentido e a vontade dos cidadãos no",
-     "motivo": "outro país: sanchez",
-     "link": "https://cnnportugal.iol.pt/videos/pedro-sanchez-sublinha-a-importancia-de-votar-quanto-maior-por-essa-mobilizacao-melhor-se-refletirao-o-sentido-e-a-vontade-dos-cidadaos-no-proximo-parlamento/6b0bee900cf2c0fc744b8013"
+     "titulo": "Feijóo: \"Irei a Ceuta todas as vezes que considerar oportunas\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/feijoo-irei-a-ceuta-todas-as-vezes-que-considerar-oportunas/6b0bfccb0cf2c0fc744b802c"
     },
     {
-     "titulo": "Espanha: \"Uma grande participação eleitoral pode ter implicações nas previsões das sondagens\"",
+     "titulo": "\"Sánchez está sempre em contraponto com o pensamento europeu. Uma entrada de Feijóo irá moderar o comportamento de Espanha\"",
      "motivo": "outro país: espanha",
-     "link": "https://cnnportugal.iol.pt/videos/espanha-uma-grande-participacao-eleitoral-pode-ter-implicacoes-nas-previsoes-das-sondagens/6b0bec370cf2c0fc744b800f"
+     "link": "https://cnnportugal.iol.pt/videos/sanchez-esta-sempre-em-contraponto-com-o-pensamento-europeu-uma-entrada-de-feijoo-ira-moderar-o-comportamento-de-espanha/6b0bf66a0cf29f111c0f5147"
+    },
+    {
+     "titulo": "Ucrânia teme que ‘Starlink russo’ possa fazer pender a guerra a favor do Kremlin",
+     "motivo": "outro país: russo",
+     "link": "https://cnnportugal.iol.pt/ucrania/russia/ucrania-teme-que-starlink-russo-possa-fazer-pender-a-guerra-a-favor-do-kremlin/20261129/6b0bfbd20cf29f111c0f514b"
     }
    ]
   }
