@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-11-28T22:01+00:00",
- "hoje": "2026-11-28",
+ "atualizado": "2026-11-29T09:01+00:00",
+ "hoje": "2026-11-29",
  "dias": [
-  "2026-10-29",
   "2026-10-30",
   "2026-10-31",
   "2026-11-01",
@@ -32,7 +31,8 @@
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
-  "2026-11-28"
+  "2026-11-28",
+  "2026-11-29"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 8,
+  "https://www.dn.pt/feed": 0,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,22 +53,33 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-11-28T21:30+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-11-29T08:41+00:00",
    "motivos": {
-    "outro país": 2
+    "sem palavras de nenhuma categoria": 3,
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "A Suécia de Isaltino",
-     "motivo": "outro país: suecia",
-     "link": "https://www.publico.pt/2026/11/28/opiniao/editorial/suecia-isaltino-2196689"
+     "titulo": "Estudo em ratinhos revela como a covid-19 provoca espirros e tosse",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/11/29/ciencia/noticia/estudo-ratinhos-revela-covid19-provoca-espirros-tosse-2194853"
     },
     {
-     "titulo": "A Suíça decide em referendo se aceita novas regras que facilitam a exportação de armamento",
-     "motivo": "outro país: suica",
-     "link": "https://www.publico.pt/2026/11/28/mundo/noticia/suica-decide-referendo-aceita-novas-regras-facilitam-exportacao-armamento-2196673"
+     "titulo": "Espanha: o fim de um ciclo político?",
+     "motivo": "outro país: espanha",
+     "link": "https://www.publico.pt/2026/11/29/opiniao/opiniao/espanha-fim-ciclo-politico-2196688"
+    },
+    {
+     "titulo": "Robin DiAngelo: “A supremacia branca é a água em que todos nadamos”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/11/29/sociedade/noticia/robin-diangelo-supremacia-branca-agua-nadamos-2194839"
+    },
+    {
+     "titulo": "É o fim do Sapo Blogs. Foi “uma fase muito viva” da Internet em Portugal",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/11/29/p3/noticia/fim-sapo-blogs-fase-viva-internet-portugal-2196606"
     }
    ]
   },
@@ -76,50 +87,49 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 22,
-   "aceites": 28,
-   "mais_recente": "2026-11-28T20:46+00:00",
+   "sem_categoria": 21,
+   "aceites": 29,
+   "mais_recente": "2026-11-29T08:45+00:00",
    "motivos": {
-    "secção do jornal": 11,
-    "outro país": 6,
-    "sem palavras de nenhuma categoria": 4,
-    "título": 1
+    "secção do jornal": 14,
+    "outro país": 5,
+    "sem palavras de nenhuma categoria": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Diretor da Organização Mundial de Saúde pede fim de sanções dos Estados Unidos a Cuba",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-11-29-diretor-da-organizacao-mundial-de-saude-pede-fim-de-sancoes-dos-estados-unidos-a-cuba-6c3583ed"
+    },
+    {
+     "titulo": "Ataques aéreos do Governo na Birmânia deixam 40 mortos",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-11-29-ataques-aereos-do-governo-na-birmania-deixam-40-mortos-6e27fd4e"
+    },
+    {
+     "titulo": "Ataques russos matam 10 civis na Ucrânia",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://expresso.pt/guerra-ucrania/2026-11-29-ataques-russos-matam-10-civis-na-ucrania-67b8787a"
+    },
+    {
+     "titulo": "Hugo Van Der Ding sobre o que os mortos deixam aos vivos no podcast “Temos Tempo Para Morrer”: veja o episódio completo",
+     "motivo": "secção do jornal: video",
+     "link": "https://expresso.pt/multimedia/video/2026-11-29-video-hugo-van-der-ding-sobre-o-que-os-mortos-deixam-aos-vivos-no-podcast-temos-tempo-para-morrer-veja-o-episodio-completo-e08633c0"
+    },
     {
      "titulo": "Sabotagens russas na Europa aumentaram exponencialmente nos últimos dois anos",
      "motivo": "secção do jornal: internacional",
      "link": "https://expresso.pt/internacional/2026-11-28-sabotagens-russas-na-europa-aumentaram-exponencialmente-nos-ultimos-dois-anos-a2149141"
-    },
-    {
-     "titulo": "Novo Museu da Cidade de Londres reabre após obra de €522 milhões",
-     "motivo": "outro país: londres",
-     "link": "https://expresso.pt/cultura/2026-11-28-novo-museu-da-cidade-de-londres-reabre-apos-obra-de-522-milhoes-abbe06de"
-    },
-    {
-     "titulo": "Tumultos na Albânia durante protestos anticorrupção",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-11-28-tumultos-na-albania-durante-protestos-anticorrupcao-b4ddc5c6"
-    },
-    {
-     "titulo": "Relatora da ONU para palestinianos impedida de entrar na Costa Rica",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-11-28-relatora-da-onu-para-palestinianos-impedida-de-entrar-na-costa-rica-fcf567e2"
-    },
-    {
-     "titulo": "Inimigo Público. ‘O Pessegueiro’: Jason e Lucia não entram no restaurante português do GTA VI porque está a ocorrer uma rusga da ASAE",
-     "motivo": "secção do jornal: inimigo publico",
-     "link": "https://expresso.pt/inimigo-publico/2026-11-28-inimigo-publico.-o-pessegueiro-jason-e-lucia-nao-entram-no-restaurante-portugues-do-gta-vi-porque-esta-a-ocorrer-uma-rusga-da-asae-846bd484"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 26,
+   "antigas": 31,
    "sem_categoria": 1,
-   "aceites": 23,
-   "mais_recente": "2026-11-28T21:36+00:00",
+   "aceites": 18,
+   "mais_recente": "2026-11-29T08:20+00:00",
    "motivos": {
     "secção do jornal": 1
    },
@@ -134,12 +144,12 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 8,
-   "sem_categoria": 11,
-   "aceites": 31,
+   "antigas": 28,
+   "sem_categoria": 3,
+   "aceites": 19,
    "mais_recente": "2026-11-28T21:19+00:00",
    "motivos": {
-    "outro país": 11
+    "outro país": 3
    },
    "exemplos_fora": [
     {
@@ -156,26 +166,16 @@
      "titulo": "S&P manteve classificação da dívida francesa em A+ mas baixa perspetiva",
      "motivo": "outro país: francesa",
      "link": "https://www.rtp.pt/noticias/economia/sp-manteve-classificacao-da-divida-francesa-em-a-mas-baixa-perspetiva_n1782170"
-    },
-    {
-     "titulo": "Índia diz que acordo comercial com EUA está prestes a ser concluído",
-     "motivo": "outro país: eua",
-     "link": "https://www.rtp.pt/noticias/economia/india-diz-que-acordo-comercial-com-eua-esta-prestes-a-ser-concluido_n1781985"
-    },
-    {
-     "titulo": "Moçambique aprova lista com 18 minerais estratégicos incluindo gema rara",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.rtp.pt/noticias/economia/mocambique-aprova-lista-com-18-minerais-estrategicos-incluindo-gema-rara_n1781977"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 21,
+   "antigas": 24,
    "sem_categoria": 0,
-   "aceites": 29,
-   "mais_recente": "2026-11-28T21:45+00:00"
+   "aceites": 26,
+   "mais_recente": "2026-11-28T22:52+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -233,14 +233,19 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-11-28T20:00+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-11-29T08:54+00:00",
    "motivos": {
-    "outro país": 1,
-    "secção do jornal": 3
+    "outro país": 2,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Israel: Netanyahu vai reunir-se domingo com opositor para formação de governo rotativo",
+     "motivo": "outro país: israel",
+     "link": "https://jornaleconomico.sapo.pt/noticias/israel-netanyahu-vai-reunir-se-domingo-com-opositor-para-formacao-de-governo-rotativo/"
+    },
     {
      "titulo": "Agência de rating corta perspetiva de França para “negativa”",
      "motivo": "outro país: franca",
@@ -250,64 +255,23 @@
      "titulo": "Lula da Silva escolhe banqueiro para ministro das Finanças",
      "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/lula-da-silva-escolhe-banqueiro-para-ministro-das-financas/"
-    },
-    {
-     "titulo": "Conselho Europeu: uma cimeira adiada para a cimeira que se segue",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/conselho-europeu-uma-cimeira-adiada-para-a-cimeira-que-se-segue/"
-    },
-    {
-     "titulo": "Os 11 dias em que Erdogan quis passar um imagem positiva ao mundo",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/os-11-dias-em-que-erdogan-quis-passar-um-imagem-positiva-ao-mundo/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 8,
+   "recebidas": 0,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 3,
-   "mais_recente": "2026-11-28T19:23+00:00",
-   "motivos": {
-    "endereço": 2,
-    "secção do jornal": 3
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "George Russell bate Antonelli e garante a 'pole position' para o Grande Prémio do Qatar",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/george-russell-bate-antonelli-e-garante-a-pole-position-para-o-grande-prmio-do-qatar"
-    },
-    {
-     "titulo": "Oito países apelam aos líderes palestinianos que realizem eleições no primeiro trimestre de 2027",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/oito-pases-apelam-aos-lderes-palestinianos-que-realizem-eleies-no-primeiro-trimestre-de-2027"
-    },
-    {
-     "titulo": "Memórias de Joe Biden não atraem leitores e ficam muito aquém das vendas de Obama e Kamala",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/memrias-de-joe-biden-no-atraem-leitores-e-ficam-muito-aqum-das-vendas-de-obama-e-kamala"
-    },
-    {
-     "titulo": "Israel. Netanyahu oferece cargo de primeiro-ministro a Eisenkot num governo rotativo de unidade nacional",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/israel-netanyahu-oferece-cargo-de-primeiro-ministro-a-eisenkot-num-governo-rotativo-de-unidade-nacional"
-    },
-    {
-     "titulo": "Abel e não só. De Rojo a Felipe Anderson, há várias ligações ao futebol português na final da Libertadores",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/abel-e-no-s-de-rojo-a-felipe-anderson-h-vrias-ligaes-ao-futebol-portugus-na-final-da-libertadores"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 0,
+   "mais_recente": null
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 661,
+   "antigas": 663,
    "sem_categoria": 1,
-   "aceites": 38,
+   "aceites": 36,
    "mais_recente": "2026-11-28T20:32+00:00",
    "motivos": {
     "outro país": 1
@@ -323,12 +287,12 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 620,
-   "sem_categoria": 17,
-   "aceites": 63,
-   "mais_recente": "2026-11-28T18:31+00:00",
+   "antigas": 636,
+   "sem_categoria": 13,
+   "aceites": 51,
+   "mais_recente": "2026-11-29T08:30+00:00",
    "motivos": {
-    "outro país": 17
+    "outro país": 13
    },
    "exemplos_fora": [
     {
@@ -364,37 +328,37 @@
    "antigas": 0,
    "sem_categoria": 37,
    "aceites": 13,
-   "mais_recente": "2026-11-28T20:55+00:00",
+   "mais_recente": "2026-11-29T08:51+00:00",
    "motivos": {
-    "título": 3,
-    "sem palavras de nenhuma categoria": 24,
-    "outro país": 10
+    "sem palavras de nenhuma categoria": 18,
+    "outro país": 18,
+    "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Clássico: adeptos apoiam jogadores do Sporting à chegada ao hotel",
-     "motivo": "título: sporting",
-     "link": "https://cnnportugal.iol.pt/videos/classico-adeptos-apoiam-jogadores-do-sporting-a-chegada-ao-hotel/6b0b3fd30cf22114c9129523"
-    },
-    {
-     "titulo": "Isaltino Morais \"está a jogar no interesse mediático que ele próprio tem\" e \"na procura do centro que supostamente desapareceu, o que não é ",
+     "titulo": "IA e drones transformam combate terrestre, mas levantam dilemas éticos",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/isaltino-morais-esta-a-jogar-no-interesse-mediatico-que-ele-proprio-tem-e-na-procura-do-centro-que-supostamente-desapareceu-o-que-nao-e-verdade/6b0b29580cf2c0fc744b7fc2"
+     "link": "https://cnnportugal.iol.pt/inteligencia-artificial/drones/ia-e-drones-transformam-combate-terrestre-mas-levantam-dilemas-eticos/20261129/6b0be77a0cf294b9345ec208"
     },
     {
-     "titulo": "Isaltino \"comunicou muito bem os restaurantes do seu concelho e tenho a certeza de que irá comunicar muito bem os restaurantes de Portugal\"",
+     "titulo": "China alerta que mudanças políticas em Taiwan não impedem reunificação \"inevitável\"",
+     "motivo": "outro país: china",
+     "link": "https://cnnportugal.iol.pt/china/taiwan/china-alerta-que-mudancas-politicas-em-taiwan-nao-impedem-reunificacao-inevitavel/20261129/6b0be6840cf294b9345ec206"
+    },
+    {
+     "titulo": "Entre gritos de \"Viva!\" e insultos: Pedro Sánchez já votou",
+     "motivo": "outro país: sanchez",
+     "link": "https://cnnportugal.iol.pt/videos/entre-gritos-de-viva-e-insultos-pedro-sanchez-ja-votou/6b0be0520cf294b9345ec201"
+    },
+    {
+     "titulo": "Governo e serviços secretos acusados de pressionar jornalistas sobre aliado de Zelensky",
+     "motivo": "outro país: zelensky",
+     "link": "https://cnnportugal.iol.pt/ucrania/zelensky/governo-e-servicos-secretos-acusados-de-pressionar-jornalistas-sobre-aliado-de-zelensky/20261129/6b0be55c0cf29f111c0f5138"
+    },
+    {
+     "titulo": "DPOC: esta é a doença típica dos fumadores, mas há outros fatores de risco",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/isaltino-comunicou-muito-bem-os-restaurantes-do-seu-concelho-e-tenho-a-certeza-de-que-ira-comunicar-muito-bem-os-restaurantes-de-portugal/6b0b28c70cf2c0fc744b7fc1"
-    },
-    {
-     "titulo": "Governo com apoio da extrema-direita, nova 'geringonça' de Sánchez ou mais eleições: estes são os cenários para o futuro de Espanha",
-     "motivo": "outro país: espanha",
-     "link": "https://cnnportugal.iol.pt/videos/governo-com-apoio-da-extrema-direita-nova-geringonca-de-sanchez-ou-mais-eleicoes-estes-sao-os-cenarios-para-o-futuro-de-espanha/6b0b12df0cf22114c9129500"
-    },
-    {
-     "titulo": "\"Isaltino Morais tem um perfil que está nos antípodas daquilo que ele quer fazer: sempre foi uma personagem polémica, arrogante, autoritária",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/isaltino-morais-tem-um-perfil-que-esta-nos-antipodas-daquilo-que-ele-quer-fazer-sempre-foi-uma-personagem-polemica-arrogante-autoritaria/6b0b2a200cf22114c912951c"
+     "link": "https://cnnportugal.iol.pt/videos/dpoc-esta-e-a-doenca-tipica-dos-fumadores-mas-ha-outros-fatores-de-risco/6b0be0200cf294b9345ec200"
     }
    ]
   }
