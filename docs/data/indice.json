@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T09:01+00:00",
+ "atualizado": "2026-11-29T10:01+00:00",
  "hoje": "2026-11-29",
  "dias": [
   "2026-10-30",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 0,
+  "https://www.dn.pt/feed": 1,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -144,10 +144,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 28,
+   "antigas": 29,
    "sem_categoria": 3,
-   "aceites": 19,
-   "mais_recente": "2026-11-28T21:19+00:00",
+   "aceites": 18,
+   "mais_recente": "2026-11-29T09:42+00:00",
    "motivos": {
     "outro país": 3
    },
@@ -172,18 +172,18 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 24,
+   "antigas": 25,
    "sem_categoria": 0,
-   "aceites": 26,
+   "aceites": 25,
    "mais_recente": "2026-11-28T22:52+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 38,
+   "antigas": 37,
    "sem_categoria": 2,
-   "aceites": 10,
-   "mais_recente": "2026-11-28T21:38+00:00",
+   "aceites": 11,
+   "mais_recente": "2026-11-29T09:36+00:00",
    "motivos": {
     "outro país": 1,
     "título": 1
@@ -233,14 +233,24 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-11-29T08:54+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-11-29T10:00+00:00",
    "motivos": {
-    "outro país": 2,
-    "secção do jornal": 1
+    "secção do jornal": 1,
+    "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "PP prepara vitória eleitoral, mas não desfaz tabu sobre governação",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/pp-prepara-vitoria-eleitoral-mas-nao-desfaz-tabu-sobre-governacao-2/"
+    },
+    {
+     "titulo": "“A Arte da Guerra”: “Uma derrota do PSOE é uma vitória dos Estados Unidos”",
+     "motivo": "outro país: estados unidos",
+     "link": "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-uma-derrota-do-psoe-e-uma-vitoria-dos-estados-unidos/"
+    },
     {
      "titulo": "Israel: Netanyahu vai reunir-se domingo com opositor para formação de governo rotativo",
      "motivo": "outro país: israel",
@@ -250,28 +260,33 @@
      "titulo": "Agência de rating corta perspetiva de França para “negativa”",
      "motivo": "outro país: franca",
      "link": "https://jornaleconomico.sapo.pt/noticias/agencia-de-rating-corta-perspetiva-de-franca-para-negativa/"
-    },
-    {
-     "titulo": "Lula da Silva escolhe banqueiro para ministro das Finanças",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/lula-da-silva-escolhe-banqueiro-para-ministro-das-financas/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 0,
+   "recebidas": 1,
    "antigas": 0,
-   "sem_categoria": 0,
+   "sem_categoria": 1,
    "aceites": 0,
-   "mais_recente": null
+   "mais_recente": "2026-11-29T08:52+00:00",
+   "motivos": {
+    "outro país": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Brasileira enfrenta obstáculos documentais enquanto filha de 14 anos luta vida após atropelamento",
+     "motivo": "outro país: brasileira",
+     "link": "https://dnbrasil.dn.pt/brasileira-enfrenta-obstculos-documentais-enquanto-filha-de-14-anos-luta-vida-aps-atropelamento"
+    }
+   ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 663,
+   "antigas": 664,
    "sem_categoria": 1,
-   "aceites": 36,
+   "aceites": 35,
    "mais_recente": "2026-11-28T20:32+00:00",
    "motivos": {
     "outro país": 1
@@ -287,12 +302,12 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 636,
-   "sem_categoria": 13,
-   "aceites": 51,
-   "mais_recente": "2026-11-29T08:30+00:00",
+   "antigas": 641,
+   "sem_categoria": 9,
+   "aceites": 50,
+   "mais_recente": "2026-11-29T09:43+00:00",
    "motivos": {
-    "outro país": 13
+    "outro país": 9
    },
    "exemplos_fora": [
     {
@@ -328,37 +343,38 @@
    "antigas": 0,
    "sem_categoria": 37,
    "aceites": 13,
-   "mais_recente": "2026-11-29T08:51+00:00",
+   "mais_recente": "2026-11-29T09:54+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 18,
-    "outro país": 18,
+    "outro país": 20,
+    "sem palavras de nenhuma categoria": 15,
+    "endereço": 1,
     "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "IA e drones transformam combate terrestre, mas levantam dilemas éticos",
+     "titulo": "Netanyahu e Eisenkot reúnem-se em Telavive para procurar fórmulas para um governo conjunto",
+     "motivo": "outro país: netanyahu",
+     "link": "https://cnnportugal.iol.pt/israel/benjamin-netanyahu/netanyahu-e-eisenkot-reunem-se-em-telavive-para-procurar-formulas-para-um-governo-conjunto/20261129/6b0bf6390cf29f111c0f5146"
+    },
+    {
+     "titulo": "À espera de nova sentença, Sarkozy acumula duas condenações definitivas. E tem outras frentes judiciais em aberto",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/inteligencia-artificial/drones/ia-e-drones-transformam-combate-terrestre-mas-levantam-dilemas-eticos/20261129/6b0be77a0cf294b9345ec208"
+     "link": "https://cnnportugal.iol.pt/sarkozy/nicolas-sarkozy/a-espera-de-nova-sentenca-sarkozy-acumula-duas-condenacoes-definitivas-e-tem-outras-frentes-judiciais-em-aberto/20261129/6b0bf5780cf22114c9129569"
     },
     {
-     "titulo": "China alerta que mudanças políticas em Taiwan não impedem reunificação \"inevitável\"",
-     "motivo": "outro país: china",
-     "link": "https://cnnportugal.iol.pt/china/taiwan/china-alerta-que-mudancas-politicas-em-taiwan-nao-impedem-reunificacao-inevitavel/20261129/6b0be6840cf294b9345ec206"
+     "titulo": "Na sua primeira carta aberta ao Reino Unido, Camila diz qual o “melhor presente” para as crianças",
+     "motivo": "outro país: reino unido",
+     "link": "https://cnnportugal.iol.pt/camila/reino-unido/na-sua-primeira-carta-aberta-ao-reino-unido-camila-diz-qual-o-melhor-presente-para-as-criancas/20261129/6b0bf4bc0cf294b9345ec216"
     },
     {
-     "titulo": "Entre gritos de \"Viva!\" e insultos: Pedro Sánchez já votou",
+     "titulo": "Pedro Sánchez sublinha a importância de votar: \"Quanto maior por essa mobilização melhor se refletirão o sentido e a vontade dos cidadãos no",
      "motivo": "outro país: sanchez",
-     "link": "https://cnnportugal.iol.pt/videos/entre-gritos-de-viva-e-insultos-pedro-sanchez-ja-votou/6b0be0520cf294b9345ec201"
+     "link": "https://cnnportugal.iol.pt/videos/pedro-sanchez-sublinha-a-importancia-de-votar-quanto-maior-por-essa-mobilizacao-melhor-se-refletirao-o-sentido-e-a-vontade-dos-cidadaos-no-proximo-parlamento/6b0bee900cf2c0fc744b8013"
     },
     {
-     "titulo": "Governo e serviços secretos acusados de pressionar jornalistas sobre aliado de Zelensky",
-     "motivo": "outro país: zelensky",
-     "link": "https://cnnportugal.iol.pt/ucrania/zelensky/governo-e-servicos-secretos-acusados-de-pressionar-jornalistas-sobre-aliado-de-zelensky/20261129/6b0be55c0cf29f111c0f5138"
-    },
-    {
-     "titulo": "DPOC: esta é a doença típica dos fumadores, mas há outros fatores de risco",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/dpoc-esta-e-a-doenca-tipica-dos-fumadores-mas-ha-outros-fatores-de-risco/6b0be0200cf294b9345ec200"
+     "titulo": "Espanha: \"Uma grande participação eleitoral pode ter implicações nas previsões das sondagens\"",
+     "motivo": "outro país: espanha",
+     "link": "https://cnnportugal.iol.pt/videos/espanha-uma-grande-participacao-eleitoral-pode-ter-implicacoes-nas-previsoes-das-sondagens/6b0bec370cf2c0fc744b800f"
     }
    ]
   }
