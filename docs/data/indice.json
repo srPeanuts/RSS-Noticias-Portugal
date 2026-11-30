@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T10:01+00:00",
+ "atualizado": "2026-11-30T11:01+00:00",
  "hoje": "2026-11-30",
  "dias": [
   "2026-10-31",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 10,
+  "https://www.dn.pt/feed": 13,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -55,37 +55,36 @@
    "antigas": 0,
    "sem_categoria": 6,
    "aceites": 4,
-   "mais_recente": "2026-11-30T08:04+00:00",
+   "mais_recente": "2026-11-30T10:36+00:00",
    "motivos": {
     "outro país": 3,
-    "secção do jornal": 2,
-    "sem palavras de nenhuma categoria": 1
+    "secção do jornal": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Pedro Sánchez demite-se de secretário-geral do PSOE",
+     "motivo": "outro país: sanchez",
+     "link": "https://www.publico.pt/2026/11/30/mundo/noticia/pedro-sanchez-demitese-secretariogeral-psoe-2196754"
+    },
+    {
+     "titulo": "Pôr uma actriz no lugar de uma vítima de Russell Brand é OK ou pode ser KO?",
+     "motivo": "secção do jornal: televisao",
+     "link": "https://www.publico.pt/2026/11/30/culturaipsilon/noticia/actriz-lugar-vitima-russell-brand-ok-ko-2196698"
+    },
+    {
+     "titulo": "Ricardo Marques : “Os privados são fundamentais para se resolver o problema da habitação”",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/11/30/economia/podcast/ricardo-marques-privados-sao-fundamentais-resolver-problema-habitacao-2196750"
+    },
+    {
+     "titulo": "Kim Jong-un vai à China, com o protocolo mais alto que Pequim já lhe deu",
+     "motivo": "outro país: china",
+     "link": "https://www.publico.pt/2026/11/30/mundo/noticia/kim-jongun-vai-china-protocolo-alto-pequim-ja-deu-2196744"
+    },
     {
      "titulo": "Despertador: Corrida à IA faz disparar importações, PP e Vox conseguem maioria em Espanha",
      "motivo": "outro país: espanha",
      "link": "https://www.publico.pt/2026/11/30/newsletter/despertador"
-    },
-    {
-     "titulo": "O “antimoda” David Sims expõe tudo pela primeira vez, mas isto não é uma retrospectiva",
-     "motivo": "secção do jornal: moda",
-     "link": "https://www.publico.pt/2026/11/30/impar/reportagem/antimoda-david-sims-expoe-primeira-nao-retrospectiva-2196461"
-    },
-    {
-     "titulo": "“Hoje, o Brasil precisa menos dos Estados Unidos do que os EUA do Brasil”, diz ex-OMC",
-     "motivo": "outro país: eua",
-     "link": "https://www.publico.pt/2026/11/30/publico-brasil/entrevista/hoje-brasil-precisa-menos-estados-unidos-eua-brasil-exomc-2196713"
-    },
-    {
-     "titulo": "Hoje Myanmar, amanhã Israel?",
-     "motivo": "outro país: israel",
-     "link": "https://www.publico.pt/2026/11/30/opiniao/opiniao/hoje-myanmar-amanha-israel-2196100"
-    },
-    {
-     "titulo": "Portugal lidera casos de cancro do estômago na Europa. O rastreio pode ser a resposta",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/11/30/ciencia/noticia/portugal-lidera-casos-cancro-estomago-europa-rastreio-resposta-2196505"
     }
    ]
   },
@@ -93,13 +92,13 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 27,
-   "aceites": 23,
-   "mais_recente": "2026-11-30T09:20+00:00",
+   "sem_categoria": 25,
+   "aceites": 25,
+   "mais_recente": "2026-11-30T10:08+00:00",
    "motivos": {
     "sem palavras de nenhuma categoria": 7,
-    "secção do jornal": 11,
-    "outro país": 9
+    "secção do jornal": 10,
+    "outro país": 8
    },
    "exemplos_fora": [
     {
@@ -155,12 +154,12 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 28,
-   "sem_categoria": 10,
+   "antigas": 29,
+   "sem_categoria": 9,
    "aceites": 12,
    "mais_recente": "2026-11-30T08:23+00:00",
    "motivos": {
-    "outro país": 10
+    "outro país": 9
    },
    "exemplos_fora": [
     {
@@ -193,10 +192,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 31,
+   "antigas": 30,
    "sem_categoria": 0,
-   "aceites": 19,
-   "mais_recente": "2026-11-30T09:50+00:00"
+   "aceites": 20,
+   "mais_recente": "2026-11-30T10:51+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -225,14 +224,30 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 15,
-   "mais_recente": "2026-11-30T09:21+00:00",
+   "sem_categoria": 7,
+   "aceites": 13,
+   "mais_recente": "2026-11-30T10:40+00:00",
    "motivos": {
-    "outro país": 4,
+    "outro país": 5,
+    "secção do jornal": 1,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Pedro Sánchez demite-se da liderança do PSOE após derrota nas eleições",
+     "motivo": "outro país: sanchez",
+     "link": "https://www.jornaldenegocios.pt/economia/politica/detalhe/pedro-sanchez-demite-se-da-lideranca-do-psoe-apos-derrota-nas-eleicoes"
+    },
+    {
+     "titulo": "\"A confiança conquista-se\". Feijóo celebra vitória do PP nas legislativas em Espanha",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/a-confianca-conquista-se-feijoo-celebra-vitoria-do-pp-nas-legislativas-em-espanha"
+    },
+    {
+     "titulo": "Bolsa de Madrid chegou a saltar 1,5% após viragem à direita nas eleições. Europa com dia positivo",
+     "motivo": "outro país: madrid",
+     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/setor-tecnologica-da-nova-sessao-forte-a-asia-acoes-sk-hynix-saltam-11"
+    },
     {
      "titulo": "Irão promete criar a \"maior crise económica do século\" se EUA voltarem a atacar",
      "motivo": "outro país: eua",
@@ -242,21 +257,6 @@
      "titulo": "Cartoon SA 30-11-2026",
      "motivo": "endereço: /cartoon",
      "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-30-11-2026"
-    },
-    {
-     "titulo": "Atividade industrial da China cai pelo segundo mês consecutivo",
-     "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/atividade-industrial-da-china-cai-pelo-segundo-mes-consecutivo"
-    },
-    {
-     "titulo": "Queda nos equipamentos para semicondutores pressiona indústria do Japão em outubro",
-     "motivo": "outro país: japao",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/queda-nos-equipamentos-para-semicondutores-pressiona-industria-do-japao-em-outubro"
-    },
-    {
-     "titulo": "Fitch antecipa queda anual de 15% nas vendas de casas novas na China até 2028",
-     "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/fitch-antecipa-queda-anual-de-15-nas-vendas-de-casas-novas-na-china-ate-2028"
     }
    ]
   },
@@ -264,38 +264,39 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-11-30T10:00+00:00",
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-11-30T10:44+00:00",
    "motivos": {
-    "outro país": 2
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Produção industrial no Japão cai 1,6% em outubro em comparação com setembro",
-     "motivo": "outro país: japao",
-     "link": "https://jornaleconomico.sapo.pt/noticias/producao-industrial-no-japao-cai-16-em-outubro-em-comparacao-com-setembro/"
-    },
-    {
-     "titulo": "Atividade industrial da China contrai pelo segundo mês consecutivo em novembro",
-     "motivo": "outro país: china",
-     "link": "https://jornaleconomico.sapo.pt/noticias/atividade-industrial-da-china-contrai-pelo-segundo-mes-consecutivo-em-novembro/"
+     "titulo": "ONU alerta para a chegada à América Latina de centros de burla ‘online’",
+     "motivo": "outro país: onu",
+     "link": "https://jornaleconomico.sapo.pt/noticias/onu-alerta-para-a-chegada-a-america-latina-de-centros-de-burla-online/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 10,
+   "recebidas": 13,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-11-30T09:41+00:00",
+   "sem_categoria": 6,
+   "aceites": 7,
+   "mais_recente": "2026-11-30T10:28+00:00",
    "motivos": {
+    "endereço": 1,
     "secção do jornal": 2,
     "outro país": 2,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Filho de Cristiano Ronaldo estreia-se a treinar com plantel sénior",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/filho-de-cristiano-ronaldo-estreia-se-a-treinar-com-plantel-snior"
+    },
     {
      "titulo": "Sarkozy pode voltar à prisão. Decisão de recurso conhecida esta tarde",
      "motivo": "secção do jornal: internacional",
@@ -315,11 +316,6 @@
      "titulo": "Sérgio Godinho: \"Fiquei muito mais próximo do Brasil depois destas duas prisões\"",
      "motivo": "outro país: brasil",
      "link": "https://dnbrasil.dn.pt/cultura-dn-brasil/srgio-godinho-fiquei-muito-mais-prximo-do-brasil-depois-destas-duas-prises"
-    },
-    {
-     "titulo": "Sobe & Desce: 30 de novembro",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.dn.pt/atualidade/sobe-desce-por-filipe-alves"
     }
    ]
   },
@@ -334,10 +330,10 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 666,
+   "antigas": 662,
    "sem_categoria": 10,
-   "aceites": 24,
-   "mais_recente": "2026-11-30T09:25+00:00",
+   "aceites": 28,
+   "mais_recente": "2026-11-30T10:39+00:00",
    "motivos": {
     "outro país": 10
    },
@@ -373,15 +369,30 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 35,
-   "aceites": 15,
-   "mais_recente": "2026-11-30T09:54+00:00",
+   "sem_categoria": 34,
+   "aceites": 16,
+   "mais_recente": "2026-11-30T10:37+00:00",
    "motivos": {
     "outro país": 16,
     "sem palavras de nenhuma categoria": 15,
-    "título": 4
+    "título": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Pedro Sánchez demite-se da liderança do PSOE após derrota nas eleições gerais",
+     "motivo": "outro país: sanchez",
+     "link": "https://cnnportugal.iol.pt/pedro-sanchez/lideranca-do-psoe/pedro-sanchez-demite-se-da-lideranca-do-psoe-apos-derrota-nas-eleicoes-gerais/20261130/6b0d51eb0cf2c0fc744b81bf"
+    },
+    {
+     "titulo": "\"Estamos interessados nessa cooperação\": Kremlin diz estar disponível para falar com novo Governo de Espanha, caso este demonstre abertura",
+     "motivo": "outro país: kremlin",
+     "link": "https://cnnportugal.iol.pt/kremlin/dmitri-peskov/estamos-interessados-nessa-cooperacao-kremlin-diz-estar-disponivel-para-falar-com-novo-governo-de-espanha-caso-este-demonstre-abertura/20261130/6b0d4cc00cf22114c91296e7"
+    },
+    {
+     "titulo": "\"Esta subida do Vox não pode ser descrita como histórica\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/esta-subida-do-vox-nao-pode-ser-descrita-como-historica/6b0d47060cf29f111c0f52d1"
+    },
     {
      "titulo": "Exclusivo: Principal responsável pela segurança do Irão promete provocar uma \"crise económica\" caso os EUA retomem o conflito",
      "motivo": "outro país: eua",
@@ -391,21 +402,6 @@
      "titulo": "Espanha: “Há claramente uma viragem à direita. O Vox é o verdadeiro vencedor\"",
      "motivo": "outro país: espanha",
      "link": "https://cnnportugal.iol.pt/videos/espanha-ha-claramente-uma-viragem-a-direita-o-vox-e-o-verdadeiro-vencedor/6b0d41470cf2c0fc744b8182"
-    },
-    {
-     "titulo": "Ainda não pagou a última prestação do IMI? Há um alerta que não deve ignorar",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/pagamento-imi/ultima-prestacao-imi/ainda-nao-pagou-a-ultima-prestacao-do-imi-ha-um-alerta-que-nao-deve-ignorar/20261130/6b0d44570cf294b9345ec3a0"
-    },
-    {
-     "titulo": "Brexit: a “soberania” que saiu cara",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/brexit/reaproximacao-ue/ricardo-silvestre-brexit-a-soberania-que-saiu-cara/20261130/6b0d40710cf29f111c0f52bd"
-    },
-    {
-     "titulo": "Situação em Gaza \"faz lembrar a história do ovo e da galinha\"",
-     "motivo": "outro país: gaza",
-     "link": "https://cnnportugal.iol.pt/videos/situacao-em-gaza-faz-lembrar-a-historia-do-ovo-e-da-galinha/6b0d363a0cf29f111c0f52ab"
     }
    ]
   }
