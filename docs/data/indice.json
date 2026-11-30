@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T12:02+00:00",
+ "atualizado": "2026-11-30T15:01+00:00",
  "hoje": "2026-11-30",
  "dias": [
   "2026-10-31",
@@ -43,9 +43,9 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 21,
+  "https://www.dn.pt/feed": 24,
   "https://www.noticiasaominuto.com/rss/politica": 700,
-  "https://www.noticiasaominuto.com/rss/economia": 490,
+  "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
  "diagnostico": {
@@ -53,38 +53,28 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 4,
-   "mais_recente": "2026-11-30T10:36+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-11-30T14:08+00:00",
    "motivos": {
-    "outro país": 3,
-    "secção do jornal": 3
+    "secção do jornal": 1,
+    "outro país": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Pedro Sánchez demite-se de secretário-geral do PSOE",
-     "motivo": "outro país: sanchez",
-     "link": "https://www.publico.pt/2026/11/30/mundo/noticia/pedro-sanchez-demitese-secretariogeral-psoe-2196754"
+     "titulo": "“Conseguimos derrubar o muro”: Partido Popular vence eleições numa Espanha que vira à direita",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/11/30/video/conseguimos-derrubar-muro-partido-popular-vence-eleicoes-espanha-vira-direita-20261130-133018"
     },
     {
-     "titulo": "Pôr uma actriz no lugar de uma vítima de Russell Brand é OK ou pode ser KO?",
-     "motivo": "secção do jornal: televisao",
-     "link": "https://www.publico.pt/2026/11/30/culturaipsilon/noticia/actriz-lugar-vitima-russell-brand-ok-ko-2196698"
+     "titulo": "Vídeo mostra ataque iraniano contra um navio dos EUA? Falso, imagens são de 2016",
+     "motivo": "outro país: eua",
+     "link": "https://www.publico.pt/2026/11/30/mundo/noticia/video-mostra-ataque-iraniano-navio-eua-falso-imagens-sao-2016-2196771"
     },
     {
-     "titulo": "Ricardo Marques : “Os privados são fundamentais para se resolver o problema da habitação”",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/11/30/economia/podcast/ricardo-marques-privados-sao-fundamentais-resolver-problema-habitacao-2196750"
-    },
-    {
-     "titulo": "Kim Jong-un vai à China, com o protocolo mais alto que Pequim já lhe deu",
-     "motivo": "outro país: china",
-     "link": "https://www.publico.pt/2026/11/30/mundo/noticia/kim-jongun-vai-china-protocolo-alto-pequim-ja-deu-2196744"
-    },
-    {
-     "titulo": "Despertador: Corrida à IA faz disparar importações, PP e Vox conseguem maioria em Espanha",
+     "titulo": "E agora a Espanha",
      "motivo": "outro país: espanha",
-     "link": "https://www.publico.pt/2026/11/30/newsletter/despertador"
+     "link": "https://www.publico.pt/2026/11/30/opiniao/opiniao/espanha-2196772"
     }
    ]
   },
@@ -92,39 +82,39 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 24,
-   "aceites": 26,
-   "mais_recente": "2026-11-30T11:17+00:00",
+   "sem_categoria": 22,
+   "aceites": 28,
+   "mais_recente": "2026-11-30T14:03+00:00",
    "motivos": {
-    "outro país": 9,
-    "sem palavras de nenhuma categoria": 6,
-    "secção do jornal": 9
+    "secção do jornal": 4,
+    "outro país": 11,
+    "sem palavras de nenhuma categoria": 7
    },
    "exemplos_fora": [
+    {
+     "titulo": "Inimigo Público: Hugo Soares testou outras alternativas à palavra gerinsonsa: socialegos; chegalistas; geriátricos e filhos da p…",
+     "motivo": "secção do jornal: inimigo publico",
+     "link": "https://expresso.pt/inimigo-publico/2026-11-30-inimigo-publico-hugo-soares-testou-outras-alternativas-a-palavra-gerinsonsa-socialegos-chegalistas-geriatricos-e-filhos-da-p-05aec579"
+    },
+    {
+     "titulo": "De Espanha, bom vento",
+     "motivo": "outro país: espanha",
+     "link": "https://expresso.pt/opiniao/2026-11-30-de-espanha-bom-vento-7dd12f78"
+    },
+    {
+     "titulo": "“Fomos levar uma cama a uma senhora de 79 anos que estava a dormir no chão. A cama partiu-se e não tinha dinheiro para comprar uma nova”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/portugal-solidario-um-podcast-sic/2026-11-30-fomos-levar-uma-cama-a-uma-senhora-de-79-anos-que-estava-a-dormir-no-chao.-a-cama-partiu-se-e-nao-tinha-dinheiro-para-comprar-uma-nova-ad28c67c"
+    },
+    {
+     "titulo": "Preços das casas no Reino Unido deverão atingir em 2027 o nível mais baixo dos últimos 25 anos face ao rendimento",
+     "motivo": "outro país: reino unido",
+     "link": "https://expresso.pt/economia/2026-11-30-precos-das-casas-no-reino-unido-deverao-atingir-em-2027-o-nivel-mais-baixo-dos-ultimos-25-anos-face-ao-rendimento-36f296f1"
+    },
     {
      "titulo": "Pedro Sánchez demite-se da chefia do PSOE um dia depois de perder as legislativas",
      "motivo": "outro país: sanchez",
      "link": "https://expresso.pt/espanha/2026-11-30-pedro-sanchez-demite-se-da-chefia-do-psoe-um-dia-depois-de-perder-as-legislativas-232a57c3"
-    },
-    {
-     "titulo": "Todos os concertos marcados para 2026 e 2027 em Portugal",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/agenda/2026-11-30-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea"
-    },
-    {
-     "titulo": "Slow J anuncia concerto no Passeio Marítimo de Algés em 2027",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/noticias/2026-11-30-slow-j-anuncia-concerto-no-passeio-maritimo-de-alges-em-2027-81bd5e86"
-    },
-    {
-     "titulo": "Os gémeos siameses que uma cirurgia histórica separou e a decisão que ficou por explicar: oiça aqui o trailer do novo podcast do Expresso",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/siameses-a-historia-que-ficou-por-contar/2026-11-30-os-gemeos-siameses-que-uma-cirurgia-historica-separou-e-a-decisao-que-ficou-por-explicar-oica-aqui-o-trailer-do-novo-podcast-do-expresso-f411f9fc"
-    },
-    {
-     "titulo": "Palavras Cruzadas nº 1613",
-     "motivo": "secção do jornal: palavras cruzadas",
-     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-11-30-palavras-cruzadas-n-1613-938ebea5"
     }
    ]
   },
@@ -134,7 +124,7 @@
    "antigas": 38,
    "sem_categoria": 2,
    "aceites": 10,
-   "mais_recente": "2026-11-30T11:00+00:00",
+   "mais_recente": "2026-11-30T13:52+00:00",
    "motivos": {
     "secção do jornal": 2
    },
@@ -154,10 +144,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 26,
+   "antigas": 21,
    "sem_categoria": 8,
-   "aceites": 16,
-   "mais_recente": "2026-11-30T11:58+00:00",
+   "aceites": 21,
+   "mais_recente": "2026-11-30T14:30+00:00",
    "motivos": {
     "outro país": 8
    },
@@ -192,18 +182,18 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 29,
+   "antigas": 23,
    "sem_categoria": 0,
-   "aceites": 21,
-   "mais_recente": "2026-11-30T11:00+00:00"
+   "aceites": 27,
+   "mais_recente": "2026-11-30T14:45+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 37,
+   "antigas": 38,
    "sem_categoria": 1,
-   "aceites": 12,
-   "mais_recente": "2026-11-30T08:03+00:00",
+   "aceites": 11,
+   "mais_recente": "2026-11-30T13:49+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -219,39 +209,33 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 14,
-   "mais_recente": "2026-11-30T11:12+00:00",
+   "sem_categoria": 4,
+   "aceites": 16,
+   "mais_recente": "2026-11-30T14:45+00:00",
    "motivos": {
-    "secção do jornal": 2,
     "outro país": 3,
-    "endereço": 1
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Veja o programa Negócios desta segunda-feira, 30 de novembro, no canal NOW",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/veja-o-programa-negocios-desta-segunda-feira-30-de-novembro-no-canal-now"
-    },
-    {
-     "titulo": "Pedro Sánchez demite-se da liderança do PSOE após derrota nas eleições",
-     "motivo": "outro país: sanchez",
-     "link": "https://www.jornaldenegocios.pt/economia/politica/detalhe/pedro-sanchez-demite-se-da-lideranca-do-psoe-apos-derrota-nas-eleicoes"
-    },
-    {
-     "titulo": "\"A confiança conquista-se\". Feijóo celebra vitória do PP nas legislativas em Espanha",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/a-confianca-conquista-se-feijoo-celebra-vitoria-do-pp-nas-legislativas-em-espanha"
-    },
-    {
-     "titulo": "Bolsa de Madrid chegou a saltar 1,5% após viragem à direita nas eleições. Europa com dia positivo",
-     "motivo": "outro país: madrid",
-     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/setor-tecnologica-da-nova-sessao-forte-a-asia-acoes-sk-hynix-saltam-11"
-    },
-    {
-     "titulo": "Irão promete criar a \"maior crise económica do século\" se EUA voltarem a atacar",
+     "titulo": "O que podem as intercalares dos EUA significar para a IA",
      "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/irao-promete-criar-a-maior-crise-economica-do-seculo-se-eua-voltarem-a-atacar"
+     "link": "https://www.jornaldenegocios.pt/opiniao/economistas/detalhe/o-que-podem-as-intercalares-dos-eua-significar-para-a-ia"
+    },
+    {
+     "titulo": "IMF – Inflação PCE subjacente nos EUA acelerou",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/mercados/analise-tecnica/detalhe/imf-inflacao-pce-subjacente-nos-eua-acelerou"
+    },
+    {
+     "titulo": "Trump admite que Irão pode ter usado Starlink em ataques militares",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-admite-que-irao-pode-ter-usado-starlink-em-ataques-militares"
+    },
+    {
+     "titulo": "Entrevista na íntegra a Maria da Graça Carvalho, ministra do Ambiente e da Energia",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/20261127-144446-entrevista-na-integra-a-maria-da-graca-carvalho-ministra-do-ambiente-e-da-energia"
     }
    ]
   },
@@ -259,83 +243,77 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-11-30T11:54+00:00",
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-11-30T13:58+00:00",
    "motivos": {
-    "outro país": 2,
-    "secção do jornal": 1
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Governador do Banco do Japão sinaliza provável subida de juros em dezembro",
-     "motivo": "outro país: japao",
-     "link": "https://jornaleconomico.sapo.pt/noticias/governador-do-banco-do-japao-sinaliza-provavel-subida-de-juros-em-dezembro/"
-    },
-    {
-     "titulo": "Rali Dakar 2027 enfrenta entraves à entrada no Sahara Ocidental",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/rali-dakar-2027-enfrenta-entraves-a-entrada-no-sahara-ocidental/"
-    },
-    {
-     "titulo": "ONU alerta para a chegada à América Latina de centros de burla ‘online’",
-     "motivo": "outro país: onu",
-     "link": "https://jornaleconomico.sapo.pt/noticias/onu-alerta-para-a-chegada-a-america-latina-de-centros-de-burla-online/"
+     "titulo": "Irão: Trump reconheceu que Irão pode ter usado sistema de satélites Starlink",
+     "motivo": "outro país: trump",
+     "link": "https://jornaleconomico.sapo.pt/noticias/irao-trump-reconheceu-que-irao-pode-ter-usado-sistema-de-satelites-starlink/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 21,
-   "antigas": 0,
+   "recebidas": 24,
+   "antigas": 1,
    "sem_categoria": 9,
-   "aceites": 12,
-   "mais_recente": "2026-11-30T11:46+00:00",
+   "aceites": 14,
+   "mais_recente": "2026-11-30T14:45+00:00",
    "motivos": {
     "secção do jornal": 5,
-    "endereço": 1,
-    "outro país": 2,
-    "sem palavras de nenhuma categoria": 1
+    "endereço": 2,
+    "sem palavras de nenhuma categoria": 1,
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Pedro Sánchez deixa a liderança do PSOE",
+     "titulo": "Abascal exige \"programa de mínimos\" que inclui a \"remigração\"",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/pedro-snchez-deixa-a-liderana-do-psoe"
     },
     {
-     "titulo": "PP diz que demissão de Sánchez \"é uma ótima notícia para Espanha e para o PSOE\"",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/pp-diz-que-demisso-de-snchez-uma-tima-notcia-para-espanha-e-para-o-psoe"
-    },
-    {
-     "titulo": "Da diplomacia europeia ao \"mereceu perder\" de Trump. As reações aos resultados eleitorais em Espanha",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/da-diplomacia-europeia-ao-mereceu-perder-de-trump-as-reaes-aos-resultados-eleitorais-em-espanha"
-    },
-    {
-     "titulo": "Filho de Cristiano Ronaldo estreia-se a treinar com plantel sénior",
+     "titulo": "Farioli joga nos Açores possibilidade de igualar registo de há 87 anos",
      "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/filho-de-cristiano-ronaldo-estreia-se-a-treinar-com-plantel-snior"
+     "link": "https://www.dn.pt/desporto/farioli-joga-nos-aores-possibilidade-de-igualar-registo-de-h-87-anos"
     },
     {
-     "titulo": "Sarkozy pode voltar à prisão. Decisão de recurso conhecida esta tarde",
+     "titulo": "Vinyl Live Market",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.dn.pt/videos-dn/vinyl-live-market"
+    },
+    {
+     "titulo": "Nvidia: Jensen Huang debaixo de fogo em Washington, esta semana",
+     "motivo": "outro país: washington",
+     "link": "http://dinheirovivo.dn.pt/empresas/nvidia-jensen-huang-debaixo-de-fogo-em-washington-esta-semana"
+    },
+    {
+     "titulo": "Sindicato das Inquilinas diz que o PP e o Vox vão \"afundar\" ainda mais um modelo de habitação fracassado",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/sarkozy-pode-voltar-priso-deciso-de-recurso-conhecida-esta-tarde"
+     "link": "https://www.dn.pt/internacional/sindicato-das-inquilinas-diz-que-o-pp-e-o-vox-vo-afundar-ainda-mais-um-modelo-de-habitao-fracassado"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 686,
-   "sem_categoria": 1,
-   "aceites": 13,
-   "mais_recente": "2026-11-30T11:13+00:00",
+   "antigas": 682,
+   "sem_categoria": 2,
+   "aceites": 16,
+   "mais_recente": "2026-11-30T13:45+00:00",
    "motivos": {
-    "outro país": 1
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Carneiro espera cooperação ibérica após vitória do PP em Espanha",
+     "motivo": "outro país: espanha",
+     "link": "https://www.noticiasaominuto.com/mundo/3092386/carneiro-espera-cooperacao-iberica-apos-vitoria-do-pp-em-espanha#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "PS saúda vitória do PP e dá \"palavra de solidariedade\" a Sánchez",
      "motivo": "outro país: sanchez",
@@ -345,15 +323,20 @@
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 446,
+   "recebidas": 700,
+   "antigas": 644,
    "sem_categoria": 10,
-   "aceites": 34,
-   "mais_recente": "2026-11-30T12:01+00:00",
+   "aceites": 46,
+   "mais_recente": "2026-11-30T14:57+00:00",
    "motivos": {
     "outro país": 10
    },
    "exemplos_fora": [
+    {
+     "titulo": "Inflação homóloga na Alemanha desacelera para 2,6% em novembro",
+     "motivo": "outro país: alemanha",
+     "link": "https://www.noticiasaominuto.com/economia/3092443/inflacao-homologa-na-alemanha-desacelera-para-2-6-em-novembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Bolsas europeias em alta. Espanha sem impacto significativo das eleições",
      "motivo": "outro país: espanha",
@@ -373,11 +356,6 @@
      "titulo": "Cheias e eventos climáticos deste ano custaram 2% do PIB a Moçambique",
      "motivo": "outro país: mocambique",
      "link": "https://www.noticiasaominuto.com/mundo/3092239/cheias-e-eventos-climaticos-deste-ano-custaram-2-do-pib-a-mocambique#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Fitch prevê queda de 15% nas vendas de casas novas na China até 2028",
-     "motivo": "outro país: china",
-     "link": "https://www.noticiasaominuto.com/economia/3092230/fitch-preve-queda-anual-de-15-nas-vendas-de-casas-novas-na-china-ate-2028#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -387,37 +365,37 @@
    "antigas": 0,
    "sem_categoria": 36,
    "aceites": 14,
-   "mais_recente": "2026-11-30T11:55+00:00",
+   "mais_recente": "2026-11-30T14:50+00:00",
    "motivos": {
-    "outro país": 22,
-    "sem palavras de nenhuma categoria": 13,
-    "título": 1
+    "outro país": 19,
+    "sem palavras de nenhuma categoria": 14,
+    "título": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Feijóo reage à demissão de Sánchez: \"Espanha vira a página. Acabaram-se os muros\"",
-     "motivo": "outro país: espanha",
-     "link": "https://cnnportugal.iol.pt/pedro-sanchez/alberto-nunez-feijoo/feijoo-reage-a-demissao-de-sanchez-espanha-vira-a-pagina-acabaram-se-os-muros/20261130/6b0d644e0cf29f111c0f5320"
+     "titulo": "Netanyahu tentou convencer rival Eisenkot a apoiar ataque ao Irão já esta semana",
+     "motivo": "outro país: netanyahu",
+     "link": "https://cnnportugal.iol.pt/netanyahu/eisenkot/netanyahu-tentou-convencer-rival-eisenkot-a-apoiar-ataque-ao-irao-ja-esta-semana/20261130/6b0d831d0cf29f111c0f534c"
     },
     {
-     "titulo": "O SIS não tem diretor, mas há nomeações em catadupa, fusões de serviços e espiões a verem a bola",
+     "titulo": "Nicolas Sarkozy condenado a cinco anos de prisão após tribunal de Paris confirmar condenação por conspiração criminosa",
+     "motivo": "outro país: paris",
+     "link": "https://cnnportugal.iol.pt/nicolas-sarkozy/tribunal-de-paris/nicolas-sarkozy-condenado-a-cinco-anos-de-prisao-apos-tribunal-de-paris-confirmar-condenacao-por-conspiracao-criminosa/20261130/6b0d89e80cf2c0fc744b821e"
+    },
+    {
+     "titulo": "Entrámos numa fábrica de robôs: venha espreitar também",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/sis/gil-vicente-ginja/antonio-jose-vilela-o-sis-nao-tem-diretor-mas-ha-nomeacoes-em-catadupa-fusoes-de-servicos-e-espioes-a-verem-a-bola/20261130/6b0d5ff10cf29f111c0f531c"
+     "link": "https://cnnportugal.iol.pt/videos/entramos-numa-fabrica-de-robos-venha-espreitar-tambem/6b0d81b00cf2c0fc744b8216"
     },
     {
-     "titulo": "\"Espanha sai a ganhar\": PP reage à demissão de Sánchez, o presidente \"mais prejudicial\" da democracia",
-     "motivo": "outro país: espanha",
-     "link": "https://cnnportugal.iol.pt/pedro-sanchez/partido-popular/espanha-sai-a-ganhar-pp-reage-a-demissao-de-sanchez-o-presidente-mais-prejudicial-da-democracia/20261130/6b0d5f950cf22114c912971d"
+     "titulo": "Irão faz ameaça: se houver novos ataques, EUA devem preparar-se para \"maior crise económica do século\"",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/irao-faz-ameaca-se-houver-novos-ataques-eua-devem-preparar-se-para-maior-crise-economica-do-seculo/6b0d7f1b0cf2c0fc744b8212"
     },
     {
-     "titulo": "Trump: \"Sánchez perdeu? Merece\"",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/trump-sanchez-perdeu-merece/6b0d5d160cf29f111c0f5311"
-    },
-    {
-     "titulo": "Relatório revela que mais de 38 mil crianças ucranianas foram levadas para a Rússia desde o início da invasão em 2022",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/ucrania/russia/relatorio-revela-que-mais-de-38-mil-criancas-ucranianas-foram-levadas-para-a-russia-desde-o-inicio-da-invasao-em-2022/20261130/6b0d43ebd34e442fdd39e3cc"
+     "titulo": "E se a Rosa Mota nunca tivesse treinado?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/rosa-mota/ia-no-trabalho/paulo-alves-e-se-a-rosa-mota-nunca-tivesse-treinado/20261130/6b0d77b80cf294b9345ec411"
     }
    ]
   }
