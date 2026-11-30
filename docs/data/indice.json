@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-11-29T22:01+00:00",
- "hoje": "2026-11-29",
+ "atualizado": "2026-11-30T09:01+00:00",
+ "hoje": "2026-11-30",
  "dias": [
-  "2026-10-30",
   "2026-10-31",
   "2026-11-01",
   "2026-11-02",
@@ -32,7 +31,8 @@
   "2026-11-26",
   "2026-11-27",
   "2026-11-28",
-  "2026-11-29"
+  "2026-11-29",
+  "2026-11-30"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -43,9 +43,9 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 13,
+  "https://www.dn.pt/feed": 6,
   "https://www.noticiasaominuto.com/rss/politica": 700,
-  "https://www.noticiasaominuto.com/rss/economia": 700,
+  "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
  "diagnostico": {
@@ -53,34 +53,39 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-11-29T21:07+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-11-30T07:44+00:00",
    "motivos": {
     "secção do jornal": 2,
-    "outro país": 1,
+    "outro país": 2,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Por curta margem, Suíça aprova em referendo regras para facilitar exportação de armas",
-     "motivo": "secção do jornal: europa",
-     "link": "https://www.publico.pt/2026/11/29/mundo/noticia/curta-margem-suica-aprova-referendo-regras-facilitar-exportacao-armas-2196734"
+     "titulo": "O “antimoda” David Sims expõe tudo pela primeira vez, mas isto não é uma retrospectiva",
+     "motivo": "secção do jornal: moda",
+     "link": "https://www.publico.pt/2026/11/30/impar/reportagem/antimoda-david-sims-expoe-primeira-nao-retrospectiva-2196461"
     },
     {
-     "titulo": "Eisenkot e Netanyahu não se entenderam para a formação de governo de unidade em Israel",
+     "titulo": "“Hoje, o Brasil precisa menos dos Estados Unidos do que os EUA do Brasil”, diz ex-OMC",
+     "motivo": "outro país: eua",
+     "link": "https://www.publico.pt/2026/11/30/publico-brasil/entrevista/hoje-brasil-precisa-menos-estados-unidos-eua-brasil-exomc-2196713"
+    },
+    {
+     "titulo": "Hoje Myanmar, amanhã Israel?",
      "motivo": "outro país: israel",
-     "link": "https://www.publico.pt/2026/11/29/mundo/noticia/eisenkot-netanyahu-nao-entenderam-formacao-governo-unidade-israel-2196729"
+     "link": "https://www.publico.pt/2026/11/30/opiniao/opiniao/hoje-myanmar-amanha-israel-2196100"
     },
     {
-     "titulo": "Participação eleitoral histórica em Espanha: “Acho que estas eleições são especiais”",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/11/29/video/participacao-historica-eleicoes-espanholas-direita-frente-sondagens-20261129-192914"
-    },
-    {
-     "titulo": "Somando 911 anos, família baiana entra para Guinness Book como mais longeva do mundo",
+     "titulo": "Portugal lidera casos de cancro do estômago na Europa. O rastreio pode ser a resposta",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/11/29/publico-brasil/noticia/somando-911-anos-familia-baiana-entra-guinness-book-longeva-mundo-2196723"
+     "link": "https://www.publico.pt/2026/11/30/ciencia/noticia/portugal-lidera-casos-cancro-estomago-europa-rastreio-resposta-2196505"
+    },
+    {
+     "titulo": "Médicos Sem Fronteiras: “Há um perigo de violações extraordinárias se tornarem coisas aceites” na Cisjordânia",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://www.publico.pt/2026/11/30/mundo/noticia/medicos-fronteiras-ha-perigo-violacoes-extraordinarias-tornarem-aceites-cisjordania-2195784"
     }
    ]
   },
@@ -88,53 +93,58 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 26,
-   "aceites": 24,
-   "mais_recente": "2026-11-29T20:54+00:00",
+   "sem_categoria": 29,
+   "aceites": 21,
+   "mais_recente": "2026-11-30T07:35+00:00",
    "motivos": {
-    "outro país": 5,
-    "sem palavras de nenhuma categoria": 4,
-    "secção do jornal": 17
+    "secção do jornal": 15,
+    "sem palavras de nenhuma categoria": 5,
+    "outro país": 9
    },
    "exemplos_fora": [
     {
-     "titulo": "O ‘antissanchismo’ foi votar: mobilização histórica numas eleições de viragem em Espanha",
-     "motivo": "outro país: espanha",
-     "link": "https://expresso.pt/espanha/2026-11-29-o-antissanchismo-foi-votar-mobilizacao-historica-numas-eleicoes-de-viragem-em-espanha-0556cb42"
+     "titulo": "José Afonso Pires, CEO da Link: “Ser CEO não me mudou como pessoa nem na relação com os outros. Continuo a almoçar com as mesmas pessoas que",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://expresso.pt/podcasts/o-ceo-e-o-limite/2026-11-30-ser-ceo-nao-me-mudou-como-pessoa-nem-na-relacao-com-os-outros.-continuo-a-almocar-com-as-mesmas-pessoas-que-almocava-d8a7d430"
     },
     {
-     "titulo": "Suplemento extraordinário para pensionistas: quem recebe e quanto?",
+     "titulo": "Lourenço Copeto: “Se não és autêntico ou te vendes por uns trocos, nota-se logo. Aceita só o que faz sentido: Eu nunca vou fazer casinos”",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/multimedia/minuto-consumidor/2026-11-29-video-suplemento-extraordinario-para-pensionistas-quem-recebe-e-quanto--77ac5a2f"
+     "link": "https://expresso.pt/podcasts/tok-tok-quem-fala-/2026-11-30-lourenco-copeto-se-nao-es-autentico-ou-te-vendes-por-uns-trocos-nota-se-logo.-aceita-so-o-que-faz-sentido-eu-nunca-vou-fazer-casinos-5f85ac40"
     },
     {
-     "titulo": "Eleições em Espanha: PP e Vox com ampla maioria após 75% dos votos contados",
-     "motivo": "outro país: espanha",
-     "link": "https://expresso.pt/espanha/2026-11-29-eleicoes-em-espanha-com-participacao-recorde-de-68-as-18h-locais-446bb51a"
+     "titulo": "Quero deixar de trabalhar antes dos 67 anos. Quanto dinheiro preciso de juntar até receber a pensão de reforma?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/contas-poupanca/2026-11-30-quero-deixar-de-trabalhar-antes-dos-67-anos.-quanto-dinheiro-preciso-de-juntar-ate-receber-a-pensao-de-reforma--1b4fdc3a"
     },
     {
-     "titulo": "Duterte prestes a ser julgado no TPI por crimes contra a Humanidade",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-11-29-duterte-prestes-a-ser-julgado-no-tpi-por-crimes-contra-a-humanidade-55da3a89"
+     "titulo": "Com Sánchez no tapete, Abascal tem a melhor mão frente a Feijóo",
+     "motivo": "outro país: sanchez",
+     "link": "https://expresso.pt/espanha/2026-11-30-com-sanchez-no-tapete-abascal-tem-a-melhor-mao-frente-a-feijoo-1bee62ea"
     },
     {
-     "titulo": "Novo balanço conta mais de seis mil mortes pelo surto de ébola na RDCongo",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-11-29-novo-balanco-conta-mais-de-seis-mil-mortes-pelo-surto-de-ebola-na-rdcongo-c09ab40e"
+     "titulo": "\"O PP está de volta\": ruas de Madrid em festa com vitória da direita nas eleições gerais — veja a galeria",
+     "motivo": "outro país: madrid",
+     "link": "https://expresso.pt/espanha/2026-11-30-o-pp-esta-de-volta-ruas-de-madrid-em-festa-com-vitoria-da-direita-nas-eleicoes-gerais--veja-a-galeria-adccb950"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 40,
-   "sem_categoria": 1,
-   "aceites": 9,
-   "mais_recente": "2026-11-29T19:24+00:00",
+   "antigas": 38,
+   "sem_categoria": 2,
+   "aceites": 10,
+   "mais_recente": "2026-11-29T22:28+00:00",
    "motivos": {
-    "secção do jornal": 1
+    "secção do jornal": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Montenegro felicita Feijóo pela sua vitória e espera trabalho conjunto",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.rtp.pt/noticias/mundo/montenegro-felicita-feijoo-pela-sua-vitoria-e-espera-trabalho-conjunto_n1782428"
+    },
     {
      "titulo": "Projeção RTVE. PP com 32,2% pode alcançar maioria absoluta em aliança com Vox e UPN",
      "motivo": "secção do jornal: mundo",
@@ -145,50 +155,65 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 39,
-   "sem_categoria": 3,
-   "aceites": 8,
-   "mais_recente": "2026-11-29T17:30+00:00",
+   "antigas": 28,
+   "sem_categoria": 10,
+   "aceites": 12,
+   "mais_recente": "2026-11-30T08:23+00:00",
    "motivos": {
-    "outro país": 3
+    "outro país": 10
    },
    "exemplos_fora": [
     {
-     "titulo": "Empresários chineses pedem aos EUA que retirem novas tarifas sobre importações",
-     "motivo": "outro país: eua",
-     "link": "https://www.rtp.pt/noticias/economia/empresarios-chineses-pedem-aos-eua-que-retirem-novas-tarifas-sobre-importacoes_n1782200"
+     "titulo": "Cheias e eventos climáticos deste ano custaram 2% do PIB a Moçambique",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.rtp.pt/noticias/economia/cheias-e-eventos-climaticos-deste-ano-custaram-2-do-pib-a-mocambique_n1782466"
     },
     {
-     "titulo": "Argentina ratifica acordo comercial entre Mercosul e EFTA",
-     "motivo": "outro país: argentina",
-     "link": "https://www.rtp.pt/noticias/economia/argentina-ratifica-acordo-comercial-entre-mercosul-e-efta_n1782182"
+     "titulo": "Banco de Moçambique mantém risco soberano em nível \"severo\" face a peso da dívida",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.rtp.pt/noticias/economia/banco-de-mocambique-mantem-risco-soberano-em-nivel-severo-face-a-peso-da-divida_n1782462"
     },
     {
-     "titulo": "S&P manteve classificação da dívida francesa em A+ mas baixa perspetiva",
-     "motivo": "outro país: francesa",
-     "link": "https://www.rtp.pt/noticias/economia/sp-manteve-classificacao-da-divida-francesa-em-a-mas-baixa-perspetiva_n1782170"
+     "titulo": "Fitch prevê queda anual de 15% nas vendas de casas novas na China até 2028",
+     "motivo": "outro país: china",
+     "link": "https://www.rtp.pt/noticias/economia/fitch-preve-queda-anual-de-15-nas-vendas-de-casas-novas-na-china-ate-2028_n1782457"
+    },
+    {
+     "titulo": "China regista um dos maiores rácios de sempre de candidatos por vaga na função pública",
+     "motivo": "outro país: china",
+     "link": "https://www.rtp.pt/noticias/economia/china-regista-um-dos-maiores-racios-de-sempre-de-candidatos-por-vaga-na-funcao-publica_n1782451"
+    },
+    {
+     "titulo": "Obras do novo terminal de carga do aeroporto de Macau terminam em 2026",
+     "motivo": "outro país: macau",
+     "link": "https://www.rtp.pt/noticias/economia/obras-do-novo-terminal-de-carga-do-aeroporto-de-macau-terminam-em-2026_n1782450"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 35,
+   "antigas": 32,
    "sem_categoria": 0,
-   "aceites": 15,
-   "mais_recente": "2026-11-29T14:17+00:00"
+   "aceites": 18,
+   "mais_recente": "2026-11-30T06:13+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 37,
-   "sem_categoria": 1,
-   "aceites": 12,
-   "mais_recente": "2026-11-29T20:39+00:00",
+   "antigas": 35,
+   "sem_categoria": 2,
+   "aceites": 13,
+   "mais_recente": "2026-11-30T08:03+00:00",
    "motivos": {
-    "outro país": 1
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Os campos de reeducação em Moçambique onde a Frelimo quis criar um \"Homem Novo\"",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.rtp.pt/noticias/cultura/os-campos-de-reeducacao-em-mocambique-onde-a-frelimo-quis-criar-um-homem-novo_n1782476"
+    },
     {
      "titulo": "Tanga olímpica e resíduos dos esgotos em exposição no novo Museu de Londres",
      "motivo": "outro país: londres",
@@ -202,36 +227,37 @@
    "antigas": 0,
    "sem_categoria": 6,
    "aceites": 14,
-   "mais_recente": "2026-11-29T21:34+00:00",
+   "mais_recente": "2026-11-30T08:47+00:00",
    "motivos": {
-    "secção do jornal": 4,
-    "outro país": 2
+    "outro país": 4,
+    "endereço": 1,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Maioria de direita à vista em Espanha com PP e Vox",
-     "motivo": "secção do jornal: europa",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/detalhe/maioria-de-direita-a-vista-em-espanha-com-pp-e-vox"
+     "titulo": "Petróleo sobe e aproxima-se dos 92 dólares. SK Hynix brilha na Ásia e sobe 11%",
+     "motivo": "outro país: asia",
+     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/setor-tecnologica-da-nova-sessao-forte-a-asia-acoes-sk-hynix-saltam-11"
     },
     {
-     "titulo": "Sondagem dá vitória ao PP em Espanha. Maioria absoluta apenas com Vox",
-     "motivo": "secção do jornal: europa",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/detalhe/sondagem-da-vitoria-ao-pp-em-espanha-maioria-absoluta-apenas-com-vox"
+     "titulo": "Cartoon SA 30-11-2026",
+     "motivo": "endereço: /cartoon",
+     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-30-11-2026"
     },
     {
-     "titulo": "A sua semana dia a dia: Novos dados na Zona Euro, Huang no Congresso e emprego nos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/a-sua-semana-dia-a-dia-novos-dados-na-zona-euro-huang-no-senado-e-emprego-nos-eua"
+     "titulo": "Atividade industrial da China cai pelo segundo mês consecutivo",
+     "motivo": "outro país: china",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/atividade-industrial-da-china-cai-pelo-segundo-mes-consecutivo"
     },
     {
-     "titulo": "Participação eleitoral em Espanha regista novo recorde até às 18:00",
-     "motivo": "secção do jornal: europa",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/detalhe/participacao-eleitoral-em-espanha-regista-novo-recorde-ate-as-18-00"
+     "titulo": "Queda nos equipamentos para semicondutores pressiona indústria do Japão em outubro",
+     "motivo": "outro país: japao",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/queda-nos-equipamentos-para-semicondutores-pressiona-industria-do-japao-em-outubro"
     },
     {
-     "titulo": "Ucrânia vira-se para as cripto para conseguir financiar guerra contra a Rússia",
-     "motivo": "outro país: russia",
-     "link": "https://www.jornaldenegocios.pt/mercados/criptoativos/detalhe/ucrania-vira-se-para-as-cripto-para-conseguir-financiar-guerra-contra-a-russia"
+     "titulo": "Fitch antecipa queda anual de 15% nas vendas de casas novas na China até 2028",
+     "motivo": "outro país: china",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/fitch-antecipa-queda-anual-de-15-nas-vendas-de-casas-novas-na-china-ate-2028"
     }
    ]
   },
@@ -239,120 +265,102 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 4,
-   "mais_recente": "2026-11-29T19:16+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-11-30T08:50+00:00",
    "motivos": {
-    "secção do jornal": 3,
-    "outro país": 1,
-    "secção Mundo, sem ligação a Portugal": 2
+    "outro país": 4
    },
    "exemplos_fora": [
     {
-     "titulo": "PP ganha as eleições em Espanha e direita consegue maioria",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/pp-ganha-as-eleicoes-em-espanha-e-fica-a-espera-da-divisao-entre-esquerda-e-direita/"
+     "titulo": "Produção industrial no Japão cai 1,6% em outubro em comparação com setembro",
+     "motivo": "outro país: japao",
+     "link": "https://jornaleconomico.sapo.pt/noticias/producao-industrial-no-japao-cai-16-em-outubro-em-comparacao-com-setembro/"
     },
     {
-     "titulo": "Maria Dias: “Jogos Olímpicos? O meu grande foco estratégico está em 2032”",
-     "motivo": "secção do jornal: desporto",
-     "link": "https://jornaleconomico.sapo.pt/noticias/maria-dias-jogos-olimpicos-o-meu-grande-foco-estrategico-esta-em-2032/"
+     "titulo": "Atividade industrial da China contrai pelo segundo mês consecutivo em novembro",
+     "motivo": "outro país: china",
+     "link": "https://jornaleconomico.sapo.pt/noticias/atividade-industrial-da-china-contrai-pelo-segundo-mes-consecutivo-em-novembro/"
     },
     {
-     "titulo": "Paquistão envia tropas para a Arábia Saudita após ataques dos huthis",
-     "motivo": "outro país: paquistao",
-     "link": "https://jornaleconomico.sapo.pt/noticias/paquistao-envia-tropas-para-a-arabia-saudita-apos-ataques-dos-huthis/"
+     "titulo": "Fitch prevê queda anual de 15% nas vendas de casas novas na China até 2028",
+     "motivo": "outro país: china",
+     "link": "https://jornaleconomico.sapo.pt/noticias/fitch-preve-queda-anual-de-15-nas-vendas-de-casas-novas-na-china-ate-2028/"
     },
     {
-     "titulo": "Startups europeias escalam menos, mas rendem mais",
-     "motivo": "secção do jornal: europa",
-     "link": "https://jornaleconomico.sapo.pt/noticias/startups-europeias-escalam-menos-mas-rendem-mais/"
-    },
-    {
-     "titulo": "Participação às 14h atinge 45,75% e fica acima de 2023",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://jornaleconomico.sapo.pt/noticias/participacao-as-14h-atinge-4575-e-fica-acima-de-2023/"
+     "titulo": "Banco de Moçambique mantém risco soberano em nível “severo” face a peso da dívida",
+     "motivo": "outro país: mocambique",
+     "link": "https://jornaleconomico.sapo.pt/noticias/banco-de-mocambique-mantem-risco-soberano-em-nivel-severo-face-a-peso-da-divida/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 13,
+   "recebidas": 6,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 7,
-   "mais_recente": "2026-11-29T21:21+00:00",
+   "sem_categoria": 2,
+   "aceites": 4,
+   "mais_recente": "2026-11-30T08:24+00:00",
    "motivos": {
-    "endereço": 3,
-    "secção do jornal": 2,
+    "outro país": 1,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Joga-se a segunda parte no Dragão: FC Porto vence o Sporting por 2-0. Acompanhe aqui.",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/noite-de-clssico-no-drago-fc-porto-e-sporting-jogam-s-20h30-acompanhe-aqui"
+     "titulo": "Sérgio Godinho: \"Fiquei muito mais próximo do Brasil depois destas duas prisões\"",
+     "motivo": "outro país: brasil",
+     "link": "https://dnbrasil.dn.pt/cultura-dn-brasil/srgio-godinho-fiquei-muito-mais-prximo-do-brasil-depois-destas-duas-prises"
     },
     {
-     "titulo": "Starlink usado pelo Irão para atacar EUA",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/starlink-usado-pelo-iro-para-atacar-eua"
-    },
-    {
-     "titulo": "De olho nos feriados em 2027 para viajar? Veja o calendário completo",
+     "titulo": "Sobe & Desce, por Filipe Alves",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://dnbrasil.dn.pt/guia-do-imigrante/de-olho-nos-feriados-em-2027-para-viajar-veja-o-calendrio-completo"
-    },
-    {
-     "titulo": "F1. Kimi Antonelli vence no Qatar e soma 10.º triunfo da temporada",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/f1-kimi-antonelli-vence-no-qatar-e-soma-10-triunfo-da-temporada"
-    },
-    {
-     "titulo": "MotoGP. Fernandez vence em Valência e Márquez despede-se com um segundo lugar",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/motogp-fernandez-vence-em-valncia-e-mrquez-despede-se-com-um-segundo-lugar"
+     "link": "https://www.dn.pt/atualidade/sobe-desce-por-filipe-alves"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 681,
+   "antigas": 686,
    "sem_categoria": 0,
-   "aceites": 19,
+   "aceites": 14,
    "mais_recente": "2026-11-29T18:15+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 700,
-   "antigas": 682,
-   "sem_categoria": 4,
-   "aceites": 14,
-   "mais_recente": "2026-11-29T20:53+00:00",
+   "recebidas": 490,
+   "antigas": 460,
+   "sem_categoria": 9,
+   "aceites": 21,
+   "mais_recente": "2026-11-30T08:55+00:00",
    "motivos": {
-    "outro país": 4
+    "outro país": 9
    },
    "exemplos_fora": [
     {
-     "titulo": "Angola ganha fábrica de fertilizantes com investimento de 2,6 mil milhões",
-     "motivo": "outro país: angola",
-     "link": "https://www.noticiasaominuto.com/mundo/3091824/angola-ganha-primeira-fabrica-de-fertilizantes-no-maior-investimento-nao-petrolifero#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+     "titulo": "Banco de Moçambique mantém risco soberano em nível \"severo\"",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3092237/banco-de-mocambique-mantem-risco-soberano-em-nivel-severo#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     },
     {
-     "titulo": "Sindicatos ameaçam com greve nos aeroportos de Paris perto do Natal",
-     "motivo": "outro país: paris",
-     "link": "https://www.noticiasaominuto.com/economia/3091730/sindicatos-ameacam-com-greve-nos-aeroportos-de-paris-junto-ao-natal#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+     "titulo": "China regista maiores rácios de candidatos por vaga na função pública",
+     "motivo": "outro país: china",
+     "link": "https://www.noticiasaominuto.com/mundo/3092220/china-regista-um-dos-maiores-racios-de-sempre-de-candidatos-por-vaga-na-funcao-publica#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     },
     {
-     "titulo": "Instituições financeiras europeias querem mais investimento em Hong Kong",
-     "motivo": "outro país: hong kong",
-     "link": "https://www.noticiasaominuto.com/mundo/3091652/instituicoes-financeiras-europeias-querem-reforcar-investimento-em-hong-kong-ministro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+     "titulo": "Cheias e eventos climáticos deste ano custaram 2% do PIB a Moçambique",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/mundo/3092239/cheias-e-eventos-climaticos-deste-ano-custaram-2-do-pib-a-mocambique#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     },
     {
-     "titulo": "S&P mantém classificação da dívida francesa em A+ mas baixa perspetiva",
-     "motivo": "outro país: francesa",
-     "link": "https://www.noticiasaominuto.com/economia/3091598/s-p-mantem-classificacao-da-divida-francesa-em-a-mas-baixa-perspetiva#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+     "titulo": "Fitch prevê queda de 15% nas vendas de casas novas na China até 2028",
+     "motivo": "outro país: china",
+     "link": "https://www.noticiasaominuto.com/economia/3092230/fitch-preve-queda-anual-de-15-nas-vendas-de-casas-novas-na-china-ate-2028#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Atividade industrial da China contrai pelo 2.º mês em novembro",
+     "motivo": "outro país: china",
+     "link": "https://www.noticiasaominuto.com/economia/3092212/atividade-industrial-da-china-contrai-pelo-segundo-mes-consecutivo-em-novembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -360,39 +368,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 38,
-   "aceites": 12,
-   "mais_recente": "2026-11-29T21:36+00:00",
+   "sem_categoria": 34,
+   "aceites": 16,
+   "mais_recente": "2026-11-30T08:52+00:00",
    "motivos": {
-    "outro país": 20,
-    "sem palavras de nenhuma categoria": 16,
-    "título": 2
+    "outro país": 13,
+    "sem palavras de nenhuma categoria": 15,
+    "título": 6
    },
    "exemplos_fora": [
     {
-     "titulo": "PP reclama vitória nas eleições de Espanha",
-     "motivo": "outro país: espanha",
-     "link": "https://cnnportugal.iol.pt/eleicoes-espanha/pp/pp-reclama-vitoria-nas-eleicoes-de-espanha/20261129/6b0c9af1d34e08e17ee2cd0a"
+     "titulo": "\"Ainda estamos longe do processo de reconstrução de Gaza, porque o Hamas continua a resistir a desarmar\"",
+     "motivo": "outro país: gaza",
+     "link": "https://cnnportugal.iol.pt/videos/ainda-estamos-longe-do-processo-de-reconstrucao-de-gaza-porque-o-hamas-continua-a-resistir-a-desarmar/6b0d25e00cf29f111c0f529b"
     },
     {
-     "titulo": "“De certa forma, acabas por te perder”: a Princesa de Gales como nunca a vimos num documentário profundamente íntimo",
+     "titulo": "Best Of | CNN Portugal Summit | O arrendamento como aposta presente",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/princesa-de-gales/catherine/de-certa-forma-acabas-por-te-perder-a-princesa-de-gales-como-nunca-a-vimos-num-documentario-profundamente-intimo/20261129/6b0c9a7a0cf29f111c0f5202"
+     "link": "https://cnnportugal.iol.pt/videos/best-of-cnn-portugal-summit-o-arrendamento-como-aposta-presente/6b05c7030cf22114c9128c3a"
     },
     {
-     "titulo": "\"Aquele que conseguisse a campanha mais dinâmica, e creio que foram os socialistas, poderia colocar os resultados a seu favor\"",
+     "titulo": "Portugal aplica algumas das multas de trânsito mais caras da UE",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/aquele-que-conseguisse-a-campanha-mais-dinamica-e-creio-que-foram-os-socialistas-poderia-colocar-os-resultados-a-seu-favor/6b0c841b0cf22114c91295f3"
+     "link": "https://cnnportugal.iol.pt/multas-de-transito/telemovel-ao-volante/portugal-aplica-algumas-das-multas-de-transito-mais-caras-da-ue/20261130/6b0d2e3e0cf22114c91296a8"
     },
     {
-     "titulo": "\"A governabilidade de Sánchez seria muito difícil\", mas a do PP também: \"Feijóo está habituado a governar sozinho\"",
-     "motivo": "outro país: sanchez",
-     "link": "https://cnnportugal.iol.pt/videos/a-governabilidade-de-sanchez-seria-muito-dificil-mas-a-do-pp-tambem-feijoo-esta-habituado-a-governar-sozinho/6b0c84730cf29f111c0f51ec"
+     "titulo": "Problemas respiratórios e alergias? Há cada vez mais crianças e jovens a recorrer a esta técnica",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/termas-portugal/tratamentos-termais/problemas-respiratorios-e-alergias-ha-cada-vez-mais-criancas-e-jovens-a-recorrer-a-esta-tecnica/20261130/6b0d281b0cf29f111c0f529d"
     },
     {
-     "titulo": "\"Noite mais longa que o previsível\": \"dificilmente Feijóo será presidente do governo sem o Vox, é mais fácil Sánchez renovar o seu mandato\"",
-     "motivo": "outro país: sanchez",
-     "link": "https://cnnportugal.iol.pt/videos/noite-mais-longa-que-o-previsivel-dificilmente-feijoo-sera-presidente-do-governo-sem-o-vox-e-mais-facil-sanchez-renovar-o-seu-mandato/6b0c87550cf22114c91295fa"
+     "titulo": "Aviso de tsunami cancelado após sismo de magnitude 7,4 atingir as ilhas Aleutas, no Alasca",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/alerta-de-tsunami/alasca/aviso-de-tsunami-cancelado-apos-sismo-de-magnitude-7-4-atingir-as-ilhas-aleutas-no-alasca/20261130/6b0d22ae0cf294b9345ec366"
     }
    ]
   }
