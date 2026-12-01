@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-11-30T22:01+00:00",
- "hoje": "2026-11-30",
+ "atualizado": "2026-12-01T09:01+00:00",
+ "hoje": "2026-12-01",
  "dias": [
-  "2026-10-31",
   "2026-11-01",
   "2026-11-02",
   "2026-11-03",
@@ -32,7 +31,8 @@
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 19,
+  "https://www.dn.pt/feed": 3,
   "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,68 +53,47 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-11-30T21:16+00:00",
-   "motivos": {
-    "secção do jornal": 1,
-    "outro país": 2
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Portugal está a caminho de ter um governo à espanhola?",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/11/30/politica/podcast/portugal-caminho-governo-espanhola-2196844"
-    },
-    {
-     "titulo": "“Não se trata de sim ou não, mas de como” o PP e o Vox vão chegar a acordo para governar Espanha",
-     "motivo": "outro país: espanha",
-     "link": "https://www.publico.pt/2026/11/30/mundo/noticia/nao-trata-sim-nao-pp-vox-vao-chegar-acordo-governar-espanha-2196813"
-    },
-    {
-     "titulo": "Imigrantes geram muito mais receita do que custos aos Estados Unidos, mostra estudo",
-     "motivo": "outro país: estados unidos",
-     "link": "https://www.publico.pt/2026/11/30/publico-brasil/noticia/imigrantes-geram-receita-custos-estados-unidos-mostra-estudo-2196837"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 10,
+   "mais_recente": "2026-12-01T07:30+00:00"
   },
   "https://feeds.feedburner.com/expresso-geral": {
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 21,
-   "aceites": 29,
-   "mais_recente": "2026-11-30T21:56+00:00",
+   "sem_categoria": 20,
+   "aceites": 30,
+   "mais_recente": "2026-12-01T08:05+00:00",
    "motivos": {
-    "secção do jornal": 8,
-    "sem palavras de nenhuma categoria": 6,
-    "outro país": 7
+    "sem palavras de nenhuma categoria": 5,
+    "secção do jornal": 11,
+    "outro país": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "“Ter preferência pela estimulação anal nada diz sobre a orientação sexual. Diz, sim, que é um tipo de estimulação agradável para a pessoa”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/o-prazer-e-todo-meu/2026-12-01-ter-preferencia-pela-estimulacao-anal-nada-diz-sobre-a-orientacao-sexual.-diz-sim-que-e-um-tipo-de-estimulacao-agradavel-para-a-pessoa-6e437e01"
+    },
+    {
+     "titulo": "Netanyahu rejeita apelos internacionais para cessar ataques",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/conflito/2026-11-30-netanyahu-rejeita-apelos-internacionais-para-cessar-ataques-1f438aed"
+    },
+    {
+     "titulo": "Televisão: Nesta série polémica, o corpo de Cristo é feminino",
+     "motivo": "secção do jornal: televisao",
+     "link": "https://expresso.pt/televisao/2026-11-30-televisao-nesta-serie-polemica-o-corpo-de-cristo-e-feminino-6671e6b9"
+    },
     {
      "titulo": "“180 dias para salvar o TPI”: Amnistia lança campanha contra sanções dos EUA",
      "motivo": "secção do jornal: internacional",
      "link": "https://expresso.pt/internacional/2026-11-30-180-dias-para-salvar-o-tpi-amnistia-lanca-campanha-contra-sancoes-dos-eua-15ef99ba"
     },
     {
-     "titulo": "Um filósofo passou um ano em aplicações de encontros amorosos: eis o que aprendeu sobre a natureza humana",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/semanario/revista-e/-e/2026-11-30-um-filosofo-passou-um-ano-em-aplicacoes-de-encontros-amorosos-eis-o-que-aprendeu-sobre-a-natureza-humana-c78cc10d"
-    },
-    {
-     "titulo": "Jovens, abstencionistas e antigos eleitores socialistas: quem pintou de azul uma Espanha “geograficamente desigual”",
-     "motivo": "outro país: espanha",
-     "link": "https://expresso.pt/espanha/2026-11-30-jovens-abstencionistas-e-antigos-eleitores-socialistas-quem-criou-o-mapa-de-uma-espanha-azul-e-geograficamente-desigual-208d5436"
-    },
-    {
-     "titulo": "A corrida ao armamento da inteligência artificial antes que seja demasiado tarde",
+     "titulo": "Melania Trump revelou a decoração de Natal da Casa Branca: veja as imagens",
      "motivo": "secção do jornal: estados unidos",
-     "link": "https://expresso.pt/eua/2026-11-30-a-corrida-ao-armamento-da-inteligencia-artificial-antes-que-seja-demasiado-tarde-11aaab35"
-    },
-    {
-     "titulo": "Galego com fama de gestor sereno e prudente, Alberto Núñez Feijóo vai ser o próximo primeiro-ministro espanhol",
-     "motivo": "outro país: espanhol",
-     "link": "https://expresso.pt/espanha/2026-11-30-galego-com-fama-de-gestor-sereno-e-prudente-alberto-nunez-feijoo-vai-ser-o-proximo-primeiro-ministro-espanhol-16d0f14a"
+     "link": "https://expresso.pt/eua/2026-11-30-melania-trump-revelou-a-decoracao-de-natal-da-casa-branca-veja-as-imagens-f81a79ee"
     }
    ]
   },
@@ -124,7 +103,7 @@
    "antigas": 41,
    "sem_categoria": 2,
    "aceites": 7,
-   "mais_recente": "2026-11-30T17:53+00:00",
+   "mais_recente": "2026-12-01T07:50+00:00",
    "motivos": {
     "secção do jornal": 2
    },
@@ -144,10 +123,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 16,
+   "antigas": 15,
    "sem_categoria": 9,
-   "aceites": 25,
-   "mais_recente": "2026-11-30T21:03+00:00",
+   "aceites": 26,
+   "mais_recente": "2026-11-30T23:36+00:00",
    "motivos": {
     "outro país": 9
    },
@@ -182,18 +161,18 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 16,
+   "antigas": 15,
    "sem_categoria": 0,
-   "aceites": 34,
-   "mais_recente": "2026-11-30T21:10+00:00"
+   "aceites": 35,
+   "mais_recente": "2026-12-01T08:21+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 39,
+   "antigas": 37,
    "sem_categoria": 1,
-   "aceites": 10,
-   "mais_recente": "2026-11-30T21:29+00:00",
+   "aceites": 12,
+   "mais_recente": "2026-12-01T00:01+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -211,12 +190,17 @@
    "antigas": 0,
    "sem_categoria": 4,
    "aceites": 16,
-   "mais_recente": "2026-11-30T21:22+00:00",
+   "mais_recente": "2026-11-30T22:22+00:00",
    "motivos": {
     "outro país": 3,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Incêndio em central de gás na Arábia Saudita causado por ataque dos Houthis",
+     "motivo": "outro país: arabia saudita",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/incendio-em-central-de-gas-na-arabia-saudita-causado-por-ataque-dos-houthis"
+    },
     {
      "titulo": "Bolsa chinesa já tocou no fundo, diz Morgan Stanley",
      "motivo": "outro país: chinesa",
@@ -231,11 +215,6 @@
      "titulo": "Caso de corrupção que envolvia o Benfica arquivado ao fim de 8 anos",
      "motivo": "endereço: /desporto/",
      "link": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/caso-de-corrupcao-que-envolvia-o-benfica-arquivado-ao-fim-de-8-anos"
-    },
-    {
-     "titulo": "O que podem as intercalares dos EUA significar para a IA",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/opiniao/economistas/detalhe/o-que-podem-as-intercalares-dos-eua-significar-para-a-ia"
     }
    ]
   },
@@ -243,61 +222,35 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 9,
-   "mais_recente": "2026-11-30T22:00+00:00",
-   "motivos": {
-    "outro país": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Bruxelas ameaça usar todos os instrumentos para travar interferência de Itália em fusões bancárias",
-     "motivo": "outro país: italia",
-     "link": "https://jornaleconomico.sapo.pt/noticias/bruxelas-ameaca-usar-todos-os-instrumentos-para-travar-interferencia-de-italia-em-fusoes-bancarias/"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 10,
+   "mais_recente": "2026-12-01T08:30+00:00"
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 19,
+   "recebidas": 3,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 15,
-   "mais_recente": "2026-11-30T21:48+00:00",
+   "sem_categoria": 1,
+   "aceites": 2,
+   "mais_recente": "2026-12-01T08:31+00:00",
    "motivos": {
-    "outro país": 2,
-    "secção do jornal": 2
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Chinesa XPENG terá humanoide como assistente em concessionários",
-     "motivo": "outro país: chinesa",
-     "link": "https://www.dn.pt/manchete-motor24/httpswwwmotor24ptmotor24chinesa-xpeng-terc3a1-humanoide-como-assistente-em-concessionc3a1rios"
-    },
-    {
-     "titulo": "Fronteira terrestre Estónia-Rússia já encerrou. Interrompida uma das últimas ligações à UE",
+     "titulo": "Putin aprova o orçamento russo para 2027-2029 com despesas militares recorde",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/fronteira-terrestre-estnia-rssia-j-encerrou-interrompida-uma-das-ltimas-ligaes-ue"
-    },
-    {
-     "titulo": "Tribunal italiano multa Netflix devido a piada em filme sobre o pénis da escultura \"David\", de Miguel Ângelo",
-     "motivo": "outro país: italiano",
-     "link": "https://www.dn.pt/internacional/tribunal-italiano-multa-netflix-devido-a-piada-em-filme-sobre-o-pnis-da-escultura-david-de-miguel-ngelo"
-    },
-    {
-     "titulo": "Farage desafia Burnham para debate sobre o Brexit",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/farage-desafia-burnham-para-debate-sobre-o-brexit"
+     "link": "https://www.dn.pt/internacional/putin-aprova-o-oramento-russo-para-2027-2029-com-despesas-militares-recorde"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 467,
+   "antigas": 465,
    "sem_categoria": 4,
-   "aceites": 19,
-   "mais_recente": "2026-11-30T20:27+00:00",
+   "aceites": 21,
+   "mais_recente": "2026-11-30T23:33+00:00",
    "motivos": {
     "outro país": 4
    },
@@ -327,14 +280,24 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 417,
-   "sem_categoria": 12,
-   "aceites": 61,
-   "mais_recente": "2026-11-30T21:28+00:00",
+   "antigas": 416,
+   "sem_categoria": 14,
+   "aceites": 60,
+   "mais_recente": "2026-12-01T01:17+00:00",
    "motivos": {
-    "outro país": 12
+    "outro país": 14
    },
    "exemplos_fora": [
+    {
+     "titulo": "Bolsa de Tóquio inicia dia em queda com Nikkei a perder 0,1%",
+     "motivo": "outro país: toquio",
+     "link": "https://www.noticiasaominuto.com/economia/3092753/bolsa-de-toquio-inicia-dia-em-queda-com-nikkei-a-perder-0-1#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "EUA alertam empresas norte-americanas sobre riscos de operar na China",
+     "motivo": "outro país: eua",
+     "link": "https://www.noticiasaominuto.com/tech/3092742/eua-alertam-empresas-norte-americanas-sobre-riscos-de-operar-na-china#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Banco de Moçambique testa plataforma para acompanhar mercado cambial",
      "motivo": "outro país: mocambique",
@@ -349,16 +312,6 @@
      "titulo": "Bolsa de Nova Iorque negoceia a subir no início da sessão",
      "motivo": "outro país: nova iorque",
      "link": "https://www.noticiasaominuto.com/economia/3092505/bolsa-de-nova-iorque-negoceia-a-subir-no-inicio-da-sessao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Inflação homóloga na Alemanha desacelera para 2,6% em novembro",
-     "motivo": "outro país: alemanha",
-     "link": "https://www.noticiasaominuto.com/economia/3092443/inflacao-homologa-na-alemanha-desacelera-para-2-6-em-novembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Bolsas europeias em alta. Espanha sem impacto significativo das eleições",
-     "motivo": "outro país: espanha",
-     "link": "https://www.noticiasaominuto.com/economia/3092282/bolsas-europeias-abrem-em-alta-com-espanha-sem-impacto-significativo-das-eleicoes#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -366,38 +319,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 29,
-   "aceites": 21,
-   "mais_recente": "2026-11-30T21:09+00:00",
+   "sem_categoria": 33,
+   "aceites": 17,
+   "mais_recente": "2026-12-01T08:50+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 14,
-    "outro país": 15
+    "outro país": 15,
+    "sem palavras de nenhuma categoria": 18
    },
    "exemplos_fora": [
     {
-     "titulo": "\"Devemos-lhe tanto\". Morreu Paul McGuinness, manager dos U2 há mais de três décadas",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/morreu/paul-mcguinness/devemos-lhe-tanto-morreu-paul-mcguinness-manager-dos-u2-ha-mais-de-tres-decadas/20261130/6b0de2b40cf29f111c0f5446"
+     "titulo": "\"A mesma Europa que quer estar numa mesa negocial e ajudar a Ucrânia\" tem ações que \"demonstram má vontade diplomática\"",
+     "motivo": "outro país: ucrania",
+     "link": "https://cnnportugal.iol.pt/videos/a-mesma-europa-que-quer-estar-numa-mesa-negocial-e-ajudar-a-ucrania-tem-acoes-que-demonstram-ma-vontade-diplomatica/6b0e84400cf29f111c0f549a"
     },
     {
-     "titulo": "Idoso ataca motociclista com faca por causa do barulho e de manobras perigosas. Jovem responde à paulada",
+     "titulo": "Comprimido para emagrecer chega em Janeiro às farmácias. Mas especialista deixa alerta: \"não banalizem para perder dois quilos para o verão\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/idoso/motociclista/idoso-ataca-motociclista-com-faca-por-causa-do-barulho-e-de-manobras-perigosas-jovem-responde-a-paulada/20261130/6b0de2da0cf29f111c0f5447"
+     "link": "https://cnnportugal.iol.pt/videos/comprimido-para-emagrecer-chega-em-janeiro-as-farmacias-mas-especialista-deixa-alerta-nao-banalizem-para-perder-dois-quilos-para-o-verao/6b0e83ae0cf29f111c0f5498"
     },
     {
-     "titulo": "Águas entre 4 e 7 graus mais quentes nas Galápagos devido El Niño ameaçam vida selvagem do arquipélago",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/el-nino-galapagos/aguas-mais-quentes/aguas-entre-4-e-7-graus-mais-quentes-nas-galapagos-devido-el-nino-ameacam-vida-selvagem-do-arquipelago/20261130/6b0dd16c0cf22114c9129802"
+     "titulo": "Estónia está a \"elevar a sua capacidade de reação\". Fronteira com Rússia fica bloqueada seis meses",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/videos/estonia-esta-a-elevar-a-sua-capacidade-de-reacao-fronteira-com-russia-fica-bloqueada-seis-meses/6b0e83a60cf294b9345ec557"
     },
     {
-     "titulo": "Eurodreams: esta é a chave desta segunda-feira",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/eurodreams/chave-vencedora/eurodreams-esta-e-a-chave-desta-segunda-feira/20261130/6b0dc8910cf2c0fc744b82c3"
+     "titulo": "Bens de Margaret Thatcher em leilão incluem fragmento do Muro de Berlim",
+     "motivo": "outro país: berlim",
+     "link": "https://cnnportugal.iol.pt/margaret-thatcher/reino-unido/bens-de-margaret-thatcher-em-leilao-incluem-fragmento-do-muro-de-berlim/20261201/6b0e858a0cf294b9345ec55a"
     },
     {
-     "titulo": "SIS alerta para aumento de ciberataques através de ferramenta de IA Artex em Portugal",
+     "titulo": "Imagens sexuais não consentidas geradas por IA proibidas a partir de hoje na UE",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/sis/servico-de-informacoes-de-seguranca/sis-alerta-para-aumento-de-ciberataques-atraves-de-ferramenta-de-ia-artex-em-portugal/20261130/6b0dca250cf294b9345ec4df"
+     "link": "https://cnnportugal.iol.pt/ia/imagens-sexuais/imagens-sexuais-nao-consentidas-geradas-por-ia-proibidas-a-partir-de-hoje-na-ue/20261201/6b0e85400cf2c0fc744b8345"
     }
    ]
   }
