@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T10:01+00:00",
+ "atualizado": "2026-12-01T11:01+00:00",
  "hoje": "2026-12-01",
  "dias": [
   "2026-11-01",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 10,
+  "https://www.dn.pt/feed": 14,
   "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,15 +53,29 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-01T09:48+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-01T10:47+00:00",
    "motivos": {
-    "endereço": 1,
-    "secção do jornal": 1,
-    "sem palavras de nenhuma categoria": 1
+    "secção do jornal": 4,
+    "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Luca Argel: \"A hipervigilância masculina da homossexualidade é um problema enorme\"",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/12/01/video/luca-argel-hipervigilancia-masculina-homossexualidade-problema-enorme-20261201-101103"
+    },
+    {
+     "titulo": "Luca Argel: “As mulheres avançaram para profissões masculinas e os homens nunca fizeram o movimento contrário”",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/01/impar/podcast/luca-argel-mulheres-avancaram-profissoes-masculinas-homens-fizeram-movimento-contrario-2196711"
+    },
+    {
+     "titulo": "Atenção à Comporta, às alterações climáticas ou ao GLP-1: os desafios da moda para 2027",
+     "motivo": "secção do jornal: moda",
+     "link": "https://www.publico.pt/2026/12/01/impar/noticia/atencao-comporta-alteracoes-climaticas-glp1-desafios-moda-2027-2196812"
+    },
     {
      "titulo": "Portugal enfrenta a Islândia em Guimarães em mais um passo rumo ao Mundial feminino",
      "motivo": "endereço: /desporto/",
@@ -71,11 +85,6 @@
      "titulo": "Avenida do Brasil: Fasia Braga, da Menin Wine Company, desvenda o negócio do vinho em Portugal",
      "motivo": "secção do jornal: podcast",
      "link": "https://www.publico.pt/2026/12/01/publico-brasil/podcast/avenida-brasil-fasia-braga-menin-wine-company-desvenda-negocio-vinho-portugal-2196757"
-    },
-    {
-     "titulo": "Imagens sexuais não consentidas geradas por IA passam a ser proibidas na UE",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/01/enter/noticia/imagens-sexuais-nao-consentidas-geradas-ia-passam-proibidas-ue-2196853"
     }
    ]
   },
@@ -83,15 +92,20 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 22,
-   "aceites": 28,
-   "mais_recente": "2026-12-01T09:11+00:00",
+   "sem_categoria": 21,
+   "aceites": 29,
+   "mais_recente": "2026-12-01T10:34+00:00",
    "motivos": {
-    "secção do jornal": 12,
+    "secção do jornal": 11,
     "sem palavras de nenhuma categoria": 6,
     "outro país": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Fortes explosões atingem Kiev, pontes da cidade estão fechadas ao trânsito",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-01-fortes-explosoes-atingem-kiev-pontes-da-cidade-estao-fechadas-ao-transito-00b5997f"
+    },
     {
      "titulo": "A Estónia encerra a partir desta terça-feira todas fronteiras com a Rússia",
      "motivo": "secção do jornal: internacional",
@@ -111,11 +125,6 @@
      "titulo": "Netanyahu rejeita apelos internacionais para cessar ataques",
      "motivo": "secção do jornal: medio oriente",
      "link": "https://expresso.pt/medio-oriente/conflito/2026-11-30-netanyahu-rejeita-apelos-internacionais-para-cessar-ataques-1f438aed"
-    },
-    {
-     "titulo": "Televisão: Nesta série polémica, o corpo de Cristo é feminino",
-     "motivo": "secção do jornal: televisao",
-     "link": "https://expresso.pt/televisao/2026-11-30-televisao-nesta-serie-polemica-o-corpo-de-cristo-e-feminino-6671e6b9"
     }
    ]
   },
@@ -183,17 +192,17 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 15,
+   "antigas": 14,
    "sem_categoria": 0,
-   "aceites": 35,
-   "mais_recente": "2026-12-01T08:21+00:00"
+   "aceites": 36,
+   "mais_recente": "2026-12-01T10:52+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 37,
+   "antigas": 38,
    "sem_categoria": 2,
-   "aceites": 11,
+   "aceites": 10,
    "mais_recente": "2026-12-01T09:15+00:00",
    "motivos": {
     "outro país": 2
@@ -215,13 +224,28 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 16,
-   "mais_recente": "2026-12-01T09:00+00:00",
+   "sem_categoria": 5,
+   "aceites": 15,
+   "mais_recente": "2026-12-01T10:48+00:00",
    "motivos": {
-    "outro país": 4
+    "outro país": 5
    },
    "exemplos_fora": [
+    {
+     "titulo": "Japão reforça reservas conjuntas de petróleo após acordos com Kuwait e Emirados",
+     "motivo": "outro país: japao",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/japao-reforca-reservas-conjuntas-de-petroleo-apos-acordos-com-kuwait-e-emirados"
+    },
+    {
+     "titulo": "China restringe exportação de robôs com potencial utilização militar",
+     "motivo": "outro país: china",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/china-restringe-exportacao-de-robos-com-potencial-utilizacao-militar"
+    },
+    {
+     "titulo": "Nvidia faz reforço \"massivo\" da infraestrutura em IA em Israel",
+     "motivo": "outro país: israel",
+     "link": "https://www.jornaldenegocios.pt/inteligencia-artificial/detalhe/nvidia-faz-reforco-massivo-da-infraestrutura-em-ia-em-israel"
+    },
     {
      "titulo": "Reconduzido na Nvidia, Jensen Huang responde ao Congresso sobre a China e a alegada espia",
      "motivo": "outro país: china",
@@ -231,16 +255,6 @@
      "titulo": "Incêndio em central de gás na Arábia Saudita causado por ataque dos Houthis",
      "motivo": "outro país: arabia saudita",
      "link": "https://www.jornaldenegocios.pt/economia/detalhe/incendio-em-central-de-gas-na-arabia-saudita-causado-por-ataque-dos-houthis"
-    },
-    {
-     "titulo": "Bolsa chinesa já tocou no fundo, diz Morgan Stanley",
-     "motivo": "outro país: chinesa",
-     "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/bolsa-chinesa-ja-tocou-no-fundo-diz-morgan-stanley"
-    },
-    {
-     "titulo": "Menos impostos, um milhão de casas e aposta nas centrais nucleares. O plano de Feijóo para Espanha",
-     "motivo": "outro país: espanha",
-     "link": "https://www.jornaldenegocios.pt/economia/politica/detalhe/menos-impostos-mais-centrais-nucleares-e-um-milhao-de-casas-o-plano-de-feijoo-para-espanha"
     }
    ]
   },
@@ -250,7 +264,7 @@
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 9,
-   "mais_recente": "2026-12-01T09:56+00:00",
+   "mais_recente": "2026-12-01T11:00+00:00",
    "motivos": {
     "secção do jornal": 1
    },
@@ -264,16 +278,26 @@
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 10,
+   "recebidas": 14,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-01T09:43+00:00",
+   "sem_categoria": 5,
+   "aceites": 9,
+   "mais_recente": "2026-12-01T10:31+00:00",
    "motivos": {
-    "secção do jornal": 2,
+    "secção do jornal": 4,
     "título": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Kiev e outras cidades ucranianas alvo de ataque russo em larga escala",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/kiev-e-outras-cidades-ucranianas-alvo-de-ataque-russo-em-larga-escala"
+    },
+    {
+     "titulo": "Ataque huthi mata 60 soldados das forças iemenitas, segundo fontes militares",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/ataque-huthi-mata-60-soldados-das-foras-iemenitas-segundo-fontes-militares"
+    },
     {
      "titulo": "Kim Jong-un em Pequim na primeira visita de Estado de um líder norte-coreano à China em 44 anos",
      "motivo": "secção do jornal: internacional",
@@ -294,9 +318,9 @@
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 465,
+   "antigas": 466,
    "sem_categoria": 4,
-   "aceites": 21,
+   "aceites": 20,
    "mais_recente": "2026-11-30T23:33+00:00",
    "motivos": {
     "outro país": 4
@@ -327,14 +351,19 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 411,
-   "sem_categoria": 17,
-   "aceites": 62,
-   "mais_recente": "2026-12-01T09:26+00:00",
+   "antigas": 408,
+   "sem_categoria": 18,
+   "aceites": 64,
+   "mais_recente": "2026-12-01T10:49+00:00",
    "motivos": {
-    "outro país": 17
+    "outro país": 18
    },
    "exemplos_fora": [
+    {
+     "titulo": "Moçambique prevê passar a acompanhar produção de gás em tempo real",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3092808/mocambique-preve-passar-a-acompanhar-producao-de-gas-em-tempo-real#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Moçambique quer pagar 651,5 milhões de euros a 45.617 fornecedores",
      "motivo": "outro país: mocambique",
@@ -354,11 +383,6 @@
      "titulo": "Bolsa de Tóquio inicia dia em queda com Nikkei a perder 0,1%",
      "motivo": "outro país: toquio",
      "link": "https://www.noticiasaominuto.com/economia/3092753/bolsa-de-toquio-inicia-dia-em-queda-com-nikkei-a-perder-0-1#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "EUA alertam empresas norte-americanas sobre riscos de operar na China",
-     "motivo": "outro país: eua",
-     "link": "https://www.noticiasaominuto.com/tech/3092742/eua-alertam-empresas-norte-americanas-sobre-riscos-de-operar-na-china#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -366,38 +390,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 32,
-   "aceites": 18,
-   "mais_recente": "2026-12-01T09:58+00:00",
+   "sem_categoria": 33,
+   "aceites": 17,
+   "mais_recente": "2026-12-01T10:52+00:00",
    "motivos": {
-    "outro país": 14,
-    "sem palavras de nenhuma categoria": 18
+    "outro país": 18,
+    "sem palavras de nenhuma categoria": 15
    },
    "exemplos_fora": [
     {
-     "titulo": "Ataque russo mata militar ucraniano que tinha regressado a casa e deixa grávida em estado muito grave",
-     "motivo": "outro país: russo",
-     "link": "https://cnnportugal.iol.pt/videos/ataque-russo-mata-militar-ucraniano-que-tinha-regressado-a-casa-e-deixa-gravida-em-estado-muito-grave/6b0e97dc0cf2c0fc744b836f"
+     "titulo": "Quotas de género ao contrário: Noruega quer contrariar falta de homens nas universidades",
+     "motivo": "outro país: noruega",
+     "link": "https://cnnportugal.iol.pt/noruega/universidade/quotas-de-genero-ao-contrario-noruega-quer-contrariar-falta-de-homens-nas-universidades/20261201/6b0ea68c0cf294b9345ec587"
     },
     {
-     "titulo": "\"Duas dezenas de mísseis já foram detetados, mas há ainda bombardeiros no ar\". Kiev está sob ataque",
+     "titulo": "\"Guerra religiosa\". Colonos israelitas incendiaram igreja na Cisjordânia",
+     "motivo": "outro país: israelitas",
+     "link": "https://cnnportugal.iol.pt/videos/guerra-religiosa-colonos-israelitas-incendiaram-igreja-na-cisjordania/6b0ea0a20cf29f111c0f54c7"
+    },
+    {
+     "titulo": "Criança escapa, por segundos, a choque contra comboio de alta velocidade",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/crianca-escapa-por-segundos-a-choque-contra-comboio-de-alta-velocidade/6b0ea04d0cf2c0fc744b837e"
+    },
+    {
+     "titulo": "Chamada entre Trump e Eisenkot é vista como \"forma de apoio\" para criação de governo de oposição a Netanyahu",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/chamada-entre-trump-e-eisenkot-e-vista-como-forma-de-apoio-para-criacao-de-governo-de-oposicao-a-netanyahu/6b0e97e50cf22114c9129899"
+    },
+    {
+     "titulo": "O que se está a passar em Kiev? Veja este resumo de 2:38",
      "motivo": "outro país: kiev",
-     "link": "https://cnnportugal.iol.pt/videos/duas-dezenas-de-misseis-ja-foram-detetados-mas-ha-ainda-bombardeiros-no-ar-kiev-esta-sob-ataque/6b0e97440cf22114c9129897"
-    },
-    {
-     "titulo": "Este país europeu tem o \"maior stock\" de patriot, mas não envia para a Ucrânia",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/este-pais-europeu-tem-o-maior-stock-de-patriot-mas-nao-envia-para-a-ucrania/6b0e93650cf22114c9129893"
-    },
-    {
-     "titulo": "Mais de 20 mil condutores apanhados a usar telemóvel ao volante",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/gnr/acidentes/mais-de-20-mil-condutores-apanhados-a-usar-telemovel-ao-volante/20261201/6b0e8ece0cf2c0fc744b835d"
-    },
-    {
-     "titulo": "\"Podes enviar-me fotografias tuas nua?\" Treinador que a FIFA decidiu não sancionar enfrenta novas acusações de assédio sexual",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/futebol/assedio-treinador/podes-enviar-me-fotografias-tuas-nua-treinador-que-a-fifa-decidiu-nao-sancionar-enfrenta-novas-acusacoes-de-assedio-sexual/20261201/6b0c7a110cf22114c91295e7"
+     "link": "https://cnnportugal.iol.pt/videos/o-que-se-esta-a-passar-em-kiev-veja-este-resumo-de-2-38/6b0e99a90cf2c0fc744b8373"
     }
    ]
   }
