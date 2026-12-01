@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T15:01+00:00",
+ "atualizado": "2026-12-01T18:01+00:00",
  "hoje": "2026-12-01",
  "dias": [
   "2026-11-01",
@@ -43,9 +43,9 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 16,
-  "https://www.noticiasaominuto.com/rss/politica": 490,
-  "https://www.noticiasaominuto.com/rss/economia": 490,
+  "https://www.dn.pt/feed": 14,
+  "https://www.noticiasaominuto.com/rss/politica": 700,
+  "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
  "diagnostico": {
@@ -53,39 +53,23 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-01T14:15+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-01T17:27+00:00",
    "motivos": {
-    "outro país": 3,
-    "endereço": 1,
-    "secção do jornal": 1
+    "secção do jornal": 1,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Ao fim de 100 anos, Ford vai acabar com produção de automóveis na Alemanha",
-     "motivo": "outro país: alemanha",
-     "link": "https://www.publico.pt/2026/12/01/economia/noticia/fim-100-anos-ford-vai-acabar-producao-automoveis-alemanha-2196876"
+     "titulo": "Rutte lembra a Putin que “a NATO é mais poderosa” do que a Rússia",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.publico.pt/2026/12/01/mundo/noticia/rutte-lembra-putin-nato-poderosa-russia-2196896"
     },
     {
-     "titulo": "Futebolistas argentinas acusam treinador de assédio sexual. FIFA já tinha recebido denúncias e nada fez",
+     "titulo": "Benfica vai recorrer à via judicial para travar processo de centralização",
      "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/01/desporto/noticia/futebolistas-argentinas-acusam-treinador-assedio-sexual-fifa-ja-recebido-denuncias-nada-fez-2196865"
-    },
-    {
-     "titulo": "ICE cancela, no meio do caminho, voos com dezenas de deportados brasileiros",
-     "motivo": "outro país: brasileiros",
-     "link": "https://www.publico.pt/2026/12/01/publico-brasil/noticia/ice-cancela-meio-caminho-voos-dezenas-deportados-brasileiros-2196871"
-    },
-    {
-     "titulo": "Colonos israelitas incendeiam igrejas e tentam destruir mosteiro cristão na Cisjordânia",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://www.publico.pt/2026/12/01/mundo/noticia/colonos-israelitas-incendeiam-igrejas-tentam-destruir-mosteiro-cristao-cisjordania-2196868"
-    },
-    {
-     "titulo": "Lula põe Alckmin à frente do novo Ministério da Segurança Pública",
-     "motivo": "outro país: lula",
-     "link": "https://www.publico.pt/2026/12/01/mundo/noticia/lula-poe-alckmin-frente-novo-ministerio-seguranca-publica-2196866"
+     "link": "https://www.publico.pt/2026/12/01/desporto/noticia/benfica-vai-recorrer-via-judicial-travar-processo-centralizacao-2196892"
     }
    ]
   },
@@ -93,15 +77,25 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 25,
-   "aceites": 25,
-   "mais_recente": "2026-12-01T14:38+00:00",
+   "sem_categoria": 24,
+   "aceites": 26,
+   "mais_recente": "2026-12-01T16:06+00:00",
    "motivos": {
-    "secção do jornal": 12,
-    "outro país": 4,
-    "sem palavras de nenhuma categoria": 9
+    "secção do jornal": 11,
+    "outro país": 5,
+    "sem palavras de nenhuma categoria": 8
    },
    "exemplos_fora": [
+    {
+     "titulo": "Presidente da Nvidia nega ter transmitido informações sensíveis à amante chinesa",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-01-presidente-da-nvidia-nega-ter-transmitido-informacoes-sensiveis-a-amante-chinesa-968be5f1"
+    },
+    {
+     "titulo": "Defesa de Duterte alega que mortes por tráfico nas Filipinas não são crimes contra a Humanidade",
+     "motivo": "outro país: filipinas",
+     "link": "https://expresso.pt/asia/2026-12-01-defesa-de-duterte-alega-que-mortes-por-trafico-nas-filipinas-nao-sao-crimes-contra-a-humanidade-5296d4b7"
+    },
     {
      "titulo": "Israel: Eisenkot e Bénet anunciam acordo de coligação para formar governo",
      "motivo": "secção do jornal: medio oriente",
@@ -116,16 +110,6 @@
      "titulo": "“Não voltarei a estar com outro homem até o mundo acabar. É a maior decisão que já tomei na vida”",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/blitz/noticias/2026-12-01-nao-voltarei-a-estar-com-outro-homem-ate-o-mundo-acabar.-e-a-maior-decisao-que-ja-tomei-na-vida-9c9aa280"
-    },
-    {
-     "titulo": "“Graças a Paul McGuinness, os U2 livraram-se de um monte de problemas ao longo de 35 anos”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/noticias/2026-12-01-gracas-a-paul-mcguinness-os-u2-livraram-se-de-um-monte-de-problemas-ao-longo-de-35-anos-298fdf32"
-    },
-    {
-     "titulo": "Xi Jinping recebe Kim Jong-un em Pequim, na primeira visita de Estado de um líder da Coreia do Norte em 44 anos",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-01-xi-jinping-recebe-kim-jong-un-em-pequim-na-primeira-visita-de-estado-de-um-lider-da-coreia-do-norte-em-44-anos-e76648fc"
     }
    ]
   },
@@ -155,14 +139,19 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 12,
-   "sem_categoria": 10,
-   "aceites": 28,
-   "mais_recente": "2026-12-01T14:57+00:00",
+   "antigas": 10,
+   "sem_categoria": 11,
+   "aceites": 29,
+   "mais_recente": "2026-12-01T17:23+00:00",
    "motivos": {
-    "outro país": 10
+    "outro país": 11
    },
    "exemplos_fora": [
+    {
+     "titulo": "Bruxelas diz que Chipre tem agora condições para plena adesão",
+     "motivo": "outro país: chipre",
+     "link": "https://www.rtp.pt/noticias/economia/bruxelas-diz-que-chipre-tem-agora-condicoes-para-plena-adesao_n1782771"
+    },
     {
      "titulo": "Japão acorda com Kuwait e EAU aumento de reservas conjuntas de petróleo",
      "motivo": "outro país: japao",
@@ -182,25 +171,26 @@
      "titulo": "Banco de Moçambique mantém risco soberano em nível \"severo\" face a peso da dívida",
      "motivo": "outro país: mocambique",
      "link": "https://www.rtp.pt/noticias/economia/banco-de-mocambique-mantem-risco-soberano-em-nivel-severo-face-a-peso-da-divida_n1782462"
-    },
-    {
-     "titulo": "Fitch prevê queda anual de 15% nas vendas de casas novas na China até 2028",
-     "motivo": "outro país: china",
-     "link": "https://www.rtp.pt/noticias/economia/fitch-preve-queda-anual-de-15-nas-vendas-de-casas-novas-na-china-ate-2028_n1782457"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 13,
-   "sem_categoria": 1,
+   "antigas": 12,
+   "sem_categoria": 2,
    "aceites": 36,
-   "mais_recente": "2026-12-01T14:54+00:00",
+   "mais_recente": "2026-12-01T17:09+00:00",
    "motivos": {
+    "secção do jornal": 1,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Polícia brasileira desmantela rede de tráfico de droga com atuação nos aeroportos de Lisboa e Fortaleza",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.rtp.pt/noticias/mundo/policia-brasileira-desmantela-rede-de-trafico-de-droga-com-atuacao-nos-aeroportos-de-lisboa-e-fortaleza_n1782769"
+    },
     {
      "titulo": "Esta camisola contém sonhos",
      "motivo": "endereço: /desporto/",
@@ -211,14 +201,19 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 39,
-   "sem_categoria": 2,
+   "antigas": 38,
+   "sem_categoria": 3,
    "aceites": 9,
-   "mais_recente": "2026-12-01T14:20+00:00",
+   "mais_recente": "2026-12-01T17:11+00:00",
    "motivos": {
-    "outro país": 2
+    "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Morreu o ator britânico Michael Caine",
+     "motivo": "outro país: britanico",
+     "link": "https://www.rtp.pt/noticias/cultura/morreu-o-ator-britanico-michael-caine_n1782770"
+    },
     {
      "titulo": "ONU avisa que desenvolvimento humano mundial não vai atingir nível \"muito elevado\" até 2060",
      "motivo": "outro país: onu",
@@ -235,15 +230,20 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 10,
-   "aceites": 10,
-   "mais_recente": "2026-12-01T14:24+00:00",
+   "sem_categoria": 7,
+   "aceites": 13,
+   "mais_recente": "2026-12-01T16:55+00:00",
    "motivos": {
-    "outro país": 8,
-    "endereço": 1,
-    "secção do jornal": 1
+    "secção do jornal": 2,
+    "outro país": 4,
+    "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Líder da Coreia da Norte recebido com honras por Xi Jinping",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/lider-da-coreia-da-norte-recebido-com-honras-por-xi-jinping"
+    },
     {
      "titulo": "CEO da Nvidia garante que não partilhou informações sensíveis com alegada espia chinesa",
      "motivo": "outro país: chinesa",
@@ -263,11 +263,6 @@
      "titulo": "\"Espanha falou\". Feijóo quer Executivo estável para conseguir governar",
      "motivo": "outro país: espanha",
      "link": "https://www.jornaldenegocios.pt/economia/politica/detalhe/espanha-falou-feijoo-quer-executivo-estavel-para-conseguir-governar"
-    },
-    {
-     "titulo": "Mercedes paga até 420 mil euros para rescindir contratos. Ford reduz fábrica histórica na Alemanha",
-     "motivo": "outro país: alemanha",
-     "link": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/mercedes-paga-ate-420-mil-euros-para-rescindir-contratos-ford-fecha-fabrica-historica-na-alemanha"
     }
    ]
   },
@@ -275,78 +270,83 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-01T14:54+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-01T18:00+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "outro país": 1
+    "secção Mundo, sem ligação a Portugal": 1,
+    "outro país": 2,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Pelo menos 50 mortos em naufrágio de barco com migrantes na costa da Mauritânia",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/pelo-menos-50-mortos-em-naufragio-de-barco-com-migrantes-na-costa-da-mauritania/"
+     "titulo": "Bancos africanos investem em IA mas só 67% mede retorno do investimento, diz estudo",
+     "motivo": "secção Mundo, sem ligação a Portugal",
+     "link": "https://jornaleconomico.sapo.pt/noticias/bancos-africanos-investem-em-ia-mas-so-67-mede-retorno-do-investimento-diz-estudo/"
     },
     {
-     "titulo": "Putin aprova o orçamento russo para 2027-2029 com despesas militares recorde",
-     "motivo": "outro país: russo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/putin-aprova-o-orcamento-russo-para-2027-2029-com-despesas-militares-recorde/"
+     "titulo": "Presidente da Nvidia nega ter transmitido informações sensíveis à chinesa Alice Huang",
+     "motivo": "outro país: chinesa",
+     "link": "https://jornaleconomico.sapo.pt/noticias/presidente-da-nvidia-nega-ter-transmitido-informacoes-sensiveis-a-chinesa-alice-huang/"
     },
     {
-     "titulo": "Colonos israelitas atacaram duas igrejas católicas na Cisjordânia",
+     "titulo": "Ford encerra produção de carros na Alemanha em 2028",
+     "motivo": "outro país: alemanha",
+     "link": "https://jornaleconomico.sapo.pt/noticias/ford-encerra-producao-de-carros-na-alemanha-em-2028/"
+    },
+    {
+     "titulo": "Israel: Eisenkot e Bénet anunciam acordo de coligação para formar governo",
      "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/colonos-israelitas-atacaram-duas-igrejas-catolicas-na-cisjordania/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/israel-eisenkot-e-benet-anunciam-acordo-de-coligacao-para-formar-governo/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 16,
-   "antigas": 0,
-   "sem_categoria": 9,
+   "recebidas": 14,
+   "antigas": 1,
+   "sem_categoria": 6,
    "aceites": 7,
-   "mais_recente": "2026-12-01T14:35+00:00",
+   "mais_recente": "2026-12-01T17:34+00:00",
    "motivos": {
-    "secção do jornal": 6,
-    "secção Mundo, sem ligação a Portugal": 1,
-    "sem palavras de nenhuma categoria": 1,
-    "outro país": 1
+    "outro país": 3,
+    "secção do jornal": 2,
+    "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Morreu o ator britânico Sir Michael Caine aos 93 anos",
+     "motivo": "outro país: britanico",
+     "link": "https://www.dn.pt/cultura/morreu-o-ator-britnico-sir-michael-caine-aos-93-anos"
+    },
+    {
+     "titulo": "Bruxelas considera que Chipre está preparado para integrar espaço Schengen",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/bruxelas-considera-que-chipre-est-preparado-para-integrar-espao-schengen"
+    },
+    {
+     "titulo": "Benfica vai avançar com ação judicial para travar centralização dos direitos televisivos",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/benfica-vai-avanar-com-ao-judicial-para-travar-centralizao-dos-direitos-televisivos"
+    },
+    {
+     "titulo": "Líder da Nvidia diz não acreditar ter passado informação sensível a suspeita de espionagem para a China",
+     "motivo": "outro país: china",
+     "link": "https://www.dn.pt/internacional/lder-da-nvidia-diz-no-acreditar-ter-passado-informao-sensvel-a-suspeita-de-espionagem-para-a-china"
+    },
     {
      "titulo": "Eisenkot anuncia acordo de coligação com Bennett que o deixa mais perto de formar governo em Israel",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/eisenkot-anuncia-acordo-de-coligao-com-bennett-que-o-deixa-mais-perto-de-formar-governo-em-israel"
-    },
-    {
-     "titulo": "Comissão lança plataforma pan-europeia para acelerar investimento em habitação acessível",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://www.dn.pt/internacional/comisso-europeia-lana-plataforma-pan-europeia-para-acelerar-investimento-em-habitao-acessvel"
-    },
-    {
-     "titulo": "Feijóo promete um \"governo estável, cujo objetivo seja governar e não ficar no poder a qualquer custo\"",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/feijo-promete-um-governo-estvel-cujo-objetivo-seja-governar-e-no-ficar-no-poder-a-qualquer-custo"
-    },
-    {
-     "titulo": "NATO diz que Rússia está \"desesperada\" com guerra na Ucrânia e avisa que Europa é \"mais poderosa\"",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/nato-diz-que-rssia-est-desesperada-com-guerra-na-ucrnia-e-avisa-que-europa-mais-poderosa"
-    },
-    {
-     "titulo": "\"Este caso não devia estar aqui\". Defesa de Duterte nega crimes contra a humanidade em Haia",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/este-caso-no-devia-estar-aqui-defesa-de-duterte-nega-crimes-contra-a-humanidade-em-haia"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 466,
+   "recebidas": 700,
+   "antigas": 678,
    "sem_categoria": 4,
-   "aceites": 20,
+   "aceites": 18,
    "mais_recente": "2026-12-01T12:43+00:00",
    "motivos": {
     "outro país": 4
@@ -376,15 +376,30 @@
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 396,
-   "sem_categoria": 21,
-   "aceites": 73,
-   "mais_recente": "2026-12-01T14:28+00:00",
+   "recebidas": 700,
+   "antigas": 600,
+   "sem_categoria": 25,
+   "aceites": 75,
+   "mais_recente": "2026-12-01T17:31+00:00",
    "motivos": {
-    "outro país": 21
+    "outro país": 25
    },
    "exemplos_fora": [
+    {
+     "titulo": "Moçambique revê regime fiscal mineiro e prevê tributação de emissões de gases",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3092959/mocambique-reve-regime-fiscal-mineiro-e-preve-tributacao-de-emissoes-de-gases#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Moçambique aprova mecanismo para estabilizar preço dos combustíveis",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3092941/governo-mocambicano-aprova-mecanismo-para-estabilizar-preco-dos-combustiveis#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Bolsa de Nova Iorque arranca primeira sessão de dezembro em alta",
+     "motivo": "outro país: nova iorque",
+     "link": "https://www.noticiasaominuto.com/economia/3092919/bolsa-de-nova-iorque-arranca-primeira-sessao-de-dezembro-em-alta#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "FMI chega a Moçambique para negociar novo programa de apoio",
      "motivo": "outro país: mocambique",
@@ -394,21 +409,6 @@
      "titulo": "Crescimento de 6,6% nos negócios dos serviços em Cabo Verde",
      "motivo": "outro país: cabo verde",
      "link": "https://www.noticiasaominuto.com/economia/3092896/crescimento-de-6-6-nos-negocios-dos-servicos-em-cabo-verde#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Combustíveis descem em Cabo Verde em dezembro",
-     "motivo": "outro país: cabo verde",
-     "link": "https://www.noticiasaominuto.com/economia/3092885/combustiveis-descem-em-cabo-verde-em-dezembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Moçambique prevê passar a acompanhar produção de gás em tempo real",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3092808/mocambique-preve-passar-a-acompanhar-producao-de-gas-em-tempo-real#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Moçambique quer pagar 651,5 milhões de euros a 45.617 fornecedores",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3092819/mocambique-quer-pagar-651-5-milhoes-de-euros-a-45617-fornecedores#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -418,36 +418,36 @@
    "antigas": 0,
    "sem_categoria": 34,
    "aceites": 16,
-   "mais_recente": "2026-12-01T14:44+00:00",
+   "mais_recente": "2026-12-01T17:15+00:00",
    "motivos": {
     "sem palavras de nenhuma categoria": 13,
     "outro país": 21
    },
    "exemplos_fora": [
     {
-     "titulo": "Pantone já escolheu a cor de 2027: e vai querer mergulhar nela",
+     "titulo": "Morreu Michael Caine, duas vezes vencedor do Óscar",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/pantone/pantone-2027/pantone-elege-aqua-splash-como-a-cor-de-2027/20261201/6b0edd470cf29f111c0f5521"
+     "link": "https://cnnportugal.iol.pt/michael-caine/20261201/morreu-michael-caine-duas-vezes-vencedor-do-oscar/20261201/6b0f009e0cf2c0fc744b840f"
     },
     {
-     "titulo": "CEO da Nvidia confessa nunca ter suspeitado que amante fosse uma espiã chinesa",
-     "motivo": "outro país: chinesa",
-     "link": "https://cnnportugal.iol.pt/nvidia/jensen-huang/ceo-da-nvidia-confessa-nunca-ter-suspeitado-que-amante-fosse-uma-espia-chinesa/20261201/6b0ed9bf0cf2c0fc744b83ec"
+     "titulo": "Criptomoeda da família Trump afunda 95% e obriga empresa a vender ativos para evitar colapso",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/trump/estados-unidos/criptomoeda-da-familia-trump-afunda-95-e-obriga-empresa-a-vender-ativos-para-evitar-colapso/20261201/6b0effaa0cf294b9345ec5f9"
     },
     {
-     "titulo": "Feijóo quer \"governo estável para governar\" Espanha e não para \"aguentar a qualquer custo\"",
-     "motivo": "outro país: espanha",
-     "link": "https://cnnportugal.iol.pt/espanha/eleicoes/feijoo-quer-governo-estavel-para-governar-espanha-e-nao-para-aguentar-a-qualquer-custo/20261201/6b0eccfd0cf294b9345ec5b9"
+     "titulo": "A IA \"efetivamente está\" a tornar os ciberataques mais perigosos e consegue fazer \"com a mesma intensidade ou talvez maior\" aquilo que só gr",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/a-ia-efetivamente-esta-a-tornar-os-ciberataques-mais-perigosos-e-consegue-fazer-com-a-mesma-intensidade-ou-talvez-maior-aquilo-que-so-grupos-de-pessoas-eram-capazes/6b0efa180cf2c0fc744b8402"
     },
     {
-     "titulo": "Ucrânia está a ser alvo de vaga de ataques russos. Isto é tudo o que se sabe",
+     "titulo": "\"Essa nova vaga de ataques é, sobretudo, uma projeção de poder tentando dissuadir a capacidade de resiliência do povo ucraniano e de lideran",
+     "motivo": "outro país: ucraniano",
+     "link": "https://cnnportugal.iol.pt/videos/essa-nova-vaga-de-ataques-e-sobretudo-uma-projecao-de-poder-tentando-dissuadir-a-capacidade-de-resiliencia-do-povo-ucraniano-e-de-lideranca-politica-de-zelensky/6b0ef1160cf29f111c0f553a"
+    },
+    {
+     "titulo": "Novos ataques russos \"fazem parte de um padrão\": \"A maioria dos ataque das Ucrânia é contra refinarias, e dos russos é contra zonas residenc",
      "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/ucrania-esta-a-ser-alvo-de-vaga-de-ataques-russos-isto-e-tudo-o-que-se-sabe/6b0ec5c80cf22114c91298d7"
-    },
-    {
-     "titulo": "Membros da NATO continuam em desacordo sobre adesão da Ucrânia",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/membros-da-nato-continuam-em-desacordo-sobre-adesao-da-ucrania/6b0ec2080cf294b9345ec5a7"
+     "link": "https://cnnportugal.iol.pt/videos/novos-ataques-russos-fazem-parte-de-um-padrao-a-maioria-dos-ataque-das-ucrania-e-contra-refinarias-e-dos-russos-e-contra-zonas-residenciais/6b0ef1dc0cf22114c912992a"
     }
    ]
   }
