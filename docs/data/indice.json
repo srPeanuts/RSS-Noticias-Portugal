@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T09:01+00:00",
+ "atualizado": "2026-12-01T10:01+00:00",
  "hoje": "2026-12-01",
  "dias": [
   "2026-11-01",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 3,
+  "https://www.dn.pt/feed": 10,
   "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,23 +53,55 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 10,
-   "mais_recente": "2026-12-01T07:30+00:00"
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-01T09:48+00:00",
+   "motivos": {
+    "endereço": 1,
+    "secção do jornal": 1,
+    "sem palavras de nenhuma categoria": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Portugal enfrenta a Islândia em Guimarães em mais um passo rumo ao Mundial feminino",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/01/desporto/noticia/portugal-enfrenta-islandia-guimaraes-passo-rumo-mundial-feminino-2196855"
+    },
+    {
+     "titulo": "Avenida do Brasil: Fasia Braga, da Menin Wine Company, desvenda o negócio do vinho em Portugal",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/01/publico-brasil/podcast/avenida-brasil-fasia-braga-menin-wine-company-desvenda-negocio-vinho-portugal-2196757"
+    },
+    {
+     "titulo": "Imagens sexuais não consentidas geradas por IA passam a ser proibidas na UE",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/01/enter/noticia/imagens-sexuais-nao-consentidas-geradas-ia-passam-proibidas-ue-2196853"
+    }
+   ]
   },
   "https://feeds.feedburner.com/expresso-geral": {
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 20,
-   "aceites": 30,
-   "mais_recente": "2026-12-01T08:05+00:00",
+   "sem_categoria": 22,
+   "aceites": 28,
+   "mais_recente": "2026-12-01T09:11+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 5,
-    "secção do jornal": 11,
+    "secção do jornal": 12,
+    "sem palavras de nenhuma categoria": 6,
     "outro país": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "A Estónia encerra a partir desta terça-feira todas fronteiras com a Rússia",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-01-a-estonia-encerra-a-partir-desta-terca-feira-todas-fronteiras-com-a-russia-5cf64d6f"
+    },
+    {
+     "titulo": "Dream Theater regressam a Portugal em 2027",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/2026-12-01-dream-theater-regressam-a-portugal-em-2027-c8ddc1e3"
+    },
     {
      "titulo": "“Ter preferência pela estimulação anal nada diz sobre a orientação sexual. Diz, sim, que é um tipo de estimulação agradável para a pessoa”",
      "motivo": "sem palavras de nenhuma categoria",
@@ -84,16 +116,6 @@
      "titulo": "Televisão: Nesta série polémica, o corpo de Cristo é feminino",
      "motivo": "secção do jornal: televisao",
      "link": "https://expresso.pt/televisao/2026-11-30-televisao-nesta-serie-polemica-o-corpo-de-cristo-e-feminino-6671e6b9"
-    },
-    {
-     "titulo": "“180 dias para salvar o TPI”: Amnistia lança campanha contra sanções dos EUA",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-11-30-180-dias-para-salvar-o-tpi-amnistia-lanca-campanha-contra-sancoes-dos-eua-15ef99ba"
-    },
-    {
-     "titulo": "Melania Trump revelou a decoração de Natal da Casa Branca: veja as imagens",
-     "motivo": "secção do jornal: estados unidos",
-     "link": "https://expresso.pt/eua/2026-11-30-melania-trump-revelou-a-decoracao-de-natal-da-casa-branca-veja-as-imagens-f81a79ee"
     }
    ]
   },
@@ -124,13 +146,18 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 15,
-   "sem_categoria": 9,
-   "aceites": 26,
-   "mais_recente": "2026-11-30T23:36+00:00",
+   "sem_categoria": 10,
+   "aceites": 25,
+   "mais_recente": "2026-12-01T09:35+00:00",
    "motivos": {
-    "outro país": 9
+    "outro país": 10
    },
    "exemplos_fora": [
+    {
+     "titulo": "Japão acorda com Kuwait e EAU aumento de reservas conjuntas de petróleo",
+     "motivo": "outro país: japao",
+     "link": "https://www.rtp.pt/noticias/economia/japao-acorda-com-kuwait-e-eau-aumento-de-reservas-conjuntas-de-petroleo_n1782669"
+    },
     {
      "titulo": "Banco de Cabo Verde melhora previsão de crescimento económico de 4,5% para 6% em 2026",
      "motivo": "outro país: cabo verde",
@@ -150,11 +177,6 @@
      "titulo": "Fitch prevê queda anual de 15% nas vendas de casas novas na China até 2028",
      "motivo": "outro país: china",
      "link": "https://www.rtp.pt/noticias/economia/fitch-preve-queda-anual-de-15-nas-vendas-de-casas-novas-na-china-ate-2028_n1782457"
-    },
-    {
-     "titulo": "China regista um dos maiores rácios de sempre de candidatos por vaga na função pública",
-     "motivo": "outro país: china",
-     "link": "https://www.rtp.pt/noticias/economia/china-regista-um-dos-maiores-racios-de-sempre-de-candidatos-por-vaga-na-funcao-publica_n1782451"
     }
    ]
   },
@@ -170,13 +192,18 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 37,
-   "sem_categoria": 1,
-   "aceites": 12,
-   "mais_recente": "2026-12-01T00:01+00:00",
+   "sem_categoria": 2,
+   "aceites": 11,
+   "mais_recente": "2026-12-01T09:15+00:00",
    "motivos": {
-    "outro país": 1
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "ONU avisa que desenvolvimento humano mundial não vai atingir nível \"muito elevado\" até 2060",
+     "motivo": "outro país: onu",
+     "link": "https://www.rtp.pt/noticias/cultura/onu-avisa-que-desenvolvimento-humano-mundial-nao-vai-atingir-nivel-muito-elevado-ate-2060_n1782663"
+    },
     {
      "titulo": "Os campos de reeducação em Moçambique onde a Frelimo quis criar um \"Homem Novo\"",
      "motivo": "outro país: mocambique",
@@ -190,12 +217,16 @@
    "antigas": 0,
    "sem_categoria": 4,
    "aceites": 16,
-   "mais_recente": "2026-11-30T22:22+00:00",
+   "mais_recente": "2026-12-01T09:00+00:00",
    "motivos": {
-    "outro país": 3,
-    "endereço": 1
+    "outro país": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Reconduzido na Nvidia, Jensen Huang responde ao Congresso sobre a China e a alegada espia",
+     "motivo": "outro país: china",
+     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/reconduzido-na-nvidia-jensen-huang-responde-ao-congresso-sobre-a-china-e-a-alegada-espia"
+    },
     {
      "titulo": "Incêndio em central de gás na Arábia Saudita causado por ataque dos Houthis",
      "motivo": "outro país: arabia saudita",
@@ -210,11 +241,6 @@
      "titulo": "Menos impostos, um milhão de casas e aposta nas centrais nucleares. O plano de Feijóo para Espanha",
      "motivo": "outro país: espanha",
      "link": "https://www.jornaldenegocios.pt/economia/politica/detalhe/menos-impostos-mais-centrais-nucleares-e-um-milhao-de-casas-o-plano-de-feijoo-para-espanha"
-    },
-    {
-     "titulo": "Caso de corrupção que envolvia o Benfica arquivado ao fim de 8 anos",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/caso-de-corrupcao-que-envolvia-o-benfica-arquivado-ao-fim-de-8-anos"
     }
    ]
   },
@@ -222,21 +248,42 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 10,
-   "mais_recente": "2026-12-01T08:30+00:00"
-  },
-  "https://www.dn.pt/feed": {
-   "fonte": "Diário de Notícias",
-   "recebidas": 3,
-   "antigas": 0,
    "sem_categoria": 1,
-   "aceites": 2,
-   "mais_recente": "2026-12-01T08:31+00:00",
+   "aceites": 9,
+   "mais_recente": "2026-12-01T09:56+00:00",
    "motivos": {
     "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "78 dias depois, a Suécia tem um novo primeiro-ministro: o mesmo de 2022",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/78-dias-depois-a-suecia-tem-um-novo-primeiro-ministro-o-mesmo-de-2022/"
+    }
+   ]
+  },
+  "https://www.dn.pt/feed": {
+   "fonte": "Diário de Notícias",
+   "recebidas": 10,
+   "antigas": 0,
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-01T09:43+00:00",
+   "motivos": {
+    "secção do jornal": 2,
+    "título": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Kim Jong-un em Pequim na primeira visita de Estado de um líder norte-coreano à China em 44 anos",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/kim-jong-un-em-pequim-na-primeira-visita-de-estado-de-um-lder-norte-coreano-china-em-44-anos"
+    },
+    {
+     "titulo": "Revista de imprensa. Aumento das pensões, saída de Sánchez e goleada do Benfica dominam as capas",
+     "motivo": "título: benfica",
+     "link": "https://www.dn.pt/sociedade/revista-de-imprensa-aumento-das-penses-sada-de-snchez-e-goleada-do-benfica-dominam-as-capas"
+    },
     {
      "titulo": "Putin aprova o orçamento russo para 2027-2029 com despesas militares recorde",
      "motivo": "secção do jornal: internacional",
@@ -280,14 +327,29 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 416,
-   "sem_categoria": 14,
-   "aceites": 60,
-   "mais_recente": "2026-12-01T01:17+00:00",
+   "antigas": 411,
+   "sem_categoria": 17,
+   "aceites": 62,
+   "mais_recente": "2026-12-01T09:26+00:00",
    "motivos": {
-    "outro país": 14
+    "outro país": 17
    },
    "exemplos_fora": [
+    {
+     "titulo": "Moçambique quer pagar 651,5 milhões de euros a 45.617 fornecedores",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3092819/mocambique-quer-pagar-651-5-milhoes-de-euros-a-45617-fornecedores#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Banco de Moçambique alerta atrasados da dívida pública penalizam mercado",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3092809/banco-de-mocambique-alerta-atrasados-da-divida-publica-penalizam-mercado#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Receitas dos casinos de Macau caem pelo sexto mês consecutivo",
+     "motivo": "outro país: macau",
+     "link": "https://www.noticiasaominuto.com/economia/3092807/receitas-dos-casinos-de-macau-caem-pelo-sexto-mes-consecutivo#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Bolsa de Tóquio inicia dia em queda com Nikkei a perder 0,1%",
      "motivo": "outro país: toquio",
@@ -297,21 +359,6 @@
      "titulo": "EUA alertam empresas norte-americanas sobre riscos de operar na China",
      "motivo": "outro país: eua",
      "link": "https://www.noticiasaominuto.com/tech/3092742/eua-alertam-empresas-norte-americanas-sobre-riscos-de-operar-na-china#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Banco de Moçambique testa plataforma para acompanhar mercado cambial",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3092540/banco-de-mocambique-testa-plataforma-para-acompanhar-mercado-cambial-em-tempo-real#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Banco de Moçambique completa um ano sem mexer na taxa de juro oficial",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3092525/banco-de-mocambique-completa-um-ano-sem-mexer-na-taxa-de-juro-oficial#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Bolsa de Nova Iorque negoceia a subir no início da sessão",
-     "motivo": "outro país: nova iorque",
-     "link": "https://www.noticiasaominuto.com/economia/3092505/bolsa-de-nova-iorque-negoceia-a-subir-no-inicio-da-sessao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -319,38 +366,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 33,
-   "aceites": 17,
-   "mais_recente": "2026-12-01T08:50+00:00",
+   "sem_categoria": 32,
+   "aceites": 18,
+   "mais_recente": "2026-12-01T09:58+00:00",
    "motivos": {
-    "outro país": 15,
+    "outro país": 14,
     "sem palavras de nenhuma categoria": 18
    },
    "exemplos_fora": [
     {
-     "titulo": "\"A mesma Europa que quer estar numa mesa negocial e ajudar a Ucrânia\" tem ações que \"demonstram má vontade diplomática\"",
+     "titulo": "Ataque russo mata militar ucraniano que tinha regressado a casa e deixa grávida em estado muito grave",
+     "motivo": "outro país: russo",
+     "link": "https://cnnportugal.iol.pt/videos/ataque-russo-mata-militar-ucraniano-que-tinha-regressado-a-casa-e-deixa-gravida-em-estado-muito-grave/6b0e97dc0cf2c0fc744b836f"
+    },
+    {
+     "titulo": "\"Duas dezenas de mísseis já foram detetados, mas há ainda bombardeiros no ar\". Kiev está sob ataque",
+     "motivo": "outro país: kiev",
+     "link": "https://cnnportugal.iol.pt/videos/duas-dezenas-de-misseis-ja-foram-detetados-mas-ha-ainda-bombardeiros-no-ar-kiev-esta-sob-ataque/6b0e97440cf22114c9129897"
+    },
+    {
+     "titulo": "Este país europeu tem o \"maior stock\" de patriot, mas não envia para a Ucrânia",
      "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/a-mesma-europa-que-quer-estar-numa-mesa-negocial-e-ajudar-a-ucrania-tem-acoes-que-demonstram-ma-vontade-diplomatica/6b0e84400cf29f111c0f549a"
+     "link": "https://cnnportugal.iol.pt/videos/este-pais-europeu-tem-o-maior-stock-de-patriot-mas-nao-envia-para-a-ucrania/6b0e93650cf22114c9129893"
     },
     {
-     "titulo": "Comprimido para emagrecer chega em Janeiro às farmácias. Mas especialista deixa alerta: \"não banalizem para perder dois quilos para o verão\"",
+     "titulo": "Mais de 20 mil condutores apanhados a usar telemóvel ao volante",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/comprimido-para-emagrecer-chega-em-janeiro-as-farmacias-mas-especialista-deixa-alerta-nao-banalizem-para-perder-dois-quilos-para-o-verao/6b0e83ae0cf29f111c0f5498"
+     "link": "https://cnnportugal.iol.pt/gnr/acidentes/mais-de-20-mil-condutores-apanhados-a-usar-telemovel-ao-volante/20261201/6b0e8ece0cf2c0fc744b835d"
     },
     {
-     "titulo": "Estónia está a \"elevar a sua capacidade de reação\". Fronteira com Rússia fica bloqueada seis meses",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/estonia-esta-a-elevar-a-sua-capacidade-de-reacao-fronteira-com-russia-fica-bloqueada-seis-meses/6b0e83a60cf294b9345ec557"
-    },
-    {
-     "titulo": "Bens de Margaret Thatcher em leilão incluem fragmento do Muro de Berlim",
-     "motivo": "outro país: berlim",
-     "link": "https://cnnportugal.iol.pt/margaret-thatcher/reino-unido/bens-de-margaret-thatcher-em-leilao-incluem-fragmento-do-muro-de-berlim/20261201/6b0e858a0cf294b9345ec55a"
-    },
-    {
-     "titulo": "Imagens sexuais não consentidas geradas por IA proibidas a partir de hoje na UE",
+     "titulo": "\"Podes enviar-me fotografias tuas nua?\" Treinador que a FIFA decidiu não sancionar enfrenta novas acusações de assédio sexual",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/ia/imagens-sexuais/imagens-sexuais-nao-consentidas-geradas-por-ia-proibidas-a-partir-de-hoje-na-ue/20261201/6b0e85400cf2c0fc744b8345"
+     "link": "https://cnnportugal.iol.pt/futebol/assedio-treinador/podes-enviar-me-fotografias-tuas-nua-treinador-que-a-fifa-decidiu-nao-sancionar-enfrenta-novas-acusacoes-de-assedio-sexual/20261201/6b0c7a110cf22114c91295e7"
     }
    ]
   }
