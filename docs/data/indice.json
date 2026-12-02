@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T18:01+00:00",
+ "atualizado": "2026-12-02T22:01+00:00",
  "hoje": "2026-12-02",
  "dias": [
   "2026-11-02",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 18,
+  "https://www.dn.pt/feed": 16,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,28 +53,39 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-02T16:46+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-02T20:33+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "endereço": 1
+    "secção do jornal": 3,
+    "outro país": 1,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Guia Michelin Espanha: um novo três estrelas, que é o primeiro a ter esse distinção numa ilha espanhola",
+     "titulo": "O antes, durante e depois de um agente sacar uma arma de fogo na acampada do Porto",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/12/02/video/agente-sacou-arma-fogo-acampada-porto-antes-durante-depois-20261202-120558"
+    },
+    {
+     "titulo": "Guia Repsol: 50 novos Soletes, de pastelarias a restaurantes, petiscarias e wine bars",
      "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.publico.pt/2026/12/02/fugas/noticia/guia-michelin-espanha-novo-tres-estrelas-distincao-ilha-espanhola-2196997"
+     "link": "https://www.publico.pt/2026/12/02/fugas/noticia/guia-repsol-50-novos-soletes-pastelarias-restaurantes-petiscarias-wine-bars-2197023"
     },
     {
-     "titulo": "Benfica estima perdas de 15 a 20 milhões anuais com modelo de centralização",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/02/desporto/noticia/benfica-estima-perdas-15-20-milhoes-anuais-modelo-centralizacao-2196983"
+     "titulo": "Amnistia Internacional quer suspensão de Israel da Eurovisão e pede apoio à RTP",
+     "motivo": "outro país: israel",
+     "link": "https://www.publico.pt/2026/12/02/culturaipsilon/noticia/amnistia-internacional-quer-suspensao-israel-eurovisao-pede-apoio-rtp-2197032"
     },
     {
-     "titulo": "Ataque russo a estação rodoviária em Kharkiv deixa seis mortos",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.publico.pt/2026/12/02/mundo/noticia/ataque-russo-estacao-rodoviaria-kharkiv-deixa-seis-mortos-2196994"
+     "titulo": "Montenegro e Seguro: como está esta relação?",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/02/politica/podcast/montenegro-seguro-relacao-2197038"
+    },
+    {
+     "titulo": "Vinhos, mantas alentejanas e outros museus vivos",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/02/newsletter/relaxar"
     }
    ]
   },
@@ -82,49 +93,49 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 16,
-   "aceites": 34,
-   "mais_recente": "2026-12-02T17:34+00:00",
+   "sem_categoria": 18,
+   "aceites": 32,
+   "mais_recente": "2026-12-02T21:33+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 7,
-    "outro país": 4,
-    "secção do jornal": 5
+    "secção do jornal": 7,
+    "outro país": 6,
+    "sem palavras de nenhuma categoria": 5
    },
    "exemplos_fora": [
     {
-     "titulo": "“Um pilar da astronomia moderna”: novo mapa da Via Láctea reúne quase dois mil milhões de estrelas",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/sociedade/ciencia/espaco/2026-12-02-um-pilar-da-astronomia-moderna-novo-mapa-da-via-lactea-reune-quase-dois-mil-milhoes-de-estrelas-d559c1c9"
+     "titulo": "Guterres defende que a ONU escolha o seu sucessor “o mais rápido possível”",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-02-guterres-defende-que-a-onu-escolha-o-seu-sucessor-o-mais-rapido-possivel-3c0aeb0f"
     },
     {
-     "titulo": "Ana Lua Caiano: “Antes de um concerto às vezes penso: ‘oh, pá, porque é que eu me meti nisto?’”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/podcast/posto-emissor/2026-12-02-antes-de-um-concerto-as-vezes-penso-oh-pa-porque-e-que-eu-me-meti-nisto--70237a3b"
+     "titulo": "Com Guterres de saída, a ONU continua sem novo líder: “As grandes potências já não são capazes de gerir a organização”?",
+     "motivo": "outro país: onu",
+     "link": "https://expresso.pt/geopolitica/2026-12-02-com-guterres-de-saida-a-onu-continua-sem-novo-lider-as-grandes-potencias-ja-nao-sao-capazes-de-gerir-a-organizacao--0a241800"
     },
     {
-     "titulo": "TotalEnergies compra portefólio de ativos solares da Enerparc na Alemanha",
-     "motivo": "outro país: alemanha",
-     "link": "https://expresso.pt/empresas-negocios/2026-12-02-totalenergies-compra-portefolio-de-ativos-solares-da-enerparc-na-alemanha-b885bf0a"
+     "titulo": "Ataques russos atingem embaixada alemã na Ucrânia e fazem 24 mortos",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://expresso.pt/guerra-ucrania/2026-12-02-ataques-russos-atingem-embaixada-alema-na-ucrania-e-fazem-24-mortos-03459b85"
     },
     {
-     "titulo": "IA: estamos preparados para a transformação social, cultural e laboral?",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/iniciativaseprodutos/projetos-expresso/2026-12-02-ia-estamos-preparados-para-a-transformacao-social-cultural-e-laboral--b2bdafb3"
+     "titulo": "Guerra na Ucrânia: Rubio avisa para risco de \"alastrar\" do conflito e Kiev pede mísseis para defender espaço aéreo europeu",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://expresso.pt/guerra-ucrania/2026-12-02-guerra-na-ucrania-rubio-avisa-para-risco-de-alastrar-do-conflito-e-kiev-pede-misseis-para-defender-espaco-aereo-europeu-e8230cbc"
     },
     {
-     "titulo": "Eisenkot está próximo de ser primeiro-ministro, mas analistas avisam: “A estrutura do seu Governo, a acontecer, é muito instável”",
+     "titulo": "Guerras geram milhões para a indústria de defesa de Israel",
      "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/2026-12-02-eisenkot-esta-proximo-de-ser-primeiro-ministro-mas-analistas-avisam-a-estrutura-do-seu-governo-a-acontecer-e-muito-instavel-dcd50504"
+     "link": "https://expresso.pt/medio-oriente/conflito/2026-12-02-guerras-geram-milhoes-para-a-industria-de-defesa-de-israel-6b3aa049"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 34,
+   "antigas": 27,
    "sem_categoria": 2,
-   "aceites": 14,
-   "mais_recente": "2026-12-02T14:08+00:00",
+   "aceites": 21,
+   "mais_recente": "2026-12-02T21:40+00:00",
    "motivos": {
     "outro país": 1,
     "secção do jornal": 1
@@ -145,12 +156,12 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 7,
-   "sem_categoria": 9,
-   "aceites": 34,
-   "mais_recente": "2026-12-02T17:48+00:00",
+   "antigas": 6,
+   "sem_categoria": 8,
+   "aceites": 36,
+   "mais_recente": "2026-12-02T21:57+00:00",
    "motivos": {
-    "outro país": 9
+    "outro país": 8
    },
    "exemplos_fora": [
     {
@@ -183,14 +194,13 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 10,
-   "sem_categoria": 3,
-   "aceites": 37,
-   "mais_recente": "2026-12-02T17:25+00:00",
+   "antigas": 7,
+   "sem_categoria": 2,
+   "aceites": 41,
+   "mais_recente": "2026-12-02T21:55+00:00",
    "motivos": {
     "outro país": 1,
-    "secção do jornal": 1,
-    "endereço": 1
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
@@ -202,20 +212,15 @@
      "titulo": "Polícia brasileira desmantela rede de tráfico de droga com atuação nos aeroportos de Lisboa e Fortaleza",
      "motivo": "secção do jornal: mundo",
      "link": "https://www.rtp.pt/noticias/mundo/policia-brasileira-desmantela-rede-de-trafico-de-droga-com-atuacao-nos-aeroportos-de-lisboa-e-fortaleza_n1782769"
-    },
-    {
-     "titulo": "Esta camisola contém sonhos",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.rtp.pt/noticias/desporto/esta-camisola-contem-sonhos_i1781253"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 29,
+   "antigas": 30,
    "sem_categoria": 4,
-   "aceites": 17,
+   "aceites": 16,
    "mais_recente": "2026-12-02T16:58+00:00",
    "motivos": {
     "outro país": 4
@@ -247,33 +252,27 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 16,
-   "mais_recente": "2026-12-02T17:39+00:00",
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-02T21:30+00:00",
    "motivos": {
-    "outro país": 3,
-    "secção do jornal": 1
+    "outro país": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Petróleo sobe impulsionado por receios no Médio Oriente",
-     "motivo": "outro país: medio oriente",
-     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-asiaticas-fecham-em-terreno-misto-nvidia-agita-setor-da-ia"
+     "titulo": "Anne Applebaum: Os Estados Unidos já não têm as cartas na mão",
+     "motivo": "outro país: estados unidos",
+     "link": "https://www.jornaldenegocios.pt/o-poder-de-fazer-acontecer/entrevistas/detalhe/os-estados-unidos-ja-nao-tem-as-cartas-na-mao"
     },
     {
-     "titulo": "Rubio exige apuramento de responsabilidades caso \"chips\" tenham sido desviados para a China",
-     "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/rubio-exige-apuramento-de-responsabilidades-caso-chips-tenham-sido-desviados-para-a-china"
+     "titulo": "Trump confirma presença russa no G20 mas mantém dúvidas sobre presença de Putin",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/trump-confirma-presenca-russa-no-g20-mas-mantem-duvidas-sobre-presenca-de-putin"
     },
     {
-     "titulo": "Polícia vê indícios de envolvimento de Sánchez em caso que atinge PSOE e pede investigação",
-     "motivo": "secção do jornal: europa",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/detalhe/policia-ve-indicios-de-envolvimento-de-sanchez-em-caso-que-atinge-psoe-e-pede-investigacao"
-    },
-    {
-     "titulo": "Pobreza em França atinge níveis recorde antes das eleições presidenciais",
-     "motivo": "outro país: franca",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/zona-euro/detalhe/pobreza-em-franca-atinge-niveis-recorde-antes-das-eleicoes-presidenciais"
+     "titulo": "Trump demite-se e agentes de IA acabam com a inflação. Os oito cisnes negros do Saxo Bank para 2027",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/trump-demite-se-e-agentes-de-ia-acabam-com-a-inflacao-os-oito-cisnes-negros-do-saxo-bank-para-2027"
     }
    ]
   },
@@ -281,68 +280,65 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 9,
-   "mais_recente": "2026-12-02T14:55+00:00",
+   "sem_categoria": 0,
+   "aceites": 10,
+   "mais_recente": "2026-12-02T21:59+00:00"
+  },
+  "https://www.dn.pt/feed": {
+   "fonte": "Diário de Notícias",
+   "recebidas": 16,
+   "antigas": 0,
+   "sem_categoria": 6,
+   "aceites": 10,
+   "mais_recente": "2026-12-02T20:47+00:00",
    "motivos": {
+    "endereço": 2,
+    "secção do jornal": 3,
     "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Em Espanha, espera-se que centrais nucleares fiquem abertas com novo Governo",
-     "motivo": "outro país: espanha",
-     "link": "https://jornaleconomico.sapo.pt/noticias/em-espanha-espera-se-que-centrais-nucleares-fiquem-abertas-com-novo-governo/"
-    }
-   ]
-  },
-  "https://www.dn.pt/feed": {
-   "fonte": "Diário de Notícias",
-   "recebidas": 18,
-   "antigas": 1,
-   "sem_categoria": 2,
-   "aceites": 15,
-   "mais_recente": "2026-12-02T17:36+00:00",
-   "motivos": {
-    "secção do jornal": 2
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Leão XIV condena ataques de \"origem racista e anticristã\" de colonos israelitas contra igrejas na Cisjordânia",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/leo-xiv-condena-ataques-de-origem-racista-e-anticrist-de-colonos-israelitas-contra-igrejas-na-cisjordnia"
+     "titulo": "Max Verstappen estreia-se nas 24 Horas de Daytona",
+     "motivo": "endereço: /desporto/",
+     "link": "https://motor24.pt/desporto/max-verstappen-estreia-se-nas-24-horas-de-daytona"
     },
     {
-     "titulo": "Dicas de cidadãos permitiram deter dois condenados por crimes sexuais contra menores que estavam em fuga",
+     "titulo": "Paulo Fonseca redefine grupo de capitães do Sporting",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/paulo-fonseca-redefine-grupo-de-capites-do-sporting"
+    },
+    {
+     "titulo": "NATO “sem consenso” sobre abater mísseis russos sobre a Ucrânia",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/dicas-de-cidados-permitiram-deter-dois-condenados-por-crimes-sexuais-contra-menores-que-estavam-em-fuga"
+     "link": "https://www.dn.pt/internacional/nato-sem-consenso-sobre-abater-msseis-russos-sobre-a-ucrnia"
+    },
+    {
+     "titulo": "Hamilton vai sofrer corte de 20 milhões de euros no salário anual após falhar objetivo da Ferrari",
+     "motivo": "secção do jornal: desporto",
+     "link": "https://www.dn.pt/paddock/hamilton-vai-sofrer-corte-de-20-milhes-de-euros-no-salrio-anual-aps-falhar-objetivo-da-ferrari"
+    },
+    {
+     "titulo": "Lázaro Ramos: \"A comunidade brasileira está demarcando o território de um jeito bonito\"",
+     "motivo": "outro país: brasileira",
+     "link": "https://dnbrasil.dn.pt/cultura-dn-brasil/lzaro-ramos-a-comunidade-brasileira-est-demarcando-o-territrio-de-um-jeito-bonito"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 683,
-   "sem_categoria": 1,
-   "aceites": 16,
-   "mais_recente": "2026-12-02T16:40+00:00",
-   "motivos": {
-    "outro país": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "AR representa pluralidade do povo, diz Aguiar-Branco a alunos em Luanda",
-     "motivo": "outro país: luanda",
-     "link": "https://www.noticiasaominuto.com/pais/3092611/parlamento-representa-pluralidade-de-um-povo-diz-aguiar-branco-a-alunos-em-luanda-c-audio-e-c-video-#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed"
-    }
-   ]
+   "antigas": 680,
+   "sem_categoria": 0,
+   "aceites": 20,
+   "mais_recente": "2026-12-02T21:40+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 601,
+   "antigas": 595,
    "sem_categoria": 23,
-   "aceites": 76,
-   "mais_recente": "2026-12-02T17:50+00:00",
+   "aceites": 82,
+   "mais_recente": "2026-12-02T21:21+00:00",
    "motivos": {
     "outro país": 23
    },
@@ -378,39 +374,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 34,
-   "aceites": 16,
-   "mais_recente": "2026-12-02T17:20+00:00",
+   "sem_categoria": 30,
+   "aceites": 20,
+   "mais_recente": "2026-12-02T21:54+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 16,
-    "outro país": 15,
-    "título": 3
+    "outro país": 20,
+    "sem palavras de nenhuma categoria": 9,
+    "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "CGA. Metade dos pensionistas afetada por erro de cálculo já devolveu extra",
+     "titulo": "Guerra na Ucrânia. \"Nenhum dos ataques acontece sem o aval dos EUA\"",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/guerra-na-ucrania-nenhum-dos-ataques-acontece-sem-o-aval-dos-eua/6b108e9b0cf29f111c0f5783"
+    },
+    {
+     "titulo": "E se esta corrente vital do Oceano Atlântico enfraquecer? Não estamos preparados",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/erro-de-calculo/pensionistas/cga-metade-dos-pensionistas-afetada-por-erro-de-calculo-ja-devolveu-extra/20261202/6b1052490cf294b9345ec7e1"
+     "link": "https://cnnportugal.iol.pt/amoc/corrente-do-atlantico/e-se-esta-corrente-vital-do-oceano-atlantico-enfraquecer-nao-estamos-preparados/20261202/6b1072500cf2c0fc744b8641"
     },
     {
-     "titulo": "Guarda Civil pede investigação a Pedro Sánchez, ao constatar indícios do seu \"papel relevante\" no caso Leire",
-     "motivo": "outro país: sanchez",
-     "link": "https://cnnportugal.iol.pt/pedro-sanchez/guardia-civil/guarda-civil-pede-investigacao-a-pedro-sanchez-ao-constatar-indicios-do-seu-papel-relevante-no-caso-leire/20261202/6b1048640cf22114c9129afc"
+     "titulo": "Apesar do \"travão ao desenvolvimento da indústria\", o Benfica \"está a fazer o seu papel\"",
+     "motivo": "título: benfica",
+     "link": "https://cnnportugal.iol.pt/videos/apesar-do-travao-ao-desenvolvimento-da-industria-o-benfica-esta-a-fazer-o-seu-papel/6b1068820cf22114c9129b6f"
     },
     {
-     "titulo": "Bad Bunny volta a ser o artista mais ouvido no Spotify em 2026",
+     "titulo": "Esta estrela portuguesa fez um filme com Michael Caine. Hoje conta as memórias que viveu ao lado do lendário ator",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/bad-bunny/spotify/bad-bunny-volta-a-ser-o-artista-mais-ouvido-no-spotify-em-2026/20261202/6b10265ad34e442fdd39e5a1"
+     "link": "https://cnnportugal.iol.pt/videos/esta-estrela-portuguesa-fez-um-filme-com-michael-caine-hoje-conta-as-memorias-que-viveu-ao-lado-do-lendario-ator/6b106dcf0cf294b9345ec836"
     },
     {
-     "titulo": "Legislatura em Espanha arranca ainda este mês, mas novo governo não tem data para ser definido",
-     "motivo": "outro país: espanha",
-     "link": "https://cnnportugal.iol.pt/espanha/eleicoes-espanha/legislatura-em-espanha-arranca-ainda-este-mes-mas-novo-governo-nao-tem-data-para-ser-definido/20261202/6b0ef8360cf294b9345ec5ea"
-    },
-    {
-     "titulo": "Este ano já morreram mais pessoas na estrada do que em 2025",
+     "titulo": "Marco Rubio foi a Bruxelas \"incutir terror e pânico\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/acidentes-rodoviarios/mortes/este-ano-ja-morreram-mais-pessoas-na-estrada-do-que-em-2025/20261202/6b102b0c0cf294b9345ec760"
+     "link": "https://cnnportugal.iol.pt/videos/marco-rubio-foi-a-bruxelas-incutir-terror-e-panico/6b106df30cf22114c9129b72"
     }
    ]
   }
