@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T10:01+00:00",
+ "atualizado": "2026-12-02T11:01+00:00",
  "hoje": "2026-12-02",
  "dias": [
   "2026-11-02",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 11,
+  "https://www.dn.pt/feed": 26,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,13 +53,12 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-02T09:03+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-02T10:33+00:00",
    "motivos": {
     "outro país": 2,
-    "secção do jornal": 1,
-    "sem palavras de nenhuma categoria": 1
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
@@ -76,11 +75,6 @@
      "titulo": "Entre duas “margens”, empresário português leva tempero luso a Florianópolis",
      "motivo": "secção do jornal: gastronomia",
      "link": "https://www.publico.pt/2026/12/02/publico-brasil/noticia/duas-margens-empresario-portugues-leva-tempero-luso-florianopolis-2196900"
-    },
-    {
-     "titulo": "Despertador: as notícias do dia",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/02/newsletter/despertador"
     }
    ]
   },
@@ -88,15 +82,25 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 18,
-   "aceites": 32,
-   "mais_recente": "2026-12-02T08:59+00:00",
+   "sem_categoria": 16,
+   "aceites": 34,
+   "mais_recente": "2026-12-02T10:48+00:00",
    "motivos": {
-    "secção do jornal": 11,
-    "outro país": 3,
-    "sem palavras de nenhuma categoria": 4
+    "sem palavras de nenhuma categoria": 4,
+    "secção do jornal": 10,
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Seu Jorge é a nova confirmação do NOS Alive 2027",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/noticias/2026-12-02-seu-jorge-e-a-nova-confirmacao-do-nos-alive-2027-7cb41a91"
+    },
+    {
+     "titulo": "Ter filhos é uma ameaça para chegar ao topo na carreira?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/economia/o-ceo-e-o-limite/2026-12-02-ter-filhos-e-uma-ameaca-para-chegar-ao-topo-na-carreira--bd6429eb"
+    },
     {
      "titulo": "Palavras Cruzadas nº 1614",
      "motivo": "secção do jornal: palavras cruzadas",
@@ -111,16 +115,6 @@
      "titulo": "Conceição Calhau, especialista em nutrição: “Devemos sempre comer sem culpa. (…) e ter uma boa relação com a comida”",
      "motivo": "secção do jornal: boa cama boa mesa",
      "link": "https://expresso.pt/podcasts/boa-cama-boa-mesa-sem-cerimonia/2026-12-02-conceicao-calhau-especialista-em-nutricao-devemos-sempre-comer-sem-culpa.----e-ter-uma-boa-relacao-com-a-comida-4bbf8d93"
-    },
-    {
-     "titulo": "Quando caiu um gigante americano: o colapso da Enron aconteceu há 25 anos e deixou marcas",
-     "motivo": "outro país: americano",
-     "link": "https://expresso.pt/empresas-negocios/2026-12-02-quando-caiu-um-gigante-americano-o-colapso-da-enron-aconteceu-ha-25-anos-e-deixou-marcas-bf9fe405"
-    },
-    {
-     "titulo": "Joana Miranda: “Desde que fiz 28 anos penso: ‘Estás quase a morrer, começa a ter coragem, Joana’. Tudo o que é incrível está do outro lado d",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/humor-a-primeira-vista/2026-12-02-desde-que-fiz-28-anos-penso-estas-quase-a-morrer-comeca-a-ter-coragem-joana.-tudo-o-que-e-incrivel-esta-do-outro-lado-da-vergonha-71ec747e"
     }
    ]
   },
@@ -130,7 +124,7 @@
    "antigas": 34,
    "sem_categoria": 1,
    "aceites": 15,
-   "mais_recente": "2026-12-02T08:59+00:00",
+   "mais_recente": "2026-12-02T10:50+00:00",
    "motivos": {
     "secção do jornal": 1
    },
@@ -145,10 +139,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 10,
+   "antigas": 9,
    "sem_categoria": 9,
-   "aceites": 31,
-   "mais_recente": "2026-12-02T08:59+00:00",
+   "aceites": 32,
+   "mais_recente": "2026-12-02T10:58+00:00",
    "motivos": {
     "outro país": 9
    },
@@ -183,10 +177,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 10,
+   "antigas": 11,
    "sem_categoria": 2,
-   "aceites": 38,
-   "mais_recente": "2026-12-02T08:59+00:00",
+   "aceites": 37,
+   "mais_recente": "2026-12-02T11:00+00:00",
    "motivos": {
     "secção do jornal": 1,
     "endereço": 1
@@ -237,102 +231,63 @@
     }
    ]
   },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 16,
-   "mais_recente": "2026-12-02T09:47+00:00",
-   "motivos": {
-    "outro país": 3,
-    "endereço": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "CEO da Nvidia testemunhou durante 12 horas. Republicanos falam em \"cegueira voluntária\" face à China",
-     "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/ceo-da-nvidia-testemunhou-durante-12-horas-republicanos-falam-em-cegueira-voluntaria-face-a-china"
-    },
-    {
-     "titulo": "China deixa alerta ao FMI: \"Concentração de capital está a gerar acumulação de riscos sistémicos\"",
-     "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/china-deixa-alerta-ao-fmi-concentracao-de-capital-esta-a-gerar-acumulacao-de-riscos-sistemicos"
-    },
-    {
-     "titulo": "Cartoon SA 02-12-2026",
-     "motivo": "endereço: /cartoon",
-     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-02-12-2026"
-    },
-    {
-     "titulo": "Presidente da Venezuela quer renegociar gigantesca dívida externa",
-     "motivo": "outro país: venezuela",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/presidente-da-venezuela-quer-renegociar-gigantesca-divida-externa"
-    }
-   ]
-  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-02T09:53+00:00",
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-12-02T10:57+00:00",
    "motivos": {
-    "secção Mundo, sem ligação a Portugal": 1,
-    "outro país": 1
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Por que só haverá um Warren Buffett?",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://jornaleconomico.sapo.pt/noticias/por-que-so-havera-um-warren-buffett-2/"
-    },
-    {
-     "titulo": "Presidente da Nvidia admite que chips foram desviados para a China",
-     "motivo": "outro país: china",
-     "link": "https://jornaleconomico.sapo.pt/noticias/presidente-da-nvidia-admite-que-chips-foram-desviados-para-a-china/"
+     "titulo": "Podcast “Mesa de Trabalho” regressa com uma 2.ª temporada dedicada ao futuro do trabalho",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://jornaleconomico.sapo.pt/noticias/podcast-mesa-de-trabalho-regressa-com-uma-2-a-temporada-dedicada-ao-futuro-do-trabalho/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 11,
-   "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 5,
-   "mais_recente": "2026-12-02T09:30+00:00",
+   "recebidas": 26,
+   "antigas": 4,
+   "sem_categoria": 12,
+   "aceites": 10,
+   "mais_recente": "2026-12-02T10:45+00:00",
    "motivos": {
-    "outro país": 1,
-    "secção Mundo, sem ligação a Portugal": 3,
-    "secção do jornal": 1,
-    "sem palavras de nenhuma categoria": 1
+    "sem palavras de nenhuma categoria": 2,
+    "outro país": 3,
+    "endereço": 1,
+    "secção do jornal": 3,
+    "secção Mundo, sem ligação a Portugal": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Tecnologia, indústria avançada e agroalimentar são áreas que interior busca investimento brasileiro",
-     "motivo": "outro país: brasileiro",
-     "link": "https://dnbrasil.dn.pt/negcios-br/tecnologia-indstria-avanada-e-agroalimentar-so-reas-que-interior-busca-investimento-brasileiro"
+     "titulo": "Seu Jorge é confirmado no NOS Alive’27",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://dnbrasil.dn.pt/entretenimento-dn-brasil/seu-jorge-confirmado-no-nos-alive27"
     },
     {
-     "titulo": "Warren Buffett morreu aos 96 anos. Mundo das finanças presta homenagem ao lendário \"Oráculo de Omaha\"",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://www.dn.pt/economia/warren-buffett-morreu-aos-96-anos-mundo-das-finanas-presta-homenagem-ao-lendrio-orculo-de-omaha"
+     "titulo": "Rangel prevê bom relacionamento com novo governo espanhol e culpa Rússia por ataques híbridos na Europa",
+     "motivo": "outro país: russia",
+     "link": "https://www.dn.pt/pol%C3%ADtica/rangel-prev-bom-relacionamento-com-novo-governo-espanhol-e-culpa-rssia-por-ataques-hbridos-na-europa"
     },
     {
-     "titulo": "Xi Jinping anuncia \"acordos importantes\" com Kim Jong-un durante visita \"histórica\"",
+     "titulo": "FC Porto visita Santa Clara em busca de igualar melhor arranque da sua história",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/fc-porto-visita-santa-clara-em-busca-de-igualar-melhor-arranque-da-sua-histria"
+    },
+    {
+     "titulo": "EUA temem que guerra na Ucrânia se possa \"metastizar\" para outros países",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/xi-jinping-anuncia-acordos-importantes-com-kim-jong-un-durante-visita-histrica"
+     "link": "https://www.dn.pt/internacional/eua-temem-que-guerra-na-ucrnia-se-possa-metastizar-para-outros-pases"
     },
     {
-     "titulo": "Patrão da Nvidia acusado de \"cegueira deliberada\" após audição de quase 12 horas no Congresso",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://www.dn.pt/internacional/patro-da-nvidia-acusado-de-cegueira-deliberada-aps-audio-de-quase-12-horas-no-congresso"
-    },
-    {
-     "titulo": "Expansão dos centros de dados na UE pode afetar segurança energética, alerta ONG",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://www.dn.pt/internacional/expanso-dos-centros-de-dados-na-ue-pode-afetar-segurana-energtica"
+     "titulo": "Seis mortos e 12 feridos em ataque russo a estação ferroviária em Kharkiv",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/seis-mortos-e-12-feridos-em-ataque-russo-a-estao-ferroviria-em-kharkiv"
     }
    ]
   },
@@ -372,10 +327,10 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 601,
+   "antigas": 599,
    "sem_categoria": 24,
-   "aceites": 75,
-   "mais_recente": "2026-12-02T09:34+00:00",
+   "aceites": 77,
+   "mais_recente": "2026-12-02T10:45+00:00",
    "motivos": {
     "outro país": 24
    },
@@ -411,41 +366,45 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 35,
-   "aceites": 15,
-   "mais_recente": "2026-12-02T09:58+00:00",
+   "sem_categoria": 36,
+   "aceites": 14,
+   "mais_recente": "2026-12-02T10:59+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 13,
+    "sem palavras de nenhuma categoria": 15,
     "outro país": 18,
-    "título": 4
+    "título": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Depois das canetas, chega a Portugal o comprimido para emagrecer. Quanto vai custar?",
+     "titulo": "Um dos teatros de ópera mais importantes do mundo põe fim ao “blackface”",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/depois-das-canetas-chega-a-portugal-o-comprimido-para-emagrecer-quanto-vai-custar/6b0fda3d0cf294b9345ec666"
+     "link": "https://cnnportugal.iol.pt/teatro/opera/um-dos-teatros-de-opera-mais-importantes-do-mundo-poe-fim-ao-blackface/20261202/6b0fec0cd34e08e17ee2cf1c"
     },
     {
-     "titulo": "Como aplicar na sua vida os melhores conselhos de Warren Buffett sobre dinheiro – e não só",
+     "titulo": "Israel pode ter um novo governo nas próximas horas, mas Netanyahu tenta travar a sua formação",
+     "motivo": "outro país: israel",
+     "link": "https://cnnportugal.iol.pt/videos/israel-pode-ter-um-novo-governo-nas-proximas-horas-mas-netanyahu-tenta-travar-a-sua-formacao/6b0ff1960cf2c0fc744b84bf"
+    },
+    {
+     "titulo": "NATO confrontada com o risco de alastramento da guerra: \"Pela primeira vez eu vejo preocupação a sério\"",
+     "motivo": "outro país: nato",
+     "link": "https://cnnportugal.iol.pt/videos/nato-confrontada-com-o-risco-de-alastramento-da-guerra-pela-primeira-vez-eu-vejo-preocupacao-a-serio/6b0fe47f0cf294b9345ec67a"
+    },
+    {
+     "titulo": "NATO reunida em Bruxelas: cresce o receio de que a guerra na Ucrânia alastre a outros países",
+     "motivo": "outro país: ucrania",
+     "link": "https://cnnportugal.iol.pt/videos/nato-reunida-em-bruxelas-cresce-o-receio-de-que-a-guerra-na-ucrania-alastre-a-outros-paises/6b0fe4330cf2c0fc744b8499"
+    },
+    {
+     "titulo": "Novo comprimido para emagrecer: quem quer perder apenas cinco ou seis quilos pode tomá-lo?",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/warren-buffett/financas-pessoais/como-aplicar-na-sua-vida-os-melhores-conselhos-de-warren-buffett-sobre-dinheiro-e-nao-so/20261202/6b0fdec60cf2c0fc744b8495"
-    },
-    {
-     "titulo": "Já houve 1.461 denúncias sobre falso arrendamento de imóveis este ano",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/habitacao/arrendamento/ja-houve-1-461-denuncias-sobre-falso-arrendamento-de-imoveis-este-ano/20261202/6b0fe2bc0cf22114c91299c2"
-    },
-    {
-     "titulo": "China testou nova arma espacial, afirma o Pentágono",
-     "motivo": "outro país: china",
-     "link": "https://cnnportugal.iol.pt/satelites/estados-unidos/china-testou-nova-arma-espacial-afirma-o-pentagono/20261202/6b0fe2320cf2c0fc744b8497"
-    },
-    {
-     "titulo": "Rússia acusa Ucrânia de atacar veículo civil e matar três pessoas",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/russia-acusa-ucrania-de-atacar-veiculo-civil-e-matar-tres-pessoas/6b0fe15c0cf29f111c0f55a7"
+     "link": "https://cnnportugal.iol.pt/videos/novo-comprimido-para-emagrecer-quem-quer-perder-apenas-cinco-ou-seis-quilos-pode-toma-lo/6b0fdacc0cf294b9345ec667"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
