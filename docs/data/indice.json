@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T11:01+00:00",
+ "atualizado": "2026-12-03T12:02+00:00",
  "hoje": "2026-12-03",
  "dias": [
   "2026-11-03",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 15,
+  "https://www.dn.pt/feed": 25,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,34 +53,41 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-03T10:30+00:00",
+   "sem_categoria": 6,
+   "aceites": 4,
+   "mais_recente": "2026-12-03T11:46+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "título": 1,
-    "sem palavras de nenhuma categoria": 1
+    "endereço": 1,
+    "sem palavras de nenhuma categoria": 1,
+    "outro país": 2,
+    "secção do jornal": 1,
+    "título": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Leonardo Jardim deixa comando técnico do Flamengo após conquistar Brasileirão",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/03/desporto/noticia/leonardo-jardim-deixa-comando-tecnico-flamengo-apos-conquistar-brasileirao-2197074"
+    },
+    {
+     "titulo": "Preço do petróleo recua e negoceia na fasquia dos 94 dólares",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/03/economia/noticia/preco-petroleo-recua-negoceia-fasquia-94-dolares-2197066"
+    },
+    {
+     "titulo": "Harry e Meghan não terão mesmo proteção policial após o regresso ao Reino Unido",
+     "motivo": "outro país: reino unido",
+     "link": "https://www.publico.pt/2026/12/03/impar/noticia/harry-meghan-nao-terao-protecao-policial-apos-regresso-reino-unido-2197068"
+    },
+    {
+     "titulo": "Duas mulheres lideram corrida para suceder a Guterres, mas não há acordo na ONU",
+     "motivo": "outro país: onu",
+     "link": "https://www.publico.pt/2026/12/03/mundo/noticia/duas-mulheres-lideram-corrida-suceder-guterres-nao-ha-acordo-onu-2197058"
+    },
     {
      "titulo": "Desanimação: não, lavar os dentes não é anti-natura",
      "motivo": "secção do jornal: video",
      "link": "https://www.publico.pt/2026/12/03/video/desanimacao-nao-lavar-dentes-nao-antinatura-20261202-161132"
-    },
-    {
-     "titulo": "Taylor Swift fará “de tudo” para lutar contra a IA. Proibiu telemóveis no seu casamento",
-     "motivo": "título: taylor swift",
-     "link": "https://www.publico.pt/2026/12/03/impar/noticia/taylor-swift-fara-lutar-ia-proibiu-telemoveis-casamento-2197065"
-    },
-    {
-     "titulo": "Conflito entre EUA e Irão em Ormuz atinge “níveis não vistos há meses”",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://www.publico.pt/2026/12/03/mundo/noticia/conflito-eua-irao-ormuz-atinge-niveis-nao-vistos-ha-meses-2197064"
-    },
-    {
-     "titulo": "A IA ameaça a criptografia? Mensagens e homebanking estão em risco? O que justifica o alerta urgente da NSA",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/03/enter/noticia/ia-ameaca-criptografia-mensagens-homebanking-estao-risco-justifica-alerta-urgente-nsa-2197057"
     }
    ]
   },
@@ -88,15 +95,25 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 16,
-   "aceites": 34,
-   "mais_recente": "2026-12-03T10:46+00:00",
+   "sem_categoria": 17,
+   "aceites": 33,
+   "mais_recente": "2026-12-03T11:33+00:00",
    "motivos": {
+    "secção do jornal": 12,
     "sem palavras de nenhuma categoria": 3,
-    "secção do jornal": 10,
-    "outro país": 3
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "NSA alerta para novo risco da inteligência artificial e pede aceleração da criptografia pós-quântica",
+     "motivo": "secção do jornal: estados unidos",
+     "link": "https://expresso.pt/eua/2026-12-03-nsa-pede-as-empresas-que-acelerem-transicao-para-criptografia-pos-quantica-55fc02a6"
+    },
+    {
+     "titulo": "A morte no Islamismo com Sheikh Zabir Edriss no podcast Temos Tempo Para Morrer: veja este episódio",
+     "motivo": "secção do jornal: video",
+     "link": "https://expresso.pt/multimedia/video/2026-12-03-video-a-morte-no-islamismo-com-sheikh-zabir-edriss-no-podcast-temos-tempo-para-morrer-veja-este-episodio-db155a78"
+    },
     {
      "titulo": "Bruno Mars regressa a Portugal em 2027: será no Estádio do Restelo",
      "motivo": "sem palavras de nenhuma categoria",
@@ -111,16 +128,6 @@
      "titulo": "Guterres despede-se da ONU: “Tudo o que consegui fazer aqui, aprendi a fazê-lo no meu país”",
      "motivo": "secção do jornal: internacional",
      "link": "https://expresso.pt/internacional/2026-12-03-antonio-guterres-atribui-a-portugal-os-valores-que-guiaram-a-sua-lideranca-da-onu-durante-uma-decada-93a18576"
-    },
-    {
-     "titulo": "Lázaro Ramos: “Acho estranho algumas livrarias não terem os meus livros e de autores africanos. Não estamos pedindo, estamos oferecendo um b",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://expresso.pt/podcasts/o-tal-podcast/2026-12-03-acho-estranho-algumas-livrarias-nao-terem-os-meus-livros-e-de-autores-africanos.-nao-estamos-pedindo-estamos-oferecendo-um-bom-produto-99bfdc85"
-    },
-    {
-     "titulo": "Palavras Cruzadas nº 1615",
-     "motivo": "secção do jornal: palavras cruzadas",
-     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-03-palavras-cruzadas-n-1615-98c98104"
     }
    ]
   },
@@ -130,7 +137,7 @@
    "antigas": 25,
    "sem_categoria": 3,
    "aceites": 22,
-   "mais_recente": "2026-12-03T09:13+00:00",
+   "mais_recente": "2026-12-03T11:54+00:00",
    "motivos": {
     "outro país": 2,
     "secção do jornal": 1
@@ -139,7 +146,7 @@
     {
      "titulo": "\"Absolutamente falsas\". Sánchez nega acusações da polícia espanhola",
      "motivo": "outro país: sanchez",
-     "link": "https://www.rtp.pt/noticias/mundo/absolutamente-falsas-sanchez-nega-acusacoes-da-policia-espanhola_n1783086"
+     "link": "https://www.rtp.pt/noticias/politica/absolutamente-falsas-sanchez-nega-acusacoes-da-policia-espanhola_n1783086"
     },
     {
      "titulo": "Aguiar-Branco recebe grau Honoris Causa em Angola",
@@ -159,7 +166,7 @@
    "antigas": 0,
    "sem_categoria": 12,
    "aceites": 38,
-   "mais_recente": "2026-12-03T10:53+00:00",
+   "mais_recente": "2026-12-03T11:38+00:00",
    "motivos": {
     "outro país": 12
    },
@@ -194,9 +201,9 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 4,
+   "antigas": 5,
    "sem_categoria": 3,
-   "aceites": 43,
+   "aceites": 42,
    "mais_recente": "2026-12-03T09:51+00:00",
    "motivos": {
     "outro país": 1,
@@ -255,13 +262,18 @@
    "antigas": 0,
    "sem_categoria": 6,
    "aceites": 14,
-   "mais_recente": "2026-12-03T10:44+00:00",
+   "mais_recente": "2026-12-03T11:32+00:00",
    "motivos": {
-    "outro país": 3,
     "secção do jornal": 2,
+    "outro país": 3,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Beirute com nova noite de confrontos entre apoiantes do Hezbollah e forças de segurança",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/beirute-com-nova-noite-de-confrontos-entre-apoiantes-do-hezbollah-e-forcas-de-seguranca"
+    },
     {
      "titulo": "Mineira chinesa anuncia projeto de 760 milhões para explorar ouro em Moçambique",
      "motivo": "outro país: chinesa",
@@ -281,11 +293,6 @@
      "titulo": "Cartoon SA 03-12-2026",
      "motivo": "endereço: /cartoon",
      "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-03-12-2026"
-    },
-    {
-     "titulo": "\"Vamos com tudo!\". Secretário do Comércio dos EUA vai ser ouvido sobre escândalo da Nvidia",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/vamos-com-tudo-secretario-do-comercio-dos-eua-vai-ser-ouvido-sobre-escandalo-da-nvidia"
     }
    ]
   },
@@ -295,36 +302,51 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 8,
-   "mais_recente": "2026-12-03T10:23+00:00",
+   "mais_recente": "2026-12-03T12:02+00:00",
    "motivos": {
-    "outro país": 1,
-    "secção Mundo, sem ligação a Portugal": 1
+    "outro país": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Revolut conclui transferência de 9 milhões de clientes para banco francês",
-     "motivo": "outro país: frances",
-     "link": "https://jornaleconomico.sapo.pt/noticias/revolut-conclui-transferencia-de-9-milhoes-de-clientes-para-banco-frances/"
+     "titulo": "“O PP espanhol conseguiu uma derrota com sabor a vitória”. Veja “A Arte da Guerra”",
+     "motivo": "outro país: espanhol",
+     "link": "https://jornaleconomico.sapo.pt/noticias/o-pp-espanhol-conseguiu-uma-derrota-com-sabor-a-vitoria-veja-a-arte-da-guerra/"
     },
     {
-     "titulo": "El Niño: pico previsto no final de 2026 pode afetar agricultura mundial e alimentar inflação, diz Coface",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://jornaleconomico.sapo.pt/noticias/el-nino-pico-previsto-no-final-de-2026-pode-afetar-agricultura-mundial-e-alimentar-inflacao-diz-coface/"
+     "titulo": "Berlim quer investir 6,7 mil milhões em capacidades espaciais",
+     "motivo": "outro país: berlim",
+     "link": "https://jornaleconomico.sapo.pt/noticias/berlim-quer-investir-67-mil-milhoes-em-capacidades-espaciais/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 15,
+   "recebidas": 25,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 11,
-   "mais_recente": "2026-12-03T10:25+00:00",
+   "sem_categoria": 7,
+   "aceites": 18,
+   "mais_recente": "2026-12-03T11:42+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "outro país": 2
+    "outro país": 3,
+    "endereço": 1,
+    "secção do jornal": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "'Congo Boy'. A música contra as marcas da guerra",
+     "motivo": "outro país: congo",
+     "link": "https://www.dn.pt/cultura/congo-boy-a-msica-contraas-marcas-da-guerra"
+    },
+    {
+     "titulo": "Leonardo Jardim deixa comando técnico do Flamengo após conquistar Brasileirão",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/leonardo-jardim-deixa-comando-tcnico-do-flamengo-aps-conquistar-brasileiro"
+    },
+    {
+     "titulo": "\"Não subestimem isto\". Gigantes tecnológicas alertam para ameaça da IA e pedem atualização urgente de sistemas de encriptação",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/no-subestimem-isto-gigantes-tecnolgicas-alertam-para-ameaa-da-ia-e-pedem-atualizao-urgente-de-sistemas-de-encriptao"
+    },
     {
      "titulo": "Ataque a centro comercial em Kiev mata quatro pessoas. Rússia atinge também dois cargueiros no Mar Negro",
      "motivo": "secção do jornal: internacional",
@@ -334,38 +356,38 @@
      "titulo": "Empresas europeias alertam para risco de ficarem encurraladas na disputa entre China e UE",
      "motivo": "outro país: china",
      "link": "http://dinheirovivo.dn.pt/economia/empresas-europeias-alertam-para-risco-de-ficarem-encurraladas-na-disputa-entre-china-e-ue"
-    },
-    {
-     "titulo": "Guterres: \"Tudo o que fiz de certo ou errado, como secretário-geral da ONU, aprendi no meu próprio país\"",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/mensagem-de-despedida-de-guterres-tudo-o-que-fiz-de-certo-ou-errado-como-secretrio-geral-da-onu-aprendi-no-meu-prprio-pas"
-    },
-    {
-     "titulo": "Rangel vê com \"grande preocupação\" agressividade dos ataques contra a Ucrânia após ofensiva russa que fez 24 mortos",
-     "motivo": "outro país: russa",
-     "link": "https://www.dn.pt/internacional/rangel-v-com-grande-preocupao-agressividade-dos-ataques-contra-a-ucrnia-aps-ofensiva-russa-que-fez-24-mortos"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 680,
+   "antigas": 679,
    "sem_categoria": 0,
-   "aceites": 20,
-   "mais_recente": "2026-12-03T06:22+00:00"
+   "aceites": 21,
+   "mais_recente": "2026-12-03T11:48+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 595,
-   "sem_categoria": 20,
-   "aceites": 85,
-   "mais_recente": "2026-12-03T10:54+00:00",
+   "antigas": 589,
+   "sem_categoria": 22,
+   "aceites": 89,
+   "mais_recente": "2026-12-03T11:57+00:00",
    "motivos": {
-    "outro país": 20
+    "outro país": 22
    },
    "exemplos_fora": [
+    {
+     "titulo": "Moçambique lança programa para modernizar agronegócio e gerar empregos",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3093872/mocambique-lanca-programa-para-modernizar-agronegocio-e-gerar-um-milhao-de-empregos#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Moçambique lança programa para gerar um milhão de empregos",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3093875/mocambique-lanca-programa-para-gerar-um-milhao-de-empregos#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Bancos de Macau registam aumento de 16,9% nos lucros até outubro",
      "motivo": "outro país: macau",
@@ -380,16 +402,6 @@
      "titulo": "Bolsa de Tóquio fecha com Nikkei a ganhar 1,61%",
      "motivo": "outro país: toquio",
      "link": "https://www.noticiasaominuto.com/economia/3093744/bolsa-de-toquio-fecha-com-nikkei-a-ganhar-1-61#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Bolsa de Tóquio abre com Nikkei a ganhar 0,57%",
-     "motivo": "outro país: toquio",
-     "link": "https://www.noticiasaominuto.com/economia/3093708/bolsa-de-toquio-abre-com-nikkei-a-ganhar-0-57#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Quénia começa a bombear petróleo e espera chegar a 50 mil barris diários",
-     "motivo": "outro país: quenia",
-     "link": "https://www.noticiasaominuto.com/economia/3093513/quenia-comeca-a-bombear-petroleo-e-espera-chegar-a-50-mil-barris-diarios-em-2032#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -397,39 +409,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 32,
-   "aceites": 18,
-   "mais_recente": "2026-12-03T10:50+00:00",
+   "sem_categoria": 35,
+   "aceites": 15,
+   "mais_recente": "2026-12-03T11:48+00:00",
    "motivos": {
-    "outro país": 17,
-    "sem palavras de nenhuma categoria": 14,
+    "outro país": 19,
+    "sem palavras de nenhuma categoria": 15,
     "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Novas imagens do ataque russo que fez quatro mortos num centro comercial em Kiev",
-     "motivo": "outro país: russo",
-     "link": "https://cnnportugal.iol.pt/videos/novas-imagens-do-ataque-russo-que-fez-quatro-mortos-num-centro-comercial-em-kiev/6b1146150cf2c0fc744b872d"
+     "titulo": "Diplomatas em Kiev \"têm sido completamente assediados pelas autoridades do Kremlin\"",
+     "motivo": "outro país: kremlin",
+     "link": "https://cnnportugal.iol.pt/videos/diplomatas-em-kiev-tem-sido-completamente-assediados-pelas-autoridades-do-kremlin/6b1150a60cf294b9345ec96c"
     },
     {
-     "titulo": "\"As relações entre a China e os EUA são melhores do que a retórica política\" faz parecer",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/as-relacoes-entre-a-china-e-os-eua-sao-melhores-do-que-a-retorica-politica-faz-parecer/6b113f140cf22114c9129c5c"
-    },
-    {
-     "titulo": "Nepal declara mortas as 3.915 pessoas que estavam desaparecidas na sequência da inundação de agosto",
+     "titulo": "Praxes: Bélgica investiga um estudante de veterinária por alegados abusos sexuais contra uma vaca",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/nepal/desaparecidos/nepal-declara-mortas-as-3-915-pessoas-que-estavam-desaparecidas-na-sequencia-da-inundacao-de-agosto/20261203/6b1147c80cf22114c9129c7f"
+     "link": "https://cnnportugal.iol.pt/praxes/belgica/praxes-belgica-investiga-um-estudante-de-veterinaria-por-alegados-abusos-sexuais-contra-uma-vaca/20261203/6b1156480cf2c0fc744b8781"
     },
     {
-     "titulo": "Finlandeses não acreditam que os EUA irão defender a Europa em caso de guerra",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/finlandia/nato/finlandeses-nao-acreditam-que-os-eua-iriam-defender-a-europa-em-caso-de-guerra/20261203/6b1140da0cf2c0fc744b8724"
+     "titulo": "De Espanha, depende do vento",
+     "motivo": "outro país: espanha",
+     "link": "https://cnnportugal.iol.pt/eleicoes-espanha/votacao-psoe/manuel-serrano-de-espanha-depende-do-vento/20261203/6b1154d20cf29f111c0f58a9"
     },
     {
-     "titulo": "Editora francesa suspende o próximo livro de Michel Houellebecq na sequência de uma denúncia de agressão sexual",
-     "motivo": "outro país: francesa",
-     "link": "https://cnnportugal.iol.pt/michel-houellebecq/abuso-sexual/editora-francesa-suspende-o-proximo-livro-de-michel-houellebecq-na-sequencia-de-uma-denuncia-de-agressao-sexual/20261203/6b113f770cf22114c9129c5f"
+     "titulo": "Navios impedidos de passar e pescadores em dificuldades: CNN mostra a realidade no estreito de Ormuz",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/navios-impedidos-de-passar-e-pescadores-em-dificuldades-cnn-mostra-a-realidade-no-estreito-de-ormuz/6b114edc0cf22114c9129c9e"
+    },
+    {
+     "titulo": "\"Não é lentidão. Não funciona\": sistemas informáticos da Comissão Europeia estão fora de serviço",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/comissao-europeia/sistemas-informaticos/nao-e-lentidao-nao-funciona-sistemas-informaticos-da-comissao-europeia-estao-fora-de-servico/20261203/6b114f650cf22114c9129caf"
     }
    ]
   }
