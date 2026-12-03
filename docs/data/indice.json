@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T12:02+00:00",
+ "atualizado": "2026-12-03T15:01+00:00",
  "hoje": "2026-12-03",
  "dias": [
   "2026-11-03",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 25,
+  "https://www.dn.pt/feed": 30,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,41 +53,34 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 4,
-   "mais_recente": "2026-12-03T11:46+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-03T13:32+00:00",
    "motivos": {
-    "endereço": 1,
-    "sem palavras de nenhuma categoria": 1,
-    "outro país": 2,
-    "secção do jornal": 1,
-    "título": 1
+    "sem palavras de nenhuma categoria": 2,
+    "outro país": 1,
+    "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Editora suspende publicação de livro de Michel Houellebecq, acusado de violação em grupo",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/03/culturaipsilon/noticia/editora-suspende-publicacao-livro-michel-houellebecq-acusado-violacao-grupo-2197090"
+    },
+    {
+     "titulo": "Bennett desfaz acordo com Eisenkot e perde a sua facção no Parlamento de Israel",
+     "motivo": "outro país: israel",
+     "link": "https://www.publico.pt/2026/12/03/mundo/noticia/bennett-desfaz-acordo-eisenkot-perde-faccao-parlamento-israel-2197083"
+    },
+    {
+     "titulo": "Eixo Atlântico com 242 propostas para municípios combaterem probreza",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/03/sociedade/noticia/eixo-atlantico-242-propostas-municipios-combaterem-probreza-2197085"
+    },
     {
      "titulo": "Leonardo Jardim deixa comando técnico do Flamengo após conquistar Brasileirão",
      "motivo": "endereço: /desporto/",
      "link": "https://www.publico.pt/2026/12/03/desporto/noticia/leonardo-jardim-deixa-comando-tecnico-flamengo-apos-conquistar-brasileirao-2197074"
-    },
-    {
-     "titulo": "Preço do petróleo recua e negoceia na fasquia dos 94 dólares",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/03/economia/noticia/preco-petroleo-recua-negoceia-fasquia-94-dolares-2197066"
-    },
-    {
-     "titulo": "Harry e Meghan não terão mesmo proteção policial após o regresso ao Reino Unido",
-     "motivo": "outro país: reino unido",
-     "link": "https://www.publico.pt/2026/12/03/impar/noticia/harry-meghan-nao-terao-protecao-policial-apos-regresso-reino-unido-2197068"
-    },
-    {
-     "titulo": "Duas mulheres lideram corrida para suceder a Guterres, mas não há acordo na ONU",
-     "motivo": "outro país: onu",
-     "link": "https://www.publico.pt/2026/12/03/mundo/noticia/duas-mulheres-lideram-corrida-suceder-guterres-nao-ha-acordo-onu-2197058"
-    },
-    {
-     "titulo": "Desanimação: não, lavar os dentes não é anti-natura",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/03/video/desanimacao-nao-lavar-dentes-nao-antinatura-20261202-161132"
     }
    ]
   },
@@ -95,15 +88,30 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 17,
-   "aceites": 33,
-   "mais_recente": "2026-12-03T11:33+00:00",
+   "sem_categoria": 16,
+   "aceites": 34,
+   "mais_recente": "2026-12-03T12:26+00:00",
    "motivos": {
-    "secção do jornal": 12,
-    "sem palavras de nenhuma categoria": 3,
-    "outro país": 2
+    "secção do jornal": 9,
+    "sem palavras de nenhuma categoria": 4,
+    "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "A atriz que mandou o realizador Christopher Nolan calar-se: “Ela tinha razão”",
+     "motivo": "secção do jornal: tv",
+     "link": "https://expresso.pt/blitz/tv-filmes/2026-12-03-a-atriz-que-mandou-o-realizador-christopher-nolan-calar-se-ela-tinha-razao-a67b5d45"
+    },
+    {
+     "titulo": "Chegou o Spotify Wrapped 2026: como aceder à análise e todas as novidades deste ano",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/noticias/2026-12-03-chegou-o-spotify-wrapped-2026-como-aceder-a-analise-e-todas-as-novidades-deste-ano-101b4970"
+    },
+    {
+     "titulo": "Em Taybeh, a última vila cristã da Cisjordânia, limpam-se as paredes, perdem-se as pedras vivas",
+     "motivo": "outro país: cisjordania",
+     "link": "https://expresso.pt/opiniao/analise/2026-12-03-em-taybeh-a-ultima-vila-crista-da-cisjordania-limpam-se-as-paredes-perdem-se-as-pedras-vivas-b4380592"
+    },
     {
      "titulo": "NSA alerta para novo risco da inteligência artificial e pede aceleração da criptografia pós-quântica",
      "motivo": "secção do jornal: estados unidos",
@@ -113,21 +121,6 @@
      "titulo": "A morte no Islamismo com Sheikh Zabir Edriss no podcast Temos Tempo Para Morrer: veja este episódio",
      "motivo": "secção do jornal: video",
      "link": "https://expresso.pt/multimedia/video/2026-12-03-video-a-morte-no-islamismo-com-sheikh-zabir-edriss-no-podcast-temos-tempo-para-morrer-veja-este-episodio-db155a78"
-    },
-    {
-     "titulo": "Bruno Mars regressa a Portugal em 2027: será no Estádio do Restelo",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/noticias/2026-12-03-bruno-mars-regressa-a-portugal-em-2027-sera-no-estadio-do-restelo-0e44b7b5"
-    },
-    {
-     "titulo": "Inimigo Público: Apresentação do Fazemos adjudicada à filha de Isaltino Morais",
-     "motivo": "secção do jornal: inimigo publico",
-     "link": "https://expresso.pt/inimigo-publico/2026-12-03-inimigo-publico-apresentacao-do-fazemos-adjudicada-a-filha-de-isaltino-morais-87babf3b"
-    },
-    {
-     "titulo": "Guterres despede-se da ONU: “Tudo o que consegui fazer aqui, aprendi a fazê-lo no meu país”",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-03-antonio-guterres-atribui-a-portugal-os-valores-que-guiaram-a-sua-lideranca-da-onu-durante-uma-decada-93a18576"
     }
    ]
   },
@@ -137,7 +130,7 @@
    "antigas": 25,
    "sem_categoria": 3,
    "aceites": 22,
-   "mais_recente": "2026-12-03T11:54+00:00",
+   "mais_recente": "2026-12-03T14:28+00:00",
    "motivos": {
     "outro país": 2,
     "secção do jornal": 1
@@ -163,9 +156,9 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 0,
+   "antigas": 2,
    "sem_categoria": 12,
-   "aceites": 38,
+   "aceites": 36,
    "mais_recente": "2026-12-03T11:38+00:00",
    "motivos": {
     "outro país": 12
@@ -201,14 +194,13 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 5,
-   "sem_categoria": 3,
-   "aceites": 42,
-   "mais_recente": "2026-12-03T09:51+00:00",
+   "antigas": 4,
+   "sem_categoria": 2,
+   "aceites": 44,
+   "mais_recente": "2026-12-03T14:13+00:00",
    "motivos": {
     "outro país": 1,
-    "secção do jornal": 1,
-    "endereço": 1
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
@@ -220,25 +212,25 @@
      "titulo": "Polícia brasileira desmantela rede de tráfico de droga com atuação nos aeroportos de Lisboa e Fortaleza",
      "motivo": "secção do jornal: mundo",
      "link": "https://www.rtp.pt/noticias/mundo/policia-brasileira-desmantela-rede-de-trafico-de-droga-com-atuacao-nos-aeroportos-de-lisboa-e-fortaleza_n1782769"
-    },
-    {
-     "titulo": "Esta camisola contém sonhos",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.rtp.pt/noticias/desporto/esta-camisola-contem-sonhos_i1781253"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 29,
-   "sem_categoria": 3,
-   "aceites": 18,
-   "mais_recente": "2026-12-03T09:56+00:00",
+   "antigas": 26,
+   "sem_categoria": 4,
+   "aceites": 20,
+   "mais_recente": "2026-12-03T14:27+00:00",
    "motivos": {
-    "outro país": 3
+    "outro país": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Ritual Yaokwa de povo indígena brasileiro classificado Património Imaterial da UNESCO",
+     "motivo": "outro país: brasileiro",
+     "link": "https://www.rtp.pt/noticias/cultura/ritual-yaokwa-de-povo-indigena-brasileiro-classificado-patrimonio-imaterial-da-unesco_n1783092"
+    },
     {
      "titulo": "China ordena redução de histórias de amor com magnatas nos dramas curtos `online`",
      "motivo": "outro país: china",
@@ -260,15 +252,29 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 14,
-   "mais_recente": "2026-12-03T11:32+00:00",
+   "sem_categoria": 7,
+   "aceites": 13,
+   "mais_recente": "2026-12-03T14:49+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "outro país": 3,
-    "endereço": 1
+    "outro país": 4,
+    "secção do jornal": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Quem controla a restrição da IA nos Estados Unidos?",
+     "motivo": "outro país: estados unidos",
+     "link": "https://www.jornaldenegocios.pt/opiniao/economistas/detalhe/quem-controla-a-restricao-da-ia-nos-estados-unidos"
+    },
+    {
+     "titulo": "Dono da Livraria Lello vai pagar salário mínimo espanhol: “Código postal não devia servir para justificar salários mais baixos”",
+     "motivo": "outro país: espanhol",
+     "link": "https://www.jornaldenegocios.pt/economia/emprego/mercado-de-trabalho/detalhe/dono-da-livraria-lello-vai-pagar-salario-minimo-espanhol-codigo-postal-nao-devia-servir-para-justificar-salarios-mais-baixos"
+    },
+    {
+     "titulo": "Rússia deixa aviso à Polónia por abate de drones na Ucrânia",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/russia-deixa-aviso-a-polonia-por-abate-de-drones-na-ucrania"
+    },
     {
      "titulo": "Beirute com nova noite de confrontos entre apoiantes do Hezbollah e forças de segurança",
      "motivo": "secção do jornal: tv",
@@ -278,21 +284,6 @@
      "titulo": "Mineira chinesa anuncia projeto de 760 milhões para explorar ouro em Moçambique",
      "motivo": "outro país: chinesa",
      "link": "https://www.jornaldenegocios.pt/economia/mundo/africa/detalhe/mineira-chinesa-anuncia-projeto-de-760-milhoes-para-explorar-ouro-em-mocambique"
-    },
-    {
-     "titulo": "Irão reclama ataque contra petroleiro no estreito de Ormuz",
-     "motivo": "outro país: irao",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/irao-reclama-ataque-contra-petroleiro-no-estreito-de-ormuz"
-    },
-    {
-     "titulo": "Veja o programa Negócios desta quinta-feira, 03 de dezembro, no canal NOW",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/veja-o-programa-negocios-desta-quinta-feira-03-de-dezembro-no-canal-now"
-    },
-    {
-     "titulo": "Cartoon SA 03-12-2026",
-     "motivo": "endereço: /cartoon",
-     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-03-12-2026"
     }
    ]
   },
@@ -300,89 +291,80 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-03T12:02+00:00",
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-12-03T14:16+00:00",
    "motivos": {
-    "outro país": 2
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "“O PP espanhol conseguiu uma derrota com sabor a vitória”. Veja “A Arte da Guerra”",
-     "motivo": "outro país: espanhol",
-     "link": "https://jornaleconomico.sapo.pt/noticias/o-pp-espanhol-conseguiu-uma-derrota-com-sabor-a-vitoria-veja-a-arte-da-guerra/"
-    },
-    {
-     "titulo": "Berlim quer investir 6,7 mil milhões em capacidades espaciais",
-     "motivo": "outro país: berlim",
-     "link": "https://jornaleconomico.sapo.pt/noticias/berlim-quer-investir-67-mil-milhoes-em-capacidades-espaciais/"
+     "titulo": "Novas startups unicórnio em 2026: um universo norte-americano com tons chineses",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/novas-startups-unicornio-em-2026-um-universo-norte-americano-com-tons-chineses/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 25,
+   "recebidas": 30,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 18,
-   "mais_recente": "2026-12-03T11:42+00:00",
+   "sem_categoria": 10,
+   "aceites": 20,
+   "mais_recente": "2026-12-03T14:42+00:00",
    "motivos": {
-    "outro país": 3,
-    "endereço": 1,
-    "secção do jornal": 3
+    "endereço": 3,
+    "sem palavras de nenhuma categoria": 1,
+    "secção do jornal": 5,
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "'Congo Boy'. A música contra as marcas da guerra",
-     "motivo": "outro país: congo",
-     "link": "https://www.dn.pt/cultura/congo-boy-a-msica-contraas-marcas-da-guerra"
-    },
-    {
-     "titulo": "Leonardo Jardim deixa comando técnico do Flamengo após conquistar Brasileirão",
+     "titulo": "Villas-Boas acusa Rui Costa de atitude \"institucionalmente irresponsável\" e exige que Benfica prove prejuízo",
      "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/leonardo-jardim-deixa-comando-tcnico-do-flamengo-aps-conquistar-brasileiro"
+     "link": "https://www.dn.pt/desporto/villas-boas-acusa-rui-costa-de-atitude-institucionalmente-irresponsvel-e-exige-que-benfica-prove-prejuzo"
     },
     {
-     "titulo": "\"Não subestimem isto\". Gigantes tecnológicas alertam para ameaça da IA e pedem atualização urgente de sistemas de encriptação",
+     "titulo": "Suárez é o novo capitão do Sporting por decisão de Paulo Fonseca",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/surez-o-novo-capito-do-sporting-por-deciso-de-paulo-fonseca"
+    },
+    {
+     "titulo": "Como planear o Natal para celebrar em pleno e com total tranquilidade?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "http://dinheirovivo.dn.pt/conversas-que-valem-dinheiro/como-planear-o-natal-para-celebrar-em-pleno-e-com-total-tranquilidade"
+    },
+    {
+     "titulo": "Bruxelas ameaça multar Facebook e Instagram por não protegerem utilizadores de burlas",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/no-subestimem-isto-gigantes-tecnolgicas-alertam-para-ameaa-da-ia-e-pedem-atualizao-urgente-de-sistemas-de-encriptao"
+     "link": "https://www.dn.pt/internacional/bruxelas-ameaa-multar-facebook-e-instagram-por-no-protegerem-utilizadores-de-burlas"
     },
     {
-     "titulo": "Ataque a centro comercial em Kiev mata quatro pessoas. Rússia atinge também dois cargueiros no Mar Negro",
+     "titulo": "Noruega decide não reconduzir o presidente do Comité Nobel. É a primeira vez em 125 anos",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/ataque-a-centro-comercial-em-kiev-mata-quatro-pessoas-rssia-atinge-tambm-dois-cargueiros-no-mar-negro"
-    },
-    {
-     "titulo": "Empresas europeias alertam para risco de ficarem encurraladas na disputa entre China e UE",
-     "motivo": "outro país: china",
-     "link": "http://dinheirovivo.dn.pt/economia/empresas-europeias-alertam-para-risco-de-ficarem-encurraladas-na-disputa-entre-china-e-ue"
+     "link": "https://www.dn.pt/internacional/noruega-decide-no-reconduzir-o-presidente-do-comit-nobel-a-primeira-vez-em-125-anos"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 679,
+   "antigas": 673,
    "sem_categoria": 0,
-   "aceites": 21,
-   "mais_recente": "2026-12-03T11:48+00:00"
+   "aceites": 27,
+   "mais_recente": "2026-12-03T14:52+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 589,
-   "sem_categoria": 22,
-   "aceites": 89,
-   "mais_recente": "2026-12-03T11:57+00:00",
+   "antigas": 583,
+   "sem_categoria": 18,
+   "aceites": 99,
+   "mais_recente": "2026-12-03T14:55+00:00",
    "motivos": {
-    "outro país": 22
+    "outro país": 18
    },
    "exemplos_fora": [
-    {
-     "titulo": "Moçambique lança programa para modernizar agronegócio e gerar empregos",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3093872/mocambique-lanca-programa-para-modernizar-agronegocio-e-gerar-um-milhao-de-empregos#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
     {
      "titulo": "Moçambique lança programa para gerar um milhão de empregos",
      "motivo": "outro país: mocambique",
@@ -402,6 +384,11 @@
      "titulo": "Bolsa de Tóquio fecha com Nikkei a ganhar 1,61%",
      "motivo": "outro país: toquio",
      "link": "https://www.noticiasaominuto.com/economia/3093744/bolsa-de-toquio-fecha-com-nikkei-a-ganhar-1-61#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Bolsa de Tóquio abre com Nikkei a ganhar 0,57%",
+     "motivo": "outro país: toquio",
+     "link": "https://www.noticiasaominuto.com/economia/3093708/bolsa-de-toquio-abre-com-nikkei-a-ganhar-0-57#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -409,39 +396,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 35,
-   "aceites": 15,
-   "mais_recente": "2026-12-03T11:48+00:00",
+   "sem_categoria": 33,
+   "aceites": 17,
+   "mais_recente": "2026-12-03T14:37+00:00",
    "motivos": {
-    "outro país": 19,
-    "sem palavras de nenhuma categoria": 15,
+    "sem palavras de nenhuma categoria": 17,
+    "outro país": 15,
     "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Diplomatas em Kiev \"têm sido completamente assediados pelas autoridades do Kremlin\"",
-     "motivo": "outro país: kremlin",
-     "link": "https://cnnportugal.iol.pt/videos/diplomatas-em-kiev-tem-sido-completamente-assediados-pelas-autoridades-do-kremlin/6b1150a60cf294b9345ec96c"
-    },
-    {
-     "titulo": "Praxes: Bélgica investiga um estudante de veterinária por alegados abusos sexuais contra uma vaca",
+     "titulo": "Estudo em grutas portuguesas encontra bioassinaturas e aponta pistas para procurar vida em Marte",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/praxes/belgica/praxes-belgica-investiga-um-estudante-de-veterinaria-por-alegados-abusos-sexuais-contra-uma-vaca/20261203/6b1156480cf2c0fc744b8781"
+     "link": "https://cnnportugal.iol.pt/gruta-de-vale-telheiro/gruta-do-almonda/estudo-em-grutas-portuguesas-encontra-bioassinaturas-e-aponta-pistas-para-procurar-vida-em-marte/20261203/6b117e8f0cf22114c9129d39"
     },
     {
-     "titulo": "De Espanha, depende do vento",
-     "motivo": "outro país: espanha",
-     "link": "https://cnnportugal.iol.pt/eleicoes-espanha/votacao-psoe/manuel-serrano-de-espanha-depende-do-vento/20261203/6b1154d20cf29f111c0f58a9"
-    },
-    {
-     "titulo": "Navios impedidos de passar e pescadores em dificuldades: CNN mostra a realidade no estreito de Ormuz",
+     "titulo": "Doenças respiratórias: mais de 60 mil internamentos em 2025, com pneumonias a liderarem",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/navios-impedidos-de-passar-e-pescadores-em-dificuldades-cnn-mostra-a-realidade-no-estreito-de-ormuz/6b114edc0cf22114c9129c9e"
+     "link": "https://cnnportugal.iol.pt/doencas-respiratorias/internamentos-2025/doencas-respiratorias-mais-de-60-mil-internamentos-em-2025-com-pneumonias-a-liderarem/20261203/6b1169ab0cf2c0fc744b87bc"
     },
     {
-     "titulo": "\"Não é lentidão. Não funciona\": sistemas informáticos da Comissão Europeia estão fora de serviço",
+     "titulo": "Presidente do Comité do Nobel da Paz foi afastado do cargo",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/comissao-europeia/sistemas-informaticos/nao-e-lentidao-nao-funciona-sistemas-informaticos-da-comissao-europeia-estao-fora-de-servico/20261203/6b114f650cf22114c9129caf"
+     "link": "https://cnnportugal.iol.pt/nobel-da-paz/partido-trabalhista/presidente-do-comite-do-nobel-da-paz-foi-afastado-do-cargo/20261203/6b115819d34e08e17ee2d01a"
+    },
+    {
+     "titulo": "\"O Zalazar e o Doumbia precisam de perceber o jogo\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/o-zalazar-e-o-doumbia-precisam-de-perceber-o-jogo/6b1167b00cf2c0fc744b87b9"
+    },
+    {
+     "titulo": "\"Capitães? Falei com o presidente e com o Bernardo e eles apoiaram\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/capitaes-falei-com-o-presidente-e-com-o-bernardo-e-eles-apoiaram/6b1167670cf22114c9129cfa"
     }
    ]
   }
