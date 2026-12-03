@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T09:01+00:00",
+ "atualizado": "2026-12-03T10:01+00:00",
  "hoje": "2026-12-03",
  "dias": [
   "2026-11-03",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 8,
+  "https://www.dn.pt/feed": 11,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -122,15 +122,20 @@
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 27,
-   "sem_categoria": 2,
-   "aceites": 21,
-   "mais_recente": "2026-12-03T07:39+00:00",
+   "antigas": 25,
+   "sem_categoria": 3,
+   "aceites": 22,
+   "mais_recente": "2026-12-03T09:13+00:00",
    "motivos": {
-    "outro país": 1,
+    "outro país": 2,
     "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "\"Absolutamente falsas\". Sánchez nega acusações da polícia espanhola",
+     "motivo": "outro país: sanchez",
+     "link": "https://www.rtp.pt/noticias/mundo/absolutamente-falsas-sanchez-nega-acusacoes-da-policia-espanhola_n1783086"
+    },
     {
      "titulo": "Aguiar-Branco recebe grau Honoris Causa em Angola",
      "motivo": "outro país: angola",
@@ -184,10 +189,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 6,
+   "antigas": 4,
    "sem_categoria": 2,
-   "aceites": 42,
-   "mais_recente": "2026-12-03T08:48+00:00",
+   "aceites": 44,
+   "mais_recente": "2026-12-03T09:51+00:00",
    "motivos": {
     "outro país": 1,
     "secção do jornal": 1
@@ -209,11 +214,11 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 29,
-   "sem_categoria": 4,
-   "aceites": 17,
-   "mais_recente": "2026-12-03T08:49+00:00",
+   "sem_categoria": 3,
+   "aceites": 18,
+   "mais_recente": "2026-12-03T09:56+00:00",
    "motivos": {
-    "outro país": 4
+    "outro país": 3
    },
    "exemplos_fora": [
     {
@@ -230,11 +235,6 @@
      "titulo": "Morreu o ator britânico Michael Caine",
      "motivo": "outro país: britanico",
      "link": "https://www.rtp.pt/noticias/cultura/morreu-o-ator-britanico-michael-caine_n1782770"
-    },
-    {
-     "titulo": "ONU avisa que desenvolvimento humano mundial não vai atingir nível \"muito elevado\" até 2060",
-     "motivo": "outro país: onu",
-     "link": "https://www.rtp.pt/noticias/cultura/onu-avisa-que-desenvolvimento-humano-mundial-nao-vai-atingir-nivel-muito-elevado-ate-2060_n1782663"
     }
    ]
   },
@@ -244,7 +244,7 @@
    "antigas": 0,
    "sem_categoria": 5,
    "aceites": 15,
-   "mais_recente": "2026-12-03T08:49+00:00",
+   "mais_recente": "2026-12-03T09:38+00:00",
    "motivos": {
     "endereço": 1,
     "outro país": 2,
@@ -284,7 +284,7 @@
    "antigas": 0,
    "sem_categoria": 4,
    "aceites": 6,
-   "mais_recente": "2026-12-03T08:48+00:00",
+   "mais_recente": "2026-12-03T09:45+00:00",
    "motivos": {
     "secção Mundo, sem ligação a Portugal": 1,
     "outro país": 2,
@@ -315,16 +315,21 @@
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 8,
+   "recebidas": 11,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 6,
-   "mais_recente": "2026-12-03T08:49+00:00",
+   "sem_categoria": 3,
+   "aceites": 8,
+   "mais_recente": "2026-12-03T09:02+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 1
+    "outro país": 2,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Empresas europeias alertam para risco de ficarem encurraladas na disputa entre China e UE",
+     "motivo": "outro país: china",
+     "link": "http://dinheirovivo.dn.pt/economia/empresas-europeias-alertam-para-risco-de-ficarem-encurraladas-na-disputa-entre-china-e-ue"
+    },
     {
      "titulo": "Guterres: \"Tudo o que fiz de certo ou errado, como secretário-geral da ONU, aprendi no meu próprio país\"",
      "motivo": "secção do jornal: internacional",
@@ -348,14 +353,19 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 592,
-   "sem_categoria": 23,
-   "aceites": 85,
-   "mais_recente": "2026-12-03T08:00+00:00",
+   "antigas": 596,
+   "sem_categoria": 21,
+   "aceites": 83,
+   "mais_recente": "2026-12-03T09:51+00:00",
    "motivos": {
-    "outro país": 23
+    "outro país": 21
    },
    "exemplos_fora": [
+    {
+     "titulo": "Bancos de Macau registam aumento de 16,9% nos lucros até outubro",
+     "motivo": "outro país: macau",
+     "link": "https://www.noticiasaominuto.com/economia/3093802/bancos-de-macau-registam-aumento-de-16-9-nos-lucros-ate-outubro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Encurraladas entre China e EUA? Empresas europeias alertam para risco",
      "motivo": "outro país: eua",
@@ -375,11 +385,6 @@
      "titulo": "Quénia começa a bombear petróleo e espera chegar a 50 mil barris diários",
      "motivo": "outro país: quenia",
      "link": "https://www.noticiasaominuto.com/economia/3093513/quenia-comeca-a-bombear-petroleo-e-espera-chegar-a-50-mil-barris-diarios-em-2032#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Brasil regista primeira contração do PIB desde 2021",
-     "motivo": "outro país: brasil",
-     "link": "https://www.noticiasaominuto.com/economia/3093481/brasil-regista-primeira-contracao-do-pib-desde-2021#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -387,39 +392,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 31,
-   "aceites": 19,
-   "mais_recente": "2026-12-03T08:39+00:00",
+   "sem_categoria": 33,
+   "aceites": 17,
+   "mais_recente": "2026-12-03T09:55+00:00",
    "motivos": {
-    "título": 2,
-    "sem palavras de nenhuma categoria": 12,
-    "outro país": 17
+    "sem palavras de nenhuma categoria": 14,
+    "outro país": 17,
+    "título": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Taylor Swift diz que fará tudo o que for preciso para proteger a sua música da IA",
-     "motivo": "título: taylor swift",
-     "link": "https://cnnportugal.iol.pt/taylor-swift/ia/taylor-swift-diz-que-fara-tudo-o-que-for-preciso-para-proteger-a-sua-musica-da-ia/20261203/6b112ada0cf29f111c0f581d"
-    },
-    {
-     "titulo": "Pelo menos 41 elefantes morreram de sede devido à falta de água no Botswana",
+     "titulo": "Palavra do ano de 2026 destaca uma das principais preocupações dos portugueses",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/elefantes/botswana/pelo-menos-41-elefantes-morreram-de-sede-devido-a-falta-de-agua-no-botswana/20261203/6b1129510cf29f111c0f5811"
+     "link": "https://cnnportugal.iol.pt/geral/20261203/palavra-do-ano-de-2026-destaca-uma-das-principais-preocupacoes-dos-portugueses/20261203/6b113c890cf22114c9129c56"
     },
     {
-     "titulo": "Moçambique: pelo menos 5.680 pessoas fugiram em três dias após ataques",
-     "motivo": "outro país: mocambique",
-     "link": "https://cnnportugal.iol.pt/mocambique/montepuez/mocambique-pelo-menos-5-680-pessoas-fugiram-em-tres-dias-apos-ataques/20261203/6b1121ed0cf2c0fc744b86de"
-    },
-    {
-     "titulo": "El Niño deve continuar até pelo menos março, alertam os especialistas",
+     "titulo": "Vai ser o Natal mais caro de sempre. Só o bacalhau aumentou 34%",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/el-nino/20261203/el-nino-deve-continuar-ate-pelo-menos-marco-alertam-os-especialistas/20261203/6b1121440cf29f111c0f5804"
+     "link": "https://cnnportugal.iol.pt/geral/20261203/vai-ser-o-natal-mais-caro-de-sempre-so-o-bacalhau-aumentou-34/20261203/6b1138cc0cf22114c9129c48"
     },
     {
-     "titulo": "Execução do atirador de Fort Hood marcada para este sábado",
+     "titulo": "Morreu o ator Kenneth \"Chi\" McBride",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/nidal-hasan/fort-hood/execucao-do-atirador-de-fort-hood-marcada-para-este-sabado/20261203/6b11153d0cf29f111c0f57ed"
+     "link": "https://cnnportugal.iol.pt/kenneth-chi-mcbride/kenneth-mcbride/morreu-o-ator-kenneth-chi-mcbride/20261203/6b11385c0cf294b9345ec90e"
+    },
+    {
+     "titulo": "\"Há aqui uma provocação constante da Federação Russa, porque está a testar a Europa e os Estados Unidos\"",
+     "motivo": "outro país: estados unidos",
+     "link": "https://cnnportugal.iol.pt/videos/ha-aqui-uma-provocacao-constante-da-federacao-russa-porque-esta-a-testar-a-europa-e-os-estados-unidos/6b112e030cf2c0fc744b8701"
+    },
+    {
+     "titulo": "Rússia volta a atacar Kiev: quatro mortos num centro comercial",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/videos/russia-volta-a-atacar-kiev-quatro-mortos-num-centro-comercial/6b1130620cf22114c9129c38"
     }
    ]
   }
