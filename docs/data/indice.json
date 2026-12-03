@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-02T22:01+00:00",
- "hoje": "2026-12-02",
+ "atualizado": "2026-12-03T09:01+00:00",
+ "hoje": "2026-12-03",
  "dias": [
-  "2026-11-02",
   "2026-11-03",
   "2026-11-04",
   "2026-11-05",
@@ -32,7 +31,8 @@
   "2026-11-29",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 16,
+  "https://www.dn.pt/feed": 8,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,39 +53,29 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-02T20:33+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-03T08:13+00:00",
    "motivos": {
-    "secção do jornal": 3,
-    "outro país": 1,
-    "sem palavras de nenhuma categoria": 1
+    "sem palavras de nenhuma categoria": 1,
+    "secção do jornal": 1,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "O antes, durante e depois de um agente sacar uma arma de fogo na acampada do Porto",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/02/video/agente-sacou-arma-fogo-acampada-porto-antes-durante-depois-20261202-120558"
-    },
-    {
-     "titulo": "Guia Repsol: 50 novos Soletes, de pastelarias a restaurantes, petiscarias e wine bars",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.publico.pt/2026/12/02/fugas/noticia/guia-repsol-50-novos-soletes-pastelarias-restaurantes-petiscarias-wine-bars-2197023"
-    },
-    {
-     "titulo": "Amnistia Internacional quer suspensão de Israel da Eurovisão e pede apoio à RTP",
-     "motivo": "outro país: israel",
-     "link": "https://www.publico.pt/2026/12/02/culturaipsilon/noticia/amnistia-internacional-quer-suspensao-israel-eurovisao-pede-apoio-rtp-2197032"
-    },
-    {
-     "titulo": "Montenegro e Seguro: como está esta relação?",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/02/politica/podcast/montenegro-seguro-relacao-2197038"
-    },
-    {
-     "titulo": "Vinhos, mantas alentejanas e outros museus vivos",
+     "titulo": "Despertador: a síntese da actualidade",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/02/newsletter/relaxar"
+     "link": "https://www.publico.pt/2026/12/03/newsletter/despertador"
+    },
+    {
+     "titulo": "Ataque na Ucrânia faz três mortos, Rússia diz ter abatido 918 drones",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.publico.pt/2026/12/03/mundo/noticia/ataque-ucrania-faz-tres-mortos-russia-abatido-918-drones-2197054"
+    },
+    {
+     "titulo": "“Bala de prata” para as federações com menos dinheiro vai a votos no Parlamento",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/03/desporto/noticia/bala-prata-federacoes-menos-dinheiro-vai-votos-parlamento-2197009"
     }
    ]
   },
@@ -93,39 +83,39 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 18,
-   "aceites": 32,
-   "mais_recente": "2026-12-02T21:33+00:00",
+   "sem_categoria": 15,
+   "aceites": 35,
+   "mais_recente": "2026-12-03T08:30+00:00",
    "motivos": {
-    "secção do jornal": 7,
-    "outro país": 6,
-    "sem palavras de nenhuma categoria": 5
+    "secção do jornal": 8,
+    "sem palavras de nenhuma categoria": 4,
+    "outro país": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Guterres defende que a ONU escolha o seu sucessor “o mais rápido possível”",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-02-guterres-defende-que-a-onu-escolha-o-seu-sucessor-o-mais-rapido-possivel-3c0aeb0f"
+     "titulo": "Palavras Cruzadas nº 1615",
+     "motivo": "secção do jornal: palavras cruzadas",
+     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-03-palavras-cruzadas-n-1615-98c98104"
     },
     {
-     "titulo": "Com Guterres de saída, a ONU continua sem novo líder: “As grandes potências já não são capazes de gerir a organização”?",
-     "motivo": "outro país: onu",
-     "link": "https://expresso.pt/geopolitica/2026-12-02-com-guterres-de-saida-a-onu-continua-sem-novo-lider-as-grandes-potencias-ja-nao-sao-capazes-de-gerir-a-organizacao--0a241800"
-    },
-    {
-     "titulo": "Ataques russos atingem embaixada alemã na Ucrânia e fazem 24 mortos",
+     "titulo": "Paulo Rangel expressa \"grande preocupação\" com o aumento da agressividade dos ataques russos",
      "motivo": "secção do jornal: ucrania",
-     "link": "https://expresso.pt/guerra-ucrania/2026-12-02-ataques-russos-atingem-embaixada-alema-na-ucrania-e-fazem-24-mortos-03459b85"
+     "link": "https://expresso.pt/guerra-ucrania/2026-12-03-paulo-rangel-expressa-grande-preocupacao-com-o-aumento-da-agressividade-dos-ataques-russos-40f8c5f7"
     },
     {
-     "titulo": "Guerra na Ucrânia: Rubio avisa para risco de \"alastrar\" do conflito e Kiev pede mísseis para defender espaço aéreo europeu",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://expresso.pt/guerra-ucrania/2026-12-02-guerra-na-ucrania-rubio-avisa-para-risco-de-alastrar-do-conflito-e-kiev-pede-misseis-para-defender-espaco-aereo-europeu-e8230cbc"
+     "titulo": "El Niño deverá prolongar-se até março, prevê Organização Meteorológica Mundial",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/meteorologia/2026-12-03-previsao-da-organizacao-meteorologica-mundial-preve-que-el-nino-devera-prolongar-se-ate-marco-6fe6570c"
     },
     {
-     "titulo": "Guerras geram milhões para a indústria de defesa de Israel",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/conflito/2026-12-02-guerras-geram-milhoes-para-a-industria-de-defesa-de-israel-6b3aa049"
+     "titulo": "Como ensinar uma máquina a pensar? Aprender, errar e surpreender, segundo Alan Turing",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/tempo-ao-tempo/2026-12-03-como-ensinar-uma-maquina-a-pensar--aprender-errar-e-surpreender-segundo-alan-turing-e0885b64"
+    },
+    {
+     "titulo": "EUA avisam que a guerra da Ucrânia pode saltar para outros países",
+     "motivo": "outro país: eua",
+     "link": "https://expresso.pt/podcasts/expresso-da-manha/2026-12-03-eua-avisam-que-a-guerra-da-ucrania-pode-saltar-para-outros-paises-47139373"
     }
    ]
   },
@@ -135,7 +125,7 @@
    "antigas": 27,
    "sem_categoria": 2,
    "aceites": 21,
-   "mais_recente": "2026-12-02T21:40+00:00",
+   "mais_recente": "2026-12-03T07:39+00:00",
    "motivos": {
     "outro país": 1,
     "secção do jornal": 1
@@ -156,48 +146,48 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 6,
-   "sem_categoria": 8,
-   "aceites": 36,
-   "mais_recente": "2026-12-02T21:57+00:00",
+   "antigas": 0,
+   "sem_categoria": 12,
+   "aceites": 38,
+   "mais_recente": "2026-12-03T07:25+00:00",
    "motivos": {
-    "outro país": 8
+    "outro país": 12
    },
    "exemplos_fora": [
     {
-     "titulo": "Xi Jinping anuncia \"acordos importantes\" com Kim Jong-un durante visita \"histórica\"",
-     "motivo": "outro país: kim jong",
-     "link": "https://www.rtp.pt/noticias/economia/xi-jinping-anuncia-acordos-importantes-com-kim-jong-un-durante-visita-historica_n1782843"
+     "titulo": "Mais de 20% do crédito do moçambicano Moza Banco estava em incumprimento em setembro",
+     "motivo": "outro país: mocambicano",
+     "link": "https://www.rtp.pt/noticias/economia/mais-de-20-do-credito-do-mocambicano-moza-banco-estava-em-incumprimento-em-setembro_n1783064"
     },
     {
-     "titulo": "China abre consulta pública sobre impacto das tarifas europeias sobre o carbono",
-     "motivo": "outro país: china",
-     "link": "https://www.rtp.pt/noticias/economia/china-abre-consulta-publica-sobre-impacto-das-tarifas-europeias-sobre-o-carbono_n1782831"
+     "titulo": "Filipinas e EUA assinam acordo económico para investimento em infraestruturas",
+     "motivo": "outro país: eua",
+     "link": "https://www.rtp.pt/noticias/economia/filipinas-e-eua-assinam-acordo-economico-para-investimento-em-infraestruturas_n1783063"
     },
     {
-     "titulo": "Hong Kong vai pagar na moeda chinesa água fornecida pela China continental",
-     "motivo": "outro país: china",
-     "link": "https://www.rtp.pt/noticias/economia/hong-kong-vai-pagar-na-moeda-chinesa-agua-fornecida-pela-china-continental_n1782823"
-    },
-    {
-     "titulo": "FMI em Moçambique para continuar discussão sobre novo programa",
+     "titulo": "Moçambique lança concursos para 41 pontes metálicas somando 3.226 metros",
      "motivo": "outro país: mocambique",
-     "link": "https://www.rtp.pt/noticias/economia/fmi-em-mocambique-para-continuar-discussao-sobre-novo-programa_n1782822"
+     "link": "https://www.rtp.pt/noticias/economia/mocambique-lanca-concursos-para-41-pontes-metalicas-somando-3-226-metros_n1783059"
     },
     {
-     "titulo": "Sistema de auditoria monitoriza pacotes e tarifas de telecomunicações em Moçambique",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.rtp.pt/noticias/economia/sistema-de-auditoria-monitoriza-pacotes-e-tarifas-de-telecomunicacoes-em-mocambique_n1782820"
+     "titulo": "Timor-Leste inaugura edifício para recrutamento eletrónico da Função Pública",
+     "motivo": "outro país: timor",
+     "link": "https://www.rtp.pt/noticias/economia/timor-leste-inaugura-edificio-para-recrutamento-eletronico-da-funcao-publica_n1783057"
+    },
+    {
+     "titulo": "China entra em 2027 com maior influência externa, mas menor margem para reformas internas",
+     "motivo": "outro país: china",
+     "link": "https://www.rtp.pt/noticias/economia/china-entra-em-2027-com-maior-influencia-externa-mas-menor-margem-para-reformas-internas_n1783056"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 7,
+   "antigas": 6,
    "sem_categoria": 2,
-   "aceites": 41,
-   "mais_recente": "2026-12-02T21:55+00:00",
+   "aceites": 42,
+   "mais_recente": "2026-12-03T08:48+00:00",
    "motivos": {
     "outro país": 1,
     "secção do jornal": 1
@@ -218,10 +208,10 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 30,
+   "antigas": 29,
    "sem_categoria": 4,
-   "aceites": 16,
-   "mais_recente": "2026-12-02T16:58+00:00",
+   "aceites": 17,
+   "mais_recente": "2026-12-03T08:49+00:00",
    "motivos": {
     "outro país": 4
    },
@@ -252,27 +242,39 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-02T21:30+00:00",
+   "sem_categoria": 5,
+   "aceites": 15,
+   "mais_recente": "2026-12-03T08:49+00:00",
    "motivos": {
-    "outro país": 3
+    "endereço": 1,
+    "outro país": 2,
+    "secção do jornal": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Anne Applebaum: Os Estados Unidos já não têm as cartas na mão",
-     "motivo": "outro país: estados unidos",
-     "link": "https://www.jornaldenegocios.pt/o-poder-de-fazer-acontecer/entrevistas/detalhe/os-estados-unidos-ja-nao-tem-as-cartas-na-mao"
+     "titulo": "Cartoon SA 03-12-2026",
+     "motivo": "endereço: /cartoon",
+     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-03-12-2026"
     },
     {
-     "titulo": "Trump confirma presença russa no G20 mas mantém dúvidas sobre presença de Putin",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/trump-confirma-presenca-russa-no-g20-mas-mantem-duvidas-sobre-presenca-de-putin"
+     "titulo": "\"Vamos com tudo!\". Secretário do Comércio dos EUA vai ser ouvido sobre escândalo da Nvidia",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/vamos-com-tudo-secretario-do-comercio-dos-eua-vai-ser-ouvido-sobre-escandalo-da-nvidia"
     },
     {
-     "titulo": "Trump demite-se e agentes de IA acabam com a inflação. Os oito cisnes negros do Saxo Bank para 2027",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/trump-demite-se-e-agentes-de-ia-acabam-com-a-inflacao-os-oito-cisnes-negros-do-saxo-bank-para-2027"
+     "titulo": "António Guterres: \"Tudo o que fiz de certo ou errado na ONU aprendi no meu país\"",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/antonio-guterres-tudo-o-que-fiz-de-certo-ou-errado-na-onu-aprendi-no-meu-pais"
+    },
+    {
+     "titulo": "Costa condena onda de ataques russos à Ucrânia e garante apoio inabalável a Kiev",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/costa-condena-onda-de-ataques-russos-a-ucrania-e-garante-apoio-inabalavel-a-kiev"
+    },
+    {
+     "titulo": "EUA fazem balanço positivo dos primeiros 100 dias da \"guerra económica\" contra o Irão",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/eua-fazem-balanco-positivo-dos-primeiros-100-dias-da-guerra-economica-contra-o-irao"
     }
    ]
   },
@@ -280,47 +282,58 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 10,
-   "mais_recente": "2026-12-02T21:59+00:00"
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-03T08:48+00:00",
+   "motivos": {
+    "secção Mundo, sem ligação a Portugal": 1,
+    "outro país": 2,
+    "secção do jornal": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "El Niño: pico previsto no final de 2026 pode afetar agricultura mundial e alimentar inflação, diz Coface",
+     "motivo": "secção Mundo, sem ligação a Portugal",
+     "link": "https://jornaleconomico.sapo.pt/noticias/el-nino-pico-previsto-no-final-de-2026-pode-afetar-agricultura-mundial-e-alimentar-inflacao-diz-coface/"
+    },
+    {
+     "titulo": "Empresas europeias alertam para risco de ficarem encurraladas na disputa entre China e UE",
+     "motivo": "outro país: china",
+     "link": "https://jornaleconomico.sapo.pt/noticias/empresas-europeias-alertam-para-risco-de-ficarem-encurraladas-na-disputa-entre-china-e-ue/"
+    },
+    {
+     "titulo": "Moçambique lança concursos para 41 pontes metálicas somando 3.226 metros",
+     "motivo": "outro país: mocambique",
+     "link": "https://jornaleconomico.sapo.pt/noticias/mocambique-lanca-concursos-para-41-pontes-metalicas-somando-3-226-metros/"
+    },
+    {
+     "titulo": "China entra em 2027 com maior influência externa, mas menor margem para reformas internas, diz estudo",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/china-entra-em-2027-com-maior-influencia-externa-mas-menor-margem-para-reformas-internas-diz-estudo/"
+    }
+   ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 16,
+   "recebidas": 8,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 10,
-   "mais_recente": "2026-12-02T20:47+00:00",
+   "sem_categoria": 2,
+   "aceites": 6,
+   "mais_recente": "2026-12-03T08:49+00:00",
    "motivos": {
-    "endereço": 2,
-    "secção do jornal": 3,
+    "secção do jornal": 1,
     "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Max Verstappen estreia-se nas 24 Horas de Daytona",
-     "motivo": "endereço: /desporto/",
-     "link": "https://motor24.pt/desporto/max-verstappen-estreia-se-nas-24-horas-de-daytona"
-    },
-    {
-     "titulo": "Paulo Fonseca redefine grupo de capitães do Sporting",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/paulo-fonseca-redefine-grupo-de-capites-do-sporting"
-    },
-    {
-     "titulo": "NATO “sem consenso” sobre abater mísseis russos sobre a Ucrânia",
+     "titulo": "Guterres: \"Tudo o que fiz de certo ou errado, como secretário-geral da ONU, aprendi no meu próprio país\"",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/nato-sem-consenso-sobre-abater-msseis-russos-sobre-a-ucrnia"
+     "link": "https://www.dn.pt/internacional/mensagem-de-despedida-de-guterres-tudo-o-que-fiz-de-certo-ou-errado-como-secretrio-geral-da-onu-aprendi-no-meu-prprio-pas"
     },
     {
-     "titulo": "Hamilton vai sofrer corte de 20 milhões de euros no salário anual após falhar objetivo da Ferrari",
-     "motivo": "secção do jornal: desporto",
-     "link": "https://www.dn.pt/paddock/hamilton-vai-sofrer-corte-de-20-milhes-de-euros-no-salrio-anual-aps-falhar-objetivo-da-ferrari"
-    },
-    {
-     "titulo": "Lázaro Ramos: \"A comunidade brasileira está demarcando o território de um jeito bonito\"",
-     "motivo": "outro país: brasileira",
-     "link": "https://dnbrasil.dn.pt/cultura-dn-brasil/lzaro-ramos-a-comunidade-brasileira-est-demarcando-o-territrio-de-um-jeito-bonito"
+     "titulo": "Rangel vê com \"grande preocupação\" agressividade dos ataques contra a Ucrânia após ofensiva russa que fez 24 mortos",
+     "motivo": "outro país: russa",
+     "link": "https://www.dn.pt/internacional/rangel-v-com-grande-preocupao-agressividade-dos-ataques-contra-a-ucrnia-aps-ofensiva-russa-que-fez-24-mortos"
     }
    ]
   },
@@ -330,19 +343,34 @@
    "antigas": 680,
    "sem_categoria": 0,
    "aceites": 20,
-   "mais_recente": "2026-12-02T21:40+00:00"
+   "mais_recente": "2026-12-03T06:22+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 595,
+   "antigas": 592,
    "sem_categoria": 23,
-   "aceites": 82,
-   "mais_recente": "2026-12-02T21:21+00:00",
+   "aceites": 85,
+   "mais_recente": "2026-12-03T08:00+00:00",
    "motivos": {
     "outro país": 23
    },
    "exemplos_fora": [
+    {
+     "titulo": "Encurraladas entre China e EUA? Empresas europeias alertam para risco",
+     "motivo": "outro país: eua",
+     "link": "https://www.noticiasaominuto.com/mundo/3093750/empresas-europeias-alertam-para-risco-de-ficarem-encurraladas-na-disputa-entre-china-e-ue#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Bolsa de Tóquio fecha com Nikkei a ganhar 1,61%",
+     "motivo": "outro país: toquio",
+     "link": "https://www.noticiasaominuto.com/economia/3093744/bolsa-de-toquio-fecha-com-nikkei-a-ganhar-1-61#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Bolsa de Tóquio abre com Nikkei a ganhar 0,57%",
+     "motivo": "outro país: toquio",
+     "link": "https://www.noticiasaominuto.com/economia/3093708/bolsa-de-toquio-abre-com-nikkei-a-ganhar-0-57#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Quénia começa a bombear petróleo e espera chegar a 50 mil barris diários",
      "motivo": "outro país: quenia",
@@ -352,21 +380,6 @@
      "titulo": "Brasil regista primeira contração do PIB desde 2021",
      "motivo": "outro país: brasil",
      "link": "https://www.noticiasaominuto.com/economia/3093481/brasil-regista-primeira-contracao-do-pib-desde-2021#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "PIB angolano cresce 4,57% no terceiro trimestre, setor petrolífero cai",
-     "motivo": "outro país: angolano",
-     "link": "https://www.noticiasaominuto.com/economia/3093241/pib-angolano-cresce-4-57-no-terceiro-trimestre-setor-petrolifero-cai#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "China apela a FMI e Banco Mundial para acelerar reformas e reduzir riscos",
-     "motivo": "outro país: china",
-     "link": "https://www.noticiasaominuto.com/mundo/3093099/pm-chines-apela-ao-fmi-e-ao-banco-mundial-para-acelerar-reformas-e-reduzir-riscos#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Bolsa de Tóquio encerra em alta com Nikkei a subir 0,46%",
-     "motivo": "outro país: toquio",
-     "link": "https://www.noticiasaominuto.com/economia/3093096/bolsa-de-toquio-encerra-em-alta-com-nikkei-a-subir-0-46#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -374,39 +387,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 30,
-   "aceites": 20,
-   "mais_recente": "2026-12-02T21:54+00:00",
+   "sem_categoria": 31,
+   "aceites": 19,
+   "mais_recente": "2026-12-03T08:39+00:00",
    "motivos": {
-    "outro país": 20,
-    "sem palavras de nenhuma categoria": 9,
-    "título": 1
+    "título": 2,
+    "sem palavras de nenhuma categoria": 12,
+    "outro país": 17
    },
    "exemplos_fora": [
     {
-     "titulo": "Guerra na Ucrânia. \"Nenhum dos ataques acontece sem o aval dos EUA\"",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/guerra-na-ucrania-nenhum-dos-ataques-acontece-sem-o-aval-dos-eua/6b108e9b0cf29f111c0f5783"
+     "titulo": "Taylor Swift diz que fará tudo o que for preciso para proteger a sua música da IA",
+     "motivo": "título: taylor swift",
+     "link": "https://cnnportugal.iol.pt/taylor-swift/ia/taylor-swift-diz-que-fara-tudo-o-que-for-preciso-para-proteger-a-sua-musica-da-ia/20261203/6b112ada0cf29f111c0f581d"
     },
     {
-     "titulo": "E se esta corrente vital do Oceano Atlântico enfraquecer? Não estamos preparados",
+     "titulo": "Pelo menos 41 elefantes morreram de sede devido à falta de água no Botswana",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/amoc/corrente-do-atlantico/e-se-esta-corrente-vital-do-oceano-atlantico-enfraquecer-nao-estamos-preparados/20261202/6b1072500cf2c0fc744b8641"
+     "link": "https://cnnportugal.iol.pt/elefantes/botswana/pelo-menos-41-elefantes-morreram-de-sede-devido-a-falta-de-agua-no-botswana/20261203/6b1129510cf29f111c0f5811"
     },
     {
-     "titulo": "Apesar do \"travão ao desenvolvimento da indústria\", o Benfica \"está a fazer o seu papel\"",
-     "motivo": "título: benfica",
-     "link": "https://cnnportugal.iol.pt/videos/apesar-do-travao-ao-desenvolvimento-da-industria-o-benfica-esta-a-fazer-o-seu-papel/6b1068820cf22114c9129b6f"
+     "titulo": "Moçambique: pelo menos 5.680 pessoas fugiram em três dias após ataques",
+     "motivo": "outro país: mocambique",
+     "link": "https://cnnportugal.iol.pt/mocambique/montepuez/mocambique-pelo-menos-5-680-pessoas-fugiram-em-tres-dias-apos-ataques/20261203/6b1121ed0cf2c0fc744b86de"
     },
     {
-     "titulo": "Esta estrela portuguesa fez um filme com Michael Caine. Hoje conta as memórias que viveu ao lado do lendário ator",
+     "titulo": "El Niño deve continuar até pelo menos março, alertam os especialistas",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/esta-estrela-portuguesa-fez-um-filme-com-michael-caine-hoje-conta-as-memorias-que-viveu-ao-lado-do-lendario-ator/6b106dcf0cf294b9345ec836"
+     "link": "https://cnnportugal.iol.pt/el-nino/20261203/el-nino-deve-continuar-ate-pelo-menos-marco-alertam-os-especialistas/20261203/6b1121440cf29f111c0f5804"
     },
     {
-     "titulo": "Marco Rubio foi a Bruxelas \"incutir terror e pânico\"",
+     "titulo": "Execução do atirador de Fort Hood marcada para este sábado",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/marco-rubio-foi-a-bruxelas-incutir-terror-e-panico/6b106df30cf22114c9129b72"
+     "link": "https://cnnportugal.iol.pt/nidal-hasan/fort-hood/execucao-do-atirador-de-fort-hood-marcada-para-este-sabado/20261203/6b11153d0cf29f111c0f57ed"
     }
    ]
   }
