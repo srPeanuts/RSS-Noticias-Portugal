@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T15:01+00:00",
+ "atualizado": "2026-12-04T18:01+00:00",
  "hoje": "2026-12-04",
  "dias": [
   "2026-11-04",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 19,
+  "https://www.dn.pt/feed": 22,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,28 +53,39 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-04T14:22+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-04T17:33+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "endereço": 1
+    "endereço": 2,
+    "outro país": 1,
+    "secção do jornal": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "O novo Mercedes Classe C eléctrico usa vários agentes de IA para falar com o condutor",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/04/video/novo-mercedes-classe-c-electrico-usa-varios-agentes-ia-falar-condutor-20261204-102702"
-    },
-    {
-     "titulo": "Kremlin agarra-se a alegado telefonema entre Burnham e Macron para acusar europeus de quererem prolongar a guerra",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.publico.pt/2026/12/04/mundo/noticia/kremlin-agarrase-alegado-telefonema-burnham-macron-acusar-europeus-quererem-prolongar-guerra-2197232"
-    },
-    {
-     "titulo": "Artur Jorge considerado o melhor treinador do Brasileirão",
+     "titulo": "Klay Thompson entrou no pódio dos triplos",
      "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/04/desporto/noticia/artur-jorge-considerado-melhor-treinador-brasileirao-2197226"
+     "link": "https://www.publico.pt/2026/12/04/desporto/noticia/klay-thompson-entrou-podio-triplos-2197261"
+    },
+    {
+     "titulo": "França expulsa Andreas Malm, detido na véspera de conferência na Sorbonne",
+     "motivo": "outro país: franca",
+     "link": "https://www.publico.pt/2026/12/04/azul/noticia/franca-expulsa-andreas-malm-detido-vespera-conferencia-sorbonne-2197256"
+    },
+    {
+     "titulo": "Rui Costa questiona coerência de André Villas-Boas e recorda violação de emails",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/04/desporto/noticia/rui-costa-questiona-coerencia-andre-villasboas-recorda-violacao-emails-2197269"
+    },
+    {
+     "titulo": "Com acordo Mercosul-UE, exportações do Brasil crescem mais para Europa que para China",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.publico.pt/2026/12/04/publico-brasil/noticia/acordo-mercosulue-exportacoes-brasil-crescem-europa-china-2197262"
+    },
+    {
+     "titulo": "O Festival da Canção mudou as regras: acabam as semifinais e canções são de livre submissão",
+     "motivo": "secção do jornal: televisao",
+     "link": "https://www.publico.pt/2026/12/04/culturaipsilon/noticia/festival-cancao-mudou-regras-acabam-semifinais-cancoes-sao-livre-submissao-2197233"
     }
    ]
   },
@@ -82,49 +93,49 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 17,
-   "aceites": 33,
-   "mais_recente": "2026-12-04T14:25+00:00",
+   "sem_categoria": 18,
+   "aceites": 32,
+   "mais_recente": "2026-12-04T17:42+00:00",
    "motivos": {
-    "secção do jornal": 6,
-    "outro país": 3,
-    "sem palavras de nenhuma categoria": 8
+    "outro país": 5,
+    "secção do jornal": 8,
+    "sem palavras de nenhuma categoria": 5
    },
    "exemplos_fora": [
+    {
+     "titulo": "Pink Floyd divulgam raridade para celebrar 50 anos do dia em que puseram um porco a voar nos céus de Londres",
+     "motivo": "outro país: londres",
+     "link": "https://expresso.pt/blitz/noticias/2026-12-04-pink-floyd-divulgam-raridade-para-celebrar-50-anos-do-dia-em-que-puseram-um-porco-a-voar-nos-ceus-de-londres-5449f4b5"
+    },
+    {
+     "titulo": "\"Encenação grosseira\" e \"propaganda\": França e Reino Unido negam alegação russa de suposto telefonema entre Macron e Burnham",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-04-encenacao-grosseira-e-propaganda-franca-e-reino-unido-negam-alegacao-russa-de-suposto-telefonema-entre-macron-e-burnham-fc4f1f00"
+    },
+    {
+     "titulo": "Indígenas eram expostos em \"zoológicos humanos”: França devolve restos mortais de seis pessoas que morreram em Paris no século XIX",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-04-franca-devolve-restos-mortais-de-seis-indigenas-que-morreram-em-paris-no-seculo-xix-enquanto-eram-expostos-em-zoologicos-humanos-93470981"
+    },
+    {
+     "titulo": "“O direito canónico não deve ser utilizado como escudo para evitar a justiça civil”: Vaticano critica resposta da Igreja aos casos de abuso",
+     "motivo": "outro país: vaticano",
+     "link": "https://expresso.pt/religiao/2026-12-04-o-direito-canonico-nao-deve-ser-utilizado-como-escudo-para-evitar-a-justica-civil-vaticano-critica-resposta-da-igreja-aos-casos-de-abuso-8b60a6b6"
+    },
     {
      "titulo": "Jensen Huang teve autorização para aceder a segredos nucleares dos Estados Unidos",
      "motivo": "secção do jornal: internacional",
      "link": "https://expresso.pt/internacional/2026-12-04-jensen-huang-teve-autorizacao-para-aceder-a-segredos-nucleares-dos-estados-unidos-10197217"
-    },
-    {
-     "titulo": "“Se a Rússia iniciar uma guerra aberta contra UE ou NATO, fecharemos o Mar Báltico”, avisa Estónia",
-     "motivo": "outro país: russia",
-     "link": "https://expresso.pt/nato/2026-12-04-se-a-russia-iniciar-uma-guerra-aberta-contra-ue-ou-nato-fecharemos-o-mar-baltico-avisa-estonia-19f8e00d"
-    },
-    {
-     "titulo": "Pelo menos cinco mortos em incêndio num centro de investigação nuclear russo",
-     "motivo": "secção do jornal: russia",
-     "link": "https://expresso.pt/russia/2026-12-04-pelo-menos-cinco-mortos-em-incendio-num-centro-de-investigacao-nuclear-russo-4312c7ff"
-    },
-    {
-     "titulo": "Envelhecer sozinho pode não significar viver em solidão",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/longevidade/2026-12-04-envelhecer-sozinho-pode-nao-significar-viver-em-solidao-0419f833"
-    },
-    {
-     "titulo": "Ativista pró-democracia Joshua Wong recorre de condenação a 10 anos de prisão em Hong Kong",
-     "motivo": "outro país: hong kong",
-     "link": "https://expresso.pt/china/2026-12-04-ativista-pro-democracia-joshua-wong-recorre-de-condenacao-a-10-anos-de-prisao-em-hong-kong-a787af06"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 22,
+   "antigas": 21,
    "sem_categoria": 2,
-   "aceites": 26,
-   "mais_recente": "2026-12-04T14:53+00:00",
+   "aceites": 27,
+   "mais_recente": "2026-12-04T16:17+00:00",
    "motivos": {
     "secção do jornal": 2
    },
@@ -144,10 +155,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 0,
+   "antigas": 5,
    "sem_categoria": 10,
-   "aceites": 40,
-   "mais_recente": "2026-12-04T14:40+00:00",
+   "aceites": 35,
+   "mais_recente": "2026-12-04T16:24+00:00",
    "motivos": {
     "outro país": 10
    },
@@ -185,7 +196,7 @@
    "antigas": 0,
    "sem_categoria": 0,
    "aceites": 50,
-   "mais_recente": "2026-12-04T14:57+00:00"
+   "mais_recente": "2026-12-04T16:17+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -193,7 +204,7 @@
    "antigas": 32,
    "sem_categoria": 1,
    "aceites": 17,
-   "mais_recente": "2026-12-04T10:51+00:00",
+   "mais_recente": "2026-12-04T15:04+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -209,12 +220,11 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 15,
-   "mais_recente": "2026-12-04T14:46+00:00",
+   "sem_categoria": 4,
+   "aceites": 16,
+   "mais_recente": "2026-12-04T17:18+00:00",
    "motivos": {
-    "outro país": 4,
-    "secção do jornal": 1
+    "outro país": 4
    },
    "exemplos_fora": [
     {
@@ -236,11 +246,6 @@
      "titulo": "Reino Unido pede à Europa mais pressão sobre frota fantasma russa",
      "motivo": "outro país: russa",
      "link": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/reino-unido-pede-a-europa-mais-pressao-sobre-frota-fantasma-russa"
-    },
-    {
-     "titulo": "Veja o programa Negócios desta sexta-feira, 04 de dezembro, no canal NOW",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/veja-o-programa-negocios-desta-sexta-feira-04-de-dezembro-no-canal-now"
     }
    ]
   },
@@ -248,69 +253,100 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 10,
-   "mais_recente": "2026-12-04T14:56+00:00"
-  },
-  "https://www.dn.pt/feed": {
-   "fonte": "Diário de Notícias",
-   "recebidas": 19,
-   "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 12,
-   "mais_recente": "2026-12-04T14:37+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-04T17:57+00:00",
    "motivos": {
-    "secção do jornal": 4,
-    "secção Mundo, sem ligação a Portugal": 1,
-    "endereço": 2
+    "outro país": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Falta de combustível coloca 40 hospitais de Gaza à beira do colapso. “Situação é extremamente grave\", alerta OMS",
+     "titulo": "Promptly Health cria empresa no Reino Unido para fazer “maior rede de investigação em saúde” no país",
+     "motivo": "outro país: reino unido",
+     "link": "https://jornaleconomico.sapo.pt/noticias/promptly-health-cria-empresa-no-reino-unido-para-fazer-maior-rede-de-investigacao-em-saude-no-pais/"
+    },
+    {
+     "titulo": "Rússia arrisca regresso à crise de 1998 com petróleo a cair",
+     "motivo": "outro país: russia",
+     "link": "https://jornaleconomico.sapo.pt/noticias/russia-arrisca-regresso-a-crise-de-1998-com-petroleo-a-cair/"
+    }
+   ]
+  },
+  "https://www.dn.pt/feed": {
+   "fonte": "Diário de Notícias",
+   "recebidas": 22,
+   "antigas": 0,
+   "sem_categoria": 10,
+   "aceites": 12,
+   "mais_recente": "2026-12-04T17:31+00:00",
+   "motivos": {
+    "secção do jornal": 5,
+    "endereço": 2,
+    "outro país": 2,
+    "secção Mundo, sem ligação a Portugal": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Lula acusa UE de protecionismo injustificável contra produtos do Mercosul",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/falta-de-combustvel-coloca-40-hospitais-de-gaza-beira-do-colapso-situao-extremamente-grave-alerta-oms"
+     "link": "https://www.dn.pt/internacional/lula-acusa-ue-de-protecionismo-injustificvel-contra-produtos-do-mercosul"
     },
     {
-     "titulo": "Com fortuna de 135 mil milhões de dólares, fundador da Zara é o mais rico da Europa e ultrapassa dono da Louis Vuitton",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://www.dn.pt/internacional/com-fortuna-de-135-mil-milhes-de-dlares-fundador-da-zara-o-mais-rico-da-europa-e-ultrapassa-dono-da-louis-vuitton"
-    },
-    {
-     "titulo": "Estónia avisa que Mar Báltico será fechado à Rússia em caso de \"guerra aberta\" contra países da NATO ou da UE",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/estnia-avisa-que-mar-bltico-ser-fechado-rssia-em-caso-de-guerra-aberta-contra-pases-da-nato-ou-da-ue"
-    },
-    {
-     "titulo": "Kiev acusa Moscovo de ataque maciço contra sistema elétrico e UE disponibiliza mais 1,8 mil milhões de euros para defesa aérea",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/kiev-acusa-moscovo-de-ataque-macio-contra-sistema-eltrico-e-ue-disponibiliza-mais-18-mil-milhes-de-euros-para-defesa-area"
-    },
-    {
-     "titulo": "Artur Jorge eleito o melhor treinador do Brasileirão",
+     "titulo": "Francisco Neto acredita na reviravolta: \"Temos 90 minutos para recuperar\"",
      "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/artur-jorge-eleito-o-melhor-treinador-do-brasileiro"
+     "link": "https://www.dn.pt/desporto/francisco-neto-acredita-na-reviravolta-temos-90-minutos-para-recuperar"
+    },
+    {
+     "titulo": "Rui Costa responde a Villas-Boas e lembra caso dos e-mails: \"O contrato com a NOS estava nos e-mails roubados\"",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/rui-costa-responde-a-villas-boas-e-lembra-caso-dos-e-mails-o-contrato-com-a-nos-estava-nos-emails-roubados"
+    },
+    {
+     "titulo": "Exportações brasileiras para a Europa crescem o dobro das destinadas à China",
+     "motivo": "outro país: china",
+     "link": "https://dnbrasil.dn.pt/negcios-br/exportaes-brasileiras-para-a-europa-crescem-o-dobro-do-que-para-a-china"
+    },
+    {
+     "titulo": "I Liga: Farioli exige ao FC Porto concentração de final da 'Champions' nos Açores",
+     "motivo": "secção do jornal: desporto",
+     "link": "https://www.dn.pt/11x11/i-liga-farioli-exige-ao-fc-porto-concentrao-de-final-da-champions-nos-aores"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 664,
-   "sem_categoria": 0,
-   "aceites": 36,
-   "mais_recente": "2026-12-04T13:06+00:00"
+   "antigas": 654,
+   "sem_categoria": 1,
+   "aceites": 45,
+   "mais_recente": "2026-12-04T17:47+00:00",
+   "motivos": {
+    "endereço": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Parlamento aprova reforma do Tribunal Arbitral do Desporto",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.noticiasaominuto.com/desporto/3094651/parlamento-aprova-reforma-do-tribunal-arbitral-do-desporto#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed"
+    }
+   ]
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 579,
-   "sem_categoria": 21,
-   "aceites": 100,
-   "mais_recente": "2026-12-04T13:25+00:00",
+   "antigas": 582,
+   "sem_categoria": 20,
+   "aceites": 98,
+   "mais_recente": "2026-12-04T17:29+00:00",
    "motivos": {
-    "outro país": 21
+    "outro país": 20
    },
    "exemplos_fora": [
+    {
+     "titulo": "Bolsa de Nova Iorque negoceia mista no início da sessão",
+     "motivo": "outro país: nova iorque",
+     "link": "https://www.noticiasaominuto.com/economia/3094619/bolsa-de-nova-iorque-negoceia-mista-no-inicio-da-sessao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Crédito bancário em Cabo Verde cresce 9,75% em setembro",
      "motivo": "outro país: cabo verde",
@@ -330,11 +366,6 @@
      "titulo": "Economia do Brasil abranda para 1,6% em 2027 e há riscos",
      "motivo": "outro país: brasil",
      "link": "https://www.noticiasaominuto.com/economia/3094393/economia-do-brasil-abranda-para-1-6-em-2027-e-ha-riscos-nas-contas-publicas-ocde#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Streaming, redes sociais ou cripto passam a pagar imposto em Moçambique",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3094389/streaming-redes-sociais-ou-cripto-passam-a-pagar-imposto-em-mocambique#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -342,39 +373,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 35,
-   "aceites": 15,
-   "mais_recente": "2026-12-04T14:50+00:00",
+   "sem_categoria": 40,
+   "aceites": 10,
+   "mais_recente": "2026-12-04T17:14+00:00",
    "motivos": {
-    "outro país": 19,
-    "título": 2,
-    "sem palavras de nenhuma categoria": 14
+    "sem palavras de nenhuma categoria": 22,
+    "outro país": 13,
+    "título": 5
    },
    "exemplos_fora": [
     {
-     "titulo": "Recebia áudio e vídeo em tempo real: proprietário de apartamento turístico em Espanha detido por filmar famílias na casa que arrendava",
-     "motivo": "outro país: espanha",
-     "link": "https://cnnportugal.iol.pt/el-puerto-de-santa-maria/policia-nacional/recebia-audio-e-video-em-tempo-real-proprietario-de-apartamento-turistico-em-espanha-detido-por-filmar-familias-na-casa-que-arrendava/20261204/6b12cc5c0cf29f111c0f5c92"
-    },
-    {
-     "titulo": "Primeiras bananas cultivadas na Rússia chegam aos supermercados de Moscovo",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/bananas-russia/bananas-moscovo/primeiras-bananas-cultivadas-na-russia-chegam-aos-supermercados-de-moscovo/20261204/6b12cf320cf2c0fc744b8b2c"
-    },
-    {
-     "titulo": "Ucrânia e Polónia descobrem \"rede de sabotagem\" russa em solo ucraniano e na UE",
-     "motivo": "outro país: russa",
-     "link": "https://cnnportugal.iol.pt/guerra/rede-de-sabotagem/ucrania-e-polonia-descobrem-rede-de-sabotagem-russa-em-solo-ucraniano-e-na-ue/20261204/6b12ca730cf2c0fc744b8b07"
-    },
-    {
-     "titulo": "\"Direitos TV? O presidente tem falado e defendido o Benfica\"",
-     "motivo": "título: benfica",
-     "link": "https://cnnportugal.iol.pt/videos/direitos-tv-o-presidente-tem-falado-e-defendido-o-benfica/6b12cdd20cf29f111c0f5c95"
-    },
-    {
-     "titulo": "“Umeh está numa fase terminal da recuperação”",
+     "titulo": "A resiliência comunitária em tempo de crise. Do improviso ao planeamento",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/umeh-esta-numa-fase-terminal-da-recuperacao/6b12c8f70cf29f111c0f5c5a"
+     "link": "https://cnnportugal.iol.pt/resiliencia-comunitaria/planeamento-familiar/mario-alvares-a-resiliencia-comunitaria-em-tempo-de-crise-do-improviso-ao-planeamento/20261204/6b12f5100cf294b9345ecdb0"
+    },
+    {
+     "titulo": "Armazéns, campos de treino, blocos de apartamentos: Rússia alarga instalações militares junto à Finlândia",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/guerra/russia/armazens-campos-de-treino-blocos-de-apartamentos-russia-alarga-instalacoes-militares-junto-a-finlandia/20261204/6b12cf1b0cf29f111c0f5c97"
+    },
+    {
+     "titulo": "Benfica parte para a Madeira com 24 jogadores e incentivos dos adeptos",
+     "motivo": "título: benfica",
+     "link": "https://cnnportugal.iol.pt/videos/benfica-parte-para-a-madeira-com-24-jogadores-e-incentivos-dos-adeptos/6b12ef780cf29f111c0f5cf1"
+    },
+    {
+     "titulo": "Ucrânia abre o acesso a armas russas capturadas a 450 empresas estrangeiras",
+     "motivo": "outro país: ucrania",
+     "link": "https://cnnportugal.iol.pt/ucrania/trophylab/ucrania-abre-o-acesso-a-armas-russas-capturadas-a-450-empresas-estrangeiras/20261204/6b12e0770cf29f111c0f5cc9"
+    },
+    {
+     "titulo": "\"Temos de estar com a corrente bem ligada\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/temos-de-estar-com-a-corrente-bem-ligada/6b12ec440cf29f111c0f5ce1"
     }
    ]
   }
