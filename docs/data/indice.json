@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T09:01+00:00",
+ "atualizado": "2026-12-04T10:01+00:00",
  "hoje": "2026-12-04",
  "dias": [
   "2026-11-04",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
+  "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 7,
+  "https://www.dn.pt/feed": 13,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,28 +53,38 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-04T08:33+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-04T09:45+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 2,
-    "endereço": 1
+    "secção do jornal": 3,
+    "sem palavras de nenhuma categoria": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Novo Striker é o Dacia mais impressionante de sempre",
+     "motivo": "secção do jornal: motores",
+     "link": "https://www.publico.pt/2026/12/04/enter/noticia/novo-striker-dacia-impressionante-2197195"
+    },
+    {
+     "titulo": "Incidente em centro nuclear russo faz pelo menos cinco mortos",
+     "motivo": "secção do jornal: russia",
+     "link": "https://www.publico.pt/2026/12/04/mundo/noticia/incidente-centro-nuclear-russo-faz-menos-cinco-mortos-2197198"
+    },
+    {
+     "titulo": "Histórias à beira do fim: a BD singular de Xavier Almeida",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/04/culturaipsilon/critica/historias-beira-fim-bd-singular-xavier-almeida-2196779"
+    },
+    {
+     "titulo": "Mango Teen torna-se Rilly e é desenhada pela geração Z para a geração Z",
+     "motivo": "secção do jornal: moda",
+     "link": "https://www.publico.pt/2026/12/04/impar/noticia/mango-teen-tornase-rilly-desenhada-geracao-z-geracao-z-2197139"
+    },
     {
      "titulo": "Nova inversão de marcha: inspecções a motos já não serão obrigatórias em toda a UE",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://www.publico.pt/2026/12/04/politica/noticia/nova-inversao-marcha-inspeccoes-motos-ja-nao-serao-obrigatorias-ue-2197186"
-    },
-    {
-     "titulo": "Despertador: o resumo da manhã",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/04/newsletter/despertador"
-    },
-    {
-     "titulo": "Os perigos da legislação desportiva: o artigo walking dead",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/04/desporto/opiniao/perigos-legislacao-desportiva-artigo-walking-dead-2197177"
     }
    ]
   },
@@ -82,13 +92,13 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 15,
-   "aceites": 35,
-   "mais_recente": "2026-12-04T08:25+00:00",
+   "sem_categoria": 14,
+   "aceites": 36,
+   "mais_recente": "2026-12-04T09:02+00:00",
    "motivos": {
     "outro país": 2,
     "secção do jornal": 1,
-    "sem palavras de nenhuma categoria": 12
+    "sem palavras de nenhuma categoria": 11
    },
    "exemplos_fora": [
     {
@@ -203,7 +213,7 @@
    "antigas": 26,
    "sem_categoria": 1,
    "aceites": 23,
-   "mais_recente": "2026-12-04T08:29+00:00",
+   "mais_recente": "2026-12-04T08:59+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -215,35 +225,91 @@
     }
    ]
   },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "recebidas": 20,
+   "antigas": 0,
+   "sem_categoria": 6,
+   "aceites": 14,
+   "mais_recente": "2026-12-04T09:15+00:00",
+   "motivos": {
+    "outro país": 5,
+    "endereço": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "CEO da Nvidia teve autorização para aceder a segredos nucleares dos EUA",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/ceo-da-nvidia-teve-autorizacao-para-aceder-a-segredos-nucleares-dos-eua"
+    },
+    {
+     "titulo": "Cartoon SA 04-12-2026",
+     "motivo": "endereço: /cartoon",
+     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-04-12-2026"
+    },
+    {
+     "titulo": "Banco central chinês vai reforçar financiamento à IA",
+     "motivo": "outro país: chines",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/banco-central-chines-vai-reforcar-financiamento-a-ia"
+    },
+    {
+     "titulo": "Japão e EUA \"prontos a tomar medidas\" no mercado cambial após queda do iene",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/mercados/cambios/detalhe/japao-e-eua-prontos-a-tomar-medidas-no-mercado-cambial-apos-queda-do-iene"
+    },
+    {
+     "titulo": "Canadá admite fazer \"contra-ataque\" em resposta a ciberataques sofridos",
+     "motivo": "outro país: canada",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/canada-admite-fazer-contra-ataque-em-resposta-a-ciberataques-sofridos"
+    }
+   ]
+  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 9,
-   "mais_recente": "2026-12-04T08:58+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-04T09:59+00:00",
    "motivos": {
+    "título": 1,
     "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Espanha depois de Sánchez",
-     "motivo": "outro país: espanha",
-     "link": "https://jornaleconomico.sapo.pt/noticias/espanha-depois-de-sanchez/"
+     "titulo": "Pedro Santa Clara: “Portugal não é número dois do mundo em nada, nem no futebol, mas é numa área académica”",
+     "motivo": "título: futebol",
+     "link": "https://jornaleconomico.sapo.pt/noticias/pedro-santa-clara-portugal-nao-e-numero-dois-do-mundo-em-nada-nem-no-futebol-mas-e-numa-area-academica/"
+    },
+    {
+     "titulo": "EuroZoom: da Frontex ao apoio militar à Ucrânia",
+     "motivo": "outro país: ucrania",
+     "link": "https://jornaleconomico.sapo.pt/noticias/eurozoom-da-frontex-ao-apoio-militar-a-ucrania/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 7,
+   "recebidas": 13,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 6,
-   "mais_recente": "2026-12-04T08:52+00:00",
+   "sem_categoria": 3,
+   "aceites": 10,
+   "mais_recente": "2026-12-04T09:36+00:00",
    "motivos": {
-    "secção do jornal": 1
+    "secção do jornal": 2,
+    "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Rússia. Cinco mortos em incidente num centro nuclear",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/rssia-cinco-mortos-em-incidente-num-centro-nuclear"
+    },
+    {
+     "titulo": "CEO da Nvidia recebeu autorização para aceder a segredos nucleares dos Estados Unidos",
+     "motivo": "outro país: estados unidos",
+     "link": "https://www.dn.pt/internacional/ceo-da-nvidia-recebeu-autorizao-para-aceder-a-segredos-nucleares-dos-estados-unidos"
+    },
     {
      "titulo": "Eisenkot e parceiros prontos para formar \"um novo e melhor governo para Israel\" o mais \"breve possível\"",
      "motivo": "secção do jornal: internacional",
@@ -263,13 +329,23 @@
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
    "antigas": 582,
-   "sem_categoria": 15,
-   "aceites": 103,
-   "mais_recente": "2026-12-04T08:49+00:00",
+   "sem_categoria": 17,
+   "aceites": 101,
+   "mais_recente": "2026-12-04T09:25+00:00",
    "motivos": {
-    "outro país": 15
+    "outro país": 17
    },
    "exemplos_fora": [
+    {
+     "titulo": "Avaliação diz que projeto moçambicano pode ter 5,7 vezes mais gálio",
+     "motivo": "outro país: mocambicano",
+     "link": "https://www.noticiasaominuto.com/economia/3094377/avaliacao-diz-que-projeto-mocambicano-pode-ter-5-7-vezes-mais-galio#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Investimento em projetos turísticos em Moçambique sobe 31%",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3094368/investimento-em-projetos-turisticos-em-mocambique-sobe-31#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Japão extingue fundo de promoção cultural no estrangeiro após perdas",
      "motivo": "outro país: japao",
@@ -284,16 +360,6 @@
      "titulo": "Bolsa de Tóquio abre com Nikkei a ganhar 0,75%",
      "motivo": "outro país: toquio",
      "link": "https://www.noticiasaominuto.com/economia/3094290/bolsa-de-toquio-abre-com-nikkei-a-ganhar-0-75#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Angola e Namíbia avançam com parceria logística para petróleo e gás",
-     "motivo": "outro país: angola",
-     "link": "https://www.noticiasaominuto.com/mundo/3094217/angola-e-namibia-avancam-com-parceria-logistica-para-petroleo-e-gas#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Álvaro Rosa: Economia de Macau deve evoluir para ecossistema de inovação",
-     "motivo": "outro país: macau",
-     "link": "https://www.noticiasaominuto.com/economia/3094077/economia-de-macau-deve-evoluir-para-ecossistema-de-inovacao-alvaro-rosa#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -301,44 +367,40 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 27,
-   "aceites": 23,
-   "mais_recente": "2026-12-04T08:51+00:00",
+   "sem_categoria": 28,
+   "aceites": 22,
+   "mais_recente": "2026-12-04T09:33+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 16,
-    "outro país": 11
+    "outro país": 14,
+    "sem palavras de nenhuma categoria": 14
    },
    "exemplos_fora": [
     {
-     "titulo": "\"O sol será rei e senhor\" nos próximos dias, mas o tempo pode mudar antes do Natal",
+     "titulo": "Dez países europeus querem ser protegidos pelas armas nucleares de França",
+     "motivo": "outro país: franca",
+     "link": "https://cnnportugal.iol.pt/videos/dez-paises-europeus-querem-ser-protegidos-pelas-armas-nucleares-de-franca/6b1286570cf29f111c0f5b27"
+    },
+    {
+     "titulo": "Plataforma de Media Privados exige indemnização de 298 milhões à Meta",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/o-sol-sera-rei-e-senhor-nos-proximos-dias-mas-o-tempo-pode-mudar-antes-do-natal/6b1274ae0cf29f111c0f5b10"
+     "link": "https://cnnportugal.iol.pt/plataforma-de-media-privados/indemnizacao-298-3-milhoes/plataforma-de-media-privados-exige-indemnizacao-de-298-milhoes-a-meta/20261204/6b12882e0cf294b9345ecc04"
     },
     {
-     "titulo": "\"Nós já estamos em guerra, só não é assumido publicamente e oficialmente pelos políticos\"",
+     "titulo": "\"A guerra híbrida diz respeito a todos nós, mesmo aos portugueses\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/nos-ja-estamos-em-guerra-so-nao-e-assumido-publicamente-e-oficialmente-pelos-politicos/6b126dc40cf29f111c0f5b08"
+     "link": "https://cnnportugal.iol.pt/videos/a-guerra-hibrida-diz-respeito-a-todos-nos-mesmo-aos-portugueses/6b127b9c0cf22114c9129f0d"
     },
     {
-     "titulo": "Carros arrastados, casas inundadas e campos submersos: o El Niño deixa marcas na Califórnia e no México",
-     "motivo": "outro país: mexico",
-     "link": "https://cnnportugal.iol.pt/videos/carros-arrastados-casas-inundadas-e-campos-submersos-o-el-nino-deixa-marcas-na-california-e-no-mexico/6b12794c0cf2c0fc744b89b2"
+     "titulo": "Tudo o que se sabe sobre a explosão no centro russo de investigação de armas nucleares de Sarov que fez cinco mortos",
+     "motivo": "outro país: russo",
+     "link": "https://cnnportugal.iol.pt/sarov/centro-nuclear-federal/tudo-o-que-se-sabe-sobre-a-explosao-no-centro-russo-de-investigacao-de-armas-nucleares-de-sarov-que-fez-cinco-mortos/20261204/6b12851d0cf2c0fc744b89ca"
     },
     {
-     "titulo": "Exclusivo CNN: Jensen Huang teve acesso aos segredos nucleares dos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/jensen-huang/nvidia/exclusivo-cnn-jensen-huang-teve-acesso-aos-segredos-nucleares-dos-eua/20261204/6b126fad0cf294b9345ecbeb"
-    },
-    {
-     "titulo": "Fecharam cerca de 250 camas de cuidados continuados este ano",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/saude/cuidados-continuados/fecharam-cerca-de-250-camas-de-cuidados-continuados-este-ano/20261204/6b126ab30cf2c0fc744b89aa"
+     "titulo": "Acidente em cadeia envolve cerca de 50 veículos e faz quatro mortos em Itália",
+     "motivo": "outro país: italia",
+     "link": "https://cnnportugal.iol.pt/videos/acidente-em-cadeia-envolve-cerca-de-50-veiculos-e-faz-quatro-mortos-em-italia/6b1279e40cf22114c9129f0a"
     }
    ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
