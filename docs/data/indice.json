@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T18:01+00:00",
+ "atualizado": "2026-12-04T22:01+00:00",
  "hoje": "2026-12-04",
  "dias": [
   "2026-11-04",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 22,
+  "https://www.dn.pt/feed": 17,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,39 +53,17 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-04T17:33+00:00",
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-12-04T21:30+00:00",
    "motivos": {
-    "endereço": 2,
-    "outro país": 1,
-    "secção do jornal": 2
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Klay Thompson entrou no pódio dos triplos",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/04/desporto/noticia/klay-thompson-entrou-podio-triplos-2197261"
-    },
-    {
-     "titulo": "França expulsa Andreas Malm, detido na véspera de conferência na Sorbonne",
-     "motivo": "outro país: franca",
-     "link": "https://www.publico.pt/2026/12/04/azul/noticia/franca-expulsa-andreas-malm-detido-vespera-conferencia-sorbonne-2197256"
-    },
-    {
-     "titulo": "Rui Costa questiona coerência de André Villas-Boas e recorda violação de emails",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/04/desporto/noticia/rui-costa-questiona-coerencia-andre-villasboas-recorda-violacao-emails-2197269"
-    },
-    {
-     "titulo": "Com acordo Mercosul-UE, exportações do Brasil crescem mais para Europa que para China",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.publico.pt/2026/12/04/publico-brasil/noticia/acordo-mercosulue-exportacoes-brasil-crescem-europa-china-2197262"
-    },
-    {
-     "titulo": "O Festival da Canção mudou as regras: acabam as semifinais e canções são de livre submissão",
-     "motivo": "secção do jornal: televisao",
-     "link": "https://www.publico.pt/2026/12/04/culturaipsilon/noticia/festival-cancao-mudou-regras-acabam-semifinais-cancoes-sao-livre-submissao-2197233"
+     "titulo": "No Escuro. Sobre Conversa-Açorda de Miguel Góis: “Menos cómicos, mais cinema”",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/12/04/video/escuro-conversa-acorda-menos-comicos-mais-cinema-20261204-163228"
     }
    ]
   },
@@ -93,49 +71,49 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 18,
-   "aceites": 32,
-   "mais_recente": "2026-12-04T17:42+00:00",
+   "sem_categoria": 20,
+   "aceites": 30,
+   "mais_recente": "2026-12-04T19:51+00:00",
    "motivos": {
-    "outro país": 5,
     "secção do jornal": 8,
-    "sem palavras de nenhuma categoria": 5
+    "sem palavras de nenhuma categoria": 5,
+    "outro país": 7
    },
    "exemplos_fora": [
+    {
+     "titulo": "Governo russo quer aumentar em 30% pagamento a quem for combater na Ucrânia",
+     "motivo": "secção do jornal: russia",
+     "link": "https://expresso.pt/russia/2026-12-04-governo-russo-quer-aumentar-em-30-pagamento-a-quem-for-combater-na-ucrania-fe4eeb27"
+    },
+    {
+     "titulo": "Que mudanças vão marcar a banca portuguesa nos próximos anos?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/iniciativaseprodutos/projetos-expresso/2026-12-04-que-mudancas-vao-marcar-a-banca-portuguesa-nos-proximos-anos--f685efdf"
+    },
+    {
+     "titulo": "Diretor de reserva no Quénia detido após autoridades encontrarem presas de elefante, armas e uma pele de leão",
+     "motivo": "outro país: quenia",
+     "link": "https://expresso.pt/sustentabilidade/ambiente/2026-12-04-diretor-de-reserva-no-quenia-detido-apos-autoridades-encontrarem-presas-de-elefante-armas-e-uma-pele-de-leao-e1aa534a"
+    },
+    {
+     "titulo": "Primeiro a confirmação americana, depois as suspeitas sobre a Rússia e a China: a corrida ao armamento no espaço \"está em curso\"",
+     "motivo": "outro país: china",
+     "link": "https://expresso.pt/sociedade/ciencia/espaco/2026-12-04-primeiro-a-confirmacao-americana-depois-as-suspeitas-sobre-a-russia-e-a-china-a-corrida-ao-armamento-no-espaco-esta-em-curso-18b8834d"
+    },
     {
      "titulo": "Pink Floyd divulgam raridade para celebrar 50 anos do dia em que puseram um porco a voar nos céus de Londres",
      "motivo": "outro país: londres",
      "link": "https://expresso.pt/blitz/noticias/2026-12-04-pink-floyd-divulgam-raridade-para-celebrar-50-anos-do-dia-em-que-puseram-um-porco-a-voar-nos-ceus-de-londres-5449f4b5"
-    },
-    {
-     "titulo": "\"Encenação grosseira\" e \"propaganda\": França e Reino Unido negam alegação russa de suposto telefonema entre Macron e Burnham",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-04-encenacao-grosseira-e-propaganda-franca-e-reino-unido-negam-alegacao-russa-de-suposto-telefonema-entre-macron-e-burnham-fc4f1f00"
-    },
-    {
-     "titulo": "Indígenas eram expostos em \"zoológicos humanos”: França devolve restos mortais de seis pessoas que morreram em Paris no século XIX",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-04-franca-devolve-restos-mortais-de-seis-indigenas-que-morreram-em-paris-no-seculo-xix-enquanto-eram-expostos-em-zoologicos-humanos-93470981"
-    },
-    {
-     "titulo": "“O direito canónico não deve ser utilizado como escudo para evitar a justiça civil”: Vaticano critica resposta da Igreja aos casos de abuso",
-     "motivo": "outro país: vaticano",
-     "link": "https://expresso.pt/religiao/2026-12-04-o-direito-canonico-nao-deve-ser-utilizado-como-escudo-para-evitar-a-justica-civil-vaticano-critica-resposta-da-igreja-aos-casos-de-abuso-8b60a6b6"
-    },
-    {
-     "titulo": "Jensen Huang teve autorização para aceder a segredos nucleares dos Estados Unidos",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-04-jensen-huang-teve-autorizacao-para-aceder-a-segredos-nucleares-dos-estados-unidos-10197217"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 21,
+   "antigas": 24,
    "sem_categoria": 2,
-   "aceites": 27,
-   "mais_recente": "2026-12-04T16:17+00:00",
+   "aceites": 24,
+   "mais_recente": "2026-12-04T21:38+00:00",
    "motivos": {
     "secção do jornal": 2
    },
@@ -155,14 +133,19 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 5,
-   "sem_categoria": 10,
+   "antigas": 4,
+   "sem_categoria": 11,
    "aceites": 35,
-   "mais_recente": "2026-12-04T16:24+00:00",
+   "mais_recente": "2026-12-04T21:19+00:00",
    "motivos": {
-    "outro país": 10
+    "outro país": 11
    },
    "exemplos_fora": [
+    {
+     "titulo": "Mercado de trabalho dos EUA com corte inesperado de 6.000 postos de trabalho",
+     "motivo": "outro país: eua",
+     "link": "https://www.rtp.pt/noticias/economia/mercado-de-trabalho-dos-eua-com-corte-inesperado-de-6-000-postos-de-trabalho_n1783387"
+    },
     {
      "titulo": "Donald Trump critica subida dos custos da dívida dos EUA",
      "motivo": "outro país: eua",
@@ -182,11 +165,6 @@
      "titulo": "Moçambique procura solução para défice financeiro de 40% do censo de 2027",
      "motivo": "outro país: mocambique",
      "link": "https://www.rtp.pt/noticias/economia/mocambique-procura-solucao-para-defice-financeiro-de-40-do-censo-de-2027_n1783261"
-    },
-    {
-     "titulo": "Japão e EUA concordam vigiar evolução do mercado cambial após queda do iene",
-     "motivo": "outro país: eua",
-     "link": "https://www.rtp.pt/noticias/economia/japao-e-eua-concordam-vigiar-evolucao-do-mercado-cambial-apos-queda-do-iene_n1783258"
     }
    ]
   },
@@ -194,21 +172,36 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 50,
-   "mais_recente": "2026-12-04T16:17+00:00"
+   "sem_categoria": 1,
+   "aceites": 49,
+   "mais_recente": "2026-12-04T21:42+00:00",
+   "motivos": {
+    "título": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Penas de prisão efetiva para quatro adeptos de Sporting",
+     "motivo": "título: sporting",
+     "link": "https://www.rtp.pt/noticias/pais/penas-de-prisao-efetiva-para-quatro-adeptos-de-sporting_v1783472"
+    }
+   ]
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 32,
-   "sem_categoria": 1,
-   "aceites": 17,
-   "mais_recente": "2026-12-04T15:04+00:00",
+   "antigas": 30,
+   "sem_categoria": 2,
+   "aceites": 18,
+   "mais_recente": "2026-12-04T21:33+00:00",
    "motivos": {
-    "outro país": 1
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Cabo Verde entrega candidatura do Tarrafal a Património Mundial em janeiro",
+     "motivo": "outro país: cabo verde",
+     "link": "https://www.rtp.pt/noticias/cultura/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377"
+    },
     {
      "titulo": "Ritual Yaokwa de povo indígena brasileiro classificado Património Imaterial da UNESCO",
      "motivo": "outro país: brasileiro",
@@ -222,11 +215,22 @@
    "antigas": 0,
    "sem_categoria": 4,
    "aceites": 16,
-   "mais_recente": "2026-12-04T17:18+00:00",
+   "mais_recente": "2026-12-04T21:21+00:00",
    "motivos": {
-    "outro país": 4
+    "outro país": 3,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Países europeus estarão a usar Roman Abramovich para entrar em contacto com Putin",
+     "motivo": "outro país: putin",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/paises-europeus-estarao-a-usar-roman-abramovich-para-entrar-em-contacto-com-putin"
+    },
+    {
+     "titulo": "Fórum Económico Mundial elege por unanimidade Lagarde como presidente",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/forum-economico-mundial-elege-por-unanimidade-lagarde-como-presidente"
+    },
     {
      "titulo": "Trump diz não esperar participação de Putin na cimeira do G20 em Miami",
      "motivo": "outro país: trump",
@@ -236,16 +240,6 @@
      "titulo": "Economia dos EUA perde 6 mil empregos em novembro após revisões em forte baixa",
      "motivo": "outro país: eua",
      "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/economia-dos-eua-perde-6-mil-empregos-em-novembro-apos-revisoes-em-forte-baixa"
-    },
-    {
-     "titulo": "Mais do que uma mudança de ciclo em Espanha",
-     "motivo": "outro país: espanha",
-     "link": "https://www.jornaldenegocios.pt/opiniao/colunistas/joao-borges-assuncao/detalhe/mais-do-que-uma-mudanca-de-ciclo-em-espanha"
-    },
-    {
-     "titulo": "Reino Unido pede à Europa mais pressão sobre frota fantasma russa",
-     "motivo": "outro país: russa",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/reino-unido-pede-a-europa-mais-pressao-sobre-frota-fantasma-russa"
     }
    ]
   },
@@ -253,73 +247,77 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-04T17:57+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-04T21:59+00:00",
    "motivos": {
-    "outro país": 2
+    "outro país": 2,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Promptly Health cria empresa no Reino Unido para fazer “maior rede de investigação em saúde” no país",
-     "motivo": "outro país: reino unido",
-     "link": "https://jornaleconomico.sapo.pt/noticias/promptly-health-cria-empresa-no-reino-unido-para-fazer-maior-rede-de-investigacao-em-saude-no-pais/"
+     "titulo": "Países europeus recorrem a Roman Abramovich para contactar Putin",
+     "motivo": "outro país: putin",
+     "link": "https://jornaleconomico.sapo.pt/noticias/paises-europeus-recorrem-a-roman-abramovich-para-contactar-putin/"
     },
     {
-     "titulo": "Rússia arrisca regresso à crise de 1998 com petróleo a cair",
-     "motivo": "outro país: russia",
-     "link": "https://jornaleconomico.sapo.pt/noticias/russia-arrisca-regresso-a-crise-de-1998-com-petroleo-a-cair/"
+     "titulo": "Lagarde escolhida como presidente do Fórum Económico Mundial",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/lagarde-escolhida-como-presidente-do-forum-economico-mundial/"
+    },
+    {
+     "titulo": "“A Arte da Guerra”: “O PP espanhol conseguiu uma derrota com sabor a vitória”",
+     "motivo": "outro país: espanhol",
+     "link": "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-o-pp-espanhol-conseguiu-uma-derrota-com-sabor-a-vitoria/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 22,
+   "recebidas": 17,
    "antigas": 0,
-   "sem_categoria": 10,
-   "aceites": 12,
-   "mais_recente": "2026-12-04T17:31+00:00",
+   "sem_categoria": 8,
+   "aceites": 9,
+   "mais_recente": "2026-12-04T21:37+00:00",
    "motivos": {
-    "secção do jornal": 5,
-    "endereço": 2,
-    "outro país": 2,
-    "secção Mundo, sem ligação a Portugal": 1
+    "secção do jornal": 4,
+    "endereço": 4
    },
    "exemplos_fora": [
     {
-     "titulo": "Lula acusa UE de protecionismo injustificável contra produtos do Mercosul",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/lula-acusa-ue-de-protecionismo-injustificvel-contra-produtos-do-mercosul"
-    },
-    {
-     "titulo": "Francisco Neto acredita na reviravolta: \"Temos 90 minutos para recuperar\"",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/francisco-neto-acredita-na-reviravolta-temos-90-minutos-para-recuperar"
-    },
-    {
-     "titulo": "Rui Costa responde a Villas-Boas e lembra caso dos e-mails: \"O contrato com a NOS estava nos e-mails roubados\"",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/rui-costa-responde-a-villas-boas-e-lembra-caso-dos-e-mails-o-contrato-com-a-nos-estava-nos-emails-roubados"
-    },
-    {
-     "titulo": "Exportações brasileiras para a Europa crescem o dobro das destinadas à China",
-     "motivo": "outro país: china",
-     "link": "https://dnbrasil.dn.pt/negcios-br/exportaes-brasileiras-para-a-europa-crescem-o-dobro-do-que-para-a-china"
-    },
-    {
-     "titulo": "I Liga: Farioli exige ao FC Porto concentração de final da 'Champions' nos Açores",
+     "titulo": "Cristiano Ronaldo marca na vitória do Al Nassr sobre Al Qadisiah na Liga saudita e fica a 12 golos dos 1000",
      "motivo": "secção do jornal: desporto",
-     "link": "https://www.dn.pt/11x11/i-liga-farioli-exige-ao-fc-porto-concentrao-de-final-da-champions-nos-aores"
+     "link": "https://www.dn.pt/11x11/cristiano-ronaldo-marca-na-vitria-do-al-nassr-sobre-al-qadisiah-na-liga-saudita-e-fica-a-12-golos-dos-1000"
+    },
+    {
+     "titulo": "Ex-conselheiro de Trump condenado a seis meses de prisão por partilhar dados classificados",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/ex-conselheiro-de-trump-condenado-a-seis-meses-de-priso-por-partilhar-dados-classificados"
+    },
+    {
+     "titulo": "Liga sobe o tom com o Benfica: \"Interesses particulares\" não podem prevalecer",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/liga-sobe-o-tom-com-o-benfica-interesses-particulares-no-podem-prevalecer"
+    },
+    {
+     "titulo": "Quatro adeptos ligados ao movimento ultra do Sporting condenados a prisão efetiva",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/quatro-adeptos-ligados-ao-movimento-ultra-do-sporting-condenados-a-priso-efetiva"
+    },
+    {
+     "titulo": "COP aprova alterações para reforçar apoio à recuperação de instalações desportivas",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/cop-aprova-alteraes-para-reforar-apoio-recuperao-de-instalaes-desportivas"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 654,
+   "antigas": 660,
    "sem_categoria": 1,
-   "aceites": 45,
-   "mais_recente": "2026-12-04T17:47+00:00",
+   "aceites": 39,
+   "mais_recente": "2026-12-04T21:45+00:00",
    "motivos": {
     "endereço": 1
    },
@@ -334,10 +332,10 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 582,
+   "antigas": 584,
    "sem_categoria": 20,
-   "aceites": 98,
-   "mais_recente": "2026-12-04T17:29+00:00",
+   "aceites": 96,
+   "mais_recente": "2026-12-04T21:47+00:00",
    "motivos": {
     "outro país": 20
    },
@@ -375,37 +373,37 @@
    "antigas": 0,
    "sem_categoria": 40,
    "aceites": 10,
-   "mais_recente": "2026-12-04T17:14+00:00",
+   "mais_recente": "2026-12-04T21:52+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 22,
-    "outro país": 13,
-    "título": 5
+    "outro país": 16,
+    "sem palavras de nenhuma categoria": 21,
+    "título": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "A resiliência comunitária em tempo de crise. Do improviso ao planeamento",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/resiliencia-comunitaria/planeamento-familiar/mario-alvares-a-resiliencia-comunitaria-em-tempo-de-crise-do-improviso-ao-planeamento/20261204/6b12f5100cf294b9345ecdb0"
-    },
-    {
-     "titulo": "Armazéns, campos de treino, blocos de apartamentos: Rússia alarga instalações militares junto à Finlândia",
+     "titulo": "\"A Rússia é extraordinariamente competente a espalhar desinformação\"",
      "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/guerra/russia/armazens-campos-de-treino-blocos-de-apartamentos-russia-alarga-instalacoes-militares-junto-a-finlandia/20261204/6b12cf1b0cf29f111c0f5c97"
+     "link": "https://cnnportugal.iol.pt/videos/a-russia-e-extraordinariamente-competente-a-espalhar-desinformacao/6b13193c0cf22114c912a13b"
     },
     {
-     "titulo": "Benfica parte para a Madeira com 24 jogadores e incentivos dos adeptos",
-     "motivo": "título: benfica",
-     "link": "https://cnnportugal.iol.pt/videos/benfica-parte-para-a-madeira-com-24-jogadores-e-incentivos-dos-adeptos/6b12ef780cf29f111c0f5cf1"
+     "titulo": "\"A Rússia não está interessada em negociações de paz neste momento\"",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/videos/a-russia-nao-esta-interessada-em-negociacoes-de-paz-neste-momento/6b13198f0cf29f111c0f5d65"
     },
     {
-     "titulo": "Ucrânia abre o acesso a armas russas capturadas a 450 empresas estrangeiras",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/ucrania/trophylab/ucrania-abre-o-acesso-a-armas-russas-capturadas-a-450-empresas-estrangeiras/20261204/6b12e0770cf29f111c0f5cc9"
+     "titulo": "Estudante britânico inspirou-se na série \"Dexter\" para cometer um brutal homicídio. Foi condenado a prisão perpétua",
+     "motivo": "outro país: britanico",
+     "link": "https://cnnportugal.iol.pt/dexter/prisao-perpetua/estudante-britanico-inspirou-se-na-serie-dexter-para-cometer-um-brutal-homicidio-foi-condenado-a-prisao-perpetua/20261204/6b1311e90cf29f111c0f5d55"
     },
     {
-     "titulo": "\"Temos de estar com a corrente bem ligada\"",
+     "titulo": "Supremo Tribunal dos EUA mantém execução por fuzilamento de Nidal Hasan",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/nidal-hasan/execucao-por-fuzilamento/supremo-tribunal-dos-eua-mantem-execucao-por-fuzilamento-de-nidal-hasan/20261204/6b131d160cf2c0fc744b8bec"
+    },
+    {
+     "titulo": "Primeiro Comando da Capital amplia presença internacional em 36 países e avança em África",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/temos-de-estar-com-a-corrente-bem-ligada/6b12ec440cf29f111c0f5ce1"
+     "link": "https://cnnportugal.iol.pt/primeiro-comando-da-capital/pcc-36-paises/primeiro-comando-da-capital-amplia-presenca-internacional-em-36-paises-e-avanca-em-africa/20261204/6b13209b0cf29f111c0f5d74"
     }
    ]
   }
