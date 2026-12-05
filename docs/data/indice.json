@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T12:02+00:00",
+ "atualizado": "2026-12-05T15:01+00:00",
  "hoje": "2026-12-05",
  "dias": [
   "2026-11-05",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 7,
+  "https://www.dn.pt/feed": 20,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,38 +53,34 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-05T11:44+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-05T14:38+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 1,
-    "secção do jornal": 4
+    "secção do jornal": 2,
+    "outro país": 1,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Cinco restaurantes para provar de que é feita a gastronomia madeirense",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/05/fugas/reportagem/cinco-restaurantes-provar-gastronomia-madeirense-2196747"
-    },
-    {
-     "titulo": "D. Virgílio Antunes: “As questões de um país não se resolvem nas acampadas”",
+     "titulo": "Carros arrastados, casas inundadas e dezenas de feridos em São Miguel",
      "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/05/video/d-virgilio-antunes-questoes-pais-nao-resolvem-acampadas-20261204-192322"
+     "link": "https://www.publico.pt/2026/12/05/video/13-feridos-23-desalojados-devido-mau-tempo-sao-miguel-20261205-142108"
     },
     {
-     "titulo": "Tesla lidera nas vendas em Portugal e deverá ver aprovada a “condução autónoma” na Europa",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/05/enter/podcast/tesla-lidera-vendas-portugal-devera-aprovada-conducao-autonoma-europa-2197313"
+     "titulo": "Ataque a mina de ouro no Paquistão causa pelo menos cinco mortos",
+     "motivo": "outro país: paquistao",
+     "link": "https://www.publico.pt/2026/12/05/mundo/noticia/ataque-mina-ouro-paquistao-causa-menos-cinco-mortos-2197351"
     },
     {
-     "titulo": "Human Rights Watch classifica como “barbárie” a execução de Nidal Hasan por pelotão fuzilamento",
-     "motivo": "secção do jornal: eua",
-     "link": "https://www.publico.pt/2026/12/05/mundo/noticia/human-rights-watch-classifica-barbarie-execucao-nidal-hasan-pelotao-fuzilamento-2197334"
+     "titulo": "Chefe do MI6 alerta para riscos “potencialmente catastróficos” da IA",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/05/mundo/noticia/chefe-mi6-alerta-riscos-potencialmente-catastroficos-ia-2197347"
     },
     {
-     "titulo": "Do Évora-Elvas à Linha do Oeste: não dá para acreditar nos prazos das obras ferroviárias",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/05/economia/podcast/evoraelvas-linha-oeste-nao-acreditar-prazos-obras-ferroviarias-2197329"
+     "titulo": "“Presidente da Argentina é desequilibrado e faz palhaçada”, diz embaixador brasileiro",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.publico.pt/2026/12/05/publico-brasil/noticia/presidente-argentina-desequilibrado-faz-palhacada-embaixador-brasileiro-2197343"
     }
    ]
   },
@@ -92,15 +88,20 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 18,
-   "aceites": 32,
-   "mais_recente": "2026-12-05T11:48+00:00",
+   "sem_categoria": 17,
+   "aceites": 33,
+   "mais_recente": "2026-12-05T13:30+00:00",
    "motivos": {
     "secção do jornal": 9,
     "sem palavras de nenhuma categoria": 3,
-    "outro país": 6
+    "outro país": 5
    },
    "exemplos_fora": [
+    {
+     "titulo": "Ucrânia: Mais de 600 mil soldados russos mortos desde o início da guerra",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-05-ucrania-mais-de-600-mil-soldados-russos-mortos-desde-o-inicio-da-guerra-895a7bc6"
+    },
     {
      "titulo": "Inimigo Público acaba no Expresso em papel e passa a ser uma tenda nos Restauradores",
      "motivo": "secção do jornal: inimigo publico",
@@ -120,11 +121,6 @@
      "titulo": "Fazemos, mas preferíamos não: Ricardo Araújo Pereira confessa-se diminuto, Pedro Mexia considera-se ganhador, e João Miguel Tavares declara-",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/podcasts/governo-sombra/2026-12-05-fazemos-mas-preferiamos-nao-22e0b7c3"
-    },
-    {
-     "titulo": "Ana França: “Em Kiev, as sirenes já não chegam a tempo de as pessoas procurarem abrigo. Vive-se cada vez mais debaixo da terra. Psicologicam",
-     "motivo": "outro país: kiev",
-     "link": "https://expresso.pt/podcasts/expresso-da-meia-noite/2026-12-05-ana-franca-em-kiev-as-sirenes-ja-nao-chegam-a-tempo-de-as-pessoas-procurarem-abrigo.-vive-se-cada-vez-mais-debaixo-da-terra-76eecee0"
     }
    ]
   },
@@ -134,7 +130,7 @@
    "antigas": 27,
    "sem_categoria": 1,
    "aceites": 22,
-   "mais_recente": "2026-12-04T21:38+00:00",
+   "mais_recente": "2026-12-05T13:29+00:00",
    "motivos": {
     "secção do jornal": 1
    },
@@ -190,7 +186,7 @@
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 49,
-   "mais_recente": "2026-12-05T11:53+00:00",
+   "mais_recente": "2026-12-05T14:40+00:00",
    "motivos": {
     "título": 1
    },
@@ -205,12 +201,12 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 32,
-   "sem_categoria": 4,
-   "aceites": 14,
-   "mais_recente": "2026-12-05T08:25+00:00",
+   "antigas": 36,
+   "sem_categoria": 3,
+   "aceites": 11,
+   "mais_recente": "2026-12-05T13:46+00:00",
    "motivos": {
-    "outro país": 4
+    "outro país": 3
    },
    "exemplos_fora": [
     {
@@ -221,17 +217,12 @@
     {
      "titulo": "Roger Waters fará concerto na cerimónia de posse de Lula da Silva em 2027",
      "motivo": "outro país: lula",
-     "link": "https://www.rtp.pt/noticias/brasil-2026/roger-waters-fara-concerto-na-cerimonia-de-posse-de-lula-da-silva-em-2027_n1783496"
+     "link": "https://www.rtp.pt/noticias/cultura/roger-waters-fara-concerto-na-cerimonia-de-posse-de-lula-da-silva-em-2027_n1783496"
     },
     {
      "titulo": "Cabo Verde entrega candidatura do Tarrafal a Património Mundial em janeiro",
      "motivo": "outro país: cabo verde",
      "link": "https://www.rtp.pt/noticias/cultura/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377"
-    },
-    {
-     "titulo": "Ritual Yaokwa de povo indígena brasileiro classificado Património Imaterial da UNESCO",
-     "motivo": "outro país: brasileiro",
-     "link": "https://www.rtp.pt/noticias/cultura/ritual-yaokwa-de-povo-indigena-brasileiro-classificado-patrimonio-imaterial-da-unesco_n1783092"
     }
    ]
   },
@@ -239,13 +230,19 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 18,
-   "mais_recente": "2026-12-05T11:31+00:00",
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-05T14:56+00:00",
    "motivos": {
+    "secção do jornal": 1,
     "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Wilde: do café ao cocktail, numa só morada",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.jornaldenegocios.pt/weekend/gastronomia/detalhe/wilde-do-cafe-ao-cocktail-numa-so-morada"
+    },
     {
      "titulo": "Trump escolhe embaixador na ONU para porta-voz da Casa Branca",
      "motivo": "outro país: trump",
@@ -264,54 +261,70 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 8,
-   "mais_recente": "2026-12-05T11:40+00:00",
-   "motivos": {
-    "secção do jornal": 1,
-    "outro país": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Kremlin confirma ausência de Putin na cimeira do G20 em Miami",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/kremlin-confirma-ausencia-de-putin-na-cimeira-do-g20-em-miami/"
-    },
-    {
-     "titulo": "Irão e Paquistão tentam relançar negociações de paz com EUA",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/irao-e-paquistao-tentam-relancar-negociacoes-de-paz-com-eua/"
-    }
-   ]
-  },
-  "https://www.dn.pt/feed": {
-   "fonte": "Diário de Notícias",
-   "recebidas": 7,
-   "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 5,
-   "mais_recente": "2026-12-05T11:36+00:00",
+   "mais_recente": "2026-12-05T14:53+00:00",
    "motivos": {
     "secção do jornal": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Trump concede perdão póstumo a ícone do jazz norte-americano Billie Holiday",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/trump-concede-perdo-pstumo-a-cone-do-jazz-norte-americano-billie-holiday"
+     "titulo": "Mais de 600 mil soldados russos mortos na guerra, diz MI6",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/mais-de-600-mil-soldados-russos-mortos-na-guerra-diz-mi6/"
     },
     {
-     "titulo": "Trump nomeia embaixador na ONU Mike Waltz porta-voz da Casa Branca",
+     "titulo": "Kremlin confirma ausência de Putin na cimeira do G20 em Miami",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/kremlin-confirma-ausencia-de-putin-na-cimeira-do-g20-em-miami/"
+    }
+   ]
+  },
+  "https://www.dn.pt/feed": {
+   "fonte": "Diário de Notícias",
+   "recebidas": 20,
+   "antigas": 0,
+   "sem_categoria": 9,
+   "aceites": 11,
+   "mais_recente": "2026-12-05T14:04+00:00",
+   "motivos": {
+    "secção do jornal": 7,
+    "outro país": 1,
+    "endereço": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Chefe do MI6 alerta para \"mundo de não-paz\" em 2027 marcado por ciberataques, sabotagem russa e riscos da IA",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/trump-nomeia-embaixador-na-onu-mike-waltz-porta-voz-da-casa-branca"
+     "link": "https://www.dn.pt/internacional/chefe-do-mi6-alerta-para-mundo-de-no-paz-em-2027-marcado-por-ciberataques-sabotagem-russa-e-riscos-da-ia"
+    },
+    {
+     "titulo": "A Índia é muito Ciência e Tecnologia",
+     "motivo": "outro país: india",
+     "link": "https://www.dn.pt/opiniao-dn/a-ndia-muito-cincia-e-tecnologia"
+    },
+    {
+     "titulo": "No Palácio de Buckingham disseram-lhe para renunciar à fé católica. Em vez disso, Burnham mudou a lei",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/no-palcio-de-buckingham-disseram-lhe-para-renunciar-f-catlica-em-vez-disso-burnham-mudou-a-lei"
+    },
+    {
+     "titulo": "Abel procura 13.º título da carreira no domingo e estabelece-se como quinto melhor português após terceira Libertadores",
+     "motivo": "secção do jornal: desporto",
+     "link": "https://www.dn.pt/11x11/abel-procura-13-ttulo-da-carreira-no-domingo-e-estabelece-se-como-quinto-melhor-portugus-aps-terceira-libertadores"
+    },
+    {
+     "titulo": "Edite Fernandes: “Diria que o meu recorde ainda vai demorar algum tempo a ser batido”",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/edite-fernandes-diria-que-o-meu-recorde-ainda-vai-demorar-algum-tempo-a-ser-batido"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 661,
+   "antigas": 666,
    "sem_categoria": 1,
-   "aceites": 38,
-   "mais_recente": "2026-12-05T11:54+00:00",
+   "aceites": 33,
+   "mais_recente": "2026-12-05T13:36+00:00",
    "motivos": {
     "endereço": 1
    },
@@ -326,9 +339,9 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 603,
+   "antigas": 614,
    "sem_categoria": 16,
-   "aceites": 81,
+   "aceites": 70,
    "mais_recente": "2026-12-05T10:59+00:00",
    "motivos": {
     "outro país": 16
@@ -365,39 +378,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 37,
-   "aceites": 13,
-   "mais_recente": "2026-12-05T11:34+00:00",
+   "sem_categoria": 29,
+   "aceites": 21,
+   "mais_recente": "2026-12-05T14:41+00:00",
    "motivos": {
-    "outro país": 17,
-    "sem palavras de nenhuma categoria": 18,
-    "título": 2
+    "sem palavras de nenhuma categoria": 14,
+    "outro país": 15
    },
    "exemplos_fora": [
     {
-     "titulo": "A Rússia tenta \"subjugar a população civil para que esta pressione as autoridades governamentais a aceitar uma rendição\"",
+     "titulo": "Atirador de Fort Hood vai mesmo ser fuzilado hoje, depois de ver negado o último recurso judicial",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/nidal-hasan/fort-hood/atirador-de-fort-hood-vai-mesmo-ser-fuzilado-hoje-depois-de-ver-negado-o-ultimo-recurso-judicial/20261205/6b1422810cf22114c912a1ee"
+    },
+    {
+     "titulo": "Quase 50 anos depois, porque continua o F-16 a ser um dos caças mais utilizados do mundo?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/quase-50-anos-depois-porque-continua-o-f-16-a-ser-um-dos-cacas-mais-utilizados-do-mundo/6b1414780cf29f111c0f5e1c"
+    },
+    {
+     "titulo": "\"Não tenho nada. A minha vida está desgraçada\": fugiu com o filho quando a água invadiu a casa nos Açores",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/nao-tenho-nada-a-minha-vida-esta-desgracada-fugiu-com-o-filho-quando-a-agua-invadiu-a-casa-nos-acores/6b1400580cf29f111c0f5e02"
+    },
+    {
+     "titulo": "Daniel Tércio vence prémio literário Armando Baptista-Bastos 2026",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/daniel-tercio/premio-literario/daniel-tercio-vence-premio-literario-armando-baptista-bastos-2026/20261205/6b1403f70cf29f111c0f5e08"
+    },
+    {
+     "titulo": "Rússia está a cometer \"crimes de guerra uns atrás dos outros\" e os ataques \"começam a ser banalizados\"",
      "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/a-russia-tenta-subjugar-a-populacao-civil-para-que-esta-pressione-as-autoridades-governamentais-a-aceitar-uma-rendicao/6b13f56e0cf2c0fc744b8c8e"
-    },
-    {
-     "titulo": "Dezenas de viaturas arrastadas e habitações inundadas na Lagoa, Açores",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/inundacoes-lagoa/viaturas-arrastadas/dezenas-de-viaturas-arrastadas-e-habitacoes-inundadas-na-lagoa-acores/20261205/6b13f1c20cf22114c912a1b7"
-    },
-    {
-     "titulo": "É melhor fazer várias caminhadas curtas ou uma caminhada longa?",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/caminhadas-curtas/caminhada-longa/e-melhor-fazer-varias-caminhadas-curtas-ou-uma-caminhada-longa/20261205/6b0bea4a0cf22114c912955c"
-    },
-    {
-     "titulo": "Espirros, nariz a pingar e comichão nos olhos: quando é que uma alergia se torna preocupante?",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/espirros-nariz-a-pingar-e-comichao-nos-olhos-quando-e-que-uma-alergia-se-torna-preocupante/6b13e5830cf22114c912a1a4"
-    },
-    {
-     "titulo": "Ainda não fez as compras de Natal? Veja como gastar menos e evitar excessos",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/ainda-nao-fez-as-compras-de-natal-veja-como-gastar-menos-e-evitar-excessos/6b13e3840cf294b9345ece7c"
+     "link": "https://cnnportugal.iol.pt/videos/russia-esta-a-cometer-crimes-de-guerra-uns-atras-dos-outros-e-os-ataques-comecam-a-ser-banalizados/6b13fc170cf29f111c0f5dff"
     }
    ]
   }
