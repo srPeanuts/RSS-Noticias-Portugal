@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T09:01+00:00",
+ "atualizado": "2026-12-05T10:01+00:00",
  "hoje": "2026-12-05",
  "dias": [
   "2026-11-05",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 0,
+  "https://www.dn.pt/feed": 1,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,13 +53,25 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 9,
-   "mais_recente": "2026-12-05T08:01+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-05T08:52+00:00",
    "motivos": {
+    "sem palavras de nenhuma categoria": 1,
+    "outro país": 1,
     "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Madeira passo a passo: uma ilha para descobrir a pé",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/05/fugas/noticia/madeira-passo-passo-ilha-descobrir-pe-2196181"
+    },
+    {
+     "titulo": "Trump escolhe Michael Waltz, ex-conselheiro e embaixador na ONU, para porta-voz da Casa Branca",
+     "motivo": "outro país: trump",
+     "link": "https://www.publico.pt/2026/12/05/mundo/noticia/trump-escolhe-michael-waltz-exconselheiro-embaixador-onu-portavoz-casa-branca-2197330"
+    },
     {
      "titulo": "Dupla gaúcha aposta em receita de hambúrguer feito na lenha no Lumiar",
      "motivo": "secção do jornal: gastronomia",
@@ -110,23 +122,18 @@
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 25,
-   "sem_categoria": 2,
-   "aceites": 23,
+   "antigas": 27,
+   "sem_categoria": 1,
+   "aceites": 22,
    "mais_recente": "2026-12-04T21:38+00:00",
    "motivos": {
-    "secção do jornal": 2
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
      "titulo": "Portugal assina com a Finlândia acordo de cooperação na área da defesa",
      "motivo": "secção do jornal: mundo",
      "link": "https://www.rtp.pt/noticias/mundo/portugal-assina-com-a-finlandia-acordo-de-cooperacao-na-area-da-defesa_n1783302"
-    },
-    {
-     "titulo": "\"Absolutamente falsas\". Sánchez nega acusações da polícia espanhola",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/absolutamente-falsas-sanchez-nega-acusacoes-da-policia-espanhola_n1783086"
     }
    ]
   },
@@ -174,7 +181,7 @@
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 49,
-   "mais_recente": "2026-12-05T08:27+00:00",
+   "mais_recente": "2026-12-05T09:55+00:00",
    "motivos": {
     "título": 1
    },
@@ -189,9 +196,9 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 31,
+   "antigas": 32,
    "sem_categoria": 4,
-   "aceites": 15,
+   "aceites": 14,
    "mais_recente": "2026-12-05T08:25+00:00",
    "motivos": {
     "outro país": 4
@@ -210,7 +217,7 @@
     {
      "titulo": "Cabo Verde entrega candidatura do Tarrafal a Património Mundial em janeiro",
      "motivo": "outro país: cabo verde",
-     "link": "https://www.rtp.pt/noticias/mundo/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377"
+     "link": "https://www.rtp.pt/noticias/cultura/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377"
     },
     {
      "titulo": "Ritual Yaokwa de povo indígena brasileiro classificado Património Imaterial da UNESCO",
@@ -225,12 +232,17 @@
    "antigas": 0,
    "sem_categoria": 3,
    "aceites": 17,
-   "mais_recente": "2026-12-04T23:15+00:00",
+   "mais_recente": "2026-12-05T09:39+00:00",
    "motivos": {
     "outro país": 2,
     "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Trump concede perdão póstumo a ícone do jazz norte-americano Billie Holiday",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/economia/cultura/detalhe/trump-concede-perdao-postumo-a-icone-do-jazz-norte-americano-billie-holiday"
+    },
     {
      "titulo": "Países europeus estarão a usar Roman Abramovich para entrar em contacto com Putin",
      "motivo": "outro país: putin",
@@ -240,11 +252,6 @@
      "titulo": "Fórum Económico Mundial elege por unanimidade Lagarde como presidente",
      "motivo": "secção do jornal: mundo",
      "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/forum-economico-mundial-elege-por-unanimidade-lagarde-como-presidente"
-    },
-    {
-     "titulo": "Trump diz não esperar participação de Putin na cimeira do G20 em Miami",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-diz-nao-esperar-participacao-de-putin-na-cimeira-do-g20-em-miami"
     }
    ]
   },
@@ -274,11 +281,11 @@
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 0,
+   "recebidas": 1,
    "antigas": 0,
    "sem_categoria": 0,
-   "aceites": 0,
-   "mais_recente": null
+   "aceites": 1,
+   "mais_recente": "2026-12-05T09:00+00:00"
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
@@ -301,12 +308,12 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 591,
-   "sem_categoria": 18,
+   "antigas": 592,
+   "sem_categoria": 17,
    "aceites": 91,
-   "mais_recente": "2026-12-05T08:02+00:00",
+   "mais_recente": "2026-12-05T08:37+00:00",
    "motivos": {
-    "outro país": 18
+    "outro país": 17
    },
    "exemplos_fora": [
     {
@@ -340,39 +347,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 37,
-   "aceites": 13,
-   "mais_recente": "2026-12-05T08:24+00:00",
+   "sem_categoria": 38,
+   "aceites": 12,
+   "mais_recente": "2026-12-05T09:56+00:00",
    "motivos": {
-    "outro país": 16,
-    "sem palavras de nenhuma categoria": 18,
+    "outro país": 23,
+    "sem palavras de nenhuma categoria": 12,
     "título": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Ataque a projeto mineiro no Paquistão faz pelo menos oito mortos e há estrangeiros entre os reféns",
-     "motivo": "outro país: paquistao",
-     "link": "https://cnnportugal.iol.pt/paquistao/ataque-ao-acampamento/ataque-a-projeto-mineiro-no-paquistao-faz-pelo-menos-oito-mortos-e-ha-estrangeiros-entre-os-refens/20261205/6b13ca330cf2c0fc744b8c54"
+     "titulo": "Congresso dos EUA divulga transcrição da audição a Jensen Huang, CEO da Nvidia",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/jensen-huang/nvidia/congresso-dos-eua-divulga-transcricao-da-audicao-a-jensen-huang-ceo-da-nvidia/20261205/6b13dfb90cf2c0fc744b8c63"
     },
     {
-     "titulo": "Quatro crianças entre os 23 mortos em naufrágio ao largo da Tunísia",
-     "motivo": "outro país: tunisia",
-     "link": "https://cnnportugal.iol.pt/naufragio-na-tunisia/migrantes/quatro-criancas-entre-os-23-mortos-em-naufragio-ao-largo-da-tunisia/20261205/6b13c85f0cf2c0fc744b8c52"
+     "titulo": "Trump nomeia Mike Waltz como porta-voz da Casa Branca",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/donald-trump/mike-waltz/trump-nomeia-mike-waltz-como-porta-voz-da-casa-branca/20261205/6b13df2b0cf2c0fc744b8c62"
     },
     {
-     "titulo": "Patrícia tem 25 anos, é taxista e já adotou \"mais de 20 avós\": \"O amor vence tudo\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/taxista/taxi/patricia-tem-25-anos-e-taxista-e-ja-adotou-mais-de-20-avos-o-amor-vence-tudo/20261205/6b088f8c0cf2c0fc744b7bef"
+     "titulo": "Pelo menos 26 mortos em incêndio num túnel rodoviário no leste da China",
+     "motivo": "outro país: china",
+     "link": "https://cnnportugal.iol.pt/incendio-em-tunel/tunel-rodoviario/pelo-menos-26-mortos-em-incendio-num-tunel-rodoviario-no-leste-da-china/20261205/6b13de8e0cf29f111c0f5ddc"
     },
     {
-     "titulo": "Há um \"superdiplomata\" a negociar \"uma das crises mais graves que a humanidade atravessa\", que padece de uma \"vacuidade moral absolutamente ",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/ha-um-superdiplomata-a-negociar-uma-das-crises-mais-graves-que-a-humanidade-atravessa-que-padece-de-uma-vacuidade-moral-absolutamente-assassina/6b1344180cf22114c912a16a"
-    },
-    {
-     "titulo": "\"A Rússia não vai recuar perante nenhuma estratégia\"",
+     "titulo": "Rússia volta a bombardear Kiev e destrói dois prédios: pelo menos dois mortos e 12 feridos",
      "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/a-russia-nao-vai-recuar-perante-nenhuma-estrategia/6b1339780cf294b9345ece2d"
+     "link": "https://cnnportugal.iol.pt/videos/russia-volta-a-bombardear-kiev-e-destroi-dois-predios-pelo-menos-dois-mortos-e-12-feridos/6b13cd780cf29f111c0f5dd2"
+    },
+    {
+     "titulo": "Irão terá abatido F-16 dos EUA em Ormuz. Trump não exclui hipótese de avaria",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/irao-tera-abatido-f-16-dos-eua-em-ormuz-trump-nao-exclui-hipotese-de-avaria/6b13cc750cf29f111c0f5dd1"
     }
    ]
   }
