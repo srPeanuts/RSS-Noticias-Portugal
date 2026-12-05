@@ -11,14 +11,27 @@
   ],
   "fontes": [
    "Expresso",
+   "Jornal Económico",
    "Jornal de Negócios",
    "Notícias ao Minuto",
    "RTP"
   ],
-  "n_fontes": 4,
-  "n_artigos": 6,
-  "pontuacao": 18,
+  "n_fontes": 5,
+  "n_artigos": 8,
+  "pontuacao": 23,
   "artigos": [
+   {
+    "titulo": "Ordem dos Contabilistas considera que IRS de 10% sobre rendas acaba e pede esclarecimento ao Fisco",
+    "link": "https://jornaleconomico.sapo.pt/noticias/ordem-dos-contabilistas-considera-que-irs-de-10-sobre-rendas-acaba-e-pede-esclarecimento-ao-fisco/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-05T10:53:00+00:00"
+   },
+   {
+    "titulo": "Fim do IRS de 10% nas rendas é independente do IVA zero",
+    "link": "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/fim-do-irs-de-10-nas-rendas-e-independente-do-iva-zero",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-05T09:58:42+00:00"
+   },
    {
     "titulo": "Contabilistas entendem que IRS de 10% sobre rendas acaba e pedem esclarecimento ao Fisco",
     "link": "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/contabilistas-entendem-que-irs-de-10-sobre-rendas-acaba-e-pedem-esclarecimento-ao-fisco",
@@ -58,14 +71,78 @@
   ]
  },
  {
+  "titulo": "Dados da DGS. Cresce proporção de gripe e infeções respiratórias nas urgências",
+  "resumo": "De 23 a 29 de novembro, relativamente à semana anterior, a proporção de episódios em urgências hospitalares por infeções respiratórias agudas aumentou em quatro décimas, para 6%.",
+  "categoria": "sociedade",
+  "palavras": [
+   "infecoes respiratorias",
+   "urgencias",
+   "gripe",
+   "dgs"
+  ],
+  "fontes": [
+   "Expresso",
+   "RTP"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "Dados da DGS. Cresce proporção de gripe e infeções respiratórias nas urgências",
+    "link": "https://www.rtp.pt/noticias/pais/dados-da-dgs-cresce-proporcao-de-gripe-e-infecoes-respiratorias-nas-urgencias_n1783530",
+    "fonte": "RTP",
+    "data": "2026-12-05T09:55:07+00:00"
+   },
+   {
+    "titulo": "DGS alerta para aumento de casos de gripe associados a infeções respiratórias nas urgências",
+    "link": "https://expresso.pt/sociedade/saude/2026-12-05-dgs-alerta-para-aumento-de-casos-de-gripe-associados-a-infecoes-respiratorias-nas-urgencias-44504e46",
+    "fonte": "Expresso",
+    "data": "2026-12-05T09:40:53+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Algarve espera ocupação hoteleira até 75% no fim do ano mas reservas ainda não dispararam",
+  "resumo": "\"Estamos otimistas, mas com os pés assentes no chão. Acreditamos que o fim de ano pode trazer um acréscimo de atividade, mas não estamos exageradamente otimistas\", afirmou Hélder Martins, presidente da maior associação regional do setor.",
+  "categoria": "economia",
+  "palavras": [
+   "fim reservas",
+   "espera",
+   "reservas nao",
+   "algarve"
+  ],
+  "fontes": [
+   "Jornal de Negócios",
+   "Notícias ao Minuto"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "Algarve espera ocupação hoteleira até 75% no fim do ano mas reservas ainda não dispararam",
+    "link": "https://www.jornaldenegocios.pt/empresas/turismo---lazer/detalhe/algarve-espera-ocupacao-hoteleira-ate-75-no-fim-do-ano-mas-reservas-ainda-nao-dispararam",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-05T10:05:00+00:00"
+   },
+   {
+    "titulo": "Algarve espera ocupação até 75% no fim do ano, mas reservas não disparam",
+    "link": "https://www.noticiasaominuto.com/pais/3094931/algarve-espera-ocupacao-ate-75-no-fim-do-ano-mas-reservas-nao-disparam#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-05T08:37:00+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "YouTube pondera desmonetizar músicas feitas com IA e introduzir detetor de vozes clonadas",
   "resumo": "A plataforma YouTube está a estudar a possibilidade de desmonetizar a música gerada por inteligência artificial (IA) e introduzir uma ferramenta que permita detetar vozes clonadas (\"deepfakes\"), de acordo com a revista especializada Variety.",
   "categoria": "economia",
   "palavras": [
+   "clonadas",
    "desmonetizar",
-   "introduzir",
-   "vozes",
-   "clonadas"
+   "ia introduzir",
+   "vozes"
   ],
   "fontes": [
    "Jornal de Negócios",
@@ -90,14 +167,14 @@
   ]
  },
  {
-  "titulo": "Prestações da casa podem subir mais de 120 euros por mês: bancos \"têm a obrigação de ajudar\"",
+  "titulo": "O Melhor Quiz De Política | A grande zaragata",
   "resumo": "",
-  "categoria": "economia",
+  "categoria": "politica",
   "palavras": [
-   "mes",
-   "ajudar",
-   "obrigacao",
-   "prestacoes"
+   "politica grande",
+   "zaragata",
+   "quiz",
+   "melhor"
   ],
   "fontes": [
    "CNN Portugal"
@@ -107,35 +184,210 @@
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Prestações da casa podem subir mais de 120 euros por mês: bancos \"têm a obrigação de ajudar\"",
-    "link": "https://cnnportugal.iol.pt/videos/prestacoes-da-casa-podem-subir-mais-de-120-euros-por-mes-bancos-tem-a-obrigacao-de-ajudar/6b13c7900cf29f111c0f5dce",
+    "titulo": "O Melhor Quiz De Política | A grande zaragata",
+    "link": "https://cnnportugal.iol.pt/debate-de-urgencia/parlamento/o-melhor-quiz-de-politica-a-grande-zaragata/20261205/6b1313c50cf22114c912a12d",
     "fonte": "CNN Portugal",
-    "data": "2026-12-05T08:51:00+00:00"
+    "data": "2026-12-05T10:00:00+00:00"
    }
   ]
  },
  {
-  "titulo": "Salário mínimo vai subir em Portugal: veja o que muda para brasileiros que querem pedir visto",
+  "titulo": "Inflação preocupa comunidade portuguesa na Austrália",
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "brasileiros querem",
-   "pedir visto",
-   "salario minimo",
-   "subir muda"
+   "preocupa",
+   "australia",
+   "inflacao",
+   "comunidade"
   ],
   "fontes": [
-   "Diário de Notícias"
+   "Notícias ao Minuto"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Salário mínimo vai subir em Portugal: veja o que muda para brasileiros que querem pedir visto",
-    "link": "https://dnbrasil.dn.pt/salrio-mnimo-vai-subir-em-portugal-veja-o-que-muda-para-brasileiros-que-querem-pedir-visto",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-05T09:00:00+00:00"
+    "titulo": "Inflação preocupa comunidade portuguesa na Austrália",
+    "link": "https://www.noticiasaominuto.com/pais/3094967/inflacao-preocupa-comunidade-portuguesa-na-australia-secretario-de-estado#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-05T10:59:09+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Especialistas pedem avanço dos leilões eólicos \"offshore\" após estudos de 50 milhões",
+  "resumo": "Investigação financiada pelo PRR identificou condicionantes à instalação de parques eólicos em zonas com potencial de 7,1 GW. Instituto Hidrográfico defende que a segurança das futuras infraestruturas seja acautelada antes dos concursos.",
+  "categoria": "economia",
+  "palavras": [
+   "eolicos",
+   "50",
+   "leiloes",
+   "avanco"
+  ],
+  "fontes": [
+   "Jornal de Negócios"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Especialistas pedem avanço dos leilões eólicos \"offshore\" após estudos de 50 milhões",
+    "link": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/especialistas-pedem-avanco-dos-leiloes-eolicos-offshore-apos-estudos-de-50-milhoes",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-05T10:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Ex-secretário de Estado acusado de favorecer amigo da Marinha em contratos de 565 mil euros",
+  "resumo": "",
+  "categoria": "governo",
+  "palavras": [
+   "amigo marinha",
+   "contratos 565",
+   "marinha contratos",
+   "estado acusado"
+  ],
+  "fontes": [
+   "CNN Portugal"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Ex-secretário de Estado acusado de favorecer amigo da Marinha em contratos de 565 mil euros",
+    "link": "https://cnnportugal.iol.pt/manuel-pinto-de-abreu/adolfo-lobo/ex-secretario-de-estado-acusado-de-favorecer-amigo-da-marinha-em-contratos-de-565-mil-euros/20261205/6b13e7140cf29f111c0f5de3",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-05T10:27:32+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Satélite português vai detetar lixo no espaço",
+  "resumo": "Detetar detritos espaciais é crucial para reduzir o risco de colisões.",
+  "categoria": "economia",
+  "palavras": [
+   "detetar",
+   "satelite",
+   "espaco",
+   "lixo"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Satélite português vai detetar lixo no espaço",
+    "link": "https://jornaleconomico.sapo.pt/noticias/satelite-portugues-vai-detetar-lixo-no-espaco/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-05T10:01:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Ana Paula Costa (parte 2): “Não quero ficar ressentida, nem amarga pelas situações de violência que passei. É preciso deixar a dor passar”",
+  "resumo": "Nesta segunda parte da conversa, a investigadora e comentadora política Ana Paula Costa fala sobre as dificuldades de ser mulher negra e imigrante a ocupar espaços públicos, e da responsabilidade que sente de abrir caminho a outras mulheres. Reflete sobre o racismo, os estereótipos e a dificuldade de dialogar com quem usa a mentira e a desinformação como armas políticas. Fala ainda das dores, alegrias e descobertas de viver entre Portugal e o Brasil, da importância da terapia para aprender a lidar com as feridas do passado e de uma ideia de amor que começa no reconhecimento da humanidade do outro. E ainda partilha algumas das coisas que a fazem gostar ainda mais de Lisboa",
+  "categoria": "politica",
+  "palavras": [
+   "costa",
+   "ana",
+   "paula",
+   "parte"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Ana Paula Costa (parte 2): “Não quero ficar ressentida, nem amarga pelas situações de violência que passei. É preciso deixar a dor passar”",
+    "link": "https://expresso.pt/podcasts/a-beleza-das-pequenas-coisas/2026-12-05-ana-paula-costa--parte-2--nao-quero-ficar-ressentida-nem-amarga-pelas-situacoes-de-violencia-que-passei.-e-preciso-deixar-a-dor-passar-2e47352e",
+    "fonte": "Expresso",
+    "data": "2026-12-05T09:30:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Governo cria grupo de trabalho para reforçar proteção da maternidade no desporto",
+  "resumo": "O Governo criou um grupo de trabalho para identificar as dificuldades das atletas durante a gravidez e a maternidade e propor medidas que reforcem a sua proteção e garantam a continuidade das carreiras desportivas, anunciaram esta sexta-feira os ministérios envolvidos.",
+  "categoria": "governo",
+  "palavras": [
+   "protecao",
+   "maternidade",
+   "grupo trabalho",
+   "governo"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Governo cria grupo de trabalho para reforçar proteção da maternidade no desporto",
+    "link": "https://jornaleconomico.sapo.pt/noticias/governo-cria-grupo-de-trabalho-para-reforcar-protecao-da-maternidade-no-desporto/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-05T00:02:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Sérgio Godinho: “O pior, quando estás na prisão, é ainda não teres sido julgado e não saberes quanto tempo vais lá ficar”",
+  "resumo": "Como o “Homem dos Sete Instrumentos” de uma das suas canções, Sérgio Godinho é artista de muitos ofícios. Canção, teatro e filme fazem parte do seu portefólio; nos últimos anos, é à prosa que tem dedicado mais tempo. O mais recente livro, “Memória de Duas Prisões no Brasil e Outras Cenas da Vida Corrente”, conta como foi preso em 1971 e 1982, experiências muito diferentes, igualmente marcantes, de que não guarda ressentimento. Boa ocasião para uma conversa que, como a obra, vai muito além do cárcere",
+  "categoria": "sociedade",
+  "palavras": [
+   "godinho",
+   "sergio",
+   "vais",
+   "prisao"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Sérgio Godinho: “O pior, quando estás na prisão, é ainda não teres sido julgado e não saberes quanto tempo vais lá ficar”",
+    "link": "https://expresso.pt/revista/culturas/2026-12-05-sergio-godinho-o-pior-quando-estas-na-prisao-e-ainda-nao-teres-sido-julgado-e-nao-saberes-quanto-tempo-vais-la-ficar-a9c9720e",
+    "fonte": "Expresso",
+    "data": "2026-12-05T09:48:55+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Dezenas de viaturas arrastadas e habitações inundadas na Lagoa, Açores",
+  "resumo": "A forte precipitação que na madrugada de hoje atingiu a ilha açoriana de São Miguel causou inundações em moradias e arrastou \"largas dezenas\" de viaturas no concelho de Lagoa, disse à agência Lusa o presidente da Câmara.",
+  "categoria": "sociedade",
+  "palavras": [
+   "dezenas viaturas",
+   "lagoa",
+   "habitacoes inundadas",
+   "arrastadas habitacoes"
+  ],
+  "fontes": [
+   "RTP"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Dezenas de viaturas arrastadas e habitações inundadas na Lagoa, Açores",
+    "link": "https://www.rtp.pt/noticias/pais/dezenas-de-viaturas-arrastadas-e-habitacoes-inundadas-na-lagoa-acores_n1783537",
+    "fonte": "RTP",
+    "data": "2026-12-05T10:59:29+00:00"
    }
   ]
  },
@@ -144,10 +396,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
+   "agente ice",
+   "ice homem",
    "filmado",
-   "ensanguentado",
-   "homem",
-   "agente"
+   "ensanguentado chao"
   ],
   "fontes": [
    "CNN Portugal"
@@ -165,138 +417,14 @@
   ]
  },
  {
-  "titulo": "GNR detém suspeito de roubar e agredir idosa dentro de casa em Estarreja",
-  "resumo": "",
+  "titulo": "Dia Internacional do Voluntário. Seguro deixa \"palavra de reconhecimento\" e propõe registo",
+  "resumo": "\"Esse reconhecimento exige um enquadramento legal que corresponda ao que é hoje o voluntariado e, igualmente, um registo que permita saber quantos são, onde estão e o que fazem\", defende o presidente da República.",
   "categoria": "sociedade",
   "palavras": [
-   "gnr detem",
-   "detem suspeito",
-   "estarreja",
-   "suspeito roubar"
-  ],
-  "fontes": [
-   "CNN Portugal"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "GNR detém suspeito de roubar e agredir idosa dentro de casa em Estarreja",
-    "link": "https://cnnportugal.iol.pt/gnr/detencao/gnr-detem-suspeito-de-roubar-e-agredir-idosa-dentro-de-casa-em-estarreja/20261205/6b13d86d0cf22114c912a19c",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-05T09:25:01+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Algarve espera ocupação até 75% no fim do ano, mas reservas não disparam",
-  "resumo": "",
-  "categoria": "economia",
-  "palavras": [
-   "disparam",
-   "espera",
-   "algarve",
-   "75 fim"
-  ],
-  "fontes": [
-   "Notícias ao Minuto"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Algarve espera ocupação até 75% no fim do ano, mas reservas não disparam",
-    "link": "https://www.noticiasaominuto.com/pais/3094931/algarve-espera-ocupacao-ate-75-no-fim-do-ano-mas-reservas-nao-disparam#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
-    "fonte": "Notícias ao Minuto",
-    "data": "2026-12-05T08:37:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Há recifes, aves protegidas e golfinhos nas áreas das eólicas offshore em Portugal",
-  "resumo": "Levantamento inédito do IPMA encontrou locais ricos em biodiversidade nas áreas reservadas para a energia eólica no mar. Estudos servirão de base aos futuros licenciamentos.",
-  "categoria": "economia",
-  "palavras": [
-   "areas",
-   "eolicas",
-   "offshore",
-   "recifes"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Há recifes, aves protegidas e golfinhos nas áreas das eólicas offshore em Portugal",
-    "link": "https://www.publico.pt/2026/12/05/azul/noticia/ha-recifes-aves-protegidas-golfinhos-areas-reservadas-eolicas-offshore-2197219",
-    "fonte": "Público",
-    "data": "2026-12-05T08:35:32+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Peritos dizem que investimento \"obsceno e inflacionado\" em IA pode estar a terminar",
-  "resumo": "\"Quantias obscenas de dinheiro\" e \"avaliações ridículas\" das principais empresas, afirma James Ong, fundador do Instituto Internacional para a Inteligência Artificial.",
-  "categoria": "economia",
-  "palavras": [
-   "ia terminar",
-   "peritos",
-   "investimento",
-   "inflacionado"
-  ],
-  "fontes": [
-   "Jornal de Negócios"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Peritos dizem que investimento \"obsceno e inflacionado\" em IA pode estar a terminar",
-    "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/peritos-dizem-que-investimento-obsceno-e-inflacionado-em-ia-pode-estar-a-terminar",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-05T08:59:16+00:00"
-   }
-  ]
- },
- {
-  "titulo": "IRS de 10% em dúvida para arrendamentos de dezembro. Porquê?",
-  "resumo": "",
-  "categoria": "economia",
-  "palavras": [
-   "duvida",
-   "arrendamentos",
-   "dezembro porque"
-  ],
-  "fontes": [
-   "Notícias ao Minuto"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "IRS de 10% em dúvida para arrendamentos de dezembro. Porquê?",
-    "link": "https://www.noticiasaominuto.com/economia/3094905/oe2027-irs-de-10-em-duvida-para-arrendamentos-de-dezembro-que-so-comecam-em-2027-fiscalistas#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
-    "fonte": "Notícias ao Minuto",
-    "data": "2026-12-05T06:36:31+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Aumenta proporção de casos de gripe e infeções respiratórias nas urgências",
-  "resumo": "A proporção de episódios de urgência por infeções respiratórias agudas e por síndrome gripal aumentou na semana de 23 a 29 de novembro, embora tenha havido menos pessoas a recorrer à urgência.",
-  "categoria": "sociedade",
-  "palavras": [
-   "infecoes respiratorias",
-   "proporcao",
-   "gripe infecoes",
-   "respiratorias urgencias"
+   "reconhecimento",
+   "registo",
+   "deixa",
+   "palavra"
   ],
   "fontes": [
    "RTP"
@@ -306,10 +434,10 @@
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Aumenta proporção de casos de gripe e infeções respiratórias nas urgências",
-    "link": "https://www.rtp.pt/noticias/pais/aumenta-proporcao-de-casos-de-gripe-e-infecoes-respiratorias-nas-urgencias_n1783530",
+    "titulo": "Dia Internacional do Voluntário. Seguro deixa \"palavra de reconhecimento\" e propõe registo",
+    "link": "https://www.rtp.pt/noticias/pais/dia-internacional-do-voluntario-seguro-deixa-palavra-de-reconhecimento-e-propoe-registo_n1783534",
     "fonte": "RTP",
-    "data": "2026-12-05T09:55:07+00:00"
+    "data": "2026-12-05T10:58:22+00:00"
    }
   ]
  },
@@ -318,10 +446,10 @@
   "resumo": "Há 25 anos que 'Animal Crossing' transforma pequenas rotinas em grandes aventuras. No Geração Gamer, Cristiana Reis recebe Sabrine Lázaro, da MF Gaming, para celebrar uma das séries mais acarinhadas da Nintendo e explorar o seu fenómeno mundial",
   "categoria": "economia",
   "palavras": [
-   "animal crossing",
+   "crossing",
    "lazaro",
-   "sabrine",
-   "empresario faz"
+   "animal",
+   "sabrine"
   ],
   "fontes": [
    "Expresso"
@@ -339,14 +467,64 @@
   ]
  },
  {
+  "titulo": "Os livros da semana de Carlos Vaz Marques, Ricardo Araújo Pereira, Pedro Mexia e João Miguel Tavares: a Bomba, a batata, Ovídio e a ortografia",
+  "resumo": "Os livros na estante de Carlos Vaz Marques, Ricardo Araújo Pereira, Pedro Mexia e João Miguel Tavares",
+  "categoria": "sociedade",
+  "palavras": [
+   "tavares",
+   "livros",
+   "araujo",
+   "pedro mexia"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Os livros da semana de Carlos Vaz Marques, Ricardo Araújo Pereira, Pedro Mexia e João Miguel Tavares: a Bomba, a batata, Ovídio e a ortografia",
+    "link": "https://expresso.pt/podcasts/governo-sombra/2026-12-05-os-livros-da-semana-a-bomba-a-batata-ovidio-e-a-ortografia-d19b565b",
+    "fonte": "Expresso",
+    "data": "2026-12-05T00:59:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Do plano de salvaguarda à mudança nos concursos: Porto repensa gestão do centro histórico",
+  "resumo": "Câmara do Porto quer “credibilizar” a gestão do bem classificado e recuperar uma “cidade-mosaico” onde caibam todos. Recomendações de um grupo de trabalho independente já estão em marcha.",
+  "categoria": "sociedade",
+  "palavras": [
+   "gestao",
+   "porto",
+   "repensa",
+   "plano salvaguarda"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Do plano de salvaguarda à mudança nos concursos: Porto repensa gestão do centro histórico",
+    "link": "https://www.publico.pt/2026/12/05/local/noticia/plano-salvaguarda-mudanca-concursos-porto-repensa-gestao-centro-historico-2197248",
+    "fonte": "Público",
+    "data": "2026-12-05T07:21:00+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "Houve quatro perfis de compradores na Black Friday. Qual é o seu?",
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "friday",
+   "houve quatro",
+   "quatro perfis",
    "compradores black",
-   "houve",
-   "quatro perfis"
+   "black friday"
   ],
   "fontes": [
    "Notícias ao Minuto"
@@ -364,12 +542,37 @@
   ]
  },
  {
+  "titulo": "GNR detém suspeito de roubar e agredir idosa dentro de casa em Estarreja",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "roubar",
+   "estarreja",
+   "suspeito",
+   "gnr"
+  ],
+  "fontes": [
+   "CNN Portugal"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "GNR detém suspeito de roubar e agredir idosa dentro de casa em Estarreja",
+    "link": "https://cnnportugal.iol.pt/gnr/detencao/gnr-detem-suspeito-de-roubar-e-agredir-idosa-dentro-de-casa-em-estarreja/20261205/6b13d86d0cf22114c912a19c",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-05T09:25:01+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "Vivemos mais anos, mas teremos saúde para aproveitar a reforma?",
   "resumo": "Viver mais anos é uma conquista, mas também significa trabalhar até mais tarde. Teremos saúde para aproveitar os anos de descanso depois de uma vida de trabalho? A análise deste tema foi feita pela jornalista da secção de Economia do Expresso Elisabete Miranda. Saiba mais neste episódio do Economia Dia a Dia, podcast diário do Expresso",
   "categoria": "economia",
   "palavras": [
-   "saude",
    "teremos",
+   "saude",
    "aproveitar",
    "vivemos"
   ],
@@ -389,89 +592,14 @@
   ]
  },
  {
-  "titulo": "Governo cria grupo de trabalho para reforçar proteção da maternidade no desporto",
-  "resumo": "O Governo criou um grupo de trabalho para identificar as dificuldades das atletas durante a gravidez e a maternidade e propor medidas que reforcem a sua proteção e garantam a continuidade das carreiras desportivas, anunciaram esta sexta-feira os ministérios envolvidos.",
-  "categoria": "governo",
-  "palavras": [
-   "protecao",
-   "maternidade",
-   "grupo",
-   "governo"
-  ],
-  "fontes": [
-   "Jornal Económico"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Governo cria grupo de trabalho para reforçar proteção da maternidade no desporto",
-    "link": "https://jornaleconomico.sapo.pt/noticias/governo-cria-grupo-de-trabalho-para-reforcar-protecao-da-maternidade-no-desporto/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-05T00:02:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Quatro maiores bancos do mundo não estão prontos para computadores quânticos ao contrário das corretoras de criptomoedas",
-  "resumo": "A empresa alerta que a transição para a criptografia pós-quântica ainda está incompleta em grandes instituições financeiras. Mesmo sem ameaça quântica imediata no momento da ligação, dados captados hoje podem tornar-se legíveis mais tarde se não forem protegidos desde já com algoritmos resistentes a computadores quânticos.",
-  "categoria": "economia",
-  "palavras": [
-   "prontos",
-   "computadores quanticos",
-   "contrario",
-   "criptomoedas"
-  ],
-  "fontes": [
-   "Jornal Económico"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Quatro maiores bancos do mundo não estão prontos para computadores quânticos ao contrário das corretoras de criptomoedas",
-    "link": "https://jornaleconomico.sapo.pt/noticias/quatro-maiores-bancos-do-mundo-nao-estao-prontos-para-computadores-quanticos-ao-contrario-das-corretoras-de-cripto/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-05T00:01:26+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Os castelos, essas “coisas que não se mexem, não brilham e não apitam”, estão a falar para quem?",
-  "resumo": "Gerir património é também gerir narrativas. Mas o que pode um monumento de pedra contra vídeos de influenciadores? E o que dizer ao público local? Encontro inédito de castelos procurou respostas.",
-  "categoria": "sociedade",
-  "palavras": [
-   "castelos",
-   "nao",
-   "apitam falar",
-   "coisas"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Os castelos, essas “coisas que não se mexem, não brilham e não apitam”, estão a falar para quem?",
-    "link": "https://www.publico.pt/2026/12/05/culturaipsilon/noticia/castelos-nao-mexem-nao-brilham-nao-apitam-estao-falar-2197128",
-    "fonte": "Público",
-    "data": "2026-12-05T07:15:00+00:00"
-   }
-  ]
- },
- {
   "titulo": "Entre exercícios e afetos, voluntários ajudam famílias a viver com a demência",
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "afetos",
-   "ajudam",
-   "familias",
-   "demencia"
+   "exercicios afetos",
+   "afetos voluntarios",
+   "viver demencia",
+   "ajudam familias"
   ],
   "fontes": [
    "RTP"
@@ -489,27 +617,152 @@
   ]
  },
  {
-  "titulo": "Os livros da semana de Carlos Vaz Marques, Ricardo Araújo Pereira, Pedro Mexia e João Miguel Tavares: a Bomba, a batata, Ovídio e a ortografia",
-  "resumo": "Os livros na estante de Carlos Vaz Marques, Ricardo Araújo Pereira, Pedro Mexia e João Miguel Tavares",
+  "titulo": "Os castelos, essas “coisas que não se mexem, não brilham e não apitam”, estão a falar para quem?",
+  "resumo": "Gerir património é também gerir narrativas. Mas o que pode um monumento de pedra contra vídeos de influenciadores? E o que dizer ao público local? Encontro inédito de castelos procurou respostas.",
   "categoria": "sociedade",
   "palavras": [
-   "vaz",
-   "joao",
-   "tavares",
-   "araujo"
+   "castelos",
+   "nao",
+   "coisas",
+   "essas"
   ],
   "fontes": [
-   "Expresso"
+   "Público"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Os livros da semana de Carlos Vaz Marques, Ricardo Araújo Pereira, Pedro Mexia e João Miguel Tavares: a Bomba, a batata, Ovídio e a ortografia",
-    "link": "https://expresso.pt/podcasts/governo-sombra/2026-12-05-os-livros-da-semana-a-bomba-a-batata-ovidio-e-a-ortografia-d19b565b",
-    "fonte": "Expresso",
-    "data": "2026-12-05T00:59:00+00:00"
+    "titulo": "Os castelos, essas “coisas que não se mexem, não brilham e não apitam”, estão a falar para quem?",
+    "link": "https://www.publico.pt/2026/12/05/culturaipsilon/noticia/castelos-nao-mexem-nao-brilham-nao-apitam-estao-falar-2197128",
+    "fonte": "Público",
+    "data": "2026-12-05T07:15:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Quatro maiores bancos do mundo não estão prontos para computadores quânticos ao contrário das corretoras de criptomoedas",
+  "resumo": "A empresa alerta que a transição para a criptografia pós-quântica ainda está incompleta em grandes instituições financeiras. Mesmo sem ameaça quântica imediata no momento da ligação, dados captados hoje podem tornar-se legíveis mais tarde se não forem protegidos desde já com algoritmos resistentes a computadores quânticos.",
+  "categoria": "economia",
+  "palavras": [
+   "quatro maiores",
+   "prontos computadores",
+   "computadores quanticos",
+   "contrario"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Quatro maiores bancos do mundo não estão prontos para computadores quânticos ao contrário das corretoras de criptomoedas",
+    "link": "https://jornaleconomico.sapo.pt/noticias/quatro-maiores-bancos-do-mundo-nao-estao-prontos-para-computadores-quanticos-ao-contrario-das-corretoras-de-cripto/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-05T00:01:26+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Prestações da casa podem subir mais de 120 euros por mês: bancos \"têm a obrigação de ajudar\"",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "mes bancos",
+   "subir 120",
+   "euros mes",
+   "prestacoes"
+  ],
+  "fontes": [
+   "CNN Portugal"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Prestações da casa podem subir mais de 120 euros por mês: bancos \"têm a obrigação de ajudar\"",
+    "link": "https://cnnportugal.iol.pt/videos/prestacoes-da-casa-podem-subir-mais-de-120-euros-por-mes-bancos-tem-a-obrigacao-de-ajudar/6b13c7900cf29f111c0f5dce",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-05T08:51:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Há recifes, aves protegidas e golfinhos nas áreas das eólicas offshore em Portugal",
+  "resumo": "Levantamento inédito do IPMA encontrou locais ricos em biodiversidade nas áreas reservadas para a energia eólica no mar. Estudos servirão de base aos futuros licenciamentos.",
+  "categoria": "economia",
+  "palavras": [
+   "areas",
+   "recifes",
+   "golfinhos",
+   "protegidas"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Há recifes, aves protegidas e golfinhos nas áreas das eólicas offshore em Portugal",
+    "link": "https://www.publico.pt/2026/12/05/azul/noticia/ha-recifes-aves-protegidas-golfinhos-areas-reservadas-eolicas-offshore-2197219",
+    "fonte": "Público",
+    "data": "2026-12-05T08:35:32+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Salário mínimo vai subir em Portugal: veja o que muda para brasileiros que querem pedir visto",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "brasileiros querem",
+   "salario minimo",
+   "subir muda",
+   "minimo subir"
+  ],
+  "fontes": [
+   "Diário de Notícias"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Salário mínimo vai subir em Portugal: veja o que muda para brasileiros que querem pedir visto",
+    "link": "https://dnbrasil.dn.pt/salrio-mnimo-vai-subir-em-portugal-veja-o-que-muda-para-brasileiros-que-querem-pedir-visto",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-05T09:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Peritos dizem que investimento \"obsceno e inflacionado\" em IA pode estar a terminar",
+  "resumo": "\"Quantias obscenas de dinheiro\" e \"avaliações ridículas\" das principais empresas, afirma James Ong, fundador do Instituto Internacional para a Inteligência Artificial.",
+  "categoria": "economia",
+  "palavras": [
+   "obsceno inflacionado",
+   "terminar",
+   "inflacionado ia",
+   "investimento"
+  ],
+  "fontes": [
+   "Jornal de Negócios"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Peritos dizem que investimento \"obsceno e inflacionado\" em IA pode estar a terminar",
+    "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/peritos-dizem-que-investimento-obsceno-e-inflacionado-em-ia-pode-estar-a-terminar",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-05T08:59:16+00:00"
    }
   ]
  },
@@ -520,8 +773,8 @@
   "palavras": [
    "pedro",
    "marques lopes",
-   "esfuziantes",
-   "passistas"
+   "pp vox",
+   "passistas esfuziantes"
   ],
   "fontes": [
    "Expresso"
@@ -539,27 +792,27 @@
   ]
  },
  {
-  "titulo": "Do plano de salvaguarda à mudança nos concursos: Porto repensa gestão do centro histórico",
-  "resumo": "Câmara do Porto quer “credibilizar” a gestão do bem classificado e recuperar uma “cidade-mosaico” onde caibam todos. Recomendações de um grupo de trabalho independente já estão em marcha.",
-  "categoria": "sociedade",
+  "titulo": "IRS de 10% em dúvida para arrendamentos de dezembro. Porquê?",
+  "resumo": "",
+  "categoria": "economia",
   "palavras": [
-   "gestao",
-   "porto",
-   "mudanca",
-   "repensa"
+   "10 duvida",
+   "dezembro",
+   "porque",
+   "duvida arrendamentos"
   ],
   "fontes": [
-   "Público"
+   "Notícias ao Minuto"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Do plano de salvaguarda à mudança nos concursos: Porto repensa gestão do centro histórico",
-    "link": "https://www.publico.pt/2026/12/05/local/noticia/plano-salvaguarda-mudanca-concursos-porto-repensa-gestao-centro-historico-2197248",
-    "fonte": "Público",
-    "data": "2026-12-05T07:21:00+00:00"
+    "titulo": "IRS de 10% em dúvida para arrendamentos de dezembro. Porquê?",
+    "link": "https://www.noticiasaominuto.com/economia/3094905/oe2027-irs-de-10-em-duvida-para-arrendamentos-de-dezembro-que-so-comecam-em-2027-fiscalistas#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-05T06:36:31+00:00"
    }
   ]
  },
@@ -571,7 +824,7 @@
    "30",
    "patrimonio",
    "porto",
-   "pedra pele"
+   "pele"
   ],
   "fontes": [
    "Público"
@@ -589,8 +842,30 @@
   ]
  },
  {
-  "titulo": "Maratona para quem mesmo?",
-  "resumo": "Lembre-se: quando o objetivo é saúde, a melhor dose de exercício não é necessariamente a maior que você consegue suportar, mas aquela que proporciona benefícios sustentáveis ao longo da vida. Opinião de Letícia Kawano",
+  "titulo": "Estamos a ensinar os nossos filhos a assistir à violência?",
+  "resumo": "Os recentes episódios de violência entre jovens obrigam-nos a questionar não apenas quem agride, mas também quem assiste, quem filma e a sociedade que normaliza esses comportamentos. Crónica de Paulo Silva Lamelas",
+  "categoria": "opiniao",
+  "autor": "publico@publico.pt",
+  "data": "2026-12-05T10:10:00+00:00",
+  "palavras": [],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 0,
+  "artigos": [
+   {
+    "titulo": "Estamos a ensinar os nossos filhos a assistir à violência?",
+    "link": "https://www.publico.pt/2026/12/05/p3/cronica/ensinar-filhos-assistir-violencia-2197212",
+    "fonte": "Público",
+    "data": "2026-12-05T10:10:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "As noites de Inverno aquecem mais quando se está a beber chá",
+  "resumo": "Os chás descafeinados têm melhorado tanto nos últimos anos que já é fácil confundir um dos melhores chás descafeinados com a versão normal, cafeinada, da mesma marca. Crónica de Miguel Esteves Cardoso",
   "categoria": "opiniao",
   "autor": "publico@publico.pt",
   "data": "2026-12-05T07:45:00+00:00",
@@ -603,8 +878,8 @@
   "pontuacao": 0,
   "artigos": [
    {
-    "titulo": "Maratona para quem mesmo?",
-    "link": "https://www.publico.pt/2026/12/05/publico-brasil/opiniao/maratona-2197309",
+    "titulo": "As noites de Inverno aquecem mais quando se está a beber chá",
+    "link": "https://www.publico.pt/2026/12/05/fugas/cronica/noites-inverno-aquecem-beber-cha-2196758",
     "fonte": "Público",
     "data": "2026-12-05T07:45:00+00:00"
    }
