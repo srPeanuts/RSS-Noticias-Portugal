@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T18:00+00:00",
+ "atualizado": "2026-12-05T22:01+00:00",
  "hoje": "2026-12-05",
  "dias": [
   "2026-11-05",
@@ -53,33 +53,40 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-05T16:34+00:00",
+   "sem_categoria": 6,
+   "aceites": 4,
+   "mais_recente": "2026-12-05T21:05+00:00",
    "motivos": {
     "outro país": 2,
-    "endereço": 2
+    "secção do jornal": 1,
+    "endereço": 2,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Guterres defende direito do Irão a enriquecer urânio e navegação livre em Ormuz",
-     "motivo": "outro país: irao",
-     "link": "https://www.publico.pt/2026/12/05/mundo/noticia/guterres-defende-direito-irao-enriquecer-uranio-navegacao-livre-ormuz-2197361"
+     "titulo": "A “paz não tem preço” para Bukele e o Haiti está disposto a aproveitar a borla para combater os gangs",
+     "motivo": "outro país: haiti",
+     "link": "https://www.publico.pt/2026/12/05/mundo/noticia/paz-nao-preco-bukele-haiti-disposto-aproveitar-borla-combater-gangs-2197323"
     },
     {
-     "titulo": "Portugal volta a perder na Islândia e falha Mundial feminino de 2027",
+     "titulo": "Pelotão de fuzilamento executa Nidal Hasan em Fort Hood",
+     "motivo": "secção do jornal: eua",
+     "link": "https://www.publico.pt/2026/12/05/mundo/noticia/pelotao-fuzilamento-executa-nidal-hasan-fort-hood-2197376"
+    },
+    {
+     "titulo": "A tarde em que nem os adeptos queriam ver o Man. United jogar",
      "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/05/desporto/noticia/portugal-volta-perder-islandia-falha-mundial-feminino-2027-2197363"
+     "link": "https://www.publico.pt/2026/12/05/desporto/noticia/tarde-adeptos-queriam-man-united-jogar-2197375"
     },
     {
-     "titulo": "Três linhas de fractura na Europa e uma incógnita francesa",
-     "motivo": "outro país: francesa",
-     "link": "https://www.publico.pt/2026/12/05/mundo/analise/tres-linhas-fractura-europa-incognita-francesa-2197353"
-    },
-    {
-     "titulo": "Liverpool goleado em Stamford Bridge antes de receber o FC Porto",
+     "titulo": "FC Porto não escapa ao temporal em São Miguel",
      "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/05/desporto/noticia/liverpool-goleado-stamford-bridge-receber-fc-porto-2197355"
+     "link": "https://www.publico.pt/2026/12/05/desporto/cronica_de_jogo/fc-porto-nao-escapa-temporal-sao-miguel-2197374"
+    },
+    {
+     "titulo": "Voluntariado em Portugal enfrenta entraves na integração de quem quer participar",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/05/sociedade/noticia/voluntariado-portugal-enfrenta-entraves-integracao-quer-participar-2197370"
     }
    ]
   },
@@ -87,56 +94,66 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 18,
-   "aceites": 32,
-   "mais_recente": "2026-12-05T17:44+00:00",
+   "sem_categoria": 17,
+   "aceites": 33,
+   "mais_recente": "2026-12-05T20:34+00:00",
    "motivos": {
-    "outro país": 5,
-    "secção do jornal": 10,
-    "sem palavras de nenhuma categoria": 3
+    "secção do jornal": 12,
+    "outro país": 3,
+    "sem palavras de nenhuma categoria": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "EUA executa militar por pelotão de fuzilamento pela primeira vez em 81 anos",
+     "motivo": "secção do jornal: estados unidos",
+     "link": "https://expresso.pt/eua/2026-12-05-eua-executa-militar-por-pelotao-de-fuzilamento-pela-primeira-vez-em-81-anos-6753dd85"
+    },
+    {
+     "titulo": "Tempestade em Gaza deixa mais de 220 mil pessoas afetadas e agrava crise humanitária",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-05-tempestade-em-gaza-deixa-mais-de-220-mil-pessoas-afetadas-e-agrava-crise-humanitaria-f835ffb8"
+    },
+    {
+     "titulo": "Jennifer Hudson canta no Concerto para os Pobres, perante o Papa Leão XIV",
+     "motivo": "outro país: papa",
+     "link": "https://expresso.pt/blitz/2026-12-05-jennifer-hudson-canta-no-concerto-para-os-pobres-perante-o-papa-leao-xiv-da3749d6"
+    },
+    {
+     "titulo": "Irão diz que caça F-16 dos EUA foi abatido por outro avião norte-americano",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/conflito/2026-12-05-irao-diz-que-caca-f-16-dos-eua-foi-abatido-por-outro-aviao-norte-americano-308ace84"
+    },
     {
      "titulo": "MI6 alerta para os \"riscos catastróficos\" da inteligência artificial e para a sua utilização pela Rússia",
      "motivo": "outro país: russia",
      "link": "https://expresso.pt/ia-inteligencia-artificial/2026-12-05-mi6-alerta-para-riscos-catastroficos-da-inteligencia-artificial-e-o-seu-uso-pela-russia-b0675aeb"
-    },
-    {
-     "titulo": "Inimigo Público: Empresas deixam Bangladesh porque país colocou outdoors a dizer ‘Isto não é o Vale do Ave’",
-     "motivo": "secção do jornal: inimigo publico",
-     "link": "https://expresso.pt/inimigo-publico/2026-12-05-inimigo-publico-empresas-deixam-bangladesh-porque-pais-colocou-outdoors-a-dizer-isto-nao-e-o-vale-do-ave-0af3b171"
-    },
-    {
-     "titulo": "Síria diz que negociações com Israel contam agora com mediação dos EUA e apoio britânico e russo",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-05-siria-diz-que-negociacoes-com-israel-contam-agora-com-mediacao-dos-eua-e-apoio-britanico-e-russo-6d71a0fc"
-    },
-    {
-     "titulo": "Pelo menos oito mortos em ataques russos ao território ucraniano",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://expresso.pt/guerra-ucrania/2026-12-05-pelo-menos-oito-mortos-em-ataques-russos-ao-territorio-ucraniano-521df09f"
-    },
-    {
-     "titulo": "Ucrânia: Mais de 600 mil soldados russos mortos desde o início da guerra",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-05-ucrania-mais-de-600-mil-soldados-russos-mortos-desde-o-inicio-da-guerra-895a7bc6"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 30,
-   "sem_categoria": 0,
-   "aceites": 20,
-   "mais_recente": "2026-12-05T13:29+00:00"
+   "antigas": 32,
+   "sem_categoria": 1,
+   "aceites": 17,
+   "mais_recente": "2026-12-05T13:29+00:00",
+   "motivos": {
+    "secção do jornal": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Portugal assina com a Finlândia acordo de cooperação na área da defesa",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.rtp.pt/noticias/politica/portugal-assina-com-a-finlandia-acordo-de-cooperacao-na-area-da-defesa_n1783302"
+    }
+   ]
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 13,
+   "antigas": 24,
    "sem_categoria": 6,
-   "aceites": 31,
+   "aceites": 20,
    "mais_recente": "2026-12-05T08:28+00:00",
    "motivos": {
     "outro país": 6
@@ -172,10 +189,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 0,
+   "antigas": 6,
    "sem_categoria": 1,
-   "aceites": 49,
-   "mais_recente": "2026-12-05T16:20+00:00",
+   "aceites": 43,
+   "mais_recente": "2026-12-05T21:27+00:00",
    "motivos": {
     "título": 1
    },
@@ -190,9 +207,9 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 36,
+   "antigas": 39,
    "sem_categoria": 3,
-   "aceites": 11,
+   "aceites": 8,
    "mais_recente": "2026-12-05T13:46+00:00",
    "motivos": {
     "outro país": 3
@@ -211,7 +228,7 @@
     {
      "titulo": "Cabo Verde entrega candidatura do Tarrafal a Património Mundial em janeiro",
      "motivo": "outro país: cabo verde",
-     "link": "https://www.rtp.pt/noticias/cultura/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377"
+     "link": "https://www.rtp.pt/noticias/mundo/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377"
     }
    ]
   },
@@ -219,11 +236,11 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 16,
-   "mais_recente": "2026-12-05T17:33+00:00",
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-05T21:00+00:00",
    "motivos": {
-    "outro país": 3,
+    "outro país": 2,
     "secção do jornal": 1
    },
    "exemplos_fora": [
@@ -241,11 +258,6 @@
      "titulo": "Trump escolhe embaixador na ONU para porta-voz da Casa Branca",
      "motivo": "outro país: trump",
      "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-escolhe-embaixador-na-onu-para-porta-voz-da-casa-branca"
-    },
-    {
-     "titulo": "Trump concede perdão póstumo a ícone do jazz norte-americano Billie Holiday",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/economia/cultura/detalhe/trump-concede-perdao-postumo-a-icone-do-jazz-norte-americano-billie-holiday"
     }
    ]
   },
@@ -255,7 +267,7 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 8,
-   "mais_recente": "2026-12-05T17:10+00:00",
+   "mais_recente": "2026-12-05T19:18+00:00",
    "motivos": {
     "outro país": 1,
     "secção do jornal": 1
@@ -277,16 +289,30 @@
    "fonte": "Diário de Notícias",
    "recebidas": 17,
    "antigas": 0,
-   "sem_categoria": 11,
-   "aceites": 6,
-   "mais_recente": "2026-12-05T17:38+00:00",
+   "sem_categoria": 5,
+   "aceites": 12,
+   "mais_recente": "2026-12-05T21:20+00:00",
    "motivos": {
-    "secção do jornal": 4,
-    "outro país": 3,
-    "sem palavras de nenhuma categoria": 2,
-    "endereço": 2
+    "secção do jornal": 2,
+    "endereço": 2,
+    "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Autor de ataque contra militares norte-americanos executado por fuzilamento",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/autor-de-ataque-contra-militares-norte-americanos-executado-por-fuzilamento"
+    },
+    {
+     "titulo": "Santa Clara ‘rouba’ primeiros pontos ao FC Porto nos últimos minutos",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/santa-clara-rouba-primeiros-pontos-ao-fc-porto-nos-ltimos-minutos"
+    },
+    {
+     "titulo": "Futebol concentra direitos de TV mas Estados Unidos ainda dominam negócio",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/futebol-concentra-direitos-de-tv-mas-estados-unidos-ainda-dominam-negcio"
+    },
     {
      "titulo": "Benfica goleia na visita ao Nacional (4-0) e pressiona líder FC Porto",
      "motivo": "secção do jornal: desporto",
@@ -296,31 +322,16 @@
      "titulo": "Turismo. Baixa produtividade é o \"verdadeiro problema\" do setor, que gera 45% menos riqueza do que Espanha",
      "motivo": "outro país: espanha",
      "link": "http://dinheirovivo.dn.pt/economia/turismo-baixa-produtividade-o-verdadeiro-problema-do-setor-que-gera-45-menos-riqueza-do-que-espanha"
-    },
-    {
-     "titulo": "10 sugestões de presentes de Natal 'Made in Portugal'",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.dn.pt/viver/10-sugestes-de-presentes-de-natal-made-in-portugal"
-    },
-    {
-     "titulo": "Fábio Pereira, o chef que quer dar palco à cozinha tradicional no Bairro Alto: \"Há espaço para todos\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.dn.pt/viver/fbio-pereira-o-chef-que-quer-dar-palco-cozinha-tradicional-no-bairro-alto-h-espao-para-todos"
-    },
-    {
-     "titulo": "Venezuela. Caravana de Corina Machado atacada por grupos chavistas a caminho de peregrinação",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/caravana-de-corina-machado-atacada-por-grupos-chavistas-a-caminho-de-peregrinao"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 671,
+   "antigas": 669,
    "sem_categoria": 1,
-   "aceites": 28,
-   "mais_recente": "2026-12-05T13:36+00:00",
+   "aceites": 30,
+   "mais_recente": "2026-12-05T20:39+00:00",
    "motivos": {
     "endereço": 1
    },
@@ -335,12 +346,12 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 624,
-   "sem_categoria": 13,
-   "aceites": 63,
-   "mais_recente": "2026-12-05T10:59+00:00",
+   "antigas": 629,
+   "sem_categoria": 12,
+   "aceites": 59,
+   "mais_recente": "2026-12-05T20:07+00:00",
    "motivos": {
-    "outro país": 13
+    "outro país": 12
    },
    "exemplos_fora": [
     {
@@ -374,38 +385,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 26,
-   "aceites": 24,
-   "mais_recente": "2026-12-05T17:48+00:00",
+   "sem_categoria": 30,
+   "aceites": 20,
+   "mais_recente": "2026-12-05T21:48+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 14,
+    "sem palavras de nenhuma categoria": 17,
+    "título": 1,
     "outro país": 12
    },
    "exemplos_fora": [
     {
-     "titulo": "Nem sequer precisa de licença de piloto para voar nesta aeronave",
+     "titulo": "\"Desligámo-nos e isso custou-nos dois pontos muito importantes\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/aeronave/aeronave-basculante/nem-sequer-precisa-de-licenca-de-piloto-para-voar-nesta-aeronave/20261205/6b0c0290d34e08e17ee2cc66"
+     "link": "https://cnnportugal.iol.pt/videos/desligamo-nos-e-isso-custou-nos-dois-pontos-muito-importantes/6b1486d80cf2c0fc744b8d13"
     },
     {
-     "titulo": "Alguns aeroportos dos Açores podem encerrar por falta de serviço de socorro",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/privatizacao-socorro-aeroportos/servico-de-socorro/alguns-aeroportos-dos-acores-podem-encerrar-por-falta-de-servico-de-socorro/20261205/6b1439d60cf294b9345ecef2"
+     "titulo": "\"Tivemos várias oportunidades para matar o jogo, mas não podemos relaxar um minuto no futebol\"",
+     "motivo": "título: futebol",
+     "link": "https://cnnportugal.iol.pt/videos/tivemos-varias-oportunidades-para-matar-o-jogo-mas-nao-podemos-relaxar-um-minuto-no-futebol/6b1486700cf29f111c0f5e80"
     },
     {
-     "titulo": "Estudo sugere que pessoas mais velhas com crenças religiosas ou espirituais têm melhor qualidade de vida",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/envelhecimento/qualidade-de-vida/estudo-sugere-que-pessoas-mais-velhas-com-crencas-religiosas-ou-espirituais-tem-melhor-qualidade-de-vida/20261205/6b0a29bed34e08e17ee2cb17"
+     "titulo": "\"Há uma coisa em que a Rússia é muito boa: no controlo da narrativa\"",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/videos/ha-uma-coisa-em-que-a-russia-e-muito-boa-no-controlo-da-narrativa/6b1480e30cf294b9345ecf3a"
     },
     {
-     "titulo": "Atirador de Fort Hood vai mesmo ser fuzilado hoje, depois de ver negado o último recurso judicial",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/nidal-hasan/fort-hood/atirador-de-fort-hood-vai-mesmo-ser-fuzilado-hoje-depois-de-ver-negado-o-ultimo-recurso-judicial/20261205/6b1422810cf22114c912a1ee"
+     "titulo": "\"Os russos são mestres na campanha de desinformação\" e a Europa ainda não o percebeu",
+     "motivo": "outro país: russos",
+     "link": "https://cnnportugal.iol.pt/videos/os-russos-sao-mestres-na-campanha-de-desinformacao-e-a-europa-ainda-nao-o-percebeu/6b14808b0cf22114c912a245"
     },
     {
-     "titulo": "Quase 50 anos depois, porque continua o F-16 a ser um dos caças mais utilizados do mundo?",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/quase-50-anos-depois-porque-continua-o-f-16-a-ser-um-dos-cacas-mais-utilizados-do-mundo/6b1414780cf29f111c0f5e1c"
+     "titulo": "Sérgio Godinho regressa às prisões no Brasil: um livro-memória e um alerta político",
+     "motivo": "outro país: brasil",
+     "link": "https://cnnportugal.iol.pt/videos/sergio-godinho-regressa-as-prisoes-no-brasil-um-livro-memoria-e-um-alerta-politico/6b13fb8b0cf22114c912a1bf"
     }
    ]
   }
