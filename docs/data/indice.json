@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T11:01+00:00",
+ "atualizado": "2026-12-05T12:02+00:00",
  "hoje": "2026-12-05",
  "dias": [
   "2026-11-05",
@@ -43,9 +43,9 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 1,
+  "https://www.dn.pt/feed": 7,
   "https://www.noticiasaominuto.com/rss/politica": 700,
-  "https://www.noticiasaominuto.com/rss/economia": 490,
+  "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
  "diagnostico": {
@@ -55,38 +55,36 @@
    "antigas": 0,
    "sem_categoria": 5,
    "aceites": 5,
-   "mais_recente": "2026-12-05T10:10+00:00",
+   "mais_recente": "2026-12-05T11:44+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 2,
-    "título": 1,
-    "outro país": 1,
-    "secção do jornal": 1
+    "sem palavras de nenhuma categoria": 1,
+    "secção do jornal": 4
    },
    "exemplos_fora": [
     {
-     "titulo": "De jipe pelo Nordeste da Madeira entre levadas, picos e miradouros",
+     "titulo": "Cinco restaurantes para provar de que é feita a gastronomia madeirense",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/05/fugas/reportagem/jipe-nordeste-madeira-levadas-picos-miradouros-2196783"
+     "link": "https://www.publico.pt/2026/12/05/fugas/reportagem/cinco-restaurantes-provar-gastronomia-madeirense-2196747"
     },
     {
-     "titulo": "Muito futebol, com campeonato e provas da UEFA",
-     "motivo": "título: futebol",
-     "link": "https://www.publico.pt/2026/12/05/newsletter/aquecimento"
+     "titulo": "D. Virgílio Antunes: “As questões de um país não se resolvem nas acampadas”",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/12/05/video/d-virgilio-antunes-questoes-pais-nao-resolvem-acampadas-20261204-192322"
     },
     {
-     "titulo": "Madeira passo a passo: uma ilha para descobrir a pé",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/05/fugas/noticia/madeira-passo-passo-ilha-descobrir-pe-2196181"
+     "titulo": "Tesla lidera nas vendas em Portugal e deverá ver aprovada a “condução autónoma” na Europa",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/05/enter/podcast/tesla-lidera-vendas-portugal-devera-aprovada-conducao-autonoma-europa-2197313"
     },
     {
-     "titulo": "Trump escolhe Michael Waltz, ex-conselheiro e embaixador na ONU, para porta-voz da Casa Branca",
-     "motivo": "outro país: trump",
-     "link": "https://www.publico.pt/2026/12/05/mundo/noticia/trump-escolhe-michael-waltz-exconselheiro-embaixador-onu-portavoz-casa-branca-2197330"
+     "titulo": "Human Rights Watch classifica como “barbárie” a execução de Nidal Hasan por pelotão fuzilamento",
+     "motivo": "secção do jornal: eua",
+     "link": "https://www.publico.pt/2026/12/05/mundo/noticia/human-rights-watch-classifica-barbarie-execucao-nidal-hasan-pelotao-fuzilamento-2197334"
     },
     {
-     "titulo": "Dupla gaúcha aposta em receita de hambúrguer feito na lenha no Lumiar",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.publico.pt/2026/12/05/publico-brasil/noticia/dupla-gaucha-aposta-receita-hamburguer-lenha-lumiar-2197251"
+     "titulo": "Do Évora-Elvas à Linha do Oeste: não dá para acreditar nos prazos das obras ferroviárias",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/05/economia/podcast/evoraelvas-linha-oeste-nao-acreditar-prazos-obras-ferroviarias-2197329"
     }
    ]
   },
@@ -94,15 +92,20 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 21,
-   "aceites": 29,
-   "mais_recente": "2026-12-05T09:48+00:00",
+   "sem_categoria": 18,
+   "aceites": 32,
+   "mais_recente": "2026-12-05T11:48+00:00",
    "motivos": {
     "secção do jornal": 9,
-    "sem palavras de nenhuma categoria": 5,
-    "outro país": 7
+    "sem palavras de nenhuma categoria": 3,
+    "outro país": 6
    },
    "exemplos_fora": [
+    {
+     "titulo": "Inimigo Público acaba no Expresso em papel e passa a ser uma tenda nos Restauradores",
+     "motivo": "secção do jornal: inimigo publico",
+     "link": "https://expresso.pt/inimigo-publico/2026-12-05-inimigo-publico-acaba-no-expresso-em-papel-e-passa-a-ser-uma-tenda-nos-restauradores-e02043f2"
+    },
     {
      "titulo": "Jensen Huang respondeu mais de 200 vezes \"não me recordo\" e \"não sei\". Nvidia atrasa divulgação de resultados",
      "motivo": "secção do jornal: internacional",
@@ -122,11 +125,6 @@
      "titulo": "Ana França: “Em Kiev, as sirenes já não chegam a tempo de as pessoas procurarem abrigo. Vive-se cada vez mais debaixo da terra. Psicologicam",
      "motivo": "outro país: kiev",
      "link": "https://expresso.pt/podcasts/expresso-da-meia-noite/2026-12-05-ana-franca-em-kiev-as-sirenes-ja-nao-chegam-a-tempo-de-as-pessoas-procurarem-abrigo.-vive-se-cada-vez-mais-debaixo-da-terra-76eecee0"
-    },
-    {
-     "titulo": "“Supostamente, com a idade, vamos ganhando competências para deixarmos de cair em ‘scams’. Não aconteceu”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/irritacoes/2026-12-04-supostamente-com-a-idade-vamos-ganhando-competencias-para-deixarmos-de-cair-em-scams.-nao-aconteceu-6e11e6ac"
     }
    ]
   },
@@ -151,9 +149,9 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 10,
+   "antigas": 11,
    "sem_categoria": 6,
-   "aceites": 34,
+   "aceites": 33,
    "mais_recente": "2026-12-05T08:28+00:00",
    "motivos": {
     "outro país": 6
@@ -192,7 +190,7 @@
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 49,
-   "mais_recente": "2026-12-05T10:59+00:00",
+   "mais_recente": "2026-12-05T11:53+00:00",
    "motivos": {
     "título": 1
    },
@@ -223,12 +221,12 @@
     {
      "titulo": "Roger Waters fará concerto na cerimónia de posse de Lula da Silva em 2027",
      "motivo": "outro país: lula",
-     "link": "https://www.rtp.pt/noticias/cultura/roger-waters-fara-concerto-na-cerimonia-de-posse-de-lula-da-silva-em-2027_n1783496"
+     "link": "https://www.rtp.pt/noticias/brasil-2026/roger-waters-fara-concerto-na-cerimonia-de-posse-de-lula-da-silva-em-2027_n1783496"
     },
     {
      "titulo": "Cabo Verde entrega candidatura do Tarrafal a Património Mundial em janeiro",
      "motivo": "outro país: cabo verde",
-     "link": "https://www.rtp.pt/noticias/mundo/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377"
+     "link": "https://www.rtp.pt/noticias/cultura/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377"
     },
     {
      "titulo": "Ritual Yaokwa de povo indígena brasileiro classificado Património Imaterial da UNESCO",
@@ -241,28 +239,22 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-05T10:05+00:00",
+   "sem_categoria": 2,
+   "aceites": 18,
+   "mais_recente": "2026-12-05T11:31+00:00",
    "motivos": {
-    "outro país": 2,
-    "secção do jornal": 1
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Trump escolhe embaixador na ONU para porta-voz da Casa Branca",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-escolhe-embaixador-na-onu-para-porta-voz-da-casa-branca"
+    },
     {
      "titulo": "Trump concede perdão póstumo a ícone do jazz norte-americano Billie Holiday",
      "motivo": "outro país: trump",
      "link": "https://www.jornaldenegocios.pt/economia/cultura/detalhe/trump-concede-perdao-postumo-a-icone-do-jazz-norte-americano-billie-holiday"
-    },
-    {
-     "titulo": "Países europeus estarão a usar Roman Abramovich para entrar em contacto com Putin",
-     "motivo": "outro país: putin",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/paises-europeus-estarao-a-usar-roman-abramovich-para-entrar-em-contacto-com-putin"
-    },
-    {
-     "titulo": "Fórum Económico Mundial elege por unanimidade Lagarde como presidente",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/forum-economico-mundial-elege-por-unanimidade-lagarde-como-presidente"
     }
    ]
   },
@@ -272,7 +264,7 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 8,
-   "mais_recente": "2026-12-05T10:53+00:00",
+   "mais_recente": "2026-12-05T11:40+00:00",
    "motivos": {
     "secção do jornal": 1,
     "outro país": 1
@@ -292,11 +284,26 @@
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 1,
+   "recebidas": 7,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 1,
-   "mais_recente": "2026-12-05T09:00+00:00"
+   "sem_categoria": 2,
+   "aceites": 5,
+   "mais_recente": "2026-12-05T11:36+00:00",
+   "motivos": {
+    "secção do jornal": 2
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Trump concede perdão póstumo a ícone do jazz norte-americano Billie Holiday",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/trump-concede-perdo-pstumo-a-cone-do-jazz-norte-americano-billie-holiday"
+    },
+    {
+     "titulo": "Trump nomeia embaixador na ONU Mike Waltz porta-voz da Casa Branca",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/trump-nomeia-embaixador-na-onu-mike-waltz-porta-voz-da-casa-branca"
+    }
+   ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
@@ -304,7 +311,7 @@
    "antigas": 661,
    "sem_categoria": 1,
    "aceites": 38,
-   "mais_recente": "2026-12-04T22:38+00:00",
+   "mais_recente": "2026-12-05T11:54+00:00",
    "motivos": {
     "endereço": 1
    },
@@ -318,13 +325,13 @@
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 385,
-   "sem_categoria": 17,
-   "aceites": 88,
+   "recebidas": 700,
+   "antigas": 603,
+   "sem_categoria": 16,
+   "aceites": 81,
    "mais_recente": "2026-12-05T10:59+00:00",
    "motivos": {
-    "outro país": 17
+    "outro país": 16
    },
    "exemplos_fora": [
     {
@@ -358,39 +365,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 38,
-   "aceites": 12,
-   "mais_recente": "2026-12-05T10:51+00:00",
+   "sem_categoria": 37,
+   "aceites": 13,
+   "mais_recente": "2026-12-05T11:34+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 15,
-    "outro país": 21,
+    "outro país": 17,
+    "sem palavras de nenhuma categoria": 18,
     "título": 2
    },
    "exemplos_fora": [
     {
+     "titulo": "A Rússia tenta \"subjugar a população civil para que esta pressione as autoridades governamentais a aceitar uma rendição\"",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/videos/a-russia-tenta-subjugar-a-populacao-civil-para-que-esta-pressione-as-autoridades-governamentais-a-aceitar-uma-rendicao/6b13f56e0cf2c0fc744b8c8e"
+    },
+    {
+     "titulo": "Dezenas de viaturas arrastadas e habitações inundadas na Lagoa, Açores",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/inundacoes-lagoa/viaturas-arrastadas/dezenas-de-viaturas-arrastadas-e-habitacoes-inundadas-na-lagoa-acores/20261205/6b13f1c20cf22114c912a1b7"
+    },
+    {
+     "titulo": "É melhor fazer várias caminhadas curtas ou uma caminhada longa?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/caminhadas-curtas/caminhada-longa/e-melhor-fazer-varias-caminhadas-curtas-ou-uma-caminhada-longa/20261205/6b0bea4a0cf22114c912955c"
+    },
+    {
+     "titulo": "Espirros, nariz a pingar e comichão nos olhos: quando é que uma alergia se torna preocupante?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/espirros-nariz-a-pingar-e-comichao-nos-olhos-quando-e-que-uma-alergia-se-torna-preocupante/6b13e5830cf22114c912a1a4"
+    },
+    {
      "titulo": "Ainda não fez as compras de Natal? Veja como gastar menos e evitar excessos",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://cnnportugal.iol.pt/videos/ainda-nao-fez-as-compras-de-natal-veja-como-gastar-menos-e-evitar-excessos/6b13e3840cf294b9345ece7c"
-    },
-    {
-     "titulo": "Quatro dias de férias, oito de descanso: saiba como aproveitar os feriados de 2027",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/quatro-dias-de-ferias-oito-de-descanso-saiba-como-aproveitar-os-feriados-de-2027/6b13e4790cf294b9345ece7f"
-    },
-    {
-     "titulo": "Irão diz que F-16 dos EUA caiu por “fogo amigo” em Ormuz",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/irao/f-16/irao-diz-que-f-16-dos-eua-caiu-por-fogo-amigo-em-ormuz/20261205/6b13e2da0cf2c0fc744b8c68"
-    },
-    {
-     "titulo": "Bad Bunny bate recorde no Spotify: é o artista mais ouvido do mundo pela quinta vez",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/bad-bunny-bate-recorde-no-spotify-e-o-artista-mais-ouvido-do-mundo-pela-quinta-vez/6b13e1ad0cf2c0fc744b8c66"
-    },
-    {
-     "titulo": "Congresso dos EUA divulga transcrição da audição a Jensen Huang, CEO da Nvidia",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/jensen-huang/nvidia/congresso-dos-eua-divulga-transcricao-da-audicao-a-jensen-huang-ceo-da-nvidia/20261205/6b13dfb90cf2c0fc744b8c63"
     }
    ]
   }
