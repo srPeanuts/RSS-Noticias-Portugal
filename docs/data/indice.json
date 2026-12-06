@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T12:02+00:00",
+ "atualizado": "2026-12-06T15:01+00:00",
  "hoje": "2026-12-06",
  "dias": [
   "2026-11-06",
@@ -43,8 +43,8 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 8,
-  "https://www.noticiasaominuto.com/rss/politica": 490,
+  "https://www.dn.pt/feed": 16,
+  "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
@@ -53,14 +53,30 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-06T10:45+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-06T13:17+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 1,
+    "outro país": 2,
+    "sem palavras de nenhuma categoria": 2,
     "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Polícia investiga desaparecimento de obra de Picasso no Brasil",
+     "motivo": "outro país: brasil",
+     "link": "https://www.publico.pt/2026/12/06/culturaipsilon/noticia/policia-investiga-desaparecimento-obra-picasso-brasil-2197388"
+    },
+    {
+     "titulo": "Alemanha devolve à Grécia mais de 8700 artefactos arqueológicos roubados durante a ocupação nazi",
+     "motivo": "outro país: alemanha",
+     "link": "https://www.publico.pt/2026/12/06/culturaipsilon/noticia/alemanha-devolve-grecia-8700-artefactos-arqueologicos-retirados-durante-ocupacao-nazi-2197387"
+    },
+    {
+     "titulo": "Madeira e Brasil: um doce diálogo com sabor de cana. E não só!",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/06/fugas/noticia/madeira-brasil-doce-dialogo-sabor-cana-nao-so-2196808"
+    },
     {
      "titulo": "Novo Mercedes GLA eléctrico aposta na IA, mas convence sobretudo pelo conforto",
      "motivo": "sem palavras de nenhuma categoria",
@@ -77,57 +93,57 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 20,
-   "aceites": 30,
-   "mais_recente": "2026-12-06T11:12+00:00",
+   "sem_categoria": 24,
+   "aceites": 26,
+   "mais_recente": "2026-12-06T14:47+00:00",
    "motivos": {
+    "sem palavras de nenhuma categoria": 4,
     "secção do jornal": 15,
-    "outro país": 4,
-    "sem palavras de nenhuma categoria": 1
+    "outro país": 5
    },
    "exemplos_fora": [
     {
-     "titulo": "Inimigo Público: Influencer que teve acidente vai gravar vídeo em direto a conduzir a carrinha-celular a caminho da cadeia",
-     "motivo": "secção do jornal: inimigo publico",
-     "link": "https://expresso.pt/inimigo-publico/2026-12-06-inimigo-publico-influencer-que-teve-acidente-vai-gravar-video-em-direto-a-conduzir-a-carrinha-celular-a-caminho-da-cadeia-d4ae7630"
+     "titulo": "“Os homens feministas e que acreditam na igualdade têm de estas fazer coisas: explicar aos miúdos que não são menos homens se chorarem”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/temos-de-falar-com-eles/2026-12-06-os-homens-feministas-e-que-acreditam-na-igualdade-tem-de-estas-fazer-coisas-explicar-aos-miudos-que-nao-sao-menos-homens-se-chorarem-42da5c94"
     },
     {
-     "titulo": "Jair Bolsonaro teve alta e regressou à prisão domiciliária",
-     "motivo": "outro país: bolsonaro",
-     "link": "https://expresso.pt/internacional/brasil/2026-12-06-jair-bolsonaro-teve-alta-e-regressou-a-prisao-domiciliaria-f2a53e30"
-    },
-    {
-     "titulo": "Israel anuncia morte do chefe militar do Hamas em Gaza",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/conflito/2026-12-06-israel-anuncia-morte-do-chefe-militar-do-hamas-em-gaza-6371d8b1"
-    },
-    {
-     "titulo": "Comitiva de líder da oposição venezuelana Corina Machado, atacada, Delcy Rodríguez, apela à calma",
+     "titulo": "Zelensky apela aos parceiros para ajudarem a Ucrânia a defender-se depois de ataques maciços russos desde sexta-feira",
      "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-06-comitiva-de-lider-da-oposicao-venezuelana-corina-machado-atacada-delcy-rodriguez-apela-a-calma-15ef2eb8"
+     "link": "https://expresso.pt/internacional/2026-12-06-zelensky-apela-aos-parceiros-para-ajudarem-a-ucrania-a-defender-se-depois-de-ataques-macicos-russos-desde-sexta-feira-46cb11ba"
     },
     {
-     "titulo": "Morreu Marlyne Barrett, atriz de ‘The Wire’ e ‘Chicago Med’. Tinha 48 anos",
-     "motivo": "secção do jornal: televisao",
-     "link": "https://expresso.pt/televisao/2026-12-06-morreu-marlyne-barrett-atriz-de-the-wire-e-chicago-med.-tinha-48-anos-6994c085"
+     "titulo": "Papa pede resposta humanitária urgente após inundações na Faixa de Gaza",
+     "motivo": "outro país: gaza",
+     "link": "https://expresso.pt/religiao/2026-12-06-papa-pede-resposta-humanitaria-urgente-apos-inundacoes-na-faixa-de-gaza-5eadcf0a"
+    },
+    {
+     "titulo": "Inimigo Público: Espanha suspeita que namoro com Sara Sampaio é um plano para pôr Ferran Torres na seleção portuguesa",
+     "motivo": "secção do jornal: inimigo publico",
+     "link": "https://expresso.pt/inimigo-publico/2026-12-06-inimigo-publico-espanha-suspeita-que-namoro-com-sara-sampaio-e-um-plano-para-por-ferran-torres-na-selecao-portuguesa-807ebae0"
+    },
+    {
+     "titulo": "Eisenkot deverá anunciar hoje se conseguiu formar Governo em Israel",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/2026-12-06-eisenkot-devera-anunciar-hoje-se-conseguiu-formar-governo-em-israel-9801b7ea"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 36,
+   "antigas": 41,
    "sem_categoria": 0,
-   "aceites": 14,
-   "mais_recente": "2026-12-05T22:26+00:00"
+   "aceites": 9,
+   "mais_recente": "2026-12-06T12:28+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 32,
+   "antigas": 33,
    "sem_categoria": 1,
-   "aceites": 17,
-   "mais_recente": "2026-12-06T06:31+00:00",
+   "aceites": 16,
+   "mais_recente": "2026-12-06T13:02+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -142,10 +158,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 9,
+   "antigas": 14,
    "sem_categoria": 1,
-   "aceites": 40,
-   "mais_recente": "2026-12-06T11:57+00:00",
+   "aceites": 35,
+   "mais_recente": "2026-12-06T14:14+00:00",
    "motivos": {
     "título": 1
    },
@@ -181,12 +197,12 @@
     {
      "titulo": "Roger Waters fará concerto na cerimónia de posse de Lula da Silva em 2027",
      "motivo": "outro país: lula",
-     "link": "https://www.rtp.pt/noticias/brasil-2026/roger-waters-fara-concerto-na-cerimonia-de-posse-de-lula-da-silva-em-2027_n1783496"
+     "link": "https://www.rtp.pt/noticias/cultura/roger-waters-fara-concerto-na-cerimonia-de-posse-de-lula-da-silva-em-2027_n1783496"
     },
     {
      "titulo": "Cabo Verde entrega candidatura do Tarrafal a Património Mundial em janeiro",
      "motivo": "outro país: cabo verde",
-     "link": "https://www.rtp.pt/noticias/mundo/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377"
+     "link": "https://www.rtp.pt/noticias/cultura/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377"
     }
    ]
   },
@@ -194,73 +210,95 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 18,
-   "mais_recente": "2026-12-06T11:00+00:00",
-   "motivos": {
-    "outro país": 1,
-    "secção do jornal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Dinheiro com prazo, agentes de IA contratados, restrições ao capital nos EUA. Os outros “cisnes negros” de Jakobsen",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/dinheiro-com-prazo-agentes-de-ia-contratados-restricoes-ao-capital-nos-eua-os-outros-cisnes-negros-de-jakobsen"
-    },
-    {
-     "titulo": "Wilde: do café ao cocktail, numa só morada",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.jornaldenegocios.pt/weekend/gastronomia/detalhe/wilde-do-cafe-ao-cocktail-numa-so-morada"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 20,
+   "mais_recente": "2026-12-06T14:41+00:00"
   },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-06T11:59+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-06T15:00+00:00",
    "motivos": {
+    "outro país": 3,
     "secção do jornal": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Eisenkot deverá anunciar hoje se conseguiu formar Governo em Israel",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/eisenkot-devera-anunciar-hoje-se-conseguiu-formar-governo-em-israel/"
+     "titulo": "“A Arte da Guerra”: “Há uma maioria contra o governo sueco que acaba de ser empossado”",
+     "motivo": "outro país: sueco",
+     "link": "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-ha-uma-maioria-contra-o-governo-sueco-que-acaba-de-ser-empossado/"
     },
     {
-     "titulo": "Guerra, crise económica e derrota eleitoral: Trump foi o protagonista do ano",
+     "titulo": "Jorge Viegas: “Recebi parabéns do mundo inteiro, exceto do Governo e do Presidente da República”",
      "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/guerra-crise-economica-e-derrota-eleitoral-trump-foi-o-protagonista-do-ano/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/jorge-viegas-recebi-parabens-do-mundo-inteiro-exceto-do-governo-e-do-presidente-da-republica/"
+    },
+    {
+     "titulo": "“Disciplina perante avisos militares”: China cria guia de sobrevivência para atravessar Ormuz",
+     "motivo": "outro país: china",
+     "link": "https://jornaleconomico.sapo.pt/noticias/disciplina-perante-avisos-militares-china-cria-guia-de-sobrevivencia-para-atravessar-ormuz/"
+    },
+    {
+     "titulo": "Líder do PP espanhol diz que negoceia uma coligação de Governo com o Vox",
+     "motivo": "outro país: espanhol",
+     "link": "https://jornaleconomico.sapo.pt/noticias/lider-do-pp-espanhol-diz-que-negoceia-uma-coligacao-de-governo-com-o-vox/"
+    },
+    {
+     "titulo": "Irão começa a emitir cartas de condução de mota a mulheres ao fim de 47 anos",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/irao-comeca-a-emitir-cartas-de-conducao-de-mota-a-mulheres-ao-fim-de-47-anos/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 8,
+   "recebidas": 16,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 7,
-   "mais_recente": "2026-12-06T11:35+00:00",
+   "sem_categoria": 6,
+   "aceites": 10,
+   "mais_recente": "2026-12-06T13:39+00:00",
    "motivos": {
-    "secção do jornal": 1
+    "secção do jornal": 3,
+    "endereço": 2,
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Israel mata Nafez Sabih, comandante do braço armado do Hamas em Gaza",
+     "titulo": "Espanha. Líder do PP diz que negoceia uma coligação de Governo com o Vox",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/israel-mata-nafez-sabih-comandante-do-brao-armado-do-hamas-em-gaza"
+     "link": "https://www.dn.pt/internacional/espanha-lder-do-pp-diz-que-negoceia-uma-coligao-de-governo-com-o-vox"
+    },
+    {
+     "titulo": "Moscovo vai evitar acordo de paz neste inverno, aponta diretor da CIA",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/moscovo-vai-evitar-acordo-de-paz-neste-inverno-aponta-diretor-da-cia"
+    },
+    {
+     "titulo": "1973. Vitória de Setúbal abatido na UEFA por golo “traiçoeiro”",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/1973-vitria-de-setbal-abatido-na-uefa-por-golo-traioeiro"
+    },
+    {
+     "titulo": "Com banqueiro nas Finanças e vice na Segurança, Lula monta governo",
+     "motivo": "outro país: lula",
+     "link": "https://www.dn.pt/internacional/com-banqueiro-nas-finanas-e-vicena-segurana-lula-monta-governo"
+    },
+    {
+     "titulo": "Após ter reclamado, Jorge Viegas congratulado pelo primeiro-ministro após ser reeleito na FIM",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/aps-ter-reclamado-jorge-viegas-congratulado-pelo-primeiro-ministro-aps-ser-reeleito-na-fim"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 463,
+   "recebidas": 700,
+   "antigas": 677,
    "sem_categoria": 1,
-   "aceites": 26,
+   "aceites": 22,
    "mais_recente": "2026-12-06T11:55+00:00",
    "motivos": {
     "endereço": 1
@@ -276,12 +314,12 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 654,
-   "sem_categoria": 6,
-   "aceites": 40,
-   "mais_recente": "2026-12-06T11:32+00:00",
+   "antigas": 663,
+   "sem_categoria": 3,
+   "aceites": 34,
+   "mais_recente": "2026-12-06T14:48+00:00",
    "motivos": {
-    "outro país": 6
+    "outro país": 3
    },
    "exemplos_fora": [
     {
@@ -298,16 +336,6 @@
      "titulo": "Bolsa de Nova Iorque negoceia mista no início da sessão",
      "motivo": "outro país: nova iorque",
      "link": "https://www.noticiasaominuto.com/economia/3094619/bolsa-de-nova-iorque-negoceia-mista-no-inicio-da-sessao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Crédito bancário em Cabo Verde cresce 9,75% em setembro",
-     "motivo": "outro país: cabo verde",
-     "link": "https://www.noticiasaominuto.com/economia/3094513/credito-bancario-em-cabo-verde-cresce-9-75-em-setembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Novo navio MSC World Asia é \"dos mais sustentáveis\". Como será o futuro?",
-     "motivo": "outro país: asia",
-     "link": "https://www.noticiasaominuto.com/economia/3094359/novo-navio-msc-world-asia-e-dos-mais-sustentaveis-como-sera-o-futuro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -315,39 +343,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 38,
-   "aceites": 12,
-   "mais_recente": "2026-12-06T11:00+00:00",
+   "sem_categoria": 36,
+   "aceites": 14,
+   "mais_recente": "2026-12-06T14:50+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 15,
-    "outro país": 22,
+    "outro país": 24,
+    "sem palavras de nenhuma categoria": 11,
     "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Comprou uma casa nova a um bom preço. Depois, começaram a aparecer rachas por todo o lado",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/casas-novas/problemas-de-construcao/comprou-uma-casa-nova-a-um-bom-preco-depois-comecaram-a-aparecer-rachas-por-todo-o-lado/20261206/6b04e14ad34e08e17ee2c580"
+     "titulo": "ONG apontam para 72 a 80 mortos em ataques no centro da Nigéria",
+     "motivo": "outro país: nigeria",
+     "link": "https://cnnportugal.iol.pt/nigeria/barkin-ladi/ong-apontam-para-72-a-80-mortos-em-ataques-no-centro-da-nigeria/20261206/6b156fc60cf22114c912a2b6"
     },
     {
-     "titulo": "Netanyahu tenta travar a formação de um novo governo em Israel. Eisenkot pode tomar posse já na segunda-feira",
-     "motivo": "outro país: israel",
-     "link": "https://cnnportugal.iol.pt/videos/netanyahu-tenta-travar-a-formacao-de-um-novo-governo-em-israel-eisenkot-pode-tomar-posse-ja-na-segunda-feira/6b1539b60cf29f111c0f5ed1"
+     "titulo": "Irão começa a emitir carta de condução de mota a mulheres após 47 anos",
+     "motivo": "outro país: irao",
+     "link": "https://cnnportugal.iol.pt/irao-mulheres-mota/carta-conducao-mota/irao-comeca-a-emitir-carta-de-conducao-de-mota-a-mulheres-apos-47-anos/20261206/6b156e360cf22114c912a2b3"
     },
     {
-     "titulo": "Ucrânia precisa de mísseis que não chegam por \"exclusiva responsabilidade da administração americana\"",
-     "motivo": "outro país: americana",
-     "link": "https://cnnportugal.iol.pt/videos/ucrania-precisa-de-misseis-que-nao-chegam-por-exclusiva-responsabilidade-da-administracao-americana/6b1539ff0cf2c0fc744b8d56"
+     "titulo": "Feijóo diz que negocia coligação com o Vox para Governo em Espanha",
+     "motivo": "outro país: espanha",
+     "link": "https://cnnportugal.iol.pt/alberto-nunez-feijoo/partido-popular-espanhol/feijoo-diz-que-negocia-coligacao-com-o-vox-para-governo-em-espanha/20261206/6b156c250cf2c0fc744b8d79"
     },
     {
-     "titulo": "Ataque a mina de ouro no Paquistão: grupo divulga vídeo com alegados reféns",
-     "motivo": "outro país: paquistao",
-     "link": "https://cnnportugal.iol.pt/videos/ataque-a-mina-de-ouro-no-paquistao-grupo-divulga-video-com-alegados-refens/6b1539a00cf29f111c0f5ed0"
-    },
-    {
-     "titulo": "Pelo menos 35 mortos após consumo de álcool ilegal na Índia",
+     "titulo": "Paquistão acusa Índia de estar por detrás de ataque a mina",
      "motivo": "outro país: india",
-     "link": "https://cnnportugal.iol.pt/alcool-ilegal/india/pelo-menos-35-mortos-apos-consumo-de-alcool-ilegal-na-india/20261206/6b153a070cf29f111c0f5ed3"
+     "link": "https://cnnportugal.iol.pt/paquistao-india/frente-de-libertacao-do-baluchistao/paquistao-acusa-india-de-estar-por-detras-de-ataque-a-mina/20261206/6b156b7b0cf29f111c0f5f02"
+    },
+    {
+     "titulo": "\"Putin quer mostrar que a Rússia ainda é uma grande potência, precisamente porque já não é\"",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/videos/putin-quer-mostrar-que-a-russia-ainda-e-uma-grande-potencia-precisamente-porque-ja-nao-e/6b1553730cf29f111c0f5eea"
     }
    ]
   }
