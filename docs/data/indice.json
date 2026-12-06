@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T11:01+00:00",
+ "atualizado": "2026-12-06T12:02+00:00",
  "hoje": "2026-12-06",
  "dias": [
   "2026-11-06",
@@ -43,8 +43,8 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 2,
-  "https://www.noticiasaominuto.com/rss/politica": 700,
+  "https://www.dn.pt/feed": 8,
+  "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
@@ -55,20 +55,21 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 8,
-   "mais_recente": "2026-12-06T09:47+00:00",
+   "mais_recente": "2026-12-06T10:45+00:00",
    "motivos": {
-    "secção do jornal": 2
+    "sem palavras de nenhuma categoria": 1,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Novo Mercedes GLA eléctrico aposta na IA, mas convence sobretudo pelo conforto",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/06/enter/noticia/novo-mercedes-gla-electrico-aposta-ia-convence-sobretudo-conforto-2196396"
+    },
     {
      "titulo": "Israel anuncia morte de chefe da ala militar do Hamas em ataque aéreo em Gaza",
      "motivo": "secção do jornal: medio oriente",
      "link": "https://www.publico.pt/2026/12/06/mundo/noticia/israel-anuncia-morte-chefe-ala-militar-hamas-ataque-aereo-gaza-2197384"
-    },
-    {
-     "titulo": "Alessandra Montagne e Felipe Neves colocam arte e roça nos pratos do Cícero",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.publico.pt/2026/12/06/publico-brasil/noticia/alessandra-montagne-felipe-neves-colocam-arte-roca-prato-cicero-2197278"
     }
    ]
   },
@@ -76,15 +77,20 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 21,
-   "aceites": 29,
-   "mais_recente": "2026-12-06T09:44+00:00",
+   "sem_categoria": 20,
+   "aceites": 30,
+   "mais_recente": "2026-12-06T11:12+00:00",
    "motivos": {
-    "outro país": 5,
-    "secção do jornal": 14,
-    "sem palavras de nenhuma categoria": 2
+    "secção do jornal": 15,
+    "outro país": 4,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Inimigo Público: Influencer que teve acidente vai gravar vídeo em direto a conduzir a carrinha-celular a caminho da cadeia",
+     "motivo": "secção do jornal: inimigo publico",
+     "link": "https://expresso.pt/inimigo-publico/2026-12-06-inimigo-publico-influencer-que-teve-acidente-vai-gravar-video-em-direto-a-conduzir-a-carrinha-celular-a-caminho-da-cadeia-d4ae7630"
+    },
     {
      "titulo": "Jair Bolsonaro teve alta e regressou à prisão domiciliária",
      "motivo": "outro país: bolsonaro",
@@ -104,28 +110,23 @@
      "titulo": "Morreu Marlyne Barrett, atriz de ‘The Wire’ e ‘Chicago Med’. Tinha 48 anos",
      "motivo": "secção do jornal: televisao",
      "link": "https://expresso.pt/televisao/2026-12-06-morreu-marlyne-barrett-atriz-de-the-wire-e-chicago-med.-tinha-48-anos-6994c085"
-    },
-    {
-     "titulo": "Um maçom, um católico e uma ateia encontram-se à volta de uma mesa de Natal",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/expresso-da-manha/2026-12-06-um-macom-um-catolico-e-uma-ateia-encontram-se-a-volta-de-uma-mesa-de-natal-72439eb6"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 34,
+   "antigas": 36,
    "sem_categoria": 0,
-   "aceites": 16,
+   "aceites": 14,
    "mais_recente": "2026-12-05T22:26+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 31,
+   "antigas": 32,
    "sem_categoria": 1,
-   "aceites": 18,
+   "aceites": 17,
    "mais_recente": "2026-12-06T06:31+00:00",
    "motivos": {
     "outro país": 1
@@ -141,10 +142,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 7,
+   "antigas": 9,
    "sem_categoria": 1,
-   "aceites": 42,
-   "mais_recente": "2026-12-06T10:16+00:00",
+   "aceites": 40,
+   "mais_recente": "2026-12-06T11:57+00:00",
    "motivos": {
     "título": 1
    },
@@ -185,7 +186,7 @@
     {
      "titulo": "Cabo Verde entrega candidatura do Tarrafal a Património Mundial em janeiro",
      "motivo": "outro país: cabo verde",
-     "link": "https://www.rtp.pt/noticias/cultura/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377"
+     "link": "https://www.rtp.pt/noticias/mundo/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377"
     }
    ]
   },
@@ -193,11 +194,11 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-06T10:42+00:00",
+   "sem_categoria": 2,
+   "aceites": 18,
+   "mais_recente": "2026-12-06T11:00+00:00",
    "motivos": {
-    "outro país": 2,
+    "outro país": 1,
     "secção do jornal": 1
    },
    "exemplos_fora": [
@@ -210,11 +211,6 @@
      "titulo": "Wilde: do café ao cocktail, numa só morada",
      "motivo": "secção do jornal: gastronomia",
      "link": "https://www.jornaldenegocios.pt/weekend/gastronomia/detalhe/wilde-do-cafe-ao-cocktail-numa-so-morada"
-    },
-    {
-     "titulo": "Trump escolhe embaixador na ONU para porta-voz da Casa Branca",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-escolhe-embaixador-na-onu-para-porta-voz-da-casa-branca"
     }
    ]
   },
@@ -222,47 +218,50 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-06T10:50+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-06T11:59+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 1,
-    "secção Mundo, sem ligação a Portugal": 1
+    "secção do jornal": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Eisenkot deverá anunciar hoje se conseguiu formar Governo em Israel",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/eisenkot-devera-anunciar-hoje-se-conseguiu-formar-governo-em-israel/"
+    },
     {
      "titulo": "Guerra, crise económica e derrota eleitoral: Trump foi o protagonista do ano",
      "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/guerra-crise-economica-e-derrota-eleitoral-trump-foi-o-protagonista-do-ano/"
-    },
-    {
-     "titulo": "“A Arte da Guerra”: Um novo governo de Israel “não vai ser muito diferente do de Netanyahu”",
-     "motivo": "outro país: israel",
-     "link": "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-um-novo-governo-de-israel-nao-vai-ser-muito-diferente-do-de-netanyahu/"
-    },
-    {
-     "titulo": "Agências de ‘rating’ exageram risco de África e investidores penalizam ainda mais, diz consultora",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://jornaleconomico.sapo.pt/noticias/agencias-de-rating-exageram-risco-de-africa-e-investidores-penalizam-ainda-mais-diz-consultora/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 2,
+   "recebidas": 8,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 2,
-   "mais_recente": "2026-12-06T10:36+00:00"
+   "sem_categoria": 1,
+   "aceites": 7,
+   "mais_recente": "2026-12-06T11:35+00:00",
+   "motivos": {
+    "secção do jornal": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Israel mata Nafez Sabih, comandante do braço armado do Hamas em Gaza",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/israel-mata-nafez-sabih-comandante-do-brao-armado-do-hamas-em-gaza"
+    }
+   ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 700,
-   "antigas": 671,
+   "recebidas": 490,
+   "antigas": 463,
    "sem_categoria": 1,
-   "aceites": 28,
-   "mais_recente": "2026-12-05T20:39+00:00",
+   "aceites": 26,
+   "mais_recente": "2026-12-06T11:55+00:00",
    "motivos": {
     "endereço": 1
    },
@@ -277,12 +276,12 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 653,
-   "sem_categoria": 7,
+   "antigas": 654,
+   "sem_categoria": 6,
    "aceites": 40,
-   "mais_recente": "2026-12-06T09:52+00:00",
+   "mais_recente": "2026-12-06T11:32+00:00",
    "motivos": {
-    "outro país": 7
+    "outro país": 6
    },
    "exemplos_fora": [
     {
@@ -316,15 +315,20 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 37,
-   "aceites": 13,
-   "mais_recente": "2026-12-06T10:53+00:00",
+   "sem_categoria": 38,
+   "aceites": 12,
+   "mais_recente": "2026-12-06T11:00+00:00",
    "motivos": {
+    "sem palavras de nenhuma categoria": 15,
     "outro país": 22,
-    "sem palavras de nenhuma categoria": 14,
     "título": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Comprou uma casa nova a um bom preço. Depois, começaram a aparecer rachas por todo o lado",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/casas-novas/problemas-de-construcao/comprou-uma-casa-nova-a-um-bom-preco-depois-comecaram-a-aparecer-rachas-por-todo-o-lado/20261206/6b04e14ad34e08e17ee2c580"
+    },
     {
      "titulo": "Netanyahu tenta travar a formação de um novo governo em Israel. Eisenkot pode tomar posse já na segunda-feira",
      "motivo": "outro país: israel",
@@ -344,11 +348,6 @@
      "titulo": "Pelo menos 35 mortos após consumo de álcool ilegal na Índia",
      "motivo": "outro país: india",
      "link": "https://cnnportugal.iol.pt/alcool-ilegal/india/pelo-menos-35-mortos-apos-consumo-de-alcool-ilegal-na-india/20261206/6b153a070cf29f111c0f5ed3"
-    },
-    {
-     "titulo": "Harry Potter regressa no dia de Natal: o que sabemos sobre a nova série",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/harry-potter-regressa-no-dia-de-natal-o-que-sabemos-sobre-a-nova-serie/6b1523d60cf2c0fc744b8d49"
     }
    ]
   }
