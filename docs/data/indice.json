@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T15:01+00:00",
+ "atualizado": "2026-12-06T18:01+00:00",
  "hoje": "2026-12-06",
  "dias": [
   "2026-11-06",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 16,
+  "https://www.dn.pt/feed": 6,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,39 +53,34 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-06T13:17+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-06T16:47+00:00",
    "motivos": {
     "outro país": 2,
-    "sem palavras de nenhuma categoria": 2,
-    "secção do jornal": 1
+    "endereço": 1,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Polícia investiga desaparecimento de obra de Picasso no Brasil",
-     "motivo": "outro país: brasil",
-     "link": "https://www.publico.pt/2026/12/06/culturaipsilon/noticia/policia-investiga-desaparecimento-obra-picasso-brasil-2197388"
+     "titulo": "Putin conquista territórios, mas compromete o futuro da Rússia",
+     "motivo": "outro país: russia",
+     "link": "https://www.publico.pt/2026/12/06/publico-brasil/opiniao/putin-conquista-territorios-compromete-futuro-russia-2197413"
     },
     {
-     "titulo": "Alemanha devolve à Grécia mais de 8700 artefactos arqueológicos roubados durante a ocupação nazi",
-     "motivo": "outro país: alemanha",
-     "link": "https://www.publico.pt/2026/12/06/culturaipsilon/noticia/alemanha-devolve-grecia-8700-artefactos-arqueologicos-retirados-durante-ocupacao-nazi-2197387"
+     "titulo": "Portugal nos “quartos” da Taça do Mundo de vela, mas precisa de apoios para continuar",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/06/desporto/noticia/portugal-quartos-taca-mundo-vela-precisa-apoios-continuar-2197408"
     },
     {
-     "titulo": "Madeira e Brasil: um doce diálogo com sabor de cana. E não só!",
+     "titulo": "Brasileira recorre ao Parlamento por liberdade de escolha de previdência de advogados",
+     "motivo": "outro país: brasileira",
+     "link": "https://www.publico.pt/2026/12/06/publico-brasil/noticia/brasileira-recorre-parlamento-liberdade-escolha-previdencia-advogados-2197398"
+    },
+    {
+     "titulo": "Movimentos de apoio multiplicam-se em São Miguel. “Estão a aparecer muitas doações”",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/06/fugas/noticia/madeira-brasil-doce-dialogo-sabor-cana-nao-so-2196808"
-    },
-    {
-     "titulo": "Novo Mercedes GLA eléctrico aposta na IA, mas convence sobretudo pelo conforto",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/06/enter/noticia/novo-mercedes-gla-electrico-aposta-ia-convence-sobretudo-conforto-2196396"
-    },
-    {
-     "titulo": "Israel anuncia morte de chefe da ala militar do Hamas em ataque aéreo em Gaza",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://www.publico.pt/2026/12/06/mundo/noticia/israel-anuncia-morte-chefe-ala-militar-hamas-ataque-aereo-gaza-2197384"
+     "link": "https://www.publico.pt/2026/12/06/sociedade/noticia/movimentos-apoio-multiplicamse-sao-miguel-estao-aparecer-doacoes-2197397"
     }
    ]
   },
@@ -93,15 +88,30 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 24,
-   "aceites": 26,
-   "mais_recente": "2026-12-06T14:47+00:00",
+   "sem_categoria": 27,
+   "aceites": 23,
+   "mais_recente": "2026-12-06T16:28+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 4,
-    "secção do jornal": 15,
-    "outro país": 5
+    "secção do jornal": 17,
+    "outro país": 6,
+    "sem palavras de nenhuma categoria": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Irão volta a emitir cartas de condução de mota a mulheres ao fim de 47 anos",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/2026-12-06-irao-volta-a-emitir-cartas-de-conducao-de-mota-a-mulheres-ao-fim-de-47-anos-0edc0572"
+    },
+    {
+     "titulo": "\"Quem manda, Trump ou Putin?\": Zelensky critica exclusão da Ucrânia do G20",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-06-zelensky-critica-convites-para-o-g20-em-que-trump-incluiu-putin-e-excluiu-a-ucrania-b9836a96"
+    },
+    {
+     "titulo": "A guerra já chegou ao coração da Europa? Sabotagem, ameaças russas e uma defesa ainda por construir, de acordo com Nuno Rogeiro",
+     "motivo": "outro país: russas",
+     "link": "https://expresso.pt/podcasts/leste-oeste-de-nuno-rogeiro/2026-12-06-a-guerra-ja-chegou-ao-coracao-da-europa--sabotagem-ameacas-russas-e-uma-defesa-ainda-por-construir-de-acordo-com-nuno-rogeiro-b5a4a44b"
+    },
     {
      "titulo": "“Os homens feministas e que acreditam na igualdade têm de estas fazer coisas: explicar aos miúdos que não são menos homens se chorarem”",
      "motivo": "sem palavras de nenhuma categoria",
@@ -111,30 +121,15 @@
      "titulo": "Zelensky apela aos parceiros para ajudarem a Ucrânia a defender-se depois de ataques maciços russos desde sexta-feira",
      "motivo": "secção do jornal: internacional",
      "link": "https://expresso.pt/internacional/2026-12-06-zelensky-apela-aos-parceiros-para-ajudarem-a-ucrania-a-defender-se-depois-de-ataques-macicos-russos-desde-sexta-feira-46cb11ba"
-    },
-    {
-     "titulo": "Papa pede resposta humanitária urgente após inundações na Faixa de Gaza",
-     "motivo": "outro país: gaza",
-     "link": "https://expresso.pt/religiao/2026-12-06-papa-pede-resposta-humanitaria-urgente-apos-inundacoes-na-faixa-de-gaza-5eadcf0a"
-    },
-    {
-     "titulo": "Inimigo Público: Espanha suspeita que namoro com Sara Sampaio é um plano para pôr Ferran Torres na seleção portuguesa",
-     "motivo": "secção do jornal: inimigo publico",
-     "link": "https://expresso.pt/inimigo-publico/2026-12-06-inimigo-publico-espanha-suspeita-que-namoro-com-sara-sampaio-e-um-plano-para-por-ferran-torres-na-selecao-portuguesa-807ebae0"
-    },
-    {
-     "titulo": "Eisenkot deverá anunciar hoje se conseguiu formar Governo em Israel",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/2026-12-06-eisenkot-devera-anunciar-hoje-se-conseguiu-formar-governo-em-israel-9801b7ea"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 41,
+   "antigas": 42,
    "sem_categoria": 0,
-   "aceites": 9,
+   "aceites": 8,
    "mais_recente": "2026-12-06T12:28+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
@@ -143,7 +138,7 @@
    "antigas": 33,
    "sem_categoria": 1,
    "aceites": 16,
-   "mais_recente": "2026-12-06T13:02+00:00",
+   "mais_recente": "2026-12-06T17:52+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -158,10 +153,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 14,
+   "antigas": 16,
    "sem_categoria": 1,
-   "aceites": 35,
-   "mais_recente": "2026-12-06T14:14+00:00",
+   "aceites": 33,
+   "mais_recente": "2026-12-06T17:17+00:00",
    "motivos": {
     "título": 1
    },
@@ -176,12 +171,13 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 41,
+   "antigas": 42,
    "sem_categoria": 4,
-   "aceites": 5,
+   "aceites": 4,
    "mais_recente": "2026-12-06T08:04+00:00",
    "motivos": {
-    "outro país": 4
+    "outro país": 3,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
@@ -201,8 +197,8 @@
     },
     {
      "titulo": "Cabo Verde entrega candidatura do Tarrafal a Património Mundial em janeiro",
-     "motivo": "outro país: cabo verde",
-     "link": "https://www.rtp.pt/noticias/cultura/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377"
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.rtp.pt/noticias/mundo/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377"
     }
    ]
   },
@@ -210,116 +206,89 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 20,
-   "mais_recente": "2026-12-06T14:41+00:00"
+   "sem_categoria": 1,
+   "aceites": 19,
+   "mais_recente": "2026-12-06T17:51+00:00",
+   "motivos": {
+    "secção do jornal": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Empresas europeias aproximam-se dos EUA no uso de IA, mas produção fica para trás",
+     "motivo": "secção do jornal: europa",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/detalhe/empresas-europeias-aproximam-se-dos-eua-no-uso-de-ia-mas-producao-fica-para-tras"
+    }
+   ]
   },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-06T15:00+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-06T17:41+00:00",
    "motivos": {
-    "outro país": 3,
     "secção do jornal": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "“A Arte da Guerra”: “Há uma maioria contra o governo sueco que acaba de ser empossado”",
-     "motivo": "outro país: sueco",
-     "link": "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-ha-uma-maioria-contra-o-governo-sueco-que-acaba-de-ser-empossado/"
-    },
-    {
-     "titulo": "Jorge Viegas: “Recebi parabéns do mundo inteiro, exceto do Governo e do Presidente da República”",
+     "titulo": "Supremo brasileiro forma maioria para validar lei que pode reduzir pena de Jair Bolsonaro",
      "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/jorge-viegas-recebi-parabens-do-mundo-inteiro-exceto-do-governo-e-do-presidente-da-republica/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/supremo-brasileiro-forma-maioria-para-validar-lei-que-pode-reduzir-pena-de-jair-bolsonaro/"
     },
     {
-     "titulo": "“Disciplina perante avisos militares”: China cria guia de sobrevivência para atravessar Ormuz",
-     "motivo": "outro país: china",
-     "link": "https://jornaleconomico.sapo.pt/noticias/disciplina-perante-avisos-militares-china-cria-guia-de-sobrevivencia-para-atravessar-ormuz/"
-    },
-    {
-     "titulo": "Líder do PP espanhol diz que negoceia uma coligação de Governo com o Vox",
-     "motivo": "outro país: espanhol",
-     "link": "https://jornaleconomico.sapo.pt/noticias/lider-do-pp-espanhol-diz-que-negoceia-uma-coligacao-de-governo-com-o-vox/"
-    },
-    {
-     "titulo": "Irão começa a emitir cartas de condução de mota a mulheres ao fim de 47 anos",
+     "titulo": "Feijóo. Um antigo ‘vice-rei’ da Galiza vai liderar o próximo governo da monarquia espanhola",
      "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/irao-comeca-a-emitir-cartas-de-conducao-de-mota-a-mulheres-ao-fim-de-47-anos/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/feijoo-um-antigo-vice-rei-da-galiza-vai-liderar-o-proximo-governo-da-monarquia-espanhola/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 16,
+   "recebidas": 6,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 10,
-   "mais_recente": "2026-12-06T13:39+00:00",
+   "sem_categoria": 3,
+   "aceites": 3,
+   "mais_recente": "2026-12-06T17:45+00:00",
    "motivos": {
-    "secção do jornal": 3,
-    "endereço": 2,
-    "outro país": 1
+    "secção Mundo, sem ligação a Portugal": 1,
+    "endereço": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Espanha. Líder do PP diz que negoceia uma coligação de Governo com o Vox",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/espanha-lder-do-pp-diz-que-negoceia-uma-coligao-de-governo-com-o-vox"
+     "titulo": "Avião que partiu da Maia caiu ao largo da Galiza com três pessoas a bordo",
+     "motivo": "secção Mundo, sem ligação a Portugal",
+     "link": "https://www.dn.pt/sociedade/avio-que-partiu-da-maia-caiu-ao-largo-da-galiza-com-trs-pessoas-a-bordo"
     },
     {
-     "titulo": "Moscovo vai evitar acordo de paz neste inverno, aponta diretor da CIA",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/moscovo-vai-evitar-acordo-de-paz-neste-inverno-aponta-diretor-da-cia"
-    },
-    {
-     "titulo": "1973. Vitória de Setúbal abatido na UEFA por golo “traiçoeiro”",
+     "titulo": "Cartão Branco do IPDJ distinguido com prémio europeu em Paris",
      "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/1973-vitria-de-setbal-abatido-na-uefa-por-golo-traioeiro"
+     "link": "https://www.dn.pt/desporto/carto-branco-do-ipdj-distinguido-com-prmio-europeu-em-paris"
     },
     {
-     "titulo": "Com banqueiro nas Finanças e vice na Segurança, Lula monta governo",
-     "motivo": "outro país: lula",
-     "link": "https://www.dn.pt/internacional/com-banqueiro-nas-finanas-e-vicena-segurana-lula-monta-governo"
-    },
-    {
-     "titulo": "Após ter reclamado, Jorge Viegas congratulado pelo primeiro-ministro após ser reeleito na FIM",
+     "titulo": "Verstappen fecha temporada de 2026 com vitória inesperada em Abu Dhabi",
      "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/aps-ter-reclamado-jorge-viegas-congratulado-pelo-primeiro-ministro-aps-ser-reeleito-na-fim"
+     "link": "https://www.dn.pt/desporto/verstappen-fecha-temporada-de-2026-com-vitria-inesperada-em-abu-dhabi"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 677,
-   "sem_categoria": 1,
-   "aceites": 22,
-   "mais_recente": "2026-12-06T11:55+00:00",
-   "motivos": {
-    "endereço": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Parlamento aprova reforma do Tribunal Arbitral do Desporto",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.noticiasaominuto.com/desporto/3094651/parlamento-aprova-reforma-do-tribunal-arbitral-do-desporto#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed"
-    }
-   ]
+   "antigas": 686,
+   "sem_categoria": 0,
+   "aceites": 14,
+   "mais_recente": "2026-12-06T16:16+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 663,
-   "sem_categoria": 3,
-   "aceites": 34,
+   "antigas": 673,
+   "sem_categoria": 2,
+   "aceites": 25,
    "mais_recente": "2026-12-06T14:48+00:00",
    "motivos": {
-    "outro país": 3
+    "outro país": 2
    },
    "exemplos_fora": [
     {
@@ -331,11 +300,6 @@
      "titulo": "Brasil regista excedente comercial com exportações a crescer para UE e EUA",
      "motivo": "outro país: eua",
      "link": "https://www.noticiasaominuto.com/economia/3094833/brasil-regista-excedente-comercial-em-novembro-com-exportacoes-a-crescer-para-ue-e-eua#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Bolsa de Nova Iorque negoceia mista no início da sessão",
-     "motivo": "outro país: nova iorque",
-     "link": "https://www.noticiasaominuto.com/economia/3094619/bolsa-de-nova-iorque-negoceia-mista-no-inicio-da-sessao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -343,39 +307,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 36,
-   "aceites": 14,
-   "mais_recente": "2026-12-06T14:50+00:00",
+   "sem_categoria": 38,
+   "aceites": 12,
+   "mais_recente": "2026-12-06T18:00+00:00",
    "motivos": {
-    "outro país": 24,
-    "sem palavras de nenhuma categoria": 11,
-    "título": 1
+    "sem palavras de nenhuma categoria": 14,
+    "outro país": 24
    },
    "exemplos_fora": [
     {
-     "titulo": "ONG apontam para 72 a 80 mortos em ataques no centro da Nigéria",
-     "motivo": "outro país: nigeria",
-     "link": "https://cnnportugal.iol.pt/nigeria/barkin-ladi/ong-apontam-para-72-a-80-mortos-em-ataques-no-centro-da-nigeria/20261206/6b156fc60cf22114c912a2b6"
+     "titulo": "A minúscula rã-das-poças Afia Birago",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/fotos/a-minuscula-ra-das-pocas-afia-birago/6b0db4300cf294b9345ec4b6"
     },
     {
-     "titulo": "Irão começa a emitir carta de condução de mota a mulheres após 47 anos",
-     "motivo": "outro país: irao",
-     "link": "https://cnnportugal.iol.pt/irao-mulheres-mota/carta-conducao-mota/irao-comeca-a-emitir-carta-de-conducao-de-mota-a-mulheres-apos-47-anos/20261206/6b156e360cf22114c912a2b3"
+     "titulo": "Este gás invisível e altamente poluente é um vilão climático que o mundo não está a conseguir combater",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/metano/clima/este-gas-invisivel-e-altamente-poluente-e-um-vilao-climatico-que-o-mundo-nao-esta-a-conseguir-combater/20261206/6b01baa2d34e442fdd39d8d6"
     },
     {
-     "titulo": "Feijóo diz que negocia coligação com o Vox para Governo em Espanha",
-     "motivo": "outro país: espanha",
-     "link": "https://cnnportugal.iol.pt/alberto-nunez-feijoo/partido-popular-espanhol/feijoo-diz-que-negocia-coligacao-com-o-vox-para-governo-em-espanha/20261206/6b156c250cf2c0fc744b8d79"
+     "titulo": "Lula garante estar \"livre de cancro da pele\" após a remoção de \"cinco manchas\"",
+     "motivo": "outro país: lula",
+     "link": "https://cnnportugal.iol.pt/lula/cancro-da-pele/lula-garante-estar-livre-de-cancro-da-pele-apos-a-remocao-de-cinco-manchas/20261206/6b15a26a0cf22114c912a2f4"
     },
     {
-     "titulo": "Paquistão acusa Índia de estar por detrás de ataque a mina",
-     "motivo": "outro país: india",
-     "link": "https://cnnportugal.iol.pt/paquistao-india/frente-de-libertacao-do-baluchistao/paquistao-acusa-india-de-estar-por-detras-de-ataque-a-mina/20261206/6b156b7b0cf29f111c0f5f02"
+     "titulo": "Le Pen reivindica em Roma perante Meloni um \"segundo Renascimento\" europeu e ataca a UE",
+     "motivo": "outro país: meloni",
+     "link": "https://cnnportugal.iol.pt/marine-le-pen/segundo-renascimento/le-pen-reivindica-em-roma-perante-meloni-um-segundo-renascimento-europeu-e-ataca-a-ue/20261206/6b159ee70cf29f111c0f5f3e"
     },
     {
-     "titulo": "\"Putin quer mostrar que a Rússia ainda é uma grande potência, precisamente porque já não é\"",
+     "titulo": "\"A verdade é que a Rússia lentamente tem avançado\"",
      "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/putin-quer-mostrar-que-a-russia-ainda-e-uma-grande-potencia-precisamente-porque-ja-nao-e/6b1553730cf29f111c0f5eea"
+     "link": "https://cnnportugal.iol.pt/videos/a-verdade-e-que-a-russia-lentamente-tem-avancado/6b1599900cf22114c912a2e2"
     }
    ]
   }
