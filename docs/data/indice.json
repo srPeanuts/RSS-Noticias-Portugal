@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T09:01+00:00",
+ "atualizado": "2026-12-06T10:00+00:00",
  "hoje": "2026-12-06",
  "dias": [
   "2026-11-06",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
+  "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 0,
+  "https://www.dn.pt/feed": 1,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -55,15 +55,15 @@
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 9,
-   "mais_recente": "2026-12-06T07:34+00:00",
+   "mais_recente": "2026-12-06T08:58+00:00",
    "motivos": {
     "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Ricardo Marques, o presidente da junta que se bateu para ter uma palavra na habitação",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/06/local/entrevista/ricardo-marques-presidente-junta-bateu-palavra-habitacao-2197133"
+     "titulo": "Alessandra Montagne e Felipe Neves colocam arte e roça nos pratos do Cícero",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.publico.pt/2026/12/06/publico-brasil/noticia/alessandra-montagne-felipe-neves-colocam-arte-roca-prato-cicero-2197278"
     }
    ]
   },
@@ -71,39 +71,39 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 20,
-   "aceites": 30,
-   "mais_recente": "2026-12-06T06:00+00:00",
+   "sem_categoria": 21,
+   "aceites": 29,
+   "mais_recente": "2026-12-06T09:44+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 3,
-    "secção do jornal": 13,
-    "outro país": 4
+    "outro país": 5,
+    "secção do jornal": 14,
+    "sem palavras de nenhuma categoria": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Jair Bolsonaro teve alta e regressou à prisão domiciliária",
+     "motivo": "outro país: bolsonaro",
+     "link": "https://expresso.pt/internacional/brasil/2026-12-06-jair-bolsonaro-teve-alta-e-regressou-a-prisao-domiciliaria-f2a53e30"
+    },
+    {
+     "titulo": "Israel anuncia morte do chefe militar do Hamas em Gaza",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/conflito/2026-12-06-israel-anuncia-morte-do-chefe-militar-do-hamas-em-gaza-6371d8b1"
+    },
+    {
+     "titulo": "Comitiva de líder da oposição venezuelana Corina Machado, atacada, Delcy Rodríguez, apela à calma",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-06-comitiva-de-lider-da-oposicao-venezuelana-corina-machado-atacada-delcy-rodriguez-apela-a-calma-15ef2eb8"
+    },
+    {
+     "titulo": "Morreu Marlyne Barrett, atriz de ‘The Wire’ e ‘Chicago Med’. Tinha 48 anos",
+     "motivo": "secção do jornal: televisao",
+     "link": "https://expresso.pt/televisao/2026-12-06-morreu-marlyne-barrett-atriz-de-the-wire-e-chicago-med.-tinha-48-anos-6994c085"
+    },
     {
      "titulo": "Um maçom, um católico e uma ateia encontram-se à volta de uma mesa de Natal",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/podcasts/expresso-da-manha/2026-12-06-um-macom-um-catolico-e-uma-ateia-encontram-se-a-volta-de-uma-mesa-de-natal-72439eb6"
-    },
-    {
-     "titulo": "Irão diz que cinco petroleiros foram atingidos e ficaram em chamas no Estreito de Ormuz",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/conflito/2026-12-05-irao-diz-que-cinco-petroleiros-foram-atingidos-e-ficaram-em-chamas-no-estreito-de-ormuz-90a38457"
-    },
-    {
-     "titulo": "Alemanha devolve à Grécia quase 9 mil artefactos roubados por arqueólogo Nazi",
-     "motivo": "outro país: alemanha",
-     "link": "https://expresso.pt/revista/culturas/2026-12-05-alemanha-devolve-a-grecia-quase-9-mil-artefactos-roubados-por-arqueologo-nazi-abf1c79f"
-    },
-    {
-     "titulo": "EUA executam militar por fuzilamento pela primeira vez desde 1945. Trump considera execução “ato de justiça”",
-     "motivo": "secção do jornal: estados unidos",
-     "link": "https://expresso.pt/eua/2026-12-05-eua-executam-militar-por-fuzilamento-pela-primeira-vez-desde-1945.-trump-considera-execucao-ato-de-justica-6753dd85"
-    },
-    {
-     "titulo": "Tempestade em Gaza deixa mais de 220 mil pessoas afetadas e agrava crise humanitária",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-05-tempestade-em-gaza-deixa-mais-de-220-mil-pessoas-afetadas-e-agrava-crise-humanitaria-f835ffb8"
     }
    ]
   },
@@ -184,42 +184,60 @@
     }
    ]
   },
-  "https://jornaleconomico.sapo.pt/feed": {
-   "fonte": "Jornal Económico",
-   "recebidas": 10,
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "recebidas": 20,
    "antigas": 0,
    "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-06T08:49+00:00",
+   "aceites": 17,
+   "mais_recente": "2026-12-05T21:00+00:00",
    "motivos": {
     "outro país": 2,
     "secção do jornal": 1
    },
    "exemplos_fora": [
     {
+     "titulo": "Dinheiro com prazo, agentes de IA contratados, restrições ao capital nos EUA. Os outros “cisnes negros” de Jakobsen",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/dinheiro-com-prazo-agentes-de-ia-contratados-restricoes-ao-capital-nos-eua-os-outros-cisnes-negros-de-jakobsen"
+    },
+    {
+     "titulo": "Wilde: do café ao cocktail, numa só morada",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.jornaldenegocios.pt/weekend/gastronomia/detalhe/wilde-do-cafe-ao-cocktail-numa-so-morada"
+    },
+    {
+     "titulo": "Trump escolhe embaixador na ONU para porta-voz da Casa Branca",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-escolhe-embaixador-na-onu-para-porta-voz-da-casa-branca"
+    }
+   ]
+  },
+  "https://jornaleconomico.sapo.pt/feed": {
+   "fonte": "Jornal Económico",
+   "recebidas": 10,
+   "antigas": 0,
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-12-06T10:00+00:00",
+   "motivos": {
+    "outro país": 1
+   },
+   "exemplos_fora": [
+    {
      "titulo": "“A Arte da Guerra”: Um novo governo de Israel “não vai ser muito diferente do de Netanyahu”",
      "motivo": "outro país: israel",
      "link": "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-um-novo-governo-de-israel-nao-vai-ser-muito-diferente-do-de-netanyahu/"
-    },
-    {
-     "titulo": "Exportações de material militar da Alemanha para Israel triplicaram",
-     "motivo": "outro país: israel",
-     "link": "https://jornaleconomico.sapo.pt/noticias/exportacoes-de-material-militar-da-alemanha-para-israel-triplicaram/"
-    },
-    {
-     "titulo": "Mais de 600 mil soldados russos mortos na guerra, diz MI6",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/mais-de-600-mil-soldados-russos-mortos-na-guerra-diz-mi6/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 0,
+   "recebidas": 1,
    "antigas": 0,
    "sem_categoria": 0,
-   "aceites": 0,
-   "mais_recente": null
+   "aceites": 1,
+   "mais_recente": "2026-12-06T09:00+00:00"
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
@@ -242,12 +260,12 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 641,
-   "sem_categoria": 9,
-   "aceites": 50,
+   "antigas": 646,
+   "sem_categoria": 6,
+   "aceites": 48,
    "mais_recente": "2026-12-05T20:07+00:00",
    "motivos": {
-    "outro país": 9
+    "outro país": 6
    },
    "exemplos_fora": [
     {
@@ -281,45 +299,41 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 36,
-   "aceites": 14,
-   "mais_recente": "2026-12-06T08:57+00:00",
+   "sem_categoria": 40,
+   "aceites": 10,
+   "mais_recente": "2026-12-06T09:55+00:00",
    "motivos": {
-    "outro país": 18,
     "sem palavras de nenhuma categoria": 17,
+    "outro país": 22,
     "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Polícia investiga desaparecimento de obra de Picasso no Brasil",
-     "motivo": "outro país: brasil",
-     "link": "https://cnnportugal.iol.pt/picasso/pablo-picasso/policia-investiga-desaparecimento-de-obra-de-picasso-no-brasil/20261206/6b15238e0cf294b9345ecf6b"
+     "titulo": "Enxurradas nos Açores: há famílias que vão ter de recomeçar do zero",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/enxurradas-nos-acores-ha-familias-que-vao-ter-de-recomecar-do-zero/6b1527c40cf29f111c0f5ec1"
     },
     {
-     "titulo": "Incêndio em túnel na China: cinco detidos após acidente com 26 mortos em Fujian",
-     "motivo": "outro país: china",
-     "link": "https://cnnportugal.iol.pt/incendio-no-tunel/fujian/incendio-em-tunel-na-china-cinco-detidos-apos-acidente-com-26-mortos-em-fujian/20261206/6b151b600cf294b9345ecf66"
+     "titulo": "\"O cimento desta coligação é Netanyahu\": tentativa de afastá-lo do poder pode acabar por beneficiá-lo",
+     "motivo": "outro país: netanyahu",
+     "link": "https://cnnportugal.iol.pt/videos/o-cimento-desta-coligacao-e-netanyahu-tentativa-de-afasta-lo-do-poder-pode-acabar-por-beneficia-lo/6b1526670cf29f111c0f5ebf"
     },
     {
-     "titulo": "Sérgio Godinho: “Memórias das Prisões no Brasil” e a luta pelos direitos humanos em palco e na na vida",
-     "motivo": "outro país: brasil",
-     "link": "https://cnnportugal.iol.pt/videos/sergio-godinho-memorias-das-prisoes-no-brasil-e-a-luta-pelos-direitos-humanos-em-palco-e-na-na-vida/6b1302d30cf2c0fc744b8bb1"
+     "titulo": "Rússia \"pode ter como objetivo humilhar os europeus\" com convite para negociar em Moscovo",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/videos/russia-pode-ter-como-objetivo-humilhar-os-europeus-com-convite-para-negociar-em-moscovo/6b1525c10cf2c0fc744b8d4b"
     },
     {
-     "titulo": "Sérgio Godinho: as prisões no Brasil e as lutas que não acabam. \"A memória é um bicho estranho\"",
-     "motivo": "outro país: brasil",
-     "link": "https://cnnportugal.iol.pt/sergio-godinho/prisao-no-brasil/sergio-godinho-as-prisoes-no-brasil-e-as-lutas-que-nao-acabam-a-memoria-e-um-bicho-estranho/20261206/6b12ea910cf22114c912a0b6"
+     "titulo": "Irão deixa escolha nas mãos dos EUA: diplomacia ou uma nova guerra",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/irao-deixa-escolha-nas-maos-dos-eua-diplomacia-ou-uma-nova-guerra/6b1525830cf294b9345ecf6c"
     },
     {
-     "titulo": "Lula da Silva submetido a cirurgias para remover lesão no braço e corrigir pálpebras",
-     "motivo": "outro país: lula",
-     "link": "https://cnnportugal.iol.pt/lula-da-silva/cirurgia-lula/lula-da-silva-submetido-a-cirurgias-para-remover-lesao-no-braco-e-corrigir-palpebras/20261205/6b149ffd0cf2c0fc744b8d28"
+     "titulo": "Ataque russo junto a uma árvore de Natal deixa duas crianças feridas. Zelensky denuncia ato \"deliberado, vil, cruel e absolutamente cínico\"",
+     "motivo": "outro país: russo",
+     "link": "https://cnnportugal.iol.pt/videos/ataque-russo-junto-a-uma-arvore-de-natal-deixa-duas-criancas-feridas-zelensky-denuncia-ato-deliberado-vil-cruel-e-absolutamente-cinico/6b1524cc0cf29f111c0f5eba"
     }
    ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
