@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-05T22:01+00:00",
- "hoje": "2026-12-05",
+ "atualizado": "2026-12-06T09:01+00:00",
+ "hoje": "2026-12-06",
  "dias": [
-  "2026-11-05",
   "2026-11-06",
   "2026-11-07",
   "2026-11-08",
@@ -32,7 +31,8 @@
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
-  "2026-12-05"
+  "2026-12-05",
+  "2026-12-06"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 17,
+  "https://www.dn.pt/feed": 0,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,40 +53,17 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 4,
-   "mais_recente": "2026-12-05T21:05+00:00",
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-12-06T07:34+00:00",
    "motivos": {
-    "outro país": 2,
-    "secção do jornal": 1,
-    "endereço": 2,
-    "sem palavras de nenhuma categoria": 1
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "A “paz não tem preço” para Bukele e o Haiti está disposto a aproveitar a borla para combater os gangs",
-     "motivo": "outro país: haiti",
-     "link": "https://www.publico.pt/2026/12/05/mundo/noticia/paz-nao-preco-bukele-haiti-disposto-aproveitar-borla-combater-gangs-2197323"
-    },
-    {
-     "titulo": "Pelotão de fuzilamento executa Nidal Hasan em Fort Hood",
-     "motivo": "secção do jornal: eua",
-     "link": "https://www.publico.pt/2026/12/05/mundo/noticia/pelotao-fuzilamento-executa-nidal-hasan-fort-hood-2197376"
-    },
-    {
-     "titulo": "A tarde em que nem os adeptos queriam ver o Man. United jogar",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/05/desporto/noticia/tarde-adeptos-queriam-man-united-jogar-2197375"
-    },
-    {
-     "titulo": "FC Porto não escapa ao temporal em São Miguel",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/05/desporto/cronica_de_jogo/fc-porto-nao-escapa-temporal-sao-miguel-2197374"
-    },
-    {
-     "titulo": "Voluntariado em Portugal enfrenta entraves na integração de quem quer participar",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/05/sociedade/noticia/voluntariado-portugal-enfrenta-entraves-integracao-quer-participar-2197370"
+     "titulo": "Ricardo Marques, o presidente da junta que se bateu para ter uma palavra na habitação",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/06/local/entrevista/ricardo-marques-presidente-junta-bateu-palavra-habitacao-2197133"
     }
    ]
   },
@@ -94,105 +71,75 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 17,
-   "aceites": 33,
-   "mais_recente": "2026-12-05T20:34+00:00",
+   "sem_categoria": 20,
+   "aceites": 30,
+   "mais_recente": "2026-12-06T06:00+00:00",
    "motivos": {
-    "secção do jornal": 12,
-    "outro país": 3,
-    "sem palavras de nenhuma categoria": 2
+    "sem palavras de nenhuma categoria": 3,
+    "secção do jornal": 13,
+    "outro país": 4
    },
    "exemplos_fora": [
     {
-     "titulo": "EUA executa militar por pelotão de fuzilamento pela primeira vez em 81 anos",
+     "titulo": "Um maçom, um católico e uma ateia encontram-se à volta de uma mesa de Natal",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/expresso-da-manha/2026-12-06-um-macom-um-catolico-e-uma-ateia-encontram-se-a-volta-de-uma-mesa-de-natal-72439eb6"
+    },
+    {
+     "titulo": "Irão diz que cinco petroleiros foram atingidos e ficaram em chamas no Estreito de Ormuz",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/conflito/2026-12-05-irao-diz-que-cinco-petroleiros-foram-atingidos-e-ficaram-em-chamas-no-estreito-de-ormuz-90a38457"
+    },
+    {
+     "titulo": "Alemanha devolve à Grécia quase 9 mil artefactos roubados por arqueólogo Nazi",
+     "motivo": "outro país: alemanha",
+     "link": "https://expresso.pt/revista/culturas/2026-12-05-alemanha-devolve-a-grecia-quase-9-mil-artefactos-roubados-por-arqueologo-nazi-abf1c79f"
+    },
+    {
+     "titulo": "EUA executam militar por fuzilamento pela primeira vez desde 1945. Trump considera execução “ato de justiça”",
      "motivo": "secção do jornal: estados unidos",
-     "link": "https://expresso.pt/eua/2026-12-05-eua-executa-militar-por-pelotao-de-fuzilamento-pela-primeira-vez-em-81-anos-6753dd85"
+     "link": "https://expresso.pt/eua/2026-12-05-eua-executam-militar-por-fuzilamento-pela-primeira-vez-desde-1945.-trump-considera-execucao-ato-de-justica-6753dd85"
     },
     {
      "titulo": "Tempestade em Gaza deixa mais de 220 mil pessoas afetadas e agrava crise humanitária",
      "motivo": "secção do jornal: internacional",
      "link": "https://expresso.pt/internacional/2026-12-05-tempestade-em-gaza-deixa-mais-de-220-mil-pessoas-afetadas-e-agrava-crise-humanitaria-f835ffb8"
-    },
-    {
-     "titulo": "Jennifer Hudson canta no Concerto para os Pobres, perante o Papa Leão XIV",
-     "motivo": "outro país: papa",
-     "link": "https://expresso.pt/blitz/2026-12-05-jennifer-hudson-canta-no-concerto-para-os-pobres-perante-o-papa-leao-xiv-da3749d6"
-    },
-    {
-     "titulo": "Irão diz que caça F-16 dos EUA foi abatido por outro avião norte-americano",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/conflito/2026-12-05-irao-diz-que-caca-f-16-dos-eua-foi-abatido-por-outro-aviao-norte-americano-308ace84"
-    },
-    {
-     "titulo": "MI6 alerta para os \"riscos catastróficos\" da inteligência artificial e para a sua utilização pela Rússia",
-     "motivo": "outro país: russia",
-     "link": "https://expresso.pt/ia-inteligencia-artificial/2026-12-05-mi6-alerta-para-riscos-catastroficos-da-inteligencia-artificial-e-o-seu-uso-pela-russia-b0675aeb"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 32,
-   "sem_categoria": 1,
-   "aceites": 17,
-   "mais_recente": "2026-12-05T13:29+00:00",
-   "motivos": {
-    "secção do jornal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Portugal assina com a Finlândia acordo de cooperação na área da defesa",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/politica/portugal-assina-com-a-finlandia-acordo-de-cooperacao-na-area-da-defesa_n1783302"
-    }
-   ]
+   "antigas": 34,
+   "sem_categoria": 0,
+   "aceites": 16,
+   "mais_recente": "2026-12-05T22:26+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 24,
-   "sem_categoria": 6,
-   "aceites": 20,
-   "mais_recente": "2026-12-05T08:28+00:00",
+   "antigas": 30,
+   "sem_categoria": 1,
+   "aceites": 19,
+   "mais_recente": "2026-12-06T06:31+00:00",
    "motivos": {
-    "outro país": 6
+    "outro país": 1
    },
    "exemplos_fora": [
     {
      "titulo": "Mercado de trabalho dos EUA com corte inesperado de 6.000 postos de trabalho",
      "motivo": "outro país: eua",
      "link": "https://www.rtp.pt/noticias/economia/mercado-de-trabalho-dos-eua-com-corte-inesperado-de-6-000-postos-de-trabalho_n1783387"
-    },
-    {
-     "titulo": "Donald Trump critica subida dos custos da dívida dos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://www.rtp.pt/noticias/economia/donald-trump-critica-subida-dos-custos-da-divida-dos-eua_v1783292"
-    },
-    {
-     "titulo": "Banco central chinês vai reforçar financiamento à IA apesar dos riscos internacionais",
-     "motivo": "outro país: chines",
-     "link": "https://www.rtp.pt/noticias/economia/banco-central-chines-vai-reforcar-financiamento-a-ia-apesar-dos-riscos-internacionais_n1783286"
-    },
-    {
-     "titulo": "Japão extingue fundo de promoção cultural no estrangeiro após perdas de 310 ME",
-     "motivo": "outro país: japao",
-     "link": "https://www.rtp.pt/noticias/economia/japao-extingue-fundo-de-promocao-cultural-no-estrangeiro-apos-perdas-de-310-me_n1783284"
-    },
-    {
-     "titulo": "Moçambique procura solução para défice financeiro de 40% do censo de 2027",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.rtp.pt/noticias/economia/mocambique-procura-solucao-para-defice-financeiro-de-40-do-censo-de-2027_n1783261"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 6,
+   "antigas": 7,
    "sem_categoria": 1,
-   "aceites": 43,
-   "mais_recente": "2026-12-05T21:27+00:00",
+   "aceites": 42,
+   "mais_recente": "2026-12-06T08:03+00:00",
    "motivos": {
     "título": 1
    },
@@ -207,14 +154,19 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 39,
-   "sem_categoria": 3,
-   "aceites": 8,
-   "mais_recente": "2026-12-05T13:46+00:00",
+   "antigas": 40,
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-06T08:04+00:00",
    "motivos": {
-    "outro país": 3
+    "outro país": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Polícia investiga desaparecimento de obra de Picasso no Brasil",
+     "motivo": "outro país: brasil",
+     "link": "https://www.rtp.pt/noticias/cultura/policia-investiga-desaparecimento-de-obra-de-picasso-no-brasil_n1783673"
+    },
     {
      "titulo": "Trump concede perdão póstumo a ícone do jazz norte-americano Billie Holiday",
      "motivo": "outro país: trump",
@@ -228,36 +180,7 @@
     {
      "titulo": "Cabo Verde entrega candidatura do Tarrafal a Património Mundial em janeiro",
      "motivo": "outro país: cabo verde",
-     "link": "https://www.rtp.pt/noticias/mundo/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377"
-    }
-   ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-05T21:00+00:00",
-   "motivos": {
-    "outro país": 2,
-    "secção do jornal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Dinheiro com prazo, agentes de IA contratados, restrições ao capital nos EUA. Os outros “cisnes negros” de Jakobsen",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/dinheiro-com-prazo-agentes-de-ia-contratados-restricoes-ao-capital-nos-eua-os-outros-cisnes-negros-de-jakobsen"
-    },
-    {
-     "titulo": "Wilde: do café ao cocktail, numa só morada",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.jornaldenegocios.pt/weekend/gastronomia/detalhe/wilde-do-cafe-ao-cocktail-numa-so-morada"
-    },
-    {
-     "titulo": "Trump escolhe embaixador na ONU para porta-voz da Casa Branca",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-escolhe-embaixador-na-onu-para-porta-voz-da-casa-branca"
+     "link": "https://www.rtp.pt/noticias/cultura/cabo-verde-entrega-candidatura-do-tarrafal-a-patrimonio-mundial-em-janeiro_n1783377"
     }
    ]
   },
@@ -265,14 +188,19 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-05T19:18+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-06T08:49+00:00",
    "motivos": {
-    "outro país": 1,
+    "outro país": 2,
     "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "“A Arte da Guerra”: Um novo governo de Israel “não vai ser muito diferente do de Netanyahu”",
+     "motivo": "outro país: israel",
+     "link": "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-um-novo-governo-de-israel-nao-vai-ser-muito-diferente-do-de-netanyahu/"
+    },
     {
      "titulo": "Exportações de material militar da Alemanha para Israel triplicaram",
      "motivo": "outro país: israel",
@@ -287,50 +215,18 @@
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 17,
+   "recebidas": 0,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 12,
-   "mais_recente": "2026-12-05T21:20+00:00",
-   "motivos": {
-    "secção do jornal": 2,
-    "endereço": 2,
-    "outro país": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Autor de ataque contra militares norte-americanos executado por fuzilamento",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/autor-de-ataque-contra-militares-norte-americanos-executado-por-fuzilamento"
-    },
-    {
-     "titulo": "Santa Clara ‘rouba’ primeiros pontos ao FC Porto nos últimos minutos",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/santa-clara-rouba-primeiros-pontos-ao-fc-porto-nos-ltimos-minutos"
-    },
-    {
-     "titulo": "Futebol concentra direitos de TV mas Estados Unidos ainda dominam negócio",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/futebol-concentra-direitos-de-tv-mas-estados-unidos-ainda-dominam-negcio"
-    },
-    {
-     "titulo": "Benfica goleia na visita ao Nacional (4-0) e pressiona líder FC Porto",
-     "motivo": "secção do jornal: desporto",
-     "link": "https://www.dn.pt/11x11/benfica-goleia-na-visita-ao-nacional-4-0-e-pressiona-lder-fc-porto"
-    },
-    {
-     "titulo": "Turismo. Baixa produtividade é o \"verdadeiro problema\" do setor, que gera 45% menos riqueza do que Espanha",
-     "motivo": "outro país: espanha",
-     "link": "http://dinheirovivo.dn.pt/economia/turismo-baixa-produtividade-o-verdadeiro-problema-do-setor-que-gera-45-menos-riqueza-do-que-espanha"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 0,
+   "mais_recente": null
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 669,
+   "antigas": 671,
    "sem_categoria": 1,
-   "aceites": 30,
+   "aceites": 28,
    "mais_recente": "2026-12-05T20:39+00:00",
    "motivos": {
     "endereço": 1
@@ -346,12 +242,12 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 629,
-   "sem_categoria": 12,
-   "aceites": 59,
+   "antigas": 641,
+   "sem_categoria": 9,
+   "aceites": 50,
    "mais_recente": "2026-12-05T20:07+00:00",
    "motivos": {
-    "outro país": 12
+    "outro país": 9
    },
    "exemplos_fora": [
     {
@@ -385,41 +281,45 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 30,
-   "aceites": 20,
-   "mais_recente": "2026-12-05T21:48+00:00",
+   "sem_categoria": 36,
+   "aceites": 14,
+   "mais_recente": "2026-12-06T08:57+00:00",
    "motivos": {
+    "outro país": 18,
     "sem palavras de nenhuma categoria": 17,
-    "título": 1,
-    "outro país": 12
+    "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "\"Desligámo-nos e isso custou-nos dois pontos muito importantes\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/desligamo-nos-e-isso-custou-nos-dois-pontos-muito-importantes/6b1486d80cf2c0fc744b8d13"
-    },
-    {
-     "titulo": "\"Tivemos várias oportunidades para matar o jogo, mas não podemos relaxar um minuto no futebol\"",
-     "motivo": "título: futebol",
-     "link": "https://cnnportugal.iol.pt/videos/tivemos-varias-oportunidades-para-matar-o-jogo-mas-nao-podemos-relaxar-um-minuto-no-futebol/6b1486700cf29f111c0f5e80"
-    },
-    {
-     "titulo": "\"Há uma coisa em que a Rússia é muito boa: no controlo da narrativa\"",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/ha-uma-coisa-em-que-a-russia-e-muito-boa-no-controlo-da-narrativa/6b1480e30cf294b9345ecf3a"
-    },
-    {
-     "titulo": "\"Os russos são mestres na campanha de desinformação\" e a Europa ainda não o percebeu",
-     "motivo": "outro país: russos",
-     "link": "https://cnnportugal.iol.pt/videos/os-russos-sao-mestres-na-campanha-de-desinformacao-e-a-europa-ainda-nao-o-percebeu/6b14808b0cf22114c912a245"
-    },
-    {
-     "titulo": "Sérgio Godinho regressa às prisões no Brasil: um livro-memória e um alerta político",
+     "titulo": "Polícia investiga desaparecimento de obra de Picasso no Brasil",
      "motivo": "outro país: brasil",
-     "link": "https://cnnportugal.iol.pt/videos/sergio-godinho-regressa-as-prisoes-no-brasil-um-livro-memoria-e-um-alerta-politico/6b13fb8b0cf22114c912a1bf"
+     "link": "https://cnnportugal.iol.pt/picasso/pablo-picasso/policia-investiga-desaparecimento-de-obra-de-picasso-no-brasil/20261206/6b15238e0cf294b9345ecf6b"
+    },
+    {
+     "titulo": "Incêndio em túnel na China: cinco detidos após acidente com 26 mortos em Fujian",
+     "motivo": "outro país: china",
+     "link": "https://cnnportugal.iol.pt/incendio-no-tunel/fujian/incendio-em-tunel-na-china-cinco-detidos-apos-acidente-com-26-mortos-em-fujian/20261206/6b151b600cf294b9345ecf66"
+    },
+    {
+     "titulo": "Sérgio Godinho: “Memórias das Prisões no Brasil” e a luta pelos direitos humanos em palco e na na vida",
+     "motivo": "outro país: brasil",
+     "link": "https://cnnportugal.iol.pt/videos/sergio-godinho-memorias-das-prisoes-no-brasil-e-a-luta-pelos-direitos-humanos-em-palco-e-na-na-vida/6b1302d30cf2c0fc744b8bb1"
+    },
+    {
+     "titulo": "Sérgio Godinho: as prisões no Brasil e as lutas que não acabam. \"A memória é um bicho estranho\"",
+     "motivo": "outro país: brasil",
+     "link": "https://cnnportugal.iol.pt/sergio-godinho/prisao-no-brasil/sergio-godinho-as-prisoes-no-brasil-e-as-lutas-que-nao-acabam-a-memoria-e-um-bicho-estranho/20261206/6b12ea910cf22114c912a0b6"
+    },
+    {
+     "titulo": "Lula da Silva submetido a cirurgias para remover lesão no braço e corrigir pálpebras",
+     "motivo": "outro país: lula",
+     "link": "https://cnnportugal.iol.pt/lula-da-silva/cirurgia-lula/lula-da-silva-submetido-a-cirurgias-para-remover-lesao-no-braco-e-corrigir-palpebras/20261205/6b149ffd0cf2c0fc744b8d28"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
