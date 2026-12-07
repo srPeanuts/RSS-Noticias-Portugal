@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T15:01+00:00",
+ "atualizado": "2026-12-07T18:01+00:00",
  "hoje": "2026-12-07",
  "dias": [
   "2026-11-07",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 27,
+  "https://www.dn.pt/feed": 20,
   "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,28 +53,34 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-07T14:13+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-07T16:41+00:00",
    "motivos": {
+    "endereço": 2,
     "outro país": 1,
-    "secção do jornal": 2
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Supremo do Brasil validou a lei que permite reduzir a pena de Jair Bolsonaro",
-     "motivo": "outro país: brasil",
-     "link": "https://www.publico.pt/2026/12/07/mundo/noticia/supremo-brasil-validou-lei-permite-reduzir-pena-jair-bolsonaro-2197484"
+     "titulo": "Miguel Oliveira é o único português no Mundial de Superbikes em 2027",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/07/desporto/noticia/miguel-oliveira-unico-portugues-mundial-superbikes-2027-2197507"
     },
     {
-     "titulo": "António José Seguro “tem de enviar” Orçamento para o Tribunal Constitucional, considera Teresa Violante",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/07/video/antonio-jose-seguro-enviar-orcamento-tribunal-constitucional-considera-teresa-violante-20261207-111348"
+     "titulo": "Eisenkot, o general sereno que está quase a afastar Netanyahu",
+     "motivo": "outro país: netanyahu",
+     "link": "https://www.publico.pt/2026/12/07/mundo/noticia/eisenkot-general-sereno-quase-afastar-netanyahu-2197451"
     },
     {
-     "titulo": "Filhos do Sado: um livro que conta a história de Setúbal e das suas gentes através da comida",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.publico.pt/2026/12/07/fugas/noticia/filhos-sado-livro-conta-historia-setubal-gentes-atraves-comida-2197300"
+     "titulo": "Fillhos de Harry falam na rádio enquanto Meghan apresenta um programa de Natal",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/07/impar/noticia/fillhos-harry-falam-radio-meghan-apresenta-programa-natal-2197499"
+    },
+    {
+     "titulo": "Homem do Jogo: Luís Guilherme, a chita com pele de leão",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/07/desporto/noticia/homem-jogo-luis-guilherme-chita-pele-leao-2197497"
     }
    ]
   },
@@ -82,14 +88,14 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 18,
-   "aceites": 32,
-   "mais_recente": "2026-12-07T14:25+00:00",
+   "sem_categoria": 16,
+   "aceites": 34,
+   "mais_recente": "2026-12-07T15:51+00:00",
    "motivos": {
     "sem palavras de nenhuma categoria": 4,
     "título": 1,
     "outro país": 4,
-    "secção do jornal": 9
+    "secção do jornal": 7
    },
    "exemplos_fora": [
     {
@@ -130,10 +136,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 28,
+   "antigas": 27,
    "sem_categoria": 2,
-   "aceites": 20,
-   "mais_recente": "2026-12-07T14:15+00:00",
+   "aceites": 21,
+   "mais_recente": "2026-12-07T16:58+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -153,18 +159,18 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 12,
+   "antigas": 10,
    "sem_categoria": 0,
-   "aceites": 38,
-   "mais_recente": "2026-12-07T14:36+00:00"
+   "aceites": 40,
+   "mais_recente": "2026-12-07T17:41+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 41,
+   "antigas": 39,
    "sem_categoria": 1,
-   "aceites": 8,
-   "mais_recente": "2026-12-07T14:34+00:00",
+   "aceites": 10,
+   "mais_recente": "2026-12-07T17:11+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -180,28 +186,17 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-07T14:56+00:00",
+   "sem_categoria": 1,
+   "aceites": 19,
+   "mais_recente": "2026-12-07T17:56+00:00",
    "motivos": {
-    "outro país": 1,
-    "secção do jornal": 2
+    "outro país": 1
    },
    "exemplos_fora": [
     {
      "titulo": "IMF – EUA perderam 6 mil empregos em novembro",
      "motivo": "outro país: eua",
      "link": "https://www.jornaldenegocios.pt/mercados/analise-tecnica/detalhe/imf-eua-perderam-6-mil-empregos-em-novembro"
-    },
-    {
-     "titulo": "Entrevista na íntegra a Luís Pedro Duarte, Presidente da Portugal DC",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/entrevista-na-integra-a-luis-pedro-duarte-presidente-da-portugal-dc"
-    },
-    {
-     "titulo": "Doações de casas a filhos e a justiça financeira intergeracional. Veja o programa Negócios no canal NOW",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/doacoes-de-casas-a-filhos-e-a-justica-financeira-intergeracional-veja-o-programa-negocios-no-canal-now"
     }
    ]
   },
@@ -211,73 +206,68 @@
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 9,
-   "mais_recente": "2026-12-07T15:00+00:00",
+   "mais_recente": "2026-12-07T17:56+00:00",
    "motivos": {
     "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "China já concentra 30% da indústria mundial e ameaça fábricas europeias",
-     "motivo": "outro país: china",
-     "link": "https://jornaleconomico.sapo.pt/noticias/china-ja-concentra-30-da-industria-mundial-e-ameaca-fabricas-europeias/"
+     "titulo": "Moçambique prepara criação de gestor do sistema elétrico nacional",
+     "motivo": "outro país: mocambique",
+     "link": "https://jornaleconomico.sapo.pt/noticias/mocambique-prepara-criacao-de-gestor-do-sistema-eletrico-nacional/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 27,
-   "antigas": 1,
-   "sem_categoria": 6,
-   "aceites": 20,
-   "mais_recente": "2026-12-07T14:58+00:00",
+   "recebidas": 20,
+   "antigas": 0,
+   "sem_categoria": 4,
+   "aceites": 16,
+   "mais_recente": "2026-12-07T17:32+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 2,
-    "endereço": 1,
-    "secção do jornal": 3
+    "secção do jornal": 2,
+    "outro país": 1,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Sarapatel Session anuncia novo formato de eventos com duas sessões na Fábrica Braço de Prata",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://dnbrasil.dn.pt/entretenimento-dn-brasil/sarapatel-session-anuncia-novo-formato-de-eventos-com-duas-sesses-na-fbrica-brao-de-prata"
+     "titulo": "Trump usou dinheiro de acordo judicial para \"embelezar\" Washington, revela jornal",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/trump-usou-dinheiro-de-acordo-judicial-para-embelezar-washington-revela-jornal"
     },
     {
-     "titulo": "Liga das Nações. Portugal-Países Baixos vai jogar-se no Dragão",
+     "titulo": "Tribunal liberta o terceiro detido por levar adolescente para a Índia com promessa de casamento",
+     "motivo": "outro país: india",
+     "link": "https://www.dn.pt/sociedade/tribunal-liberta-o-terceiro-detido-por-levar-adolescente-para-a-ndia-com-promessa-de-casamento"
+    },
+    {
+     "titulo": "A história do semi-boicote português aos Jogos Olímpicos Moscovo 1980. Uma ferida aberta há 47 anos",
      "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/liga-das-naes-portugal-pases-baixos-vai-jogar-se-no-drago"
+     "link": "https://www.dn.pt/desporto/a-histria-do-semi-boicote-portugus-aos-jogos-olmpicos-moscovo-1980-uma-ferida-aberta-h-47-anos"
     },
     {
-     "titulo": "Ioannidis fora do embate do Sporting com a Roma",
-     "motivo": "secção do jornal: desporto",
-     "link": "https://www.dn.pt/11x11/ioannidis-fora-do-embate-do-sporting-com-a-roma"
-    },
-    {
-     "titulo": "Bruxelas inclui dois opioides sintéticos na lista de drogas ilícitas da União Europeia",
+     "titulo": "Mónica Dias: “Uma Europa com uma defesa mais robusta também torna os Estados Unidos mais fortes”",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/bruxelas-inclui-dois-opioides-sintticos-na-lista-de-drogas-ilcitas-da-unio-europeia"
-    },
-    {
-     "titulo": "F-16 norte-americano abatido no estreito de Ormuz por outro avião dos EUA",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/f-16-norte-americano-abatido-no-estreito-de-ormuz-por-outro-avio-dos-eua"
+     "link": "https://www.dn.pt/edicao-diaria/mnica-dias-uma-europa-com-uma-defesa-mais-robusta-tambm-torna-os-estados-unidos-mais-fortes"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 469,
+   "antigas": 464,
    "sem_categoria": 0,
-   "aceites": 21,
-   "mais_recente": "2026-12-07T14:36+00:00"
+   "aceites": 26,
+   "mais_recente": "2026-12-07T17:54+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 436,
+   "antigas": 426,
    "sem_categoria": 9,
-   "aceites": 45,
-   "mais_recente": "2026-12-07T14:44+00:00",
+   "aceites": 55,
+   "mais_recente": "2026-12-07T17:55+00:00",
    "motivos": {
     "outro país": 9
    },
@@ -313,39 +303,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 22,
-   "aceites": 28,
-   "mais_recente": "2026-12-07T14:43+00:00",
+   "sem_categoria": 28,
+   "aceites": 22,
+   "mais_recente": "2026-12-07T17:37+00:00",
    "motivos": {
-    "outro país": 11,
-    "título": 2,
-    "sem palavras de nenhuma categoria": 9
+    "sem palavras de nenhuma categoria": 10,
+    "outro país": 14,
+    "título": 4
    },
    "exemplos_fora": [
     {
-     "titulo": "O maior exercício de defesa digital de sempre: NATO simula vaga de ciberataques à escala europeia",
-     "motivo": "outro país: nato",
-     "link": "https://cnnportugal.iol.pt/nato/europa/o-maior-exercicio-de-defesa-digital-de-sempre-nato-simula-vaga-de-ciberataques-a-escala-europeia/20261207/6b16a2d00cf294b9345ed115"
+     "titulo": "MNE da Ucrânia repudia correção de \"Kyiv\" para \"Kiev\" em teste de aluna ucraniana em Portugal",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/ucrania/guerra-na-ucrania/mne-da-ucrania-repudia-correcao-de-kyiv-para-kiev-em-teste-de-aluna-ucraniana-em-portugal/20261207/6b16ed1d0cf294b9345ed234"
     },
     {
-     "titulo": "Sporting viaja para Roma sem Ioannidis",
+     "titulo": "Novo governo de Israel \"é uma geringonça por finalizar\"",
+     "motivo": "outro país: israel",
+     "link": "https://cnnportugal.iol.pt/videos/novo-governo-de-israel-e-uma-geringonca-por-finalizar/6b16dbe80cf29f111c0f6180"
+    },
+    {
+     "titulo": "Gasperini: \"Acompanho a Liga portuguesa, vi o FC Porto-Sporting\"",
      "motivo": "título: sporting",
-     "link": "https://cnnportugal.iol.pt/videos/sporting-viaja-para-roma-sem-ioannidis/6b16bde60cf2c0fc744b8f23"
+     "link": "https://cnnportugal.iol.pt/videos/gasperini-acompanho-a-liga-portuguesa-vi-o-fc-porto-sporting/6b16e34a0cf22114c912a54e"
     },
     {
-     "titulo": "Carros destruídos: a CNN Portugal no centro de Kiev que foi atacado com drones a jato",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/carros-destruidos-a-cnn-portugal-no-centro-de-kiev-que-foi-atacado-com-drones-a-jato/6b16a3ff0cf2c0fc744b8ee9"
+     "titulo": "Mora: \"Claro que acompanho o FC Porto, a época está a correr muito bem\"",
+     "motivo": "título: fc porto",
+     "link": "https://cnnportugal.iol.pt/videos/mora-claro-que-acompanho-o-fc-porto-a-epoca-esta-a-correr-muito-bem/6b16dfc50cf2c0fc744b9022"
     },
     {
-     "titulo": "Cuidado com os falsos acidentes nos parques de estacionamento: há burlões que já levam terminais de pagamento",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/psp/burla-por-falso-acidente/cuidado-com-os-falsos-acidentes-nos-parques-de-estacionamento-ha-burloes-que-ja-levam-terminais-de-pagamento/20261207/6b16b5110cf22114c912a45a"
-    },
-    {
-     "titulo": "Negociações para a fusão entre SpaceX e Tesla terminam sem sucesso",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/fusao-spacex-tesla/negociacoes-spacex-tesla/negociacoes-para-a-fusao-entre-spacex-e-tesla-terminam-sem-sucesso/20261207/6b16ae740cf294b9345ed13a"
+     "titulo": "Rodrigo Mora: \"Marcar ao Sporting tem sempre um sabor especial\"",
+     "motivo": "título: sporting",
+     "link": "https://cnnportugal.iol.pt/videos/rodrigo-mora-marcar-ao-sporting-tem-sempre-um-sabor-especial/6b16df800cf22114c912a54b"
     }
    ]
   }
