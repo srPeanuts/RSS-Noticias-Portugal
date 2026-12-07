@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T09:01+00:00",
+ "atualizado": "2026-12-07T10:01+00:00",
  "hoje": "2026-12-07",
  "dias": [
   "2026-11-07",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 2,
+  "https://www.dn.pt/feed": 8,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -55,32 +55,32 @@
    "antigas": 0,
    "sem_categoria": 4,
    "aceites": 6,
-   "mais_recente": "2026-12-07T06:30+00:00",
+   "mais_recente": "2026-12-07T08:16+00:00",
    "motivos": {
     "secção do jornal": 2,
-    "outro país": 1,
+    "endereço": 1,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
+     "titulo": "O Coração Ainda Bate. O nascimento",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/07/impar/podcast/coracao-bate-nascimento-2197439"
+    },
+    {
+     "titulo": "Palmeiras conquista Taça do Brasil e Abel Ferreira amplia recordes",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/07/desporto/noticia/palmeiras-conquista-taca-brasil-abel-ferreira-amplia-recordes-2197446"
+    },
+    {
+     "titulo": "Despertador: temas para esta semana",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/07/newsletter/despertador"
+    },
+    {
      "titulo": "Porque é que Homicídios ao Domicílio mudou de cidade e outros mistérios da TV",
      "motivo": "secção do jornal: televisao",
      "link": "https://www.publico.pt/2026/12/07/culturaipsilon/noticia/homicidios-domicilio-mudou-cidade-misterios-tv-2197199"
-    },
-    {
-     "titulo": "Para a indústria, o plano é conquistar Manhattan sem pensar muito em Berlim",
-     "motivo": "outro país: berlim",
-     "link": "https://www.publico.pt/2026/12/07/economia/noticia/industria-plano-conquistar-manhattan-pensar-berlim-2197407"
-    },
-    {
-     "titulo": "“Esta é a grande questão que temos de colocar: na era da inteligência artificial, como convencer os jovens que têm de continuar a estudar?”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/07/sociedade/noticia/questao-colocar-inteligencia-artificial-convencer-jovens-continuar-estudar-2196946"
-    },
-    {
-     "titulo": "Escolas continuam a receber influenciadores polémicos apesar dos alertas do Ministério",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/07/ciencia/podcast/escolas-continuam-receber-influenciadores-apesar-alertas-ministerio-2197304"
     }
    ]
   },
@@ -135,10 +135,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 38,
+   "antigas": 37,
    "sem_categoria": 2,
-   "aceites": 10,
-   "mais_recente": "2026-12-07T08:09+00:00",
+   "aceites": 11,
+   "mais_recente": "2026-12-07T09:21+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -161,7 +161,7 @@
    "antigas": 16,
    "sem_categoria": 0,
    "aceites": 34,
-   "mais_recente": "2026-12-07T08:12+00:00"
+   "mais_recente": "2026-12-07T09:21+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -187,12 +187,16 @@
    "antigas": 0,
    "sem_categoria": 6,
    "aceites": 14,
-   "mais_recente": "2026-12-07T08:15+00:00",
+   "mais_recente": "2026-12-07T09:53+00:00",
    "motivos": {
-    "outro país": 5,
-    "secção do jornal": 1
+    "outro país": 6
    },
    "exemplos_fora": [
+    {
+     "titulo": "CEO da Anthropic só admite travar desenvolvimento da IA se China fizer o mesmo",
+     "motivo": "outro país: china",
+     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/ceo-da-anthropic-so-admite-travar-desenvolvimento-da-ia-se-china-fizer-o-mesmo"
+    },
     {
      "titulo": "Petróleo sobe com hostilidades no Médio Oriente a pressionar o fornecimento",
      "motivo": "outro país: medio oriente",
@@ -212,11 +216,6 @@
      "titulo": "Teerão diz que dois petroleiros atingiram minas e incendiaram-se em Ormuz",
      "motivo": "outro país: teerao",
      "link": "https://www.jornaldenegocios.pt/economia/detalhe/teerao-diz-que-dois-petroleiros-atingiram-minas-e-incendiaram-se-em-ormuz"
-    },
-    {
-     "titulo": "Guerra na Ucrânia acelera crescimento da indústria militar europeia, indica relatório",
-     "motivo": "outro país: ucrania",
-     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/guerra-na-ucrania-acelera-crescimento-da-industria-militar-europeia-indica-relatorio"
     }
    ]
   },
@@ -224,46 +223,58 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-07T08:38+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-07T10:00+00:00",
    "motivos": {
-    "outro país": 4
+    "secção do jornal": 1,
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Oito anos de Sánchez: 115 mil milhões em investimento perdido",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/oito-anos-de-sanchez-115-mil-milhoes-em-investimento-perdido/"
+    },
+    {
+     "titulo": "Fábrica da Tesla em Xangai atinge cinco milhões de veículos produzidos",
+     "motivo": "outro país: xangai",
+     "link": "https://jornaleconomico.sapo.pt/noticias/fabrica-da-tesla-em-xangai-atinge-cinco-milhoes-de-veiculos-produzidos/"
+    },
     {
      "titulo": "Israel: Eisenkot anuncia formação de novo Governo",
      "motivo": "outro país: israel",
      "link": "https://jornaleconomico.sapo.pt/noticias/israel-eisenkot-anuncia-formacao-de-novo-governo/"
-    },
-    {
-     "titulo": "Principal fabricante sul-coreano de baterias suspende produção à escala global após detetar ciberataque",
-     "motivo": "outro país: coreano",
-     "link": "https://jornaleconomico.sapo.pt/noticias/principal-fabricante-sul-coreano-de-baterias-suspende-producao-a-escala-global-apos-detetar-ciberataque/"
-    },
-    {
-     "titulo": "Bolsa de Tóquio desce 0,54% devido a incerteza no setor da inteligência artificial",
-     "motivo": "outro país: toquio",
-     "link": "https://jornaleconomico.sapo.pt/noticias/bolsa-de-toquio-desce-054-devido-a-incerteza-no-setor-da-inteligencia-artificial/"
-    },
-    {
-     "titulo": "China concentra 30% da produção industrial mundial e pressiona economias rivais",
-     "motivo": "outro país: china",
-     "link": "https://jornaleconomico.sapo.pt/noticias/china-concentra-30-da-producao-industrial-mundial-e-pressiona-economias-rivais/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 2,
+   "recebidas": 8,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 1,
-   "mais_recente": "2026-12-07T08:00+00:00",
+   "sem_categoria": 4,
+   "aceites": 4,
+   "mais_recente": "2026-12-07T09:43+00:00",
    "motivos": {
+    "secção do jornal": 3,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Abel Ferreira leva Palmeiras à conquista da Taça de Brasil e amplia recorde de títulos",
+     "motivo": "secção do jornal: desporto",
+     "link": "https://www.dn.pt/11x11/abel-ferreira-leva-palmeiras-conquista-da-taa-de-brasil-e-amplia-recorde-de-ttulos"
+    },
+    {
+     "titulo": "Documentário \"Naza\" disponível gratuitamente 'online' a partir desta segunda-feira",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/documentrio-naza-disponvel-gratuitamente-online-a-partir-desta-segunda-feira"
+    },
+    {
+     "titulo": "Parceiro de Eisenkot prevê rápido apoio de ultraortodoxos ao novo governo israelita",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/parceiro-de-eisenkot-prev-rpido-apoio-de-ultraortodoxos-ao-novo-governo-israelita"
+    },
     {
      "titulo": "Natal com gosto de Brasil: marcas portuguesas apostam em chocotones",
      "motivo": "sem palavras de nenhuma categoria",
@@ -274,18 +285,18 @@
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 683,
+   "antigas": 681,
    "sem_categoria": 0,
-   "aceites": 17,
-   "mais_recente": "2026-12-07T08:07+00:00"
+   "aceites": 19,
+   "mais_recente": "2026-12-07T09:15+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 677,
+   "antigas": 673,
    "sem_categoria": 6,
-   "aceites": 17,
-   "mais_recente": "2026-12-07T08:04+00:00",
+   "aceites": 21,
+   "mais_recente": "2026-12-07T09:38+00:00",
    "motivos": {
     "outro país": 6
    },
@@ -323,12 +334,27 @@
    "antigas": 0,
    "sem_categoria": 35,
    "aceites": 15,
-   "mais_recente": "2026-12-07T08:33+00:00",
+   "mais_recente": "2026-12-07T09:13+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 14,
-    "outro país": 21
+    "outro país": 21,
+    "sem palavras de nenhuma categoria": 14
    },
    "exemplos_fora": [
+    {
+     "titulo": "Plataforma da Crimeia. \"Era importante termos, pela primeira vez, uma posição racional, pragmática e que fosse politicamente útil à Ucrânia\"",
+     "motivo": "outro país: ucrania",
+     "link": "https://cnnportugal.iol.pt/videos/plataforma-da-crimeia-era-importante-termos-pela-primeira-vez-uma-posicao-racional-pragmatica-e-que-fosse-politicamente-util-a-ucrania/6b1661010cf22114c912a384"
+    },
+    {
+     "titulo": "PODCAST | O Princípio da Incerteza",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/podcast/o-principio-da-incerteza/podcast-o-principio-da-incerteza/20260413/664ca206d34ebf9bbb3dc8aa"
+    },
+    {
+     "titulo": "O \"oncologista\" ausente",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/marco-rubio/metastatizar/ricardo-silvestre-o-oncologista-ausente/20261207/6b16749e0cf22114c912a38d"
+    },
     {
      "titulo": "Pensionistas com Natal antecipado. Pensão, subsídio e bónus chegam hoje à conta",
      "motivo": "sem palavras de nenhuma categoria",
@@ -338,21 +364,6 @@
      "titulo": "Fábrica da Tesla em Xangai atinge marco histórico com cinco milhões de veículos produzidos",
      "motivo": "outro país: xangai",
      "link": "https://cnnportugal.iol.pt/tesla/carros-eletricos/fabrica-da-tesla-em-xangai-atinge-marco-historico-com-cinco-milhoes-de-veiculos-produzidos/20261207/6b166bf00cf2c0fc744b8e3e"
-    },
-    {
-     "titulo": "Jogos, propaganda e sanções: este campo de férias infantil está a gerar grande tensão entre Coreia do Norte e Europa",
-     "motivo": "outro país: coreia",
-     "link": "https://cnnportugal.iol.pt/songdowon/campo-de-ferias-infantil/jogos-propaganda-e-sancoes-este-campo-de-ferias-infantil-esta-a-gerar-grande-tensao-entre-coreia-do-norte-e-europa/20261207/6b1662050cf294b9345ed061"
-    },
-    {
-     "titulo": "Este é o software que a Ucrânia mostrou em Portugal e que está a fazer disparar as baixas russas",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/guerra/ucrania/este-e-o-software-que-a-ucrania-mostrou-em-portugal-e-que-esta-a-fazer-disparar-as-baixas-russas/20261207/6b1187730cf294b9345eca45"
-    },
-    {
-     "titulo": "Documentário \"NAZA\" sobre alegados crimes do exército israelita em Gaza chega gratuitamente ao streaming",
-     "motivo": "outro país: israelita",
-     "link": "https://cnnportugal.iol.pt/documentario-naza/naza-online/documentario-naza-sobre-alegados-crimes-do-exercito-israelita-em-gaza-chega-gratuitamente-ao-streaming/20261207/6b164d320cf29f111c0f5fdd"
     }
    ]
   }
