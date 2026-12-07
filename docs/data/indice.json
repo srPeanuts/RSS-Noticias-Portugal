@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T12:02+00:00",
+ "atualizado": "2026-12-07T15:01+00:00",
  "hoje": "2026-12-07",
  "dias": [
   "2026-11-07",
@@ -43,8 +43,8 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 16,
-  "https://www.noticiasaominuto.com/rss/politica": 700,
+  "https://www.dn.pt/feed": 27,
+  "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
@@ -55,26 +55,26 @@
    "antigas": 0,
    "sem_categoria": 3,
    "aceites": 7,
-   "mais_recente": "2026-12-07T11:47+00:00",
+   "mais_recente": "2026-12-07T14:13+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "sem palavras de nenhuma categoria": 1
+    "outro país": 1,
+    "secção do jornal": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "“PS já tinha eliminado as linhas vermelhas com o Chega”, diz Teresa Violante",
+     "titulo": "Supremo do Brasil validou a lei que permite reduzir a pena de Jair Bolsonaro",
+     "motivo": "outro país: brasil",
+     "link": "https://www.publico.pt/2026/12/07/mundo/noticia/supremo-brasil-validou-lei-permite-reduzir-pena-jair-bolsonaro-2197484"
+    },
+    {
+     "titulo": "António José Seguro “tem de enviar” Orçamento para o Tribunal Constitucional, considera Teresa Violante",
      "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/07/video/ps-tinha-eliminado-linhas-vermelhas-com-chega-teresa-violante-20261205-185112"
+     "link": "https://www.publico.pt/2026/12/07/video/antonio-jose-seguro-enviar-orcamento-tribunal-constitucional-considera-teresa-violante-20261207-111348"
     },
     {
-     "titulo": "HPE aposta em redes informáticas capazes de resolver avarias sem intervenção humana",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/07/enter/noticia/hpe-aposta-redes-informaticas-capazes-resolver-avarias-intervencao-humana-2197257"
-    },
-    {
-     "titulo": "Teresa Violante: “O PR tem o dever jurídico de enviar o Orçamento para o Constitucional”",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/07/politica/podcast/teresa-violante-pr-juridico-enviar-orcamento-constitucional-2197452"
+     "titulo": "Filhos do Sado: um livro que conta a história de Setúbal e das suas gentes através da comida",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.publico.pt/2026/12/07/fugas/noticia/filhos-sado-livro-conta-historia-setubal-gentes-atraves-comida-2197300"
     }
    ]
   },
@@ -82,57 +82,58 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 22,
-   "aceites": 28,
-   "mais_recente": "2026-12-07T10:59+00:00",
+   "sem_categoria": 18,
+   "aceites": 32,
+   "mais_recente": "2026-12-07T14:25+00:00",
    "motivos": {
-    "outro país": 5,
-    "secção do jornal": 13,
-    "sem palavras de nenhuma categoria": 4
+    "sem palavras de nenhuma categoria": 4,
+    "título": 1,
+    "outro país": 4,
+    "secção do jornal": 9
    },
    "exemplos_fora": [
+    {
+     "titulo": "Classificação Final - 2.ª Fase da 1.ª Volta do Global Management Challenge 2026",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/arquivo/economia/worldgmc/2026-12-07-classificacao-final---2.-fase-da-1.-volta-do-global-management-challenge-2026-3d359391"
+    },
+    {
+     "titulo": "Florence Pugh no próximo filme de James Bond? A reação do realizador Denis Villeneuve",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/noticias/2026-12-07-florence-pugh-no-proximo-filme-de-james-bond--a-reacao-do-realizador-denis-villeneuve-ac86346b"
+    },
+    {
+     "titulo": "Estará Taylor Swift grávida? Aparição pública na estreia de “Toy Story 5” põe os fãs em polvorosa",
+     "motivo": "título: taylor swift",
+     "link": "https://expresso.pt/blitz/noticias/2026-12-07-estara-taylor-swift-gravida--aparicao-publica-na-estreia-de-toy-story-5-poe-os-fas-em-polvorosa-4f953507"
+    },
+    {
+     "titulo": "Conseguem conceber o número de baixas da Rússia?",
+     "motivo": "outro país: russia",
+     "link": "https://expresso.pt/opiniao/2026-12-07-conseguem-conceber-o-numero-de-baixas-da-russia--30e5f225"
+    },
     {
      "titulo": "Dois candidatos contra a democracia liberal, duas Franças: onde Le Pen e Mélenchon se encontram e onde se afastam",
      "motivo": "outro país: le pen",
      "link": "https://expresso.pt/franca/2026-12-07-dois-candidatos-contra-a-democracia-liberal-duas-francas-onde-le-pen-e-melenchon-se-encontram-e-onde-se-afastam-e7800c33"
-    },
-    {
-     "titulo": "Inimigo Público: Pedro Sanchéz demitiu-se do PSOE e vem viver para a Ericeira",
-     "motivo": "secção do jornal: inimigo publico",
-     "link": "https://expresso.pt/inimigo-publico/2026-12-07-inimigo-publico-pedro-sanchez-demitiu-se-do-psoe-e-vem-viver-para-a-ericeira-48296c5e"
-    },
-    {
-     "titulo": "Palavras Cruzadas nº 1617",
-     "motivo": "secção do jornal: palavras cruzadas",
-     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-07-palavras-cruzadas-n-1617-6d1db08b"
-    },
-    {
-     "titulo": "Maria do Céu Gonçalves, administradora do Pacheca Group: “O meu atual marido e o meu ex-marido são meus sócios. Entendem-se super bem, adora",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://expresso.pt/podcasts/o-ceo-e-o-limite/2026-12-07-o-meu-atual-marido-e-o-meu-ex-marido-sao-meus-socios.-entendem-se-super-bem-adoram-jogar-golfe-juntos-e-estar-comigo-em-reunioes-7b695551"
-    },
-    {
-     "titulo": "Pedro Machado, secretário de Estado do Turismo: “A ideia de que há turistas a mais é um mito urbano”",
-     "motivo": "secção do jornal: boa cama boa mesa",
-     "link": "https://expresso.pt/podcasts/boa-cama-boa-mesa-sem-cerimonia/2026-12-07-pedro-machado-secretario-de-estado-do-turismo-a-ideia-de-que-ha-turistas-a-mais-e-um-mito-urbano-5e419343"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 46,
+   "antigas": 47,
    "sem_categoria": 0,
-   "aceites": 4,
-   "mais_recente": "2026-12-06T12:28+00:00"
+   "aceites": 3,
+   "mais_recente": "2026-12-07T13:46+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 34,
+   "antigas": 28,
    "sem_categoria": 2,
-   "aceites": 14,
-   "mais_recente": "2026-12-07T11:33+00:00",
+   "aceites": 20,
+   "mais_recente": "2026-12-07T14:15+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -152,10 +153,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 16,
+   "antigas": 12,
    "sem_categoria": 0,
-   "aceites": 34,
-   "mais_recente": "2026-12-07T11:11+00:00"
+   "aceites": 38,
+   "mais_recente": "2026-12-07T14:36+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -163,7 +164,7 @@
    "antigas": 41,
    "sem_categoria": 1,
    "aceites": 8,
-   "mais_recente": "2026-12-07T10:52+00:00",
+   "mais_recente": "2026-12-07T14:34+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -179,33 +180,28 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 16,
-   "mais_recente": "2026-12-07T11:45+00:00",
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-07T14:56+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 3
+    "outro país": 1,
+    "secção do jornal": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "IMF – EUA perderam 6 mil empregos em novembro",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/mercados/analise-tecnica/detalhe/imf-eua-perderam-6-mil-empregos-em-novembro"
+    },
+    {
+     "titulo": "Entrevista na íntegra a Luís Pedro Duarte, Presidente da Portugal DC",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/entrevista-na-integra-a-luis-pedro-duarte-presidente-da-portugal-dc"
+    },
     {
      "titulo": "Doações de casas a filhos e a justiça financeira intergeracional. Veja o programa Negócios no canal NOW",
      "motivo": "secção do jornal: tv",
      "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/doacoes-de-casas-a-filhos-e-a-justica-financeira-intergeracional-veja-o-programa-negocios-no-canal-now"
-    },
-    {
-     "titulo": "CEO da Anthropic só admite travar desenvolvimento da IA se China fizer o mesmo",
-     "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/ceo-da-anthropic-so-admite-travar-desenvolvimento-da-ia-se-china-fizer-o-mesmo"
-    },
-    {
-     "titulo": "Petróleo sobe com hostilidades no Médio Oriente a pressionar o fornecimento",
-     "motivo": "outro país: medio oriente",
-     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-queda-com-crise-na-nvidia-a-alimentar-duvidas-sobre-a-ia"
-    },
-    {
-     "titulo": "Moçambique colocou mais 56 milhões de euros em troca de Obrigações do Tesouro",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/mocambique-colocou-mais-56-milhoes-de-euros-em-troca-de-obrigacoes-do-tesouro"
     }
    ]
   },
@@ -213,83 +209,89 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-07T12:01+00:00",
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-12-07T15:00+00:00",
    "motivos": {
-    "secção do jornal": 2
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Israel: Eisenkot diz que vai apresentar governo, mas há dúvidas sobre coligação",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/israel-eisenkot-diz-que-vai-apresenta-governo-mas-ha-duvidas-sobre-coligacao/"
-    },
-    {
-     "titulo": "Oito anos de Sánchez: 115 mil milhões em investimento perdido",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/oito-anos-de-sanchez-115-mil-milhoes-em-investimento-perdido/"
+     "titulo": "China já concentra 30% da indústria mundial e ameaça fábricas europeias",
+     "motivo": "outro país: china",
+     "link": "https://jornaleconomico.sapo.pt/noticias/china-ja-concentra-30-da-industria-mundial-e-ameaca-fabricas-europeias/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 16,
+   "recebidas": 27,
    "antigas": 1,
-   "sem_categoria": 8,
-   "aceites": 7,
-   "mais_recente": "2026-12-07T11:10+00:00",
+   "sem_categoria": 6,
+   "aceites": 20,
+   "mais_recente": "2026-12-07T14:58+00:00",
    "motivos": {
-    "secção do jornal": 6,
-    "sem palavras de nenhuma categoria": 2
+    "sem palavras de nenhuma categoria": 2,
+    "endereço": 1,
+    "secção do jornal": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Sarapatel Session anuncia novo formato de eventos com duas sessões na Fábrica Braço de Prata",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://dnbrasil.dn.pt/entretenimento-dn-brasil/sarapatel-session-anuncia-novo-formato-de-eventos-com-duas-sesses-na-fbrica-brao-de-prata"
+    },
+    {
+     "titulo": "Liga das Nações. Portugal-Países Baixos vai jogar-se no Dragão",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/liga-das-naes-portugal-pases-baixos-vai-jogar-se-no-drago"
+    },
+    {
+     "titulo": "Ioannidis fora do embate do Sporting com a Roma",
+     "motivo": "secção do jornal: desporto",
+     "link": "https://www.dn.pt/11x11/ioannidis-fora-do-embate-do-sporting-com-a-roma"
+    },
+    {
+     "titulo": "Bruxelas inclui dois opioides sintéticos na lista de drogas ilícitas da União Europeia",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/bruxelas-inclui-dois-opioides-sintticos-na-lista-de-drogas-ilcitas-da-unio-europeia"
+    },
     {
      "titulo": "F-16 norte-americano abatido no estreito de Ormuz por outro avião dos EUA",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/f-16-norte-americano-abatido-no-estreito-de-ormuz-por-outro-avio-dos-eua"
-    },
-    {
-     "titulo": "Metsola formaliza recandidatura à presidência do Parlamento Europeu",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/metsola-formaliza-recandidatura-presidncia-do-parlamento-europeu"
-    },
-    {
-     "titulo": "Zelensky alerta que a Rússia quer sabotar serviços financeiros do Reino Unido",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/zelensky-alerta-que-a-rssia-quer-sabotar-servios-financeiros-do-reino-unido"
-    },
-    {
-     "titulo": "Abel Ferreira leva Palmeiras à conquista da Taça de Brasil e amplia recorde de títulos",
-     "motivo": "secção do jornal: desporto",
-     "link": "https://www.dn.pt/11x11/abel-ferreira-leva-palmeiras-conquista-da-taa-de-brasil-e-amplia-recorde-de-ttulos"
-    },
-    {
-     "titulo": "Documentário \"Naza\" disponível gratuitamente 'online' a partir desta segunda-feira",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/documentrio-naza-disponvel-gratuitamente-online-a-partir-desta-segunda-feira"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 700,
-   "antigas": 681,
+   "recebidas": 490,
+   "antigas": 469,
    "sem_categoria": 0,
-   "aceites": 19,
-   "mais_recente": "2026-12-07T11:08+00:00"
+   "aceites": 21,
+   "mais_recente": "2026-12-07T14:36+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 449,
-   "sem_categoria": 7,
-   "aceites": 34,
-   "mais_recente": "2026-12-07T11:58+00:00",
+   "antigas": 436,
+   "sem_categoria": 9,
+   "aceites": 45,
+   "mais_recente": "2026-12-07T14:44+00:00",
    "motivos": {
-    "outro país": 7
+    "outro país": 9
    },
    "exemplos_fora": [
+    {
+     "titulo": "FMI conclui programa na Guiné-Bissau com elogios ao desempenho sólido",
+     "motivo": "outro país: guine-bissau",
+     "link": "https://www.noticiasaominuto.com/economia/3095698/fmi-conclui-programa-na-guine-bissau-com-elogios-ao-desempenho-solido#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "FMI alerta que pensões de Cabo Verde podem esgotar-se em 2058",
+     "motivo": "outro país: cabo verde",
+     "link": "https://www.noticiasaominuto.com/economia/3095694/fmi-alerta-que-pensoes-de-cabo-verde-podem-esgotar-se-em-2058#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Investimento e procura interna entre prioridades económicas da China",
      "motivo": "outro país: china",
@@ -304,16 +306,6 @@
      "titulo": "China concentra 30% da produção industrial mundial e pressiona rivais",
      "motivo": "outro país: china",
      "link": "https://www.noticiasaominuto.com/economia/3095495/china-concentra-30-da-producao-industrial-mundial-e-pressiona-economias-rivais-wsj#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Moçambique colocou mais 56 milhões em troca de Obrigações do Tesouro",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3095487/mocambique-colocou-mais-56-me-em-troca-de-obrigacoes-do-tesouro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Bolsa de Tóquio abre com Nikkei a perder 0,65%",
-     "motivo": "outro país: toquio",
-     "link": "https://www.noticiasaominuto.com/economia/3095456/bolsa-de-toquio-abre-com-nikkei-a-perder-0-65#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -321,39 +313,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 25,
-   "aceites": 25,
-   "mais_recente": "2026-12-07T11:52+00:00",
+   "sem_categoria": 22,
+   "aceites": 28,
+   "mais_recente": "2026-12-07T14:43+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 8,
-    "outro país": 16,
-    "título": 1
+    "outro país": 11,
+    "título": 2,
+    "sem palavras de nenhuma categoria": 9
    },
    "exemplos_fora": [
     {
-     "titulo": "Há gente perigosa no Conselho Superior da Magistratura…",
+     "titulo": "O maior exercício de defesa digital de sempre: NATO simula vaga de ciberataques à escala europeia",
+     "motivo": "outro país: nato",
+     "link": "https://cnnportugal.iol.pt/nato/europa/o-maior-exercicio-de-defesa-digital-de-sempre-nato-simula-vaga-de-ciberataques-a-escala-europeia/20261207/6b16a2d00cf294b9345ed115"
+    },
+    {
+     "titulo": "Sporting viaja para Roma sem Ioannidis",
+     "motivo": "título: sporting",
+     "link": "https://cnnportugal.iol.pt/videos/sporting-viaja-para-roma-sem-ioannidis/6b16bde60cf2c0fc744b8f23"
+    },
+    {
+     "titulo": "Carros destruídos: a CNN Portugal no centro de Kiev que foi atacado com drones a jato",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/conselho-superior-da-magistratura/csm-acesso-processo/antonio-jose-vilela-ha-gente-perigosa-no-conselho-superior-da-magistratura/20261207/6b169d840cf2c0fc744b8eca"
+     "link": "https://cnnportugal.iol.pt/videos/carros-destruidos-a-cnn-portugal-no-centro-de-kiev-que-foi-atacado-com-drones-a-jato/6b16a3ff0cf2c0fc744b8ee9"
     },
     {
-     "titulo": "Imagens de satélite revelam o que aconteceu a quatro aviões russos que lançavam os temidos mísseis Kinzhal",
-     "motivo": "outro país: russos",
-     "link": "https://cnnportugal.iol.pt/ataque-ucraniano/ucrania/imagens-de-satelite-revelam-o-que-aconteceu-a-quatro-avioes-russos-que-lancavam-os-temidos-misseis-kinzhal/20261207/6b1693a70cf2c0fc744b8ea8"
+     "titulo": "Cuidado com os falsos acidentes nos parques de estacionamento: há burlões que já levam terminais de pagamento",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/psp/burla-por-falso-acidente/cuidado-com-os-falsos-acidentes-nos-parques-de-estacionamento-ha-burloes-que-ja-levam-terminais-de-pagamento/20261207/6b16b5110cf22114c912a45a"
     },
     {
-     "titulo": "\"As coisas não estão a correr bem à Rússia\": Putin recebe informações enganadoras sobre a guerra na Ucrânia, revela CIA",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/guerra-na-ucrania/vladimir-putin/as-coisas-nao-estao-a-correr-bem-a-russia-putin-recebe-informacoes-enganadoras-sobre-a-guerra-na-ucrania-revela-cia/20261207/6b1698f00cf2c0fc744b8ec0"
-    },
-    {
-     "titulo": "Rússia está a recrutar 30 mil homens por mês. \"Não há dúvidas nenhumas de que está a morrer muita gente na linha da frente\"",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/russia-esta-a-recrutar-30-mil-homens-por-mes-nao-ha-duvidas-nenhumas-de-que-esta-a-morrer-muita-gente-na-linha-da-frente/6b166e730cf294b9345ed06c"
-    },
-    {
-     "titulo": "Alarmes soam em Kiev. \"Não há Patriots na Ucrânia, as baterias estão vazias\"",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/alarmes-soam-em-kiev-nao-ha-patriots-na-ucrania-as-baterias-estao-vazias/6b1677160cf2c0fc744b8e48"
+     "titulo": "Negociações para a fusão entre SpaceX e Tesla terminam sem sucesso",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/fusao-spacex-tesla/negociacoes-spacex-tesla/negociacoes-para-a-fusao-entre-spacex-e-tesla-terminam-sem-sucesso/20261207/6b16ae740cf294b9345ed13a"
     }
    ]
   }
