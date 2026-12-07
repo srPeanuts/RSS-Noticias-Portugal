@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-06T22:01+00:00",
- "hoje": "2026-12-06",
+ "atualizado": "2026-12-07T09:01+00:00",
+ "hoje": "2026-12-07",
  "dias": [
-  "2026-11-06",
   "2026-11-07",
   "2026-11-08",
   "2026-11-09",
@@ -32,7 +31,8 @@
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-07"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 12,
+  "https://www.dn.pt/feed": 2,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -55,31 +55,32 @@
    "antigas": 0,
    "sem_categoria": 4,
    "aceites": 6,
-   "mais_recente": "2026-12-06T21:30+00:00",
+   "mais_recente": "2026-12-07T06:30+00:00",
    "motivos": {
-    "outro país": 3,
-    "endereço": 1
+    "secção do jornal": 2,
+    "outro país": 1,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Jihadista francesa condenada a 16 anos em Paris. “Acalma-me o coração” matar os inimigos do Daesh",
-     "motivo": "outro país: francesa",
-     "link": "https://www.publico.pt/2026/12/06/mundo/noticia/jihadista-francesa-condenada-16-anos-paris-acalmame-coracao-matar-inimigos-daesh-2197280"
+     "titulo": "Porque é que Homicídios ao Domicílio mudou de cidade e outros mistérios da TV",
+     "motivo": "secção do jornal: televisao",
+     "link": "https://www.publico.pt/2026/12/07/culturaipsilon/noticia/homicidios-domicilio-mudou-cidade-misterios-tv-2197199"
     },
     {
-     "titulo": "Israel: Eisenkot anuncia que tem Governo",
-     "motivo": "outro país: israel",
-     "link": "https://www.publico.pt/2026/12/06/mundo/noticia/israel-eisenkot-anuncia-governo-2197427"
+     "titulo": "Para a indústria, o plano é conquistar Manhattan sem pensar muito em Berlim",
+     "motivo": "outro país: berlim",
+     "link": "https://www.publico.pt/2026/12/07/economia/noticia/industria-plano-conquistar-manhattan-pensar-berlim-2197407"
     },
     {
-     "titulo": "Le Pen propõe aliança entre França, Itália e Espanha para reformar a UE",
-     "motivo": "outro país: espanha",
-     "link": "https://www.publico.pt/2026/12/06/mundo/noticia/le-pen-propoe-alianca-franca-italia-espanha-reformar-ue-2197423"
+     "titulo": "“Esta é a grande questão que temos de colocar: na era da inteligência artificial, como convencer os jovens que têm de continuar a estudar?”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/07/sociedade/noticia/questao-colocar-inteligencia-artificial-convencer-jovens-continuar-estudar-2196946"
     },
     {
-     "titulo": "Real Madrid, um empate com sabor a vitória que é igual a uma derrota",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/06/desporto/noticia/real-madrid-empate-sabor-vitoria-igual-derrota-2197420"
+     "titulo": "Escolas continuam a receber influenciadores polémicos apesar dos alertas do Ministério",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/07/ciencia/podcast/escolas-continuam-receber-influenciadores-apesar-alertas-ministerio-2197304"
     }
    ]
   },
@@ -87,39 +88,39 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 27,
-   "aceites": 23,
-   "mais_recente": "2026-12-06T21:06+00:00",
+   "sem_categoria": 23,
+   "aceites": 27,
+   "mais_recente": "2026-12-07T08:00+00:00",
    "motivos": {
-    "outro país": 6,
-    "secção do jornal": 16,
-    "sem palavras de nenhuma categoria": 5
+    "secção do jornal": 14,
+    "sem palavras de nenhuma categoria": 5,
+    "outro país": 4
    },
    "exemplos_fora": [
     {
-     "titulo": "Sabe quem é David Lisnard? O liberal que quer triturar o Estado francês e “acabar com a burocracia” vai subindo nas sondagens",
-     "motivo": "outro país: frances",
-     "link": "https://expresso.pt/franca/2026-12-06-sabe-quem-e-david-lisnard--o-liberal-que-quer-triturar-o-estado-frances-e-acabar-com-a-burocracia-vai-subindo-nas-sondagens-77514269"
+     "titulo": "Palavras Cruzadas nº 1617",
+     "motivo": "secção do jornal: palavras cruzadas",
+     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-07-palavras-cruzadas-n-1617-6d1db08b"
     },
     {
-     "titulo": "Israel: Eisenkot anuncia formação de novo Governo",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/2026-12-06-israel-eisenkot-anuncia-formacao-de-novo-governo-5ee59ae1"
+     "titulo": "Maria do Céu Gonçalves, administradora do Pacheca Group: “O meu atual marido e o meu ex-marido são meus sócios. Entendem-se super bem, adora",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://expresso.pt/podcasts/o-ceo-e-o-limite/2026-12-07-o-meu-atual-marido-e-o-meu-ex-marido-sao-meus-socios.-entendem-se-super-bem-adoram-jogar-golfe-juntos-e-estar-comigo-em-reunioes-7b695551"
     },
     {
-     "titulo": "Partido de Netanyahu ameaça derrubar governo de Eisenkot apoiado por árabes",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/conflito/2026-12-06-partido-de-netanyahu-ameaca-derrubar-governo-de-eisenkot-apoiado-por-arabes-6210d001"
+     "titulo": "Pedro Machado, secretário de Estado do Turismo: “A ideia de que há turistas a mais é um mito urbano”",
+     "motivo": "secção do jornal: boa cama boa mesa",
+     "link": "https://expresso.pt/podcasts/boa-cama-boa-mesa-sem-cerimonia/2026-12-07-pedro-machado-secretario-de-estado-do-turismo-a-ideia-de-que-ha-turistas-a-mais-e-um-mito-urbano-5e419343"
     },
     {
-     "titulo": "Morreu Filipe Pinhal, o banqueiro que chegou à liderança do BCP no auge da guerra acionista",
+     "titulo": "Constanza Ariza: “O meu pai, quando conheceu a minha mãe, ia todos os fins de semana a Córdoba, 6 horas de carro, só para estar com ela. Ist",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/economia/sistema-bancario/2026-12-06-morreu-filipe-pinhal-o-banqueiro-que-chegou-a-lideranca-do-bcp-no-auge-da-guerra-acionista-9f63b50d"
+     "link": "https://expresso.pt/podcasts/tok-tok-quem-fala-/2026-12-07-o-meu-pai-quando-conheceu-a-minha-mae-ia-todos-os-fins-de-semana-a-cordoba-6-horas-de-carro-so-para-estar-com-ela.-isto-ja-nao-se-ve-938894bd"
     },
     {
-     "titulo": "Le Pen anuncia aliança entre Itália, França e Espanha: \"Agirão em conjunto para dar à UE uma nova direção\"",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-06-le-pen-anuncia-alianca-entre-italia-franca-e-espanha-agirao-em-conjunto-para-dar-a-ue-uma-nova-direcao-2759fdec"
+     "titulo": "ONU: Guterres ainda não tem sucessor e em janeiro Portugal assume a presidência rotativa do Conselho de Segurança",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://expresso.pt/podcasts/o-mundo-a-seus-pes/2026-12-07-onu-guterres-ainda-nao-tem-sucessor-e-em-janeiro-portugal-assume-a-presidencia-rotativa-do-conselho-de-seguranca-8a942992"
     }
    ]
   },
@@ -134,44 +135,49 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 37,
-   "sem_categoria": 0,
-   "aceites": 13,
-   "mais_recente": "2026-12-06T20:36+00:00"
+   "antigas": 38,
+   "sem_categoria": 2,
+   "aceites": 10,
+   "mais_recente": "2026-12-07T08:09+00:00",
+   "motivos": {
+    "outro país": 2
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Fábrica da Tesla em Xangai atinge cinco milhões de veículos produzidos",
+     "motivo": "outro país: xangai",
+     "link": "https://www.rtp.pt/noticias/economia/fabrica-da-tesla-em-xangai-atinge-cinco-milhoes-de-veiculos-produzidos_n1783847"
+    },
+    {
+     "titulo": "Moçambique colocou mais 56 ME em troca de Obrigações do Tesouro",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.rtp.pt/noticias/economia/mocambique-colocou-mais-56-me-em-troca-de-obrigacoes-do-tesouro_n1783833"
+    }
+   ]
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 22,
+   "antigas": 16,
    "sem_categoria": 0,
-   "aceites": 28,
-   "mais_recente": "2026-12-06T21:14+00:00"
+   "aceites": 34,
+   "mais_recente": "2026-12-07T08:12+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 44,
-   "sem_categoria": 3,
-   "aceites": 3,
-   "mais_recente": "2026-12-06T08:04+00:00",
+   "antigas": 42,
+   "sem_categoria": 1,
+   "aceites": 7,
+   "mais_recente": "2026-12-07T08:29+00:00",
    "motivos": {
-    "outro país": 3
+    "outro país": 1
    },
    "exemplos_fora": [
     {
      "titulo": "Polícia investiga desaparecimento de obra de Picasso no Brasil",
      "motivo": "outro país: brasil",
      "link": "https://www.rtp.pt/noticias/cultura/policia-investiga-desaparecimento-de-obra-de-picasso-no-brasil_n1783673"
-    },
-    {
-     "titulo": "Trump concede perdão póstumo a ícone do jazz norte-americano Billie Holiday",
-     "motivo": "outro país: trump",
-     "link": "https://www.rtp.pt/noticias/cultura/trump-concede-perdao-postumo-a-icone-do-jazz-norte-americano-billie-holiday_n1783499"
-    },
-    {
-     "titulo": "Roger Waters fará concerto na cerimónia de posse de Lula da Silva em 2027",
-     "motivo": "outro país: lula",
-     "link": "https://www.rtp.pt/noticias/brasil-2026/roger-waters-fara-concerto-na-cerimonia-de-posse-de-lula-da-silva-em-2027_n1783496"
     }
    ]
   },
@@ -179,28 +185,38 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-06T21:30+00:00",
+   "sem_categoria": 6,
+   "aceites": 14,
+   "mais_recente": "2026-12-07T08:15+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "outro país": 1
+    "outro país": 5,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Eisenkot anuncia formação de novo Governo israelita",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/eisenkot-anuncia-formacao-de-novo-governo-israelita"
+     "titulo": "Petróleo sobe com hostilidades no Médio Oriente a pressionar o fornecimento",
+     "motivo": "outro país: medio oriente",
+     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-queda-com-crise-na-nvidia-a-alimentar-duvidas-sobre-a-ia"
     },
     {
-     "titulo": "A sua semana dia a dia: Revisão do PIB da Zona Euro, Fed e inflação nos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/a-sua-semana-dia-a-dia-revisao-do-pib-da-zona-euro-fed-e-inflacao-nos-eua"
+     "titulo": "Moçambique colocou mais 56 milhões de euros em troca de Obrigações do Tesouro",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/mocambique-colocou-mais-56-milhoes-de-euros-em-troca-de-obrigacoes-do-tesouro"
     },
     {
-     "titulo": "Empresas europeias aproximam-se dos EUA no uso de IA, mas produção fica para trás",
-     "motivo": "secção do jornal: europa",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/detalhe/empresas-europeias-aproximam-se-dos-eua-no-uso-de-ia-mas-producao-fica-para-tras"
+     "titulo": "China detém mais de metade da capacidade eólica marítima mundial",
+     "motivo": "outro país: china",
+     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/china-detem-mais-de-metade-da-capacidade-eolica-maritima-mundial"
+    },
+    {
+     "titulo": "Teerão diz que dois petroleiros atingiram minas e incendiaram-se em Ormuz",
+     "motivo": "outro país: teerao",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/teerao-diz-que-dois-petroleiros-atingiram-minas-e-incendiaram-se-em-ormuz"
+    },
+    {
+     "titulo": "Guerra na Ucrânia acelera crescimento da indústria militar europeia, indica relatório",
+     "motivo": "outro país: ucrania",
+     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/guerra-na-ucrania-acelera-crescimento-da-industria-militar-europeia-indica-relatorio"
     }
    ]
   },
@@ -210,101 +226,94 @@
    "antigas": 0,
    "sem_categoria": 4,
    "aceites": 6,
-   "mais_recente": "2026-12-06T21:38+00:00",
+   "mais_recente": "2026-12-07T08:38+00:00",
    "motivos": {
-    "outro país": 1,
-    "secção do jornal": 3
+    "outro país": 4
    },
    "exemplos_fora": [
     {
-     "titulo": "Partido de Netanyahu ameaça derrubar governo de Eisenkot apoiado por árabes",
-     "motivo": "outro país: netanyahu",
-     "link": "https://jornaleconomico.sapo.pt/noticias/partido-de-netanyahu-ameaca-derrubar-governo-de-eisenkot-apoiado-por-arabes/"
+     "titulo": "Israel: Eisenkot anuncia formação de novo Governo",
+     "motivo": "outro país: israel",
+     "link": "https://jornaleconomico.sapo.pt/noticias/israel-eisenkot-anuncia-formacao-de-novo-governo/"
     },
     {
-     "titulo": "Grupo R4+E4: europeus e asiáticos querem promover fim das guerras",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/grupo-r4e4-europeus-e-asiaticos-querem-promover-fim-das-guerras/"
+     "titulo": "Principal fabricante sul-coreano de baterias suspende produção à escala global após detetar ciberataque",
+     "motivo": "outro país: coreano",
+     "link": "https://jornaleconomico.sapo.pt/noticias/principal-fabricante-sul-coreano-de-baterias-suspende-producao-a-escala-global-apos-detetar-ciberataque/"
     },
     {
-     "titulo": "Supremo brasileiro forma maioria para validar lei que pode reduzir pena de Jair Bolsonaro",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/supremo-brasileiro-forma-maioria-para-validar-lei-que-pode-reduzir-pena-de-jair-bolsonaro/"
+     "titulo": "Bolsa de Tóquio desce 0,54% devido a incerteza no setor da inteligência artificial",
+     "motivo": "outro país: toquio",
+     "link": "https://jornaleconomico.sapo.pt/noticias/bolsa-de-toquio-desce-054-devido-a-incerteza-no-setor-da-inteligencia-artificial/"
     },
     {
-     "titulo": "Homem mais rico da África ganhou 30 mil milhões em ‘IPO do povo’, com prejuízo para primeiros compradores",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/homem-mais-rico-da-africa-ganhou-30-mil-milhoes-em-ipo-do-povo-com-prejuizo-para-primeiros-compradores/"
+     "titulo": "China concentra 30% da produção industrial mundial e pressiona economias rivais",
+     "motivo": "outro país: china",
+     "link": "https://jornaleconomico.sapo.pt/noticias/china-concentra-30-da-producao-industrial-mundial-e-pressiona-economias-rivais/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 12,
+   "recebidas": 2,
    "antigas": 0,
-   "sem_categoria": 8,
-   "aceites": 4,
-   "mais_recente": "2026-12-06T21:01+00:00",
+   "sem_categoria": 1,
+   "aceites": 1,
+   "mais_recente": "2026-12-07T08:00+00:00",
    "motivos": {
-    "endereço": 6,
-    "secção do jornal": 2
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Jorge Jesus quer Portugal no Grupo C: “É óbvio que prefiro um grupo de quatro a um grupo de cinco”",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/jorge-jesus-quer-portugal-no-grupo-c-bvio-que-prefiro-um-grupo-de-quatro-a-um-grupo-de-cinco"
-    },
-    {
-     "titulo": "Investigação ao Manchester City conclui que executivos do clube \"mentiram repetidamente\"",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/investigao-ao-manchester-city-conclui-que-executivos-do-clube-mentiram-repetidamente"
-    },
-    {
-     "titulo": "Eisenkot anuncia formação de novo governo em Israel. Netanyahu promete derrubá-lo",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/eisenkot-anuncia-formao-de-novo-governo-em-israel-netanyahu-promete-derrub-lo"
-    },
-    {
-     "titulo": "Susana Godinho Santos bate recorde nacional da maratona que pertencia a Rosa Mota há 41 anos",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/susana-godinho-santos-bate-recorde-nacional-da-maratona-que-pertencia-a-rosa-mota-h-41-anos"
-    },
-    {
-     "titulo": "Cozinheiro chinês morre após ataque no metro de Nova Iorque e gera protesto na Ponte de Brooklyn",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/cozinheiro-chins-morre-aps-ataque-no-metro-de-nova-iorque-e-gera-protesto-na-ponte-de-brooklyn"
+     "titulo": "Natal com gosto de Brasil: marcas portuguesas apostam em chocotones",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://dnbrasil.dn.pt/natal-com-gosto-de-brasil-marcas-portuguesas-apostam-em-chocotones"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 685,
+   "antigas": 683,
    "sem_categoria": 0,
-   "aceites": 15,
-   "mais_recente": "2026-12-06T19:00+00:00"
+   "aceites": 17,
+   "mais_recente": "2026-12-07T08:07+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 681,
-   "sem_categoria": 2,
+   "antigas": 677,
+   "sem_categoria": 6,
    "aceites": 17,
-   "mais_recente": "2026-12-06T20:19+00:00",
+   "mais_recente": "2026-12-07T08:04+00:00",
    "motivos": {
-    "outro país": 2
+    "outro país": 6
    },
    "exemplos_fora": [
     {
-     "titulo": "Barrick suspende operações no Paquistão após morte de oito reféns",
-     "motivo": "outro país: paquistao",
-     "link": "https://www.noticiasaominuto.com/mundo/3095249/barrick-suspende-operacoes-no-paquistao-apos-morte-de-oito-refens#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+     "titulo": "Macau atribuiu 780 milhões em apoios financeiros públicos em 2025",
+     "motivo": "outro país: macau",
+     "link": "https://www.noticiasaominuto.com/mundo/3095506/macau-atribuiu-780-milhoes-de-euros-em-apoios-financeiros-publicos-em-2025#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     },
     {
-     "titulo": "Brasil regista excedente comercial com exportações a crescer para UE e EUA",
-     "motivo": "outro país: eua",
-     "link": "https://www.noticiasaominuto.com/economia/3094833/brasil-regista-excedente-comercial-em-novembro-com-exportacoes-a-crescer-para-ue-e-eua#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+     "titulo": "China concentra 30% da produção industrial mundial e pressiona rivais",
+     "motivo": "outro país: china",
+     "link": "https://www.noticiasaominuto.com/economia/3095495/china-concentra-30-da-producao-industrial-mundial-e-pressiona-economias-rivais-wsj#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Moçambique colocou mais 56 milhões em troca de Obrigações do Tesouro",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3095487/mocambique-colocou-mais-56-me-em-troca-de-obrigacoes-do-tesouro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Bolsa de Tóquio abre com Nikkei a perder 0,65%",
+     "motivo": "outro país: toquio",
+     "link": "https://www.noticiasaominuto.com/economia/3095456/bolsa-de-toquio-abre-com-nikkei-a-perder-0-65#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Guerra na Ucrânia acelera crescimento da indústria militar europeia",
+     "motivo": "outro país: ucrania",
+     "link": "https://www.noticiasaominuto.com/economia/3095438/guerra-na-ucrania-acelera-crescimento-da-industria-militar-europeia-relatorio#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -312,38 +321,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 39,
-   "aceites": 11,
-   "mais_recente": "2026-12-06T21:29+00:00",
+   "sem_categoria": 35,
+   "aceites": 15,
+   "mais_recente": "2026-12-07T08:33+00:00",
    "motivos": {
-    "outro país": 26,
-    "sem palavras de nenhuma categoria": 13
+    "sem palavras de nenhuma categoria": 14,
+    "outro país": 21
    },
    "exemplos_fora": [
     {
-     "titulo": "Trump é um \"presidente de leais\" e é isso que tem escondido as divisões na administração dos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/trump-e-um-presidente-de-leais-e-e-isso-que-tem-escondido-as-divisoes-na-administracao-dos-eua/6b15cfb70cf29f111c0f5f7d"
-    },
-    {
-     "titulo": "\"A morte de Netanyahu já foi anunciada várias vezes e nunca aconteceu\"",
-     "motivo": "outro país: netanyahu",
-     "link": "https://cnnportugal.iol.pt/videos/a-morte-de-netanyahu-ja-foi-anunciada-varias-vezes-e-nunca-aconteceu/6b15cf6b0cf294b9345ed005"
-    },
-    {
-     "titulo": "Eisenkot vai formar Governo mas até lá Netanyahu é \"primeiro-ministro com plenos poderes\": \"Temos de ter alguma atenção\"",
-     "motivo": "outro país: netanyahu",
-     "link": "https://cnnportugal.iol.pt/videos/eisenkot-vai-formar-governo-mas-ate-la-netanyahu-e-primeiro-ministro-com-plenos-poderes-temos-de-ter-alguma-atencao/6b15cf140cf29f111c0f5f7c"
-    },
-    {
-     "titulo": "Ucrânia vai \"incrementar o processo de mobilização militar\"",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/ucrania-vai-incrementar-o-processo-de-mobilizacao-militar/6b15b7d70cf29f111c0f5f67"
-    },
-    {
-     "titulo": "Ocupantes que seguiam em aeronave que caiu ao largo da Galiza são portugueses",
+     "titulo": "Pensionistas com Natal antecipado. Pensão, subsídio e bónus chegam hoje à conta",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/aeronave-na-galiza/ocupantes-portugueses/ocupantes-que-seguiam-em-aeronave-que-caiu-ao-largo-da-galiza-sao-portugueses/20261206/6b15c04e0cf29f111c0f5f70"
+     "link": "https://cnnportugal.iol.pt/bonus-das-pensoes/pensao-de-dezembro/pensionistas-com-natal-antecipado-pensao-subsidio-e-bonus-chegam-hoje-a-conta/20261207/6b166ee90cf22114c912a388"
+    },
+    {
+     "titulo": "Fábrica da Tesla em Xangai atinge marco histórico com cinco milhões de veículos produzidos",
+     "motivo": "outro país: xangai",
+     "link": "https://cnnportugal.iol.pt/tesla/carros-eletricos/fabrica-da-tesla-em-xangai-atinge-marco-historico-com-cinco-milhoes-de-veiculos-produzidos/20261207/6b166bf00cf2c0fc744b8e3e"
+    },
+    {
+     "titulo": "Jogos, propaganda e sanções: este campo de férias infantil está a gerar grande tensão entre Coreia do Norte e Europa",
+     "motivo": "outro país: coreia",
+     "link": "https://cnnportugal.iol.pt/songdowon/campo-de-ferias-infantil/jogos-propaganda-e-sancoes-este-campo-de-ferias-infantil-esta-a-gerar-grande-tensao-entre-coreia-do-norte-e-europa/20261207/6b1662050cf294b9345ed061"
+    },
+    {
+     "titulo": "Este é o software que a Ucrânia mostrou em Portugal e que está a fazer disparar as baixas russas",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/guerra/ucrania/este-e-o-software-que-a-ucrania-mostrou-em-portugal-e-que-esta-a-fazer-disparar-as-baixas-russas/20261207/6b1187730cf294b9345eca45"
+    },
+    {
+     "titulo": "Documentário \"NAZA\" sobre alegados crimes do exército israelita em Gaza chega gratuitamente ao streaming",
+     "motivo": "outro país: israelita",
+     "link": "https://cnnportugal.iol.pt/documentario-naza/naza-online/documentario-naza-sobre-alegados-crimes-do-exercito-israelita-em-gaza-chega-gratuitamente-ao-streaming/20261207/6b164d320cf29f111c0f5fdd"
     }
    ]
   }
