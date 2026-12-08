@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T12:02+00:00",
+ "atualizado": "2026-12-08T15:01+00:00",
  "hoje": "2026-12-08",
  "dias": [
   "2026-11-08",
@@ -43,9 +43,9 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 18,
-  "https://www.noticiasaominuto.com/rss/politica": 490,
-  "https://www.noticiasaominuto.com/rss/economia": 490,
+  "https://www.dn.pt/feed": 20,
+  "https://www.noticiasaominuto.com/rss/politica": 700,
+  "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
  "diagnostico": {
@@ -53,39 +53,28 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 3,
-   "mais_recente": "2026-12-08T11:12+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-08T14:05+00:00",
    "motivos": {
-    "secção do jornal": 4,
-    "outro país": 2,
-    "endereço": 1
+    "secção do jornal": 2,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Avenida do Brasil: “aportuguesar” o churrasco quase custou o negócio do Grupo Braza",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/08/publico-brasil/podcast/avenida-brasil-aportuguesar-churrasco-quase-custou-negocio-grupo-braza-2197457"
-    },
-    {
-     "titulo": "Do handle ao tipo de seguidores: como detectar uma conta falsa?",
+     "titulo": "João Tordo: “mal ou bem, encontrei um modo diferente de me relacionar com os outros, mais sensível”",
      "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/08/video/handle-tipo-seguidores-detectar-conta-falsa-20261208-102959"
+     "link": "https://www.publico.pt/2026/12/08/video/joao-tordo-mal-bem-encontrei-modo-diferente-relacionar-sensivel-20261208-135542"
     },
     {
-     "titulo": "João Tordo: “Comecei a perceber que me fazia falta ter alguém a quem ligar”",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/08/impar/podcast/joao-tordo-comecei-perceber-fazia-falta-alguem-ligar-2197560"
+     "titulo": "Taxa de pobreza subjetiva sobe na UE e Portugal tem a 8.ª maior em 2025",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/08/sociedade/noticia/taxa-pobreza-subjetiva-sobe-ue-portugal-8-maior-2025-2197579"
     },
     {
-     "titulo": "Entre apagões e drones , luzes de Natal levam esperança a Kiev",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.publico.pt/2026/12/08/mundo/noticia/apagoes-drones-luzes-natal-levam-esperanca-kiev-2197569"
-    },
-    {
-     "titulo": "Sarampo nos EUA: a desinformação pode fazer mal à saúde e até matar",
-     "motivo": "outro país: eua",
-     "link": "https://www.publico.pt/2026/12/08/newsletter/prova-dos-factos"
+     "titulo": "Avenida do Brasil: a rede brasileira Braza quer chegar a 35 restaurantes em Portugal",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/12/08/video/avenida-brasil-rede-brasileira-braza-quer-chegar-35-restaurantes-portugal-20261207-150027"
     }
    ]
   },
@@ -93,16 +82,21 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 22,
-   "aceites": 28,
-   "mais_recente": "2026-12-08T11:00+00:00",
+   "sem_categoria": 21,
+   "aceites": 29,
+   "mais_recente": "2026-12-08T12:41+00:00",
    "motivos": {
-    "secção do jornal": 10,
+    "outro país": 7,
+    "secção do jornal": 8,
     "sem palavras de nenhuma categoria": 5,
-    "outro país": 6,
     "título": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Extrema-direita chega ao poder num estado alemão pela primeira vez desde 1945",
+     "motivo": "outro país: alemao",
+     "link": "https://expresso.pt/alemanha/2026-12-08-extrema-direita-chega-ao-poder-num-estado-alemao-pela-primeira-vez-desde-1945-071b3fb9"
+    },
     {
      "titulo": "Inimigo Público: Montenegro anuncia que professores que corrigiram exames vão verificar normas orçamentais aprovadas pelo PS e Chega",
      "motivo": "secção do jornal: inimigo publico",
@@ -122,28 +116,23 @@
      "titulo": "Satanás e o Papa",
      "motivo": "outro país: papa",
      "link": "https://expresso.pt/opiniao/2026-12-08-satanas-e-o-papa-68b58ac9"
-    },
-    {
-     "titulo": "“Cheguei a um ponto em que fiquei perdida. Queria tanto pertencer que me esqueci da minha essência”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/whats-up-com-carolina-patrocinio/2026-12-08-cheguei-a-um-ponto-em-que-fiquei-perdida.-queria-tanto-pertencer-que-me-esqueci-da-minha-essencia-4156b518"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 46,
+   "antigas": 47,
    "sem_categoria": 0,
-   "aceites": 4,
+   "aceites": 3,
    "mais_recente": "2026-12-08T07:03+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 25,
+   "antigas": 27,
    "sem_categoria": 4,
-   "aceites": 21,
+   "aceites": 19,
    "mais_recente": "2026-12-08T07:37+00:00",
    "motivos": {
     "outro país": 4
@@ -174,30 +163,36 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 5,
+   "antigas": 4,
    "sem_categoria": 0,
-   "aceites": 45,
-   "mais_recente": "2026-12-08T11:31+00:00"
+   "aceites": 46,
+   "mais_recente": "2026-12-08T14:22+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 37,
+   "antigas": 34,
    "sem_categoria": 0,
-   "aceites": 13,
-   "mais_recente": "2026-12-07T22:09+00:00"
+   "aceites": 16,
+   "mais_recente": "2026-12-08T14:33+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 9,
-   "aceites": 11,
-   "mais_recente": "2026-12-08T12:00+00:00",
+   "sem_categoria": 6,
+   "aceites": 14,
+   "mais_recente": "2026-12-08T14:44+00:00",
    "motivos": {
-    "outro país": 9
+    "secção do jornal": 1,
+    "outro país": 5
    },
    "exemplos_fora": [
+    {
+     "titulo": "Extrema-direita consegue formar governo no estado alemão da Saxónia-Anhalt",
+     "motivo": "secção do jornal: europa",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/detalhe/extrema-direita-consegue-formar-governo-no-estado-alemao-da-saxonia-anhalt"
+    },
     {
      "titulo": "Redes chinesas de contrabando desviam chips avançados através da Europa",
      "motivo": "outro país: chinesas",
@@ -217,11 +212,6 @@
      "titulo": "Excedente comercial da China aproxima-se de recorde após forte aumento das exportações",
      "motivo": "outro país: china",
      "link": "https://www.jornaldenegocios.pt/economia/detalhe/excedente-comercial-da-china-aproxima-se-de-recorde-apos-forte-aumento-das-exportacoes"
-    },
-    {
-     "titulo": "Congresso dos EUA quer aprovar restrições a exportações de \"chips\" após escândalo da Nvidia",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/congresso-dos-eua-quer-aprovar-restricoes-a-exportacoes-de-chips-apos-escandalo-da-nvidia"
     }
    ]
   },
@@ -229,82 +219,71 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-08T11:36+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-08T15:00+00:00",
    "motivos": {
-    "outro país": 4
+    "outro país": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "China defende regras globais para manter a inteligência artificial “sob controlo”",
-     "motivo": "outro país: china",
-     "link": "https://jornaleconomico.sapo.pt/noticias/china-defende-regras-globais-para-manter-a-inteligencia-artificial-sob-controlo/"
+     "titulo": "Candidato da AfD ganha à segunda votação eleições do estado alemão da Saxónia-Anhalt",
+     "motivo": "outro país: alemao",
+     "link": "https://jornaleconomico.sapo.pt/noticias/candidato-da-afd-ganha-a-segunda-votacao-eleicoes-do-estado-alemao-da-saxonia-anhalt/"
     },
     {
-     "titulo": "Trump diz que “nem pensou” em convidar Zelensky para o G20 e condiciona o convite ao fim da guerra da Ucrânia",
-     "motivo": "outro país: trump",
-     "link": "https://jornaleconomico.sapo.pt/noticias/trump-diz-que-nem-pensou-em-convidar-zelensky-para-o-g20-e-condiciona-o-convite-ao-fim-da-guerra-da-ucrania/"
-    },
-    {
-     "titulo": "Democratas querem “acabar com financiamento dessa maldita guerra” do Irão",
-     "motivo": "outro país: irao",
-     "link": "https://jornaleconomico.sapo.pt/noticias/democratas-querem-acabar-com-financiamento-dessa-maldita-guerra-do-irao/"
-    },
-    {
-     "titulo": "Donald Trump prevê mudança política em Cuba “nos próximos dois anos”",
-     "motivo": "outro país: trump",
-     "link": "https://jornaleconomico.sapo.pt/noticias/donald-trump-preve-mudanca-politica-em-cuba-nos-proximos-dois-anos/"
+     "titulo": "Moçambique precisa tratar 2.600 toneladas de lixo elétrico solar até 2036",
+     "motivo": "outro país: mocambique",
+     "link": "https://jornaleconomico.sapo.pt/noticias/mocambique-precisa-tratar-2-600-toneladas-de-lixo-eletrico-solar-ate-2036/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 18,
+   "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 9,
-   "aceites": 9,
-   "mais_recente": "2026-12-08T11:24+00:00",
+   "sem_categoria": 7,
+   "aceites": 13,
+   "mais_recente": "2026-12-08T14:31+00:00",
    "motivos": {
     "secção do jornal": 6,
-    "outro país": 1,
-    "sem palavras de nenhuma categoria": 2
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Alemanha. Extrema-direita perde primeira votação no parlamento da Saxónia-Anhalt",
+     "titulo": "\"Dia histórico\". Extrema-direita volta ao poder num estado alemão pela primeira vez desde a II Guerra Mundial",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/alemanha-extrema-direita-perde-primeira-votao-no-parlamento-da-saxnia-anhalt"
+     "link": "https://www.dn.pt/internacional/afd-vai-governar-a-saxnia-anhalt-extrema-direita-volta-ao-poder-num-estado-alemo-pela-primeira-vez-desde-a-ii-guerra-mundial"
     },
     {
-     "titulo": "José Maria Neves inicia segundo mandato presidencial em Cabo Verde",
+     "titulo": "António Guterres diz que a água “nunca deve ser usada como arma de guerra”",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/jos-maria-neves-inicia-hoje-segundo-mandato-presidencial-em-cabo-verde"
+     "link": "https://www.dn.pt/internacional/antnio-guterres-diz-que-a-gua-nunca-deve-ser-usada-como-arma-de-guerra"
     },
     {
-     "titulo": "Menores de 16 anos proibidos de aceder às redes sociais a partir de maio no Reino Unido",
-     "motivo": "outro país: reino unido",
-     "link": "https://www.dn.pt/sociedade/menores-de-16-anos-proibidos-de-aceder-s-redes-sociais-a-partir-de-maio-no-reino-unido"
-    },
-    {
-     "titulo": "Donald Trump prevê mudança política em Cuba \"nos próximos dois anos\"",
+     "titulo": "Ultraortodoxos terão chegado a acordo para formar governo de coligação em Israel",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/donald-trump-prev-mudana-poltica-em-cuba-nos-prximos-dois-anos"
+     "link": "https://www.dn.pt/internacional/ultraortodoxos-tero-chegado-a-acordo-para-formar-governo-de-coligao-em-israel"
     },
     {
-     "titulo": "Revista de imprensa. Pedido de namoro na origem de tragédia e contratação de ambulâncias sem cumprir lei orgânica",
+     "titulo": "Zelensky questiona passividade da NATO perante escalada do conflito com a Rússia",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/zelensky-questiona-passividade-da-nato-perante-escalada-do-conflito-com-a-rssia"
+    },
+    {
+     "titulo": "Títulos de residência que vencem até março de 2027 já podem ser renovados",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.dn.pt/media-geral/revista-de-imprensa-pedido-de-namoro-na-origem-de-tragdia-e-contratao-de-ambulncias-sem-cumprir-lei-orgnica"
+     "link": "https://dnbrasil.dn.pt/ttulos-de-residncia-que-vencem-at-maro-de-2027-j-podem-ser-renovados"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 466,
+   "recebidas": 700,
+   "antigas": 673,
    "sem_categoria": 1,
-   "aceites": 23,
-   "mais_recente": "2026-12-07T23:37+00:00",
+   "aceites": 26,
+   "mais_recente": "2026-12-08T13:54+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -318,11 +297,11 @@
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 400,
+   "recebidas": 700,
+   "antigas": 610,
    "sem_categoria": 16,
    "aceites": 74,
-   "mais_recente": "2026-12-08T11:50+00:00",
+   "mais_recente": "2026-12-08T13:38+00:00",
    "motivos": {
     "outro país": 16
    },
@@ -360,37 +339,37 @@
    "antigas": 0,
    "sem_categoria": 34,
    "aceites": 16,
-   "mais_recente": "2026-12-08T12:00+00:00",
+   "mais_recente": "2026-12-08T14:49+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 12,
-    "outro país": 21,
-    "título": 1
+    "título": 2,
+    "sem palavras de nenhuma categoria": 13,
+    "outro país": 19
    },
    "exemplos_fora": [
+    {
+     "titulo": "FC Porto viaja para Inglaterra para o jogo com o Liverpool",
+     "motivo": "título: fc porto",
+     "link": "https://cnnportugal.iol.pt/videos/fc-porto-viaja-para-inglaterra-para-o-jogo-com-o-liverpool/6b1815e20cf294b9345ed36b"
+    },
+    {
+     "titulo": "Sindicato dos guardas prisionais preocupado com possível acesso a dados por criminosos",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/ataque-ciberseguranca/ministerio-da-justica/sindicato-dos-guardas-prisionais-preocupado-com-possivel-acesso-a-dados-por-criminosos/20261208/6b18094e0cf294b9345ed35d"
+    },
+    {
+     "titulo": "Taxa de pobreza subjetiva sobe na UE e Portugal tem a 8.ª maior em 2025",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/pobreza-subjetiva/portugal-2025/taxa-de-pobreza-subjetiva-sobe-na-ue-e-portugal-tem-a-8-maior-em-2025/20261208/6b1801f90cf29f111c0f62ed"
+    },
+    {
+     "titulo": "Ameaça de corte da ajuda dos EUA à Ucrânia \"é um alerta também para a Europa\"",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/ameaca-de-corte-da-ajuda-dos-eua-a-ucrania-e-um-alerta-tambem-para-a-europa/6b17ed2f0cf22114c912a676"
+    },
     {
      "titulo": "Será que a inteligência artificial vai acabar com a estrela do stop-motion? A decisão está nas mãos do público",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://cnnportugal.iol.pt/inteligencia-artificial/ia/sera-que-a-inteligencia-artificial-vai-acabar-com-a-estrela-do-stop-motion-a-decisao-esta-nas-maos-do-publico/20261208/6b0e1af10cf22114c9129864"
-    },
-    {
-     "titulo": "BBC testa IA e obtém instruções para fabricar uma bomba. Gemini e Grok em foco",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/bbc/fabricar-uma-bomba/bbc-testa-ia-e-obtem-instrucoes-para-fabricar-uma-bomba-gemini-e-grok-em-foco/20261208/6b17ea160cf22114c912a671"
-    },
-    {
-     "titulo": "O que se sabe sobre o caso do homem baleado por um agente da imigração no Texas",
-     "motivo": "outro país: texas",
-     "link": "https://cnnportugal.iol.pt/videos/o-que-se-sabe-sobre-o-caso-do-homem-baleado-por-um-agente-da-imigracao-no-texas/6b17e1970cf22114c912a66c"
-    },
-    {
-     "titulo": "Rajadas de vento superiores a 200 km/h provocam estragos nos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/rajadas-de-vento-superiores-a-200-km-h-provocam-estragos-nos-eua/6b17e14b0cf22114c912a66a"
-    },
-    {
-     "titulo": "EUA preparam narrativas de vitória sobre o Irão: \"É prova de que militarmente, de facto, a guerra foi perdida\"",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/eua-preparam-narrativas-de-vitoria-sobre-o-irao-e-prova-de-que-militarmente-de-facto-a-guerra-foi-perdida/6b17dd250cf22114c912a667"
     }
    ]
   }
