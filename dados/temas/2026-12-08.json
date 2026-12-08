@@ -4,10 +4,10 @@
   "resumo": "A página principal do site exibiu uma imagem com figuras políticas e mensagens críticas. O Ministério da Justiça ainda não forneceu esclarecimentos sobre o incidente",
   "categoria": "sociedade",
   "palavras": [
-   "justica",
-   "ministerio",
+   "ministerio justica",
    "ataque",
-   "portal"
+   "portal",
+   "informatico"
   ],
   "fontes": [
    "Expresso",
@@ -32,14 +32,78 @@
   ]
  },
  {
-  "titulo": "\"As crianças precisam de pais que errem pelo menos uma vez de oito em oito horas\"",
+  "titulo": "Urgências de ginecologia e obstetrícia de Portalegre e Santarém encerradas",
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "oito",
-   "criancas",
-   "errem menos",
-   "precisam"
+   "urgencias",
+   "portalegre santarem",
+   "ginecologia",
+   "obstetricia"
+  ],
+  "fontes": [
+   "CNN Portugal",
+   "RTP"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "Ginecologia e obstetrícia. Urgências fechadas em Portalegre e Santarém",
+    "link": "https://www.rtp.pt/noticias/pais/urgencias-de-ginecologia-e-obstetricia-de-portalegre-e-santarem-encerradas_n1784038",
+    "fonte": "RTP",
+    "data": "2026-12-08T09:24:39+00:00"
+   },
+   {
+    "titulo": "Urgências de ginecologia e obstetrícia de Portalegre e Santarém encerradas",
+    "link": "https://cnnportugal.iol.pt/urgencias-ginecologia-obstetricia/portalegre/urgencias-de-ginecologia-e-obstetricia-de-portalegre-e-santarem-encerradas/20261208/6b17c84c0cf22114c912a651",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-08T09:05:16+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Juros da dívida portuguesa descem a dois, cinco e 10 anos",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "divida",
+   "juros",
+   "descem",
+   "dois cinco"
+  ],
+  "fontes": [
+   "Notícias ao Minuto"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 2,
+  "pontuacao": 5,
+  "artigos": [
+   {
+    "titulo": "2027: Subida dos juros da dívida vai pesar nas contas públicas",
+    "link": "https://www.noticiasaominuto.com/economia/3096069/2027-subida-dos-juros-da-divida-vai-pesar-nas-contas-publicas#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-08T09:20:11+00:00"
+   },
+   {
+    "titulo": "Juros da dívida portuguesa descem a dois, cinco e 10 anos",
+    "link": "https://www.noticiasaominuto.com/economia/3096062/juros-da-divida-portuguesa-descem-a-dois-cinco-e-10-anos#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-08T08:57:45+00:00"
+   }
+  ],
+  "rubrica": true
+ },
+ {
+  "titulo": "Frio, nevoeiro e dias sem chuva: até quando vai durar este tempo?",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "frio nevoeiro",
+   "tempo",
+   "durar",
+   "chuva"
   ],
   "fontes": [
    "CNN Portugal"
@@ -49,10 +113,235 @@
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "\"As crianças precisam de pais que errem pelo menos uma vez de oito em oito horas\"",
-    "link": "https://cnnportugal.iol.pt/eduardo-sa/um-passaro-quando-pousa-nunca-deixa-de-voar/as-criancas-precisam-de-pais-que-errem-pelo-menos-uma-vez-de-oito-em-oito-horas/20261208/6af1ef17d34e5a653d733822",
+    "titulo": "Frio, nevoeiro e dias sem chuva: até quando vai durar este tempo?",
+    "link": "https://cnnportugal.iol.pt/videos/frio-nevoeiro-e-dias-sem-chuva-ate-quando-vai-durar-este-tempo/6b17bfe10cf22114c912a60e",
     "fonte": "CNN Portugal",
-    "data": "2026-12-08T08:00:00+00:00"
+    "data": "2026-12-08T09:05:45+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Millennium Portugal Exportador regressa ao Europarque com foco na internacionalização das empresas",
+  "resumo": "A empresa de logística Alfaloc vai voltar a participar na edição de 2026 do Millennium Portugal Exportador, que decorre na próxima quarta-feira, 9 de dezembro, no Europarque, em Santa Maria da Feira, anunciou a empresa.",
+  "categoria": "economia",
+  "palavras": [
+   "europarque",
+   "exportador",
+   "millennium",
+   "foco internacionalizacao"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Millennium Portugal Exportador regressa ao Europarque com foco na internacionalização das empresas",
+    "link": "https://jornaleconomico.sapo.pt/noticias/millennium-portugal-exportador-regressa-ao-europarque-com-foco-na-internacionalizacao-das-empresas/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-08T09:22:52+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Armazém em chamas mobiliza mais de 100 bombeiros em Los Angeles",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "mobiliza 100",
+   "los",
+   "100 bombeiros",
+   "armazem"
+  ],
+  "fontes": [
+   "CNN Portugal"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Armazém em chamas mobiliza mais de 100 bombeiros em Los Angeles",
+    "link": "https://cnnportugal.iol.pt/videos/armazem-em-chamas-mobiliza-mais-de-100-bombeiros-em-los-angeles/6b17bf460cf2c0fc744b9104",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-08T09:50:15+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Incerteza na habitação paira sobre senhorios, inquilinos e proprietários",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "incerteza habitacao",
+   "senhorios inquilinos",
+   "inquilinos proprietarios",
+   "paira"
+  ],
+  "fontes": [
+   "Notícias ao Minuto"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Incerteza na habitação paira sobre senhorios, inquilinos e proprietários",
+    "link": "https://www.noticiasaominuto.com/economia/3096068/2027-incerteza-na-habitacao-paira-sobre-senhorios-inquilinos-e-proprietarios#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-08T09:49:21+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Banco de Portugal lança moeda para comemorar 40 anos de Portugal na UE",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "comemorar",
+   "lanca moeda",
+   "ue",
+   "40"
+  ],
+  "fontes": [
+   "Notícias ao Minuto"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Banco de Portugal lança moeda para comemorar 40 anos de Portugal na UE",
+    "link": "https://www.noticiasaominuto.com/economia/3095778/banco-de-portugal-lanca-moeda-para-comemorar-40-anos-de-portugal-na-ue#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-08T09:15:44+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Companhias aéreas europeias enfrentam novo teste à rentabilidade em 2027, alerta DBRS",
+  "resumo": "As grandes transportadoras estarão mais bem posicionadas para resistir, enquanto as empresas regionais e financeiramente mais frágeis enfrentam riscos acrescidos de insolvência e consolidação.",
+  "categoria": "economia",
+  "palavras": [
+   "enfrentam",
+   "alerta",
+   "companhias aereas",
+   "teste"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Companhias aéreas europeias enfrentam novo teste à rentabilidade em 2027, alerta DBRS",
+    "link": "https://jornaleconomico.sapo.pt/noticias/companhias-aereas-europeias-enfrentam-novo-teste-a-rentabilidade-em-2027-alerta-dbrs/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-08T09:14:32+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "JurisCloud verificou mais de 27 mil citações legais em novembro",
+  "resumo": "O JurisCloud verifica se o artigo citado existe na legislação que consulta, com mais de 420 diplomas e 35 mil artigos, e avalia se o seu texto sustenta a afirmação feita. Nas respostas em conversa, assinala os casos em que encontra apoio parcial ou em que não encontra apoio no artigo citado. Nas peças, se uma segunda leitura confirmar um erro de citação, a plataforma reescreve a passagem com base no texto da lei antes de entregar o rascunho ao advogado.",
+  "categoria": "economia",
+  "palavras": [
+   "mil",
+   "juriscloud",
+   "citacoes legais",
+   "verificou"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "JurisCloud verificou mais de 27 mil citações legais em novembro",
+    "link": "https://jornaleconomico.sapo.pt/noticias/juriscloud-verificou-mais-de-27-mil-citacoes-legais-em-novembro/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-08T09:47:17+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Guterres pede às gigantes da inteligência artificial que revelem quanta água gastam",
+  "resumo": "A inteligência artificial entrou oficialmente no debate global sobre a água. O secretário-geral da ONU levou à Conferência da Água um aviso: “o poço do investimento está a secar”.",
+  "categoria": "economia",
+  "palavras": [
+   "agua",
+   "inteligencia artificial",
+   "gigantes",
+   "quanta"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Guterres pede às gigantes da inteligência artificial que revelem quanta água gastam",
+    "link": "https://www.publico.pt/2026/12/08/azul/noticia/guterres-pede-gigantes-inteligencia-artificial-revelem-quanta-agua-gastam-2197565",
+    "fonte": "Público",
+    "data": "2026-12-08T09:19:04+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "2026: Venda do Novo Banco foi concluída 12 anos após queda do BES",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "2026 venda",
+   "banco concluida",
+   "venda banco",
+   "queda bes"
+  ],
+  "fontes": [
+   "Notícias ao Minuto"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "2026: Venda do Novo Banco foi concluída 12 anos após queda do BES",
+    "link": "https://www.noticiasaominuto.com/economia/3096063/2026-venda-do-novo-banco-concluida-12-anos-apos-queda-do-bes#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-08T09:00:01+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "O delicioso Ian Honeyman",
+  "resumo": "Um concerto que trouxe música antiga da Europa do Norte para bem perto de nós, com direcção do maestro e cravista Aapo Häkkinen e a presença do tenor escocês que faz de cada nota uma alegria.",
+  "categoria": "sociedade",
+  "palavras": [
+   "ian honeyman",
+   "delicioso",
+   "alegria",
+   "tenor"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "O delicioso Ian Honeyman",
+    "link": "https://www.publico.pt/2026/12/08/culturaipsilon/critica/delicioso-ian-honeyman-2197542",
+    "fonte": "Público",
+    "data": "2026-12-08T08:58:00+00:00"
    }
   ]
  },
@@ -61,9 +350,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "morto flecha",
+   "franca",
    "cravada",
-   "peito"
+   "peito",
+   "flecha"
   ],
   "fontes": [
    "CNN Portugal"
@@ -85,10 +375,10 @@
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "fecha",
-   "ia",
-   "012",
-   "pontos"
+   "nikkei",
+   "fecha 60",
+   "sobe 65",
+   "012 pontos"
   ],
   "fontes": [
    "Notícias ao Minuto"
@@ -107,14 +397,64 @@
   "rubrica": true
  },
  {
+  "titulo": "Católica-Lisbon SBE lança fórum dedicado aos desafios da geopolítica para o setor financeiro",
+  "resumo": "O presidente da Associação Portuguesa de Bancos, Vítor Bento, será o orador principal do encontro, abordando a relação entre geopolítica e finanças, com destaque para o endividamento soberano, a pressão sobre as finanças públicas e a evolução das taxas de juro.",
+  "categoria": "economia",
+  "palavras": [
+   "geopolitica",
+   "catolica-lisbon",
+   "forum",
+   "financeiro"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Católica-Lisbon SBE lança fórum dedicado aos desafios da geopolítica para o setor financeiro",
+    "link": "https://jornaleconomico.sapo.pt/noticias/catolica-lisbon-sbe-lanca-forum-dedicado-aos-desafios-da-geopolitica-para-o-setor-financeiro/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-08T09:38:36+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Com a despesa em risco, a regra orçamental que resta é o défice abaixo de 0,5%",
+  "resumo": "Bruxelas antecipa desvios significativos na despesa líquida portuguesa, levando o Governo a apostar cada vez mais na margem de segurança que permite cumprir as regras com um défice abaixo de 0,5%.",
+  "categoria": "economia",
+  "palavras": [
+   "despesa",
+   "defice",
+   "abaixo",
+   "resta"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Com a despesa em risco, a regra orçamental que resta é o défice abaixo de 0,5%",
+    "link": "https://www.publico.pt/2026/12/08/economia/noticia/despesa-risco-regra-orcamental-resta-defice-abaixo-05-2197391",
+    "fonte": "Público",
+    "data": "2026-12-08T06:53:00+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "Natal Sem Stress e com SALDO POSITIVO: Como Dominar os Gastos e Ainda Apreciar Cada Momento",
   "resumo": "Imagine que o seu orçamento é um trenó. Cada presente será colocado no saco do Pai Natal.",
   "categoria": "economia",
   "palavras": [
    "natal",
    "cada",
-   "stress saldo",
-   "gastos"
+   "momento",
+   "gastos apreciar"
   ],
   "fontes": [
    "Jornal Económico"
@@ -132,14 +472,39 @@
   ]
  },
  {
+  "titulo": "Lúcia Vicente: “A sociedade esqueceu-se de educar os rapazes para a igualdade”",
+  "resumo": "Durante quatro anos, a activista mergulhou no mundo da manosfera e da femosfera e chegou a fingir ter 12 anos para perceber se a IA a ensinava a chegar à dark web .",
+  "categoria": "sociedade",
+  "palavras": [
+   "vicente",
+   "rapazes igualdade",
+   "esqueceu-se",
+   "lucia"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Lúcia Vicente: “A sociedade esqueceu-se de educar os rapazes para a igualdade”",
+    "link": "https://www.publico.pt/2026/12/08/impar/entrevista/lucia-vicente-sociedade-esqueceuse-educar-rapazes-igualdade-2197165",
+    "fonte": "Público",
+    "data": "2026-12-08T08:26:00+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "Rodrigo Correia: “Um amigo e a namorada vieram à minha atuação e ela entrou em trabalho de parto. Depois do espetáculo, já estavam com a criança no hospital”",
   "resumo": "O humorista Rodrigo Correia apresenta “Primeiro Set”, o seu primeiro especial de stand-up da carreia. No Humor À Primeira Vista, com Gustavo Carvalho, explica porque deixou a engenharia aeroespacial para se tornar humorista e recorda uma atuação em que uma senhora entrou em trabalho de parto",
   "categoria": "economia",
   "palavras": [
    "correia",
    "rodrigo",
-   "entrou",
-   "ela"
+   "atuacao",
+   "depois"
   ],
   "fontes": [
    "Expresso"
@@ -157,39 +522,14 @@
   ]
  },
  {
-  "titulo": "Trade Republic lança conta conjunta com juros de 2,5% em Portugal",
-  "resumo": "O lançamento foi divulgado a par de um novo marco da empresa alemã, que afirma ter ultrapassado os cinco milhões de titulares de cartão na Europa desde a introdução do produto, em maio de 2024, ou seja, em dois anos e meio",
-  "categoria": "economia",
-  "palavras": [
-   "conta",
-   "trade republic",
-   "lanca",
-   "conjunta juros"
-  ],
-  "fontes": [
-   "Jornal Económico"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Trade Republic lança conta conjunta com juros de 2,5% em Portugal",
-    "link": "https://jornaleconomico.sapo.pt/noticias/trade-republic-lanca-conta-conjunta-com-juros-de-25-em-portugal/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-08T06:00:00+00:00"
-   }
-  ]
- },
- {
   "titulo": "Confirma-se! Combustíveis ficaram mais caros esta semana. Mas quanto?",
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "ficaram",
    "semana quanto",
-   "caros semana",
-   "confirma-se combustiveis"
+   "caros",
+   "combustiveis ficaram",
+   "confirma-se"
   ],
   "fontes": [
    "Notícias ao Minuto"
@@ -211,10 +551,10 @@
   "resumo": "Há dúvidas sobre se benefício fiscal aos senhorios se mantém ou acaba para novos contratos. Seguro pode alegar desigualdade de tratamento ou indeterminação da lei para recorrer ao Constitucional",
   "categoria": "economia",
   "palavras": [
-   "10",
-   "zero rendas",
-   "iva zero",
-   "moderadas"
+   "irs 10",
+   "rendas",
+   "iva",
+   "10 especialistas"
   ],
   "fontes": [
    "Público"
@@ -232,39 +572,14 @@
   ]
  },
  {
-  "titulo": "Casa do Marquês distinguida com estatuto PME Excelência 2025",
-  "resumo": "O estatuto PME Excelência, promovido pelo IAPMEI, distingue as pequenas e médias empresas nacionais que evidenciam os melhores rácios económico-financeiros e padrões de gestão no tecido empresarial português.",
-  "categoria": "economia",
-  "palavras": [
-   "estatuto pme",
-   "pme excelencia",
-   "distinguida estatuto",
-   "excelencia 2025"
-  ],
-  "fontes": [
-   "Jornal Económico"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Casa do Marquês distinguida com estatuto PME Excelência 2025",
-    "link": "https://jornaleconomico.sapo.pt/noticias/casa-do-marques-distinguida-com-estatuto-pme-excelencia-2025/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-08T08:28:00+00:00"
-   }
-  ]
- },
- {
   "titulo": "PSI abre a subir com BCP a liderar. Europa arranca no verde",
   "resumo": "Os investidores acompanham a reunião de política monetária da Reserva Federal dos Estados Unidos, que começa esta terça-feira e termina na quarta-feira com a decisão sobre as taxas de juro.",
   "categoria": "economia",
   "palavras": [
-   "subir bcp",
    "liderar",
-   "arranca verde",
-   "abre"
+   "europa arranca",
+   "verde",
+   "psi abre"
   ],
   "fontes": [
    "Jornal Económico"
@@ -283,39 +598,13 @@
   "rubrica": true
  },
  {
-  "titulo": "Com a despesa em risco, a regra orçamental que resta é o défice abaixo de 0,5%",
-  "resumo": "Bruxelas antecipa desvios significativos na despesa líquida portuguesa, levando o Governo a apostar cada vez mais na margem de segurança que permite cumprir as regras com um défice abaixo de 0,5%.",
-  "categoria": "economia",
-  "palavras": [
-   "defice abaixo",
-   "despesa",
-   "risco",
-   "resta"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Com a despesa em risco, a regra orçamental que resta é o défice abaixo de 0,5%",
-    "link": "https://www.publico.pt/2026/12/08/economia/noticia/despesa-risco-regra-orcamental-resta-defice-abaixo-05-2197391",
-    "fonte": "Público",
-    "data": "2026-12-08T06:53:00+00:00"
-   }
-  ]
- },
- {
   "titulo": "Bancos desfazem-se de hotéis e campos de golfe em negócio de centenas de milhões",
   "resumo": "Autoridade da Concorrência vai analisar compra dos activos metidos há mais de uma década no fundo Discovery. A Explorer, que tem gerido a carteira, é a compradora.",
   "categoria": "economia",
   "palavras": [
-   "negocio centenas",
-   "hoteis",
-   "bancos",
-   "centenas milhoes"
+   "negocio",
+   "centenas milhoes",
+   "campos golfe"
   ],
   "fontes": [
    "Público"
@@ -333,27 +622,27 @@
   ]
  },
  {
-  "titulo": "INEM contratou 74 ambulâncias aos bombeiros sem a portaria exigida pela nova lei orgânica",
-  "resumo": "Quadro legal incompleto levanta dúvidas sobre a regularidade de alguns actos de gestão. Diploma está em vigor, apesar da apreciação parlamentar, mas há normas que não estão a ser aplicadas.",
-  "categoria": "governo",
+  "titulo": "2026 foi decisivo para a TAP com escolha da Lufthansa para acionista",
+  "resumo": "",
+  "categoria": "economia",
   "palavras": [
-   "ambulancias bombeiros",
-   "contratou",
-   "bombeiros portaria",
-   "inem"
+   "2026 decisivo",
+   "acionista",
+   "tap escolha",
+   "decisivo tap"
   ],
   "fontes": [
-   "Público"
+   "Notícias ao Minuto"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "INEM contratou 74 ambulâncias aos bombeiros sem a portaria exigida pela nova lei orgânica",
-    "link": "https://www.publico.pt/2026/12/08/sociedade/noticia/inem-contratou-74-ambulancias-bombeiros-portaria-exigida-nova-lei-organica-2197312",
-    "fonte": "Público",
-    "data": "2026-12-08T07:05:00+00:00"
+    "titulo": "2026 foi decisivo para a TAP com escolha da Lufthansa para acionista",
+    "link": "https://www.noticiasaominuto.com/economia/3096065/2026-ano-decisivo-para-a-tap-com-escolha-da-lufthansa-como-novo-acionista#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-08T09:47:54+00:00"
    }
   ]
  },
@@ -362,10 +651,10 @@
   "resumo": "O economista candidato à liderança da IL diz que o Governo não tem capacidade de execução, de fazer reformas, não entrega o que promete e é incompetente em várias áreas.",
   "categoria": "governo",
   "palavras": [
-   "inoperancia",
+   "governo",
+   "arroja",
    "comeca imagem",
-   "arroja governo",
-   "ricardo arroja"
+   "ricardo"
   ],
   "fontes": [
    "RTP"
@@ -388,9 +677,9 @@
   "categoria": "sociedade",
   "palavras": [
    "isolamento",
-   "jose",
+   "rosa",
    "social",
-   "rosa"
+   "jose"
   ],
   "fontes": [
    "Público"
@@ -413,9 +702,9 @@
   "categoria": "economia",
   "palavras": [
    "mega",
-   "compras",
-   "promocoes esconder",
-   "falsas"
+   "poupancas",
+   "cuidado",
+   "esconder falsas"
   ],
   "fontes": [
    "Jornal Económico"
@@ -429,6 +718,105 @@
     "link": "https://jornaleconomico.sapo.pt/noticias/mega-promocoes-podem-esconder-falsas-poupancas-cuidado-com-as-compras-de-natal/",
     "fonte": "Jornal Económico",
     "data": "2026-12-08T09:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "INEM contratou 74 ambulâncias aos bombeiros sem a portaria exigida pela nova lei orgânica",
+  "resumo": "Quadro legal incompleto levanta dúvidas sobre a regularidade de alguns actos de gestão. Diploma está em vigor, apesar da apreciação parlamentar, mas há normas que não estão a ser aplicadas.",
+  "categoria": "governo",
+  "palavras": [
+   "lei organica",
+   "exigida",
+   "portaria",
+   "inem contratou"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "INEM contratou 74 ambulâncias aos bombeiros sem a portaria exigida pela nova lei orgânica",
+    "link": "https://www.publico.pt/2026/12/08/sociedade/noticia/inem-contratou-74-ambulancias-bombeiros-portaria-exigida-nova-lei-organica-2197312",
+    "fonte": "Público",
+    "data": "2026-12-08T07:05:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Casa do Marquês distinguida com estatuto PME Excelência 2025",
+  "resumo": "O estatuto PME Excelência, promovido pelo IAPMEI, distingue as pequenas e médias empresas nacionais que evidenciam os melhores rácios económico-financeiros e padrões de gestão no tecido empresarial português.",
+  "categoria": "economia",
+  "palavras": [
+   "estatuto",
+   "pme",
+   "excelencia",
+   "marques"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Casa do Marquês distinguida com estatuto PME Excelência 2025",
+    "link": "https://jornaleconomico.sapo.pt/noticias/casa-do-marques-distinguida-com-estatuto-pme-excelencia-2025/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-08T08:28:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Trade Republic lança conta conjunta com juros de 2,5% em Portugal",
+  "resumo": "O lançamento foi divulgado a par de um novo marco da empresa alemã, que afirma ter ultrapassado os cinco milhões de titulares de cartão na Europa desde a introdução do produto, em maio de 2024, ou seja, em dois anos e meio",
+  "categoria": "economia",
+  "palavras": [
+   "trade",
+   "republic lanca",
+   "conta",
+   "conjunta"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Trade Republic lança conta conjunta com juros de 2,5% em Portugal",
+    "link": "https://jornaleconomico.sapo.pt/noticias/trade-republic-lanca-conta-conjunta-com-juros-de-25-em-portugal/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-08T06:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "\"As crianças precisam de pais que errem pelo menos uma vez de oito em oito horas\"",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "oito",
+   "criancas precisam",
+   "errem menos"
+  ],
+  "fontes": [
+   "CNN Portugal"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "\"As crianças precisam de pais que errem pelo menos uma vez de oito em oito horas\"",
+    "link": "https://cnnportugal.iol.pt/eduardo-sa/um-passaro-quando-pousa-nunca-deixa-de-voar/as-criancas-precisam-de-pais-que-errem-pelo-menos-uma-vez-de-oito-em-oito-horas/20261208/6af1ef17d34e5a653d733822",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-08T08:00:00+00:00"
    }
   ]
  },

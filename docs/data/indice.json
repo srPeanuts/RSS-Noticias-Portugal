@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T09:01+00:00",
+ "atualizado": "2026-12-08T10:01+00:00",
  "hoje": "2026-12-08",
  "dias": [
   "2026-11-08",
@@ -53,23 +53,39 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-08T07:50+00:00",
+   "sem_categoria": 6,
+   "aceites": 4,
+   "mais_recente": "2026-12-08T09:40+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 1
+    "outro país": 3,
+    "endereço": 2,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Serviços secretos da Alemanha vão ajudar Kiev a identificar alvos a atacar na Rússia",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.publico.pt/2026/12/08/mundo/noticia/servicos-secretos-alemanha-vao-ajudar-kiev-identificar-alvos-atacar-russia-2197480"
+     "titulo": "Sarampo nos EUA: a desinformação pode fazer mal à saúde e até matar",
+     "motivo": "outro país: eua",
+     "link": "https://www.publico.pt/2026/12/08/newsletter/prova-dos-factos"
     },
     {
-     "titulo": "Conferência da ONU discute o papel central da água na economia",
-     "motivo": "outro país: onu",
-     "link": "https://www.publico.pt/2026/12/08/azul/noticia/conferencia-onu-discute-papel-central-agua-economia-2197489"
+     "titulo": "Sporting à conquista de Roma com volta olímpica na Champions",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/08/desporto/noticia/sporting-conquista-roma-volta-olimpica-champions-2197555"
+    },
+    {
+     "titulo": "O que é o vírus Nipah? Há dois casos confirmados na Índia",
+     "motivo": "outro país: india",
+     "link": "https://www.publico.pt/2026/12/08/ciencia/perguntaserespostas/virus-nipah-ha-dois-casos-confirmados-india-2197567"
+    },
+    {
+     "titulo": "O Palmeiras chamou a “tia Leila” e ela tratou de tudo",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/08/desporto/noticia/palmeiras-chamou-tia-leila-tratou-2197508"
+    },
+    {
+     "titulo": "Moçambique: mais de 10 mil deslocados em cinco dias por ataques em Cabo Delgado",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.publico.pt/2026/12/08/mundo/noticia/mocambique-10-mil-deslocados-cinco-dias-ataques-cabo-delgado-2197566"
     }
    ]
   },
@@ -158,10 +174,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 6,
+   "antigas": 5,
    "sem_categoria": 0,
-   "aceites": 44,
-   "mais_recente": "2026-12-08T07:26+00:00"
+   "aceites": 45,
+   "mais_recente": "2026-12-08T09:24+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -216,15 +232,15 @@
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 9,
-   "mais_recente": "2026-12-08T09:00+00:00",
+   "mais_recente": "2026-12-08T09:47+00:00",
    "motivos": {
-    "secção do jornal": 1
+    "secção Mundo, sem ligação a Portugal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Brasil anuncia novo pacote com cortes na despesa e impostos sobre banca e ‘big techs’",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/brasil-anuncia-novo-pacote-com-cortes-na-despesa-e-impostos-sobre-banca-e-big-techs/"
+     "titulo": "Empresas alemãs encaram 2027 sem otimismo apesar da recuperação económica, revela Ifo",
+     "motivo": "secção Mundo, sem ligação a Portugal",
+     "link": "https://jornaleconomico.sapo.pt/noticias/empresas-alemas-encaram-2027-sem-otimismo-apesar-da-recuperacao-economica-revela-ifo/"
     }
    ]
   },
@@ -267,14 +283,19 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 411,
+   "antigas": 405,
    "sem_categoria": 16,
-   "aceites": 63,
-   "mais_recente": "2026-12-08T07:30+00:00",
+   "aceites": 69,
+   "mais_recente": "2026-12-08T09:49+00:00",
    "motivos": {
     "outro país": 16
    },
    "exemplos_fora": [
+    {
+     "titulo": "Guerra no Irão e fecho de Ormuz disparam combustíveis e inflação em 2026",
+     "motivo": "outro país: irao",
+     "link": "https://www.noticiasaominuto.com/economia/3096066/guerra-no-irao-e-fecho-de-ormuz-disparam-combustiveis-e-inflacao-em-2026#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Despesas com salários do Estado moçambicano sobem 0,6% até setembro",
      "motivo": "outro país: mocambicano",
@@ -294,11 +315,6 @@
      "titulo": "Excedente comercial da China aproxima-se de recorde graças a exportações",
      "motivo": "outro país: china",
      "link": "https://www.noticiasaominuto.com/economia/3096023/excedente-comercial-da-china-aproxima-se-de-recorde-gracas-a-exportacoes#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Economia do Japão contraiu 0,2% no terceiro trimestre por fraco consumo",
-     "motivo": "outro país: japao",
-     "link": "https://www.noticiasaominuto.com/economia/3096021/economia-do-japao-contraiu-0-2-no-terceiro-trimestre-por-fraco-consumo#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -308,37 +324,37 @@
    "antigas": 0,
    "sem_categoria": 35,
    "aceites": 15,
-   "mais_recente": "2026-12-08T08:49+00:00",
+   "mais_recente": "2026-12-08T09:56+00:00",
    "motivos": {
-    "outro país": 19,
-    "título": 2,
-    "sem palavras de nenhuma categoria": 14
+    "outro país": 25,
+    "sem palavras de nenhuma categoria": 8,
+    "título": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Redes de contrabando desviam semicondutores Nvidia para a China via Reino Unido, França e Alemanha",
-     "motivo": "outro país: china",
-     "link": "https://cnnportugal.iol.pt/semicondutores-nvidia/contrabando-de-chips/redes-de-contrabando-desviam-semicondutores-nvidia-para-a-china-via-reino-unido-franca-e-alemanha/20261208/6b17c4a40cf22114c912a650"
+     "titulo": "Grupo armado invade clínica na Bolívia para tentar libertar o \"Pablo Escobar de Goiás\"",
+     "motivo": "outro país: bolivia",
+     "link": "https://cnnportugal.iol.pt/videos/grupo-armado-invade-clinica-na-bolivia-para-tentar-libertar-o-pablo-escobar-de-goias/6b17bf530cf22114c912a60c"
     },
     {
-     "titulo": "Do mau tempo nos Açores e descida das temperaturas no continente ao futebol: estas são as cinco notícias do dia",
-     "motivo": "título: futebol",
-     "link": "https://cnnportugal.iol.pt/videos/do-mau-tempo-nos-acores-e-descida-das-temperaturas-no-continente-ao-futebol-estas-sao-as-cinco-noticias-do-dia/6b17bc090cf294b9345ed2d7"
+     "titulo": "Com cortes diários de eletricidade, há ucranianos a deixar Kiev para enfrentar o inverno",
+     "motivo": "outro país: kiev",
+     "link": "https://cnnportugal.iol.pt/videos/com-cortes-diarios-de-eletricidade-ha-ucranianos-a-deixar-kiev-para-enfrentar-o-inverno/6b17ca960cf29f111c0f62b5"
     },
     {
-     "titulo": "\"Witkoff e Kushner estão muito próximos de Moscovo. Witkoff já foi 10 vezes à Rússia, mas apenas uma à Ucrânia\"",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/witkoff-e-kushner-estao-muito-proximos-de-moscovo-witkoff-ja-foi-10-vezes-a-russia-mas-apenas-uma-a-ucrania/6b173cdb0cf22114c912a5e7"
-    },
-    {
-     "titulo": "\"Mais uma vez, temos um posicionamento pró-russo\" da administração Trump",
+     "titulo": "Trump e a ajuda à Ucrânia: \"Estamos num momento muito mais favorável a Moscovo, a Putin\"",
      "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/mais-uma-vez-temos-um-posicionamento-pro-russo-da-administracao-trump/6b173c830cf2c0fc744b90de"
+     "link": "https://cnnportugal.iol.pt/videos/trump-e-a-ajuda-a-ucrania-estamos-num-momento-muito-mais-favoravel-a-moscovo-a-putin/6b17cc2e0cf294b9345ed328"
     },
     {
-     "titulo": "\"Zelensky não vai ao G20 porque Putin não aceitou ir\"",
-     "motivo": "outro país: putin",
-     "link": "https://cnnportugal.iol.pt/videos/zelensky-nao-vai-ao-g20-porque-putin-nao-aceitou-ir/6b173d1f0cf294b9345ed2bf"
+     "titulo": "Donald Trump prevê mudança política em Cuba \"nos próximos dois anos\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/donald-trump/mudanca-politica-em-cuba/donald-trump-preve-mudanca-politica-em-cuba-nos-proximos-dois-anos/20261208/6b17ce4e0cf2c0fc744b9157"
+    },
+    {
+     "titulo": "Trump chama \"animal\" a menor acusado de matar um imigrante chinês e pede \"retaliações\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/donald-trump/imigrante-chines/trump-chama-animal-a-menor-acusado-de-matar-um-imigrante-chines-e-pede-retaliacoes/20261208/6b17cd5e0cf2c0fc744b9156"
     }
    ]
   }
