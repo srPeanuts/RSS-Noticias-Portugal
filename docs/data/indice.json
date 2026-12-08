@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T18:01+00:00",
+ "atualizado": "2026-12-08T22:01+00:00",
  "hoje": "2026-12-08",
  "dias": [
   "2026-11-08",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 15,
+  "https://www.dn.pt/feed": 16,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,28 +53,40 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-08T14:05+00:00",
+   "sem_categoria": 6,
+   "aceites": 4,
+   "mais_recente": "2026-12-08T21:00+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "sem palavras de nenhuma categoria": 1
+    "outro país": 2,
+    "secção do jornal": 1,
+    "sem palavras de nenhuma categoria": 2,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "João Tordo: “mal ou bem, encontrei um modo diferente de me relacionar com os outros, mais sensível”",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/08/video/joao-tordo-mal-bem-encontrei-modo-diferente-relacionar-sensivel-20261208-135542"
+     "titulo": "Brasileiro denuncia no Parlamento limbo de quem espera pela nacionalidade",
+     "motivo": "outro país: brasileiro",
+     "link": "https://www.publico.pt/2026/12/08/publico-brasil/noticia/brasileiro-denuncia-parlamento-limbo-espera-nacionalidade-2197581"
     },
     {
-     "titulo": "Taxa de pobreza subjetiva sobe na UE e Portugal tem a 8.ª maior em 2025",
+     "titulo": "Líderes espirituais israelitas validam diálogo de ultra-ortodoxos com Eisenkot",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://www.publico.pt/2026/12/08/mundo/noticia/lideres-espirituais-israelitas-validam-dialogo-ultraortodoxos-eisenkot-2197625"
+    },
+    {
+     "titulo": "“O voto na AfD é uma questão nacional e a estratégia para a combater tem de ser nacional”",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/08/sociedade/noticia/taxa-pobreza-subjetiva-sobe-ue-portugal-8-maior-2025-2197579"
+     "link": "https://www.publico.pt/2026/12/08/mundo/noticia/voto-afd-questao-nacional-estrategia-combater-nacional-2197619"
     },
     {
-     "titulo": "Avenida do Brasil: a rede brasileira Braza quer chegar a 35 restaurantes em Portugal",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/08/video/avenida-brasil-rede-brasileira-braza-quer-chegar-35-restaurantes-portugal-20261207-150027"
+     "titulo": "Benfica vence austríacos do TSV Hartberg na estreia na Taça CEV",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/08/desporto/noticia/benfica-vence-austriacos-tsv-hartberg-estreia-taca-cev-2197624"
+    },
+    {
+     "titulo": "Busca por tripulante desaparecido na Madeira interrompidas são retomadas quarta-feira",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/08/sociedade/noticia/busca-tripulante-desaparecido-madeira-interrompidas-sao-retomadas-quartafeira-2197615"
     }
    ]
   },
@@ -84,38 +96,37 @@
    "antigas": 0,
    "sem_categoria": 21,
    "aceites": 29,
-   "mais_recente": "2026-12-08T12:41+00:00",
+   "mais_recente": "2026-12-08T20:01+00:00",
    "motivos": {
-    "outro país": 7,
+    "outro país": 8,
     "secção do jornal": 8,
-    "sem palavras de nenhuma categoria": 5,
-    "título": 1
+    "sem palavras de nenhuma categoria": 5
    },
    "exemplos_fora": [
     {
-     "titulo": "Extrema-direita chega ao poder num estado alemão pela primeira vez desde 1945",
-     "motivo": "outro país: alemao",
-     "link": "https://expresso.pt/alemanha/2026-12-08-extrema-direita-chega-ao-poder-num-estado-alemao-pela-primeira-vez-desde-1945-071b3fb9"
+     "titulo": "Eleições intercalares dos EUA explicadas – Capítulo 10: Que mais se aprendeu?",
+     "motivo": "outro país: eua",
+     "link": "https://expresso.pt/opiniao/2026-12-08-eleicoes-intercalares-dos-eua-explicadas--capitulo-10-que-mais-se-aprendeu--e964a070"
     },
     {
-     "titulo": "Inimigo Público: Montenegro anuncia que professores que corrigiram exames vão verificar normas orçamentais aprovadas pelo PS e Chega",
-     "motivo": "secção do jornal: inimigo publico",
-     "link": "https://expresso.pt/inimigo-publico/2026-12-08-inimigo-publico-montenegro-anuncia-que-professores-que-corrigiram-exames-vao-verificar-normas-orcamentais-aprovadas-pelo-ps-e-chega-0888aa9a"
+     "titulo": "Alexandria Ocasio-Cortez anuncia candidatura ao Senado e afasta corrida à Casa Branca em 2028",
+     "motivo": "secção do jornal: estados unidos",
+     "link": "https://expresso.pt/eua/2026-12-08-alexandria-ocasio-cortez-anuncia-candidatura-ao-senado-e-afasta-corrida-a-casa-branca-em-2028-d606a463"
     },
     {
-     "titulo": "“A água nunca deve ser usada como arma de guerra”: Guterres alerta para pressão da IA sobre os recursos hídricos",
+     "titulo": "“O respeito por uma nação começa pela língua”: Chefe da diplomacia ucraniana repreende professora portuguesa que corrigiu nome da capital",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://expresso.pt/guerra-ucrania/2026-12-08-o-respeito-por-uma-nacao-comeca-pela-lingua-chefe-da-diplomacia-ucraniana-repreende-professora-portuguesa-que-corrigiu-nome-da-capital-c505f26c"
+    },
+    {
+     "titulo": "“Toda a gente filma tudo nos concertos. Sinto mesmo que isso me tira a liberdade de tocar e de ser espontâneo”: o desabafo de Brian May",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/geopolitica/2026-12-08-a-agua-nunca-deve-ser-usada-como-arma-de-guerra-guterres-alerta-para-pressao-da-ia-sobre-os-recursos-hidricos-d5c58a6c"
+     "link": "https://expresso.pt/blitz/noticias/2026-12-08-toda-a-gente-filma-tudo-nos-concertos.-sinto-mesmo-que-isso-me-tira-a-liberdade-de-tocar-e-de-ser-espontaneo-o-desabafo-de-brian-may-27a4af40"
     },
     {
-     "titulo": "Redes chinesas de contrabando desviam chips avançados através da Europa",
-     "motivo": "outro país: chinesas",
-     "link": "https://expresso.pt/ia-inteligencia-artificial/2026-12-08-redes-chinesas-de-contrabando-desviam-chips-avancados-atraves-da-europa-f2f7cd37"
-    },
-    {
-     "titulo": "Satanás e o Papa",
-     "motivo": "outro país: papa",
-     "link": "https://expresso.pt/opiniao/2026-12-08-satanas-e-o-papa-68b58ac9"
+     "titulo": "Manuel Moura dos Santos: “Um dia estava com o Jorge Palma e ele diz-me: ‘Sabes quem foi o primeiro gajo a traduzir Jorge Luis Borges para po",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/podcast/posto-emissor/2026-12-08-um-dia-estava-com-o-jorge-palma-e-ele-diz-me-sabes-quem-foi-o-primeiro-gajo-a-traduzir-jorge-luis-borges-para-portugues--fui-eu-338bfcd9"
     }
    ]
   },
@@ -130,10 +141,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 29,
+   "antigas": 31,
    "sem_categoria": 4,
-   "aceites": 17,
-   "mais_recente": "2026-12-08T07:37+00:00",
+   "aceites": 15,
+   "mais_recente": "2026-12-08T20:55+00:00",
    "motivos": {
     "outro país": 4
    },
@@ -163,29 +174,39 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 1,
-   "sem_categoria": 0,
+   "antigas": 0,
+   "sem_categoria": 1,
    "aceites": 49,
-   "mais_recente": "2026-12-08T17:45+00:00"
+   "mais_recente": "2026-12-08T21:54+00:00",
+   "motivos": {
+    "secção do jornal": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Ministra do Ambiente defende que partilha recursos de água entre países têm de ser melhor coordenados",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.rtp.pt/noticias/mundo/ministra-do-ambiente-defende-que-partilha-recursos-de-agua-entre-paises-tem-de-ser-melhor-coordenados_n1784134"
+    }
+   ]
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 34,
+   "antigas": 32,
    "sem_categoria": 0,
-   "aceites": 16,
-   "mais_recente": "2026-12-08T14:33+00:00"
+   "aceites": 18,
+   "mais_recente": "2026-12-08T21:23+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-08T17:21+00:00",
+   "sem_categoria": 2,
+   "aceites": 18,
+   "mais_recente": "2026-12-08T21:30+00:00",
    "motivos": {
     "outro país": 1,
-    "secção do jornal": 2
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
@@ -197,11 +218,6 @@
      "titulo": "\"A Ucrânia é a vítima e a Rússia é o agressor\". Zelensky responde a ameaça de Trump",
      "motivo": "secção do jornal: ucrania",
      "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/a-ucrania-e-a-vitima-e-a-russia-e-o-agressor-zelensky-responde-a-ameaca-de-trump"
-    },
-    {
-     "titulo": "Extrema-direita consegue formar governo no estado alemão da Saxónia-Anhalt",
-     "motivo": "secção do jornal: europa",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/detalhe/extrema-direita-consegue-formar-governo-no-estado-alemao-da-saxonia-anhalt"
     }
    ]
   },
@@ -209,71 +225,78 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-08T17:09+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-08T20:31+00:00",
    "motivos": {
-    "outro país": 2
+    "outro país": 2,
+    "secção Mundo, sem ligação a Portugal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Candidato da AfD ganha à segunda votação eleições do estado alemão da Saxónia-Anhalt",
-     "motivo": "outro país: alemao",
-     "link": "https://jornaleconomico.sapo.pt/noticias/candidato-da-afd-ganha-a-segunda-votacao-eleicoes-do-estado-alemao-da-saxonia-anhalt/"
+     "titulo": "Governo venezuelano e oposição chegam a acordo para desbloquear ouro retido em Londres",
+     "motivo": "outro país: londres",
+     "link": "https://jornaleconomico.sapo.pt/noticias/governo-venezuelano-e-oposicao-chegam-a-acordo-para-desbloquear-ouro-retido-em-londres/"
     },
     {
-     "titulo": "Moçambique precisa tratar 2.600 toneladas de lixo elétrico solar até 2036",
+     "titulo": "Icónico blusão de Michael Jackson usado no videoclipe ‘Thriller’ foi vendido por 13,3 milhões de dólares",
+     "motivo": "secção Mundo, sem ligação a Portugal",
+     "link": "https://jornaleconomico.sapo.pt/noticias/iconico-blusao-de-michael-jackson-usado-no-videoclipe-thriller-foi-vendido-por-133-milhoes-de-dolares/"
+    },
+    {
+     "titulo": "Gestão das Linhas Aéreas de Moçambique entregue à Ethiopian Airlines",
      "motivo": "outro país: mocambique",
-     "link": "https://jornaleconomico.sapo.pt/noticias/mocambique-precisa-tratar-2-600-toneladas-de-lixo-eletrico-solar-ate-2036/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/gestao-das-linhas-aereas-de-mocambique-entregue-a-ethiopian-airlines/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 15,
-   "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 10,
-   "mais_recente": "2026-12-08T17:45+00:00",
+   "recebidas": 16,
+   "antigas": 1,
+   "sem_categoria": 8,
+   "aceites": 7,
+   "mais_recente": "2026-12-08T21:45+00:00",
    "motivos": {
-    "secção do jornal": 4,
+    "secção do jornal": 3,
+    "endereço": 4,
     "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Europa está a fabricar mais armas, mas não significa que tem mais capacidade de defesa",
+     "titulo": "Audi quer cortar mais 12.500 postos de trabalho na Alemanha e aumenta tensão entre trabalhadores e administração",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/europa-est-a-fabricar-mais-armas-mas-no-significa-que-tem-mais-capacidade-de-defesa"
+     "link": "https://www.dn.pt/internacional/audi-quer-cortar-mais-12500-postos-de-trabalho-na-alemanha-e-aumenta-tenso-entre-trabalhadores-e-administrao"
     },
     {
-     "titulo": "Edifício do MNE do Brasil evacuado após homem ameaçar incendiar carro",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/edifcio-do-mne-do-brasil-evacuado-aps-homem-ameaar-incendiar-carro"
+     "titulo": "Sebastián Coates, figura emblemática do Sporting, anuncia final da carreira",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/sebastin-coates-figura-emblemtica-do-sporting-anuncia-final-da-carreira"
     },
     {
-     "titulo": "Ucrânia. UE disponibiliza 37 milhões de euros para abrigos e apoio à população no inverno",
-     "motivo": "outro país: ucrania",
-     "link": "https://www.dn.pt/internacional/ucrnia-ue-disponibiliza-37-milhes-de-euros-para-abrigos-e-apoio-populao-no-inverno"
+     "titulo": "Um \"alvo legítimo\". Houthis exigem a \"evacuação imediata\" do arranha-céus Kingdom Center em Riade",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/um-alvo-legtimo-houthis-exigem-a-evacuao-imediata-do-arranha-cus-kingdom-center-em-riade"
     },
     {
-     "titulo": "UE promete continuar a apoiar Síria dois anos após queda de Assad",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/ue-promete-continuar-a-apoiar-sria-dois-anos-aps-queda-de-assad"
+     "titulo": "Brasil lança primeiro sistema nacional para mapear e classificar habitats do fundo do mar",
+     "motivo": "outro país: brasil",
+     "link": "https://dnbrasil.dn.pt/brasil-lana-primeiro-sistema-nacional-para-mapear-e-classificar-habitats-do-fundo-do-mar"
     },
     {
-     "titulo": "\"Dia histórico\". Extrema-direita volta ao poder num estado alemão pela primeira vez desde a II Guerra Mundial",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/afd-vai-governar-a-saxnia-anhalt-extrema-direita-volta-ao-poder-num-estado-alemo-pela-primeira-vez-desde-a-ii-guerra-mundial"
+     "titulo": "\"Fazer possível o que parece impossível\". A missão do FC Porto em Liverpool",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/fazer-possvel-o-que-parece-impossvel-a-misso-do-fc-porto-em-liverpool"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 671,
+   "antigas": 674,
    "sem_categoria": 1,
-   "aceites": 28,
-   "mais_recente": "2026-12-08T17:14+00:00",
+   "aceites": 25,
+   "mais_recente": "2026-12-08T18:06+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -288,14 +311,24 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 604,
-   "sem_categoria": 19,
-   "aceites": 77,
-   "mais_recente": "2026-12-08T17:43+00:00",
+   "antigas": 600,
+   "sem_categoria": 21,
+   "aceites": 79,
+   "mais_recente": "2026-12-08T21:41+00:00",
    "motivos": {
-    "outro país": 19
+    "outro país": 21
    },
    "exemplos_fora": [
+    {
+     "titulo": "Bolsa de Nova Iorque fechou hoje a subir",
+     "motivo": "outro país: nova iorque",
+     "link": "https://www.noticiasaominuto.com/economia/3096315/bolsa-de-nova-iorque-fechou-hoje-a-subir#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Moçambique entrega gestão da LAM à Ethiopian Airlines",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/mundo/3096276/mocambique-entrega-gestao-da-lam-a-ethiopian-airlines#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Brasil anuncia primeira emissão de dívida na China",
      "motivo": "outro país: china",
@@ -310,16 +343,6 @@
      "titulo": "Bolsa de Nova Iorque negoceia a subir no início da sessão",
      "motivo": "outro país: nova iorque",
      "link": "https://www.noticiasaominuto.com/economia/3096194/bolsa-de-nova-iorque-negoceia-a-subir-no-inicio-da-sessao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Guerra no Irão e fecho de Ormuz disparam combustíveis e inflação em 2026",
-     "motivo": "outro país: irao",
-     "link": "https://www.noticiasaominuto.com/economia/3096066/guerra-no-irao-e-fecho-de-ormuz-disparam-combustiveis-e-inflacao-em-2026#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Despesas com salários do Estado moçambicano sobem 0,6% até setembro",
-     "motivo": "outro país: mocambicano",
-     "link": "https://www.noticiasaominuto.com/economia/3096042/despesas-com-salarios-do-estado-mocambicano-sobem-0-6-ate-setembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -327,39 +350,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 37,
-   "aceites": 13,
-   "mais_recente": "2026-12-08T17:47+00:00",
+   "sem_categoria": 38,
+   "aceites": 12,
+   "mais_recente": "2026-12-08T20:16+00:00",
    "motivos": {
-    "outro país": 16,
-    "sem palavras de nenhuma categoria": 20,
-    "título": 1
+    "título": 3,
+    "sem palavras de nenhuma categoria": 22,
+    "outro país": 13
    },
    "exemplos_fora": [
     {
-     "titulo": "Ocasio-Cortez afasta-se corrida à Casa Branca e anuncia candidatura ao Senado em 2028 para suceder a Chuck Schumer",
-     "motivo": "outro país: casa branca",
-     "link": "https://cnnportugal.iol.pt/alexandria-ocasio-cortez/senado-dos-eua/ocasio-cortez-afasta-se-corrida-a-casa-branca-e-anuncia-candidatura-ao-senado-em-2028-para-suceder-a-chuck-schumer/20261208/6b183aa60cf294b9345ed390"
+     "titulo": "\"Mais do que marcar, o importante é garantir os três pontos para o FC Porto\"",
+     "motivo": "título: fc porto",
+     "link": "https://cnnportugal.iol.pt/videos/mais-do-que-marcar-o-importante-e-garantir-os-tres-pontos-para-o-fc-porto/6b1865ad0cf294b9345ed3cd"
     },
     {
-     "titulo": "Morreu Frank Miller, lenda da banda desenhada que criou obras como Batman e Sin City",
+     "titulo": "Euromilhões: esta é a chave vencedora desta terça-feira",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/frank-miller/morte-de-frank-miller/morreu-frank-miller-lenda-da-banda-desenhada-que-criou-obras-como-batman-e-sin-city/20261208/6b183bab0cf294b9345ed392"
+     "link": "https://cnnportugal.iol.pt/euromilhoes/chave-vencedora/euromilhoes-esta-e-a-chave-vencedora-desta-terca-feira/20261208/6b1867c00cf294b9345ed3d0"
     },
     {
-     "titulo": "Icónico casaco de Michael Jackson no videoclipe de \"Thriller\" bate recorde. Foi vendido num leilão por 13,3 milhões de dólares",
+     "titulo": "\"Respeito pelo Liverpool, mas com ambição de fazer algo que o clube ainda não conseguiu\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/casaco-thriller/michael-jackson-casaco/iconico-casaco-de-michael-jackson-no-videoclipe-de-thriller-bate-recorde-foi-vendido-num-leilao-por-13-3-milhoes-de-dolares/20261208/6b1835ab0cf2c0fc744b91c4"
+     "link": "https://cnnportugal.iol.pt/videos/respeito-pelo-liverpool-mas-com-ambicao-de-fazer-algo-que-o-clube-ainda-nao-conseguiu/6b18647b0cf2c0fc744b920b"
     },
     {
-     "titulo": "Esta antiga fábrica de fogo de artifício e um antigo estábulo estão entre os espaços mais atraentes de Macau graças a Portugal e China",
+     "titulo": "\"Jogar em Anfield, na Champions, é um dos meus sonhos de criança\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/macau/china/esta-antiga-fabrica-de-fogo-de-artificio-e-um-antigo-estabulo-estao-entre-os-espacos-mais-atraentes-de-macau-gracas-a-portugal-e-china/20261208/6b0983b2d34e442fdd39e0b6"
+     "link": "https://cnnportugal.iol.pt/videos/jogar-em-anfield-na-champions-e-um-dos-meus-sonhos-de-crianca/6b1864320cf2c0fc744b920a"
     },
     {
-     "titulo": "Eisenkot está a meio de \"um jogo arriscado\" mas o \"risco pode compensar\"",
+     "titulo": "\"A nossa equipa não conhece atalhos, só conhece uma forma de abordar os jogos\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/eisenkot-esta-a-meio-de-um-jogo-arriscado-mas-o-risco-pode-compensar/6b1833a70cf2c0fc744b91c1"
+     "link": "https://cnnportugal.iol.pt/videos/a-nossa-equipa-nao-conhece-atalhos-so-conhece-uma-forma-de-abordar-os-jogos/6b1863810cf22114c912a70f"
     }
    ]
   }
