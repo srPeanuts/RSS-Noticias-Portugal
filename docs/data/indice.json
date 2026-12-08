@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T15:01+00:00",
+ "atualizado": "2026-12-08T18:01+00:00",
  "hoje": "2026-12-08",
  "dias": [
   "2026-11-08",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 20,
+  "https://www.dn.pt/feed": 15,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -122,17 +122,17 @@
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 47,
+   "antigas": 46,
    "sem_categoria": 0,
-   "aceites": 3,
-   "mais_recente": "2026-12-08T07:03+00:00"
+   "aceites": 4,
+   "mais_recente": "2026-12-08T16:30+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 27,
+   "antigas": 29,
    "sem_categoria": 4,
-   "aceites": 19,
+   "aceites": 17,
    "mais_recente": "2026-12-08T07:37+00:00",
    "motivos": {
     "outro país": 4
@@ -163,10 +163,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 4,
+   "antigas": 1,
    "sem_categoria": 0,
-   "aceites": 46,
-   "mais_recente": "2026-12-08T14:22+00:00"
+   "aceites": 49,
+   "mais_recente": "2026-12-08T17:45+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -180,38 +180,28 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 14,
-   "mais_recente": "2026-12-08T14:44+00:00",
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-08T17:21+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 5
+    "outro país": 1,
+    "secção do jornal": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Departamento de Justiça dos EUA acusa executivo ligado à Megaspeed de desvio de chips para a China",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/justica-dos-eua-acusa-executivo-ligado-a-megaspeed-de-desvio-de-chips-para-a-china"
+    },
+    {
+     "titulo": "\"A Ucrânia é a vítima e a Rússia é o agressor\". Zelensky responde a ameaça de Trump",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/a-ucrania-e-a-vitima-e-a-russia-e-o-agressor-zelensky-responde-a-ameaca-de-trump"
+    },
     {
      "titulo": "Extrema-direita consegue formar governo no estado alemão da Saxónia-Anhalt",
      "motivo": "secção do jornal: europa",
      "link": "https://www.jornaldenegocios.pt/economia/europa/detalhe/extrema-direita-consegue-formar-governo-no-estado-alemao-da-saxonia-anhalt"
-    },
-    {
-     "titulo": "Redes chinesas de contrabando desviam chips avançados através da Europa",
-     "motivo": "outro país: chinesas",
-     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/redes-chinesas-de-contrabando-desviam-chips-avancados-atraves-da-europa"
-    },
-    {
-     "titulo": "China defende regras globais para manter IA \"sob controlo\" após desafio de CEO da Anthropic",
-     "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/china-defende-regras-globais-para-manter-ia-sob-controlo-apos-desafio-de-ceo-da-anthropic"
-    },
-    {
-     "titulo": "Economia do Japão contrai mais do que o previsto no terceiro trimestre",
-     "motivo": "outro país: japao",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/economia-do-japao-contrai-mais-do-que-o-previsto-no-terceiro-trimestre"
-    },
-    {
-     "titulo": "Excedente comercial da China aproxima-se de recorde após forte aumento das exportações",
-     "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/excedente-comercial-da-china-aproxima-se-de-recorde-apos-forte-aumento-das-exportacoes"
     }
    ]
   },
@@ -221,7 +211,7 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 8,
-   "mais_recente": "2026-12-08T15:00+00:00",
+   "mais_recente": "2026-12-08T17:09+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -240,50 +230,50 @@
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 20,
+   "recebidas": 15,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 13,
-   "mais_recente": "2026-12-08T14:31+00:00",
+   "sem_categoria": 5,
+   "aceites": 10,
+   "mais_recente": "2026-12-08T17:45+00:00",
    "motivos": {
-    "secção do jornal": 6,
-    "sem palavras de nenhuma categoria": 1
+    "secção do jornal": 4,
+    "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Europa está a fabricar mais armas, mas não significa que tem mais capacidade de defesa",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/europa-est-a-fabricar-mais-armas-mas-no-significa-que-tem-mais-capacidade-de-defesa"
+    },
+    {
+     "titulo": "Edifício do MNE do Brasil evacuado após homem ameaçar incendiar carro",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/edifcio-do-mne-do-brasil-evacuado-aps-homem-ameaar-incendiar-carro"
+    },
+    {
+     "titulo": "Ucrânia. UE disponibiliza 37 milhões de euros para abrigos e apoio à população no inverno",
+     "motivo": "outro país: ucrania",
+     "link": "https://www.dn.pt/internacional/ucrnia-ue-disponibiliza-37-milhes-de-euros-para-abrigos-e-apoio-populao-no-inverno"
+    },
+    {
+     "titulo": "UE promete continuar a apoiar Síria dois anos após queda de Assad",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/ue-promete-continuar-a-apoiar-sria-dois-anos-aps-queda-de-assad"
+    },
     {
      "titulo": "\"Dia histórico\". Extrema-direita volta ao poder num estado alemão pela primeira vez desde a II Guerra Mundial",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/afd-vai-governar-a-saxnia-anhalt-extrema-direita-volta-ao-poder-num-estado-alemo-pela-primeira-vez-desde-a-ii-guerra-mundial"
-    },
-    {
-     "titulo": "António Guterres diz que a água “nunca deve ser usada como arma de guerra”",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/antnio-guterres-diz-que-a-gua-nunca-deve-ser-usada-como-arma-de-guerra"
-    },
-    {
-     "titulo": "Ultraortodoxos terão chegado a acordo para formar governo de coligação em Israel",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/ultraortodoxos-tero-chegado-a-acordo-para-formar-governo-de-coligao-em-israel"
-    },
-    {
-     "titulo": "Zelensky questiona passividade da NATO perante escalada do conflito com a Rússia",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/zelensky-questiona-passividade-da-nato-perante-escalada-do-conflito-com-a-rssia"
-    },
-    {
-     "titulo": "Títulos de residência que vencem até março de 2027 já podem ser renovados",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://dnbrasil.dn.pt/ttulos-de-residncia-que-vencem-at-maro-de-2027-j-podem-ser-renovados"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 673,
+   "antigas": 671,
    "sem_categoria": 1,
-   "aceites": 26,
-   "mais_recente": "2026-12-08T13:54+00:00",
+   "aceites": 28,
+   "mais_recente": "2026-12-08T17:14+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -298,14 +288,29 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 610,
-   "sem_categoria": 16,
-   "aceites": 74,
-   "mais_recente": "2026-12-08T13:38+00:00",
+   "antigas": 604,
+   "sem_categoria": 19,
+   "aceites": 77,
+   "mais_recente": "2026-12-08T17:43+00:00",
    "motivos": {
-    "outro país": 16
+    "outro país": 19
    },
    "exemplos_fora": [
+    {
+     "titulo": "Brasil anuncia primeira emissão de dívida na China",
+     "motivo": "outro país: china",
+     "link": "https://www.noticiasaominuto.com/mundo/3096240/brasil-anuncia-primeira-emissao-de-divida-na-china#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Moçambique fixa 13.º salário dos funcionários em 40% do vencimento",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/mundo/3096220/mocambique-volta-a-fixar-13-salario-dos-funcionarios-em-40-do-vencimento#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Bolsa de Nova Iorque negoceia a subir no início da sessão",
+     "motivo": "outro país: nova iorque",
+     "link": "https://www.noticiasaominuto.com/economia/3096194/bolsa-de-nova-iorque-negoceia-a-subir-no-inicio-da-sessao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Guerra no Irão e fecho de Ormuz disparam combustíveis e inflação em 2026",
      "motivo": "outro país: irao",
@@ -315,21 +320,6 @@
      "titulo": "Despesas com salários do Estado moçambicano sobem 0,6% até setembro",
      "motivo": "outro país: mocambicano",
      "link": "https://www.noticiasaominuto.com/economia/3096042/despesas-com-salarios-do-estado-mocambicano-sobem-0-6-ate-setembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Receitas de telecomunicações em Moçambique crescem 1,5% em 2024",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/mundo/3096032/receitas-de-telecomunicacoes-em-mocambique-crescem-1-5-em-2024#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Fabricante chinês de chips mais do que duplica valor na estreia em Hong Kong",
-     "motivo": "outro país: chines",
-     "link": "https://www.noticiasaominuto.com/tech/3096029/fabricante-chines-de-chips-mais-do-que-duplica-valor-na-estreia-em-hong-kong#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Excedente comercial da China aproxima-se de recorde graças a exportações",
-     "motivo": "outro país: china",
-     "link": "https://www.noticiasaominuto.com/economia/3096023/excedente-comercial-da-china-aproxima-se-de-recorde-gracas-a-exportacoes#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -337,39 +327,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 34,
-   "aceites": 16,
-   "mais_recente": "2026-12-08T14:49+00:00",
+   "sem_categoria": 37,
+   "aceites": 13,
+   "mais_recente": "2026-12-08T17:47+00:00",
    "motivos": {
-    "título": 2,
-    "sem palavras de nenhuma categoria": 13,
-    "outro país": 19
+    "outro país": 16,
+    "sem palavras de nenhuma categoria": 20,
+    "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "FC Porto viaja para Inglaterra para o jogo com o Liverpool",
-     "motivo": "título: fc porto",
-     "link": "https://cnnportugal.iol.pt/videos/fc-porto-viaja-para-inglaterra-para-o-jogo-com-o-liverpool/6b1815e20cf294b9345ed36b"
+     "titulo": "Ocasio-Cortez afasta-se corrida à Casa Branca e anuncia candidatura ao Senado em 2028 para suceder a Chuck Schumer",
+     "motivo": "outro país: casa branca",
+     "link": "https://cnnportugal.iol.pt/alexandria-ocasio-cortez/senado-dos-eua/ocasio-cortez-afasta-se-corrida-a-casa-branca-e-anuncia-candidatura-ao-senado-em-2028-para-suceder-a-chuck-schumer/20261208/6b183aa60cf294b9345ed390"
     },
     {
-     "titulo": "Sindicato dos guardas prisionais preocupado com possível acesso a dados por criminosos",
+     "titulo": "Morreu Frank Miller, lenda da banda desenhada que criou obras como Batman e Sin City",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/ataque-ciberseguranca/ministerio-da-justica/sindicato-dos-guardas-prisionais-preocupado-com-possivel-acesso-a-dados-por-criminosos/20261208/6b18094e0cf294b9345ed35d"
+     "link": "https://cnnportugal.iol.pt/frank-miller/morte-de-frank-miller/morreu-frank-miller-lenda-da-banda-desenhada-que-criou-obras-como-batman-e-sin-city/20261208/6b183bab0cf294b9345ed392"
     },
     {
-     "titulo": "Taxa de pobreza subjetiva sobe na UE e Portugal tem a 8.ª maior em 2025",
+     "titulo": "Icónico casaco de Michael Jackson no videoclipe de \"Thriller\" bate recorde. Foi vendido num leilão por 13,3 milhões de dólares",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/pobreza-subjetiva/portugal-2025/taxa-de-pobreza-subjetiva-sobe-na-ue-e-portugal-tem-a-8-maior-em-2025/20261208/6b1801f90cf29f111c0f62ed"
+     "link": "https://cnnportugal.iol.pt/casaco-thriller/michael-jackson-casaco/iconico-casaco-de-michael-jackson-no-videoclipe-de-thriller-bate-recorde-foi-vendido-num-leilao-por-13-3-milhoes-de-dolares/20261208/6b1835ab0cf2c0fc744b91c4"
     },
     {
-     "titulo": "Ameaça de corte da ajuda dos EUA à Ucrânia \"é um alerta também para a Europa\"",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/ameaca-de-corte-da-ajuda-dos-eua-a-ucrania-e-um-alerta-tambem-para-a-europa/6b17ed2f0cf22114c912a676"
-    },
-    {
-     "titulo": "Será que a inteligência artificial vai acabar com a estrela do stop-motion? A decisão está nas mãos do público",
+     "titulo": "Esta antiga fábrica de fogo de artifício e um antigo estábulo estão entre os espaços mais atraentes de Macau graças a Portugal e China",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/inteligencia-artificial/ia/sera-que-a-inteligencia-artificial-vai-acabar-com-a-estrela-do-stop-motion-a-decisao-esta-nas-maos-do-publico/20261208/6b0e1af10cf22114c9129864"
+     "link": "https://cnnportugal.iol.pt/macau/china/esta-antiga-fabrica-de-fogo-de-artificio-e-um-antigo-estabulo-estao-entre-os-espacos-mais-atraentes-de-macau-gracas-a-portugal-e-china/20261208/6b0983b2d34e442fdd39e0b6"
+    },
+    {
+     "titulo": "Eisenkot está a meio de \"um jogo arriscado\" mas o \"risco pode compensar\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/eisenkot-esta-a-meio-de-um-jogo-arriscado-mas-o-risco-pode-compensar/6b1833a70cf2c0fc744b91c1"
     }
    ]
   }
