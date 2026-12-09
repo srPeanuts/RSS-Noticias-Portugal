@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T15:01+00:00",
+ "atualizado": "2026-12-09T18:01+00:00",
  "hoje": "2026-12-09",
  "dias": [
   "2026-11-09",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 24,
+  "https://www.dn.pt/feed": 29,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,23 +53,34 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-09T14:39+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-09T15:46+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "sem palavras de nenhuma categoria": 1
+    "sem palavras de nenhuma categoria": 1,
+    "secção do jornal": 2,
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "AOC prefere Senado à Casa Branca e abre vaga para as presidenciais de 2028",
-     "motivo": "secção do jornal: eua",
-     "link": "https://www.publico.pt/2026/12/09/mundo/noticia/aoc-prefere-senado-casa-branca-abre-vaga-presidenciais-2028-2197677"
+     "titulo": "Gripe das aves: nono foco da época atinge exploração com 175 mil galinhas em Ferreira do Zêzere",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/09/sociedade/noticia/gripe-aves-nono-foco-epoca-atinge-exploracao-175-mil-galinhas-ferreira-zezere-2197691"
     },
     {
-     "titulo": "Prime Video lança subscrições de outros serviços de streaming em Portugal",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/09/enter/noticia/prime-video-lanca-subscricoes-servicos-streaming-portugal-2197672"
+     "titulo": "Do Mustang ao Mini, vêm aí Automóveis Que Mudaram a História",
+     "motivo": "secção do jornal: televisao",
+     "link": "https://www.publico.pt/2026/12/09/fugas/noticia/mustang-mini-vem-ai-automoveis-mudaram-historia-2197544"
+    },
+    {
+     "titulo": "Vídeo que mostra Vladimir Putin a gritar num parlamento é verdadeiro? Não, foi gerado por IA",
+     "motivo": "outro país: putin",
+     "link": "https://www.publico.pt/2026/12/09/mundo/noticia/video-mostra-vladimir-putin-gritar-parlamento-verdadeiro-nao-gerado-ia-2197652"
+    },
+    {
+     "titulo": "Alexandria Ocasio-Cortez prefere Senado à Casa Branca e abre vaga nas presidenciais",
+     "motivo": "secção do jornal: eua",
+     "link": "https://www.publico.pt/2026/12/09/mundo/noticia/aoc-prefere-senado-casa-branca-abre-vaga-presidenciais-2028-2197677"
     }
    ]
   },
@@ -77,15 +88,30 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 16,
-   "aceites": 34,
-   "mais_recente": "2026-12-09T14:16+00:00",
+   "sem_categoria": 17,
+   "aceites": 33,
+   "mais_recente": "2026-12-09T16:18+00:00",
    "motivos": {
-    "secção do jornal": 12,
-    "sem palavras de nenhuma categoria": 2,
-    "título": 2
+    "sem palavras de nenhuma categoria": 3,
+    "secção do jornal": 13,
+    "título": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "A playlist de 2026 de Barack Obama: do rock ao rap",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/noticias/2026-12-09-a-playlist-de-2026-de-barack-obama-do-rock-ao-rap-a945ee97"
+    },
+    {
+     "titulo": "“Foi a canção que pedi que tocassem no meu funeral se as coisas não corressem bem”: Salvador Sobral celebra o 9º aniversário do transplante",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/noticias/2026-12-09-foi-a-cancao-que-pedi-que-tocassem-no-meu-funeral-se-as-coisas-nao-corressem-bem-salvador-sobral-celebra-o-9-aniversario-do-transplante-2f9efd61"
+    },
+    {
+     "titulo": "Putin e a guerra na Ucrânia: “A vitória será nos nossos termos. Não tenho dúvidas”",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://expresso.pt/guerra-ucrania/2026-12-09-putin-e-a-guerra-na-ucrania-a-vitoria-sera-nos-nossos-termos.-nao-tenho-duvidas-d7c1316a"
+    },
     {
      "titulo": "Inimigo Público: Chefe da máfia turca detido em Almada fazia tráfico de cabelos para carecas",
      "motivo": "secção do jornal: inimigo publico",
@@ -95,31 +121,16 @@
      "titulo": "Coreia do Norte recorre a 'crowdfunding' para construir navios de guerra",
      "motivo": "secção do jornal: internacional",
      "link": "https://expresso.pt/internacional/2026-12-09-coreia-do-norte-recorre-a-crowdfunding-para-construir-navios-de-guerra-b6edcf89"
-    },
-    {
-     "titulo": "Moda: O encanto retro das malhas masculinas",
-     "motivo": "secção do jornal: moda",
-     "link": "https://expresso.pt/moda/2026-12-09-moda-o-encanto-retro-das-malhas-masculinas-71acf251"
-    },
-    {
-     "titulo": "Paris Hilton corre contra o tempo para defender vítimas de imagens pornográficas geradas por IA",
-     "motivo": "secção do jornal: estados unidos",
-     "link": "https://expresso.pt/eua/2026-12-09-paris-hilton-corre-contra-o-tempo-para-defender-vitimas-de-imagens-pornograficas-geradas-por-ia-eb9e0fe9"
-    },
-    {
-     "titulo": "Israel à procura de estabilidade, a Rússia a banalizar a ameaça nuclear e Trump a pressionar o agredido em vez do agressor",
-     "motivo": "secção do jornal: jogos",
-     "link": "https://expresso.pt/podcasts/jogos-de-poder/2026-12-09-israel-a-procura-de-estabilidade-a-russia-a-banalizar-a-ameaca-nuclear-e-trump-a-pressionar-o-agredido-em-vez-do-agressor-f13ade60"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 42,
+   "antigas": 41,
    "sem_categoria": 1,
-   "aceites": 7,
-   "mais_recente": "2026-12-09T14:30+00:00",
+   "aceites": 8,
+   "mais_recente": "2026-12-09T16:07+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -134,9 +145,9 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 31,
+   "antigas": 32,
    "sem_categoria": 6,
-   "aceites": 13,
+   "aceites": 12,
    "mais_recente": "2026-12-09T14:30+00:00",
    "motivos": {
     "outro país": 6
@@ -175,28 +186,42 @@
    "antigas": 1,
    "sem_categoria": 0,
    "aceites": 49,
-   "mais_recente": "2026-12-09T14:22+00:00"
+   "mais_recente": "2026-12-09T17:36+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 32,
-   "sem_categoria": 0,
-   "aceites": 18,
-   "mais_recente": "2026-12-09T14:34+00:00"
+   "antigas": 33,
+   "sem_categoria": 1,
+   "aceites": 16,
+   "mais_recente": "2026-12-09T15:16+00:00",
+   "motivos": {
+    "outro país": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Marrocos. Jardim Majorelle, um percurso entre Natureza, Arte e História",
+     "motivo": "outro país: marrocos",
+     "link": "https://www.rtp.pt/noticias/cultura/marrocos-jardim-majorelle-um-percurso-entre-natureza-arte-e-historia_v1784307"
+    }
+   ]
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 15,
-   "mais_recente": "2026-12-09T14:43+00:00",
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-09T17:42+00:00",
    "motivos": {
-    "outro país": 4,
-    "endereço": 1
+    "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Banco do Canadá sobe juros pela segunda vez este ano e põe a política monetária em ponto morto",
+     "motivo": "outro país: canada",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/banco-do-canada-sobe-juros-pela-segunda-vez-este-ano-e-poe-a-politica-monetaria-em-ponto-morto"
+    },
     {
      "titulo": "Ethiopian Airlines assume Linhas Aéreas de Moçambique por 10 anos sem entrada no capital",
      "motivo": "outro país: mocambique",
@@ -206,21 +231,6 @@
      "titulo": "Volkswagen lança um prémio extra de até 50.000 euros para acelerar as saídas voluntárias na Alemanha",
      "motivo": "outro país: alemanha",
      "link": "https://www.jornaldenegocios.pt/empresas/detalhe/volkswagen-lanca-um-premio-extra-de-ate-50-000-euros-para-acelerar-as-saidas-voluntarias-na-alemanha"
-    },
-    {
-     "titulo": "João Lourenço abre congresso do MPLA em Angola sem revelações sobre a sucessão",
-     "motivo": "outro país: angola",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/africa/angola/detalhe/joao-lourenco-abre-congresso-do-mpla-em-angola-sem-revelacoes-sobre-a-sucessao"
-    },
-    {
-     "titulo": "Hong Kong aprova isenção fiscal para gestores de fundos de investimento",
-     "motivo": "outro país: hong kong",
-     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/hong-kong-aprova-isencao-fiscal-para-gestores-de-fundos-de-investimento"
-    },
-    {
-     "titulo": "Cartoon SA 09-12-2026",
-     "motivo": "endereço: /cartoon",
-     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-09-12-2026"
     }
    ]
   },
@@ -228,67 +238,71 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 9,
-   "mais_recente": "2026-12-09T14:59+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-09T17:55+00:00",
    "motivos": {
-    "outro país": 1
+    "outro país": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "DS Smith conclui cisão da International Paper e regressa à Bolsa de Londres como empresa independente",
-     "motivo": "outro país: londres",
-     "link": "https://jornaleconomico.sapo.pt/noticias/ds-smith-conclui-cisao-da-international-paper-e-regressa-a-bolsa-de-londres-como-empresa-independente/"
+     "titulo": "Granter AI capta 1,6 milhões de euros para expansão na Europa e nos EUA com assessoria da Cuatrecasas",
+     "motivo": "outro país: eua",
+     "link": "https://jornaleconomico.sapo.pt/noticias/granter-ai-capta-16-milhoes-de-euros-para-expansao-na-europa-e-nos-eua-com-assessoria-da-cuatrecasas/"
+    },
+    {
+     "titulo": "China espera que Europa mantenha mercados abertos",
+     "motivo": "outro país: china",
+     "link": "https://jornaleconomico.sapo.pt/noticias/china-espera-que-europa-mantenha-mercados-abertos/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 24,
-   "antigas": 1,
-   "sem_categoria": 8,
-   "aceites": 15,
-   "mais_recente": "2026-12-09T14:49+00:00",
+   "recebidas": 29,
+   "antigas": 5,
+   "sem_categoria": 7,
+   "aceites": 17,
+   "mais_recente": "2026-12-09T17:10+00:00",
    "motivos": {
     "secção do jornal": 5,
-    "endereço": 2,
-    "outro país": 1
+    "endereço": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Zelensky acusa Trump de não querer que Ucrânia ganhe a guerra",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/zelensky-acusa-trump-de-no-querer-que-ucrnia-ganhe-a-guerra"
+    },
+    {
+     "titulo": "Marco Silva garante que Prestianni não está condicionado e esconde escolha para a baliza",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/marco-silva-garante-que-prestiani-no-est-condicionado-e-esconde-escolha-para-a-baliza"
+    },
+    {
+     "titulo": "Eisenkot chega a acordo de coligação com partido ultraortodoxo e pode tornar-se primeiro-ministro já amanhã",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/eisenkot-chega-a-acordo-de-coligao-com-partido-ultraortodoxo-e-pode-tornar-se-primeiro-ministro-j-amanh"
+    },
+    {
+     "titulo": "Putin diz que Rússia será vitoriosa e vai impor as suas condições no fim do conflito na Ucrânia",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/putin-diz-que-rssia-ser-vitoriosa-e-vai-impor-as-suas-condies-no-fim-do-conflito-na-ucrnia"
+    },
     {
      "titulo": "Iraque proíbe \"Grand Theft Auto VI\" por conter \"conteúdos que ofendem a moral pública\"",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/iraque-probe-grand-theft-auto-vi-por-conter-contedos-que-ofendem-a-moral-pblica"
-    },
-    {
-     "titulo": "Treinador Álvaro Pacheco regressa ao Vitória de Guimarães",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/treinador-lvaro-pacheco-regressa-ao-vitria-de-guimares"
-    },
-    {
-     "titulo": "Sánchez recebe Feijóo na próxima segunda-feira no meio de acusações de \"deslealdade\"",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/snchez-recebe-feijo-na-prxima-segunda-feira-no-meio-de-acusaes-de-deslealdade"
-    },
-    {
-     "titulo": "Líbano: bloqueios de estradas continuam apesar de instruções do Hezbollah para desmobilizar",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/lbano-bloqueios-de-estradas-continuam-apesar-de-instrues-do-hezbollah-para-desmobilizar"
-    },
-    {
-     "titulo": "Putin acredita que Rússia vai acabar por ocupar toda a região de Zaporíjia",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/putin-acredita-que-rssia-vai-acabar-por-ocupar-toda-a-regio-de-zaporjia"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 672,
+   "antigas": 669,
    "sem_categoria": 1,
-   "aceites": 27,
-   "mais_recente": "2026-12-09T14:20+00:00",
+   "aceites": 30,
+   "mais_recente": "2026-12-09T17:56+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -303,15 +317,30 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 615,
-   "sem_categoria": 22,
-   "aceites": 63,
-   "mais_recente": "2026-12-09T14:52+00:00",
+   "antigas": 611,
+   "sem_categoria": 25,
+   "aceites": 64,
+   "mais_recente": "2026-12-09T17:00+00:00",
    "motivos": {
-    "outro país": 21,
+    "outro país": 24,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "BAD revela plano de 47,3 mil milhões de euros para Moçambique até 2030",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3096717/bad-pede-reforco-da-confianca-dos-investidores-para-captar-47-3-mil-me-em-mocambique#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Gás concentra 77% de carteira de investimento em Moçambique",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3096709/gas-concentra-77-de-carteira-de-investimento-de-52-1-mil-me-em-mocambique-ate-2030#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Bolsa de Nova Iorque abre sem sentido definido à espera da Reserva Federal",
+     "motivo": "outro país: nova iorque",
+     "link": "https://www.noticiasaominuto.com/economia/3096701/bolsa-de-nova-iorque-abre-sem-sentido-definido-a-espera-da-reserva-federal#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Lactogal prevê criar operador em Espanha com 1.400 produtores",
      "motivo": "outro país: espanha",
@@ -321,21 +350,6 @@
      "titulo": "Cabo Verde lança moeda comemorativa da participação no Mundial2026",
      "motivo": "endereço: /desporto/",
      "link": "https://www.noticiasaominuto.com/desporto/3096635/cabo-verde-lanca-moeda-comemorativa-da-participacao-no-mundial-de-2026#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Moçambique reduz 77% dos fundos retidos de aéreas desde abril de 2025",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3096568/mocambique-reduz-77-dos-fundos-retidos-de-aereas-desde-abril-de-2025#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "INE: Inflação em Angola fixa-se em 8,05% em novembro",
-     "motivo": "outro país: angola",
-     "link": "https://www.noticiasaominuto.com/economia/3096559/ine-inflacao-em-angola-fixa-se-em-8-05-em-novembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Restrições dos EUA à exportação de semicondutores para a China prejudicam",
-     "motivo": "outro país: eua",
-     "link": "https://www.noticiasaominuto.com/mundo/3096472/restricoes-dos-eua-a-exportacao-de-semicondutores-para-a-china-prejudicam-ambas-as-economias-investigadora#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -343,39 +357,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 32,
-   "aceites": 18,
-   "mais_recente": "2026-12-09T14:41+00:00",
+   "sem_categoria": 25,
+   "aceites": 25,
+   "mais_recente": "2026-12-09T17:46+00:00",
    "motivos": {
-    "outro país": 19,
-    "sem palavras de nenhuma categoria": 12,
+    "outro país": 10,
+    "sem palavras de nenhuma categoria": 14,
     "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Putin: \"A vitória ocorrerá nas nossas condições. Não tenho dúvidas\"",
+     "titulo": "\"As negociações não são para breve. Basta ver as declarações feitas por Putin\"",
      "motivo": "outro país: putin",
-     "link": "https://cnnportugal.iol.pt/guerra/ucrania/putin-a-vitoria-ocorrera-nas-nossas-condicoes-nao-tenho-duvidas/20261209/6b1968c50cf29f111c0f644b"
+     "link": "https://cnnportugal.iol.pt/videos/as-negociacoes-nao-sao-para-breve-basta-ver-as-declaracoes-feitas-por-putin/6b19917b0cf2c0fc744b9347"
     },
     {
-     "titulo": "Galiza reforça meios de busca pelos três portugueses desaparecidos desde domingo",
+     "titulo": "\"Zelensky está a ler mal o presidente Trump\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/zelensky-esta-a-ler-mal-o-presidente-trump/6b1991c40cf294b9345ed518"
+    },
+    {
+     "titulo": "\"Abateu-se uma terrível desgraça\" sobre a princesa Diana",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/galiza/acidente/galiza-reforca-meios-de-busca-pelos-tres-portugueses-desaparecidos-desde-domingo/20261209/6b1966ff0cf29f111c0f6446"
+     "link": "https://cnnportugal.iol.pt/videos/abateu-se-uma-terrivel-desgraca-sobre-a-princesa-diana/6b1987230cf2c0fc744b9331"
     },
     {
-     "titulo": "Há esperança para as pessoas que têm perda de visão noturna: uma injeção na retina corrige um 'erro' de nascença",
+     "titulo": "O conhecido \"vestido da vingança\" da princesa de Diana foi vendido por um valor astronómico",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/perda-de-visao-noturna/visao-noturna/ha-esperanca-para-as-pessoas-que-tem-perda-de-visao-noturna-uma-injecao-na-retina-corrige-um-erro-de-nascenca/20261209/6b1964ef0cf294b9345ed4c3"
+     "link": "https://cnnportugal.iol.pt/princesa-diana/vestido-da-vinganca/o-conhecido-vestido-da-vinganca-da-princesa-de-diana-foi-vendido-por-um-valor-astronomico/20261209/6b1990f80cf29f111c0f649d"
     },
     {
-     "titulo": "O poder de dar a lei",
+     "titulo": "Marco: \"Lukebakio ficou de fora no último jogo... tal como outros jogadores\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/soberania-digital/ciberseguranca/jorge-silva-carvalho-o-poder-de-dar-a-lei/20261209/6b1960ae0cf294b9345ed4b4"
-    },
-    {
-     "titulo": "Sánchez e Feijóo reúnem-se segunda-feira para preparar transição em Espanha",
-     "motivo": "outro país: espanha",
-     "link": "https://cnnportugal.iol.pt/espanha-2026/pedro-sanchez/sanchez-e-feijoo-reunem-se-segunda-feira-para-preparar-transicao-em-espanha/20261209/6b1958db0cf22114c912a7fc"
+     "link": "https://cnnportugal.iol.pt/videos/marco-lukebakio-ficou-de-fora-no-ultimo-jogo-tal-como-outros-jogadores/6b1990f40cf2c0fc744b9346"
     }
    ]
   }
