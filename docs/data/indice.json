@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T10:01+00:00",
+ "atualizado": "2026-12-09T11:01+00:00",
  "hoje": "2026-12-09",
  "dias": [
   "2026-11-09",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 15,
+  "https://www.dn.pt/feed": 23,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -134,27 +134,17 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 45,
-   "sem_categoria": 1,
-   "aceites": 4,
-   "mais_recente": "2026-12-09T09:52+00:00",
-   "motivos": {
-    "secção do jornal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Pirataria informática. Anthropic restringe novos modelos de IA",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/pirataria-informatica-anthropic-restringe-novos-modelos-de-ia_n1784223"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 5,
+   "mais_recente": "2026-12-09T09:52+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 27,
+   "antigas": 28,
    "sem_categoria": 6,
-   "aceites": 17,
-   "mais_recente": "2026-12-09T07:47+00:00",
+   "aceites": 16,
+   "mais_recente": "2026-12-09T10:01+00:00",
    "motivos": {
     "outro país": 6
    },
@@ -192,46 +182,42 @@
    "antigas": 2,
    "sem_categoria": 0,
    "aceites": 48,
-   "mais_recente": "2026-12-09T08:25+00:00"
+   "mais_recente": "2026-12-09T10:22+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 35,
+   "antigas": 34,
    "sem_categoria": 0,
-   "aceites": 15,
-   "mais_recente": "2026-12-09T06:10+00:00"
+   "aceites": 16,
+   "mais_recente": "2026-12-09T10:30+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 16,
-   "mais_recente": "2026-12-09T09:30+00:00",
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-09T10:30+00:00",
    "motivos": {
-    "outro país": 4
+    "secção do jornal": 1,
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Decisão de juros da Fed e tributação sobre apostas ilegais. Veja o programa Negócios no canal NOW",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/decisao-de-juros-da-fed-e-tributacao-sobre-apostas-ilegais-veja-o-programa-negocios-no-canal-now"
+    },
     {
      "titulo": "Trump exige corte de juros, mas Fed prepara nova subida",
      "motivo": "outro país: trump",
      "link": "https://www.jornaldenegocios.pt/mercados/detalhe/trump-exige-corte-de-juros-mas-fed-prepara-nova-subida"
     },
     {
-     "titulo": "Petróleo estabiliza, com ataques a petroleiros no Médio Oriente a manterem o mercado em alerta",
-     "motivo": "outro país: medio oriente",
-     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-queda-pressionada-pelo-setor-tecnologico-e-pelas-preocupacoes-com-a-ia"
-    },
-    {
      "titulo": "Trump enviou \"e-mails\" a membros da Fed para que baixem as taxas de juro",
      "motivo": "outro país: trump",
      "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-enviou-e-mails-a-membros-da-fed-para-que-baixem-as-taxas-de-juro"
-    },
-    {
-     "titulo": "Inflação na China abranda para 0,6% em novembro",
-     "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/inflacao-na-china-abranda-para-0-6-em-novembro"
     }
    ]
   },
@@ -239,47 +225,43 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-09T09:42+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-09T10:49+00:00",
    "motivos": {
-    "outro país": 4
+    "secção do jornal": 1,
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Israel: Parlamento prepara tomada de posse de Governo de Eisenkot",
-     "motivo": "outro país: israel",
-     "link": "https://jornaleconomico.sapo.pt/noticias/israel/"
+     "titulo": "Eleições europeias vão pôr à prova resiliência política da União Europeia em 2027",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/eleicoes-europeias-vao-por-a-prova-resiliencia-politica-da-uniao-europeia-em-2027/"
     },
     {
-     "titulo": "Novo escândalo com a Nvidia penaliza Bolsa de Tóquio",
-     "motivo": "outro país: toquio",
-     "link": "https://jornaleconomico.sapo.pt/noticias/novo-escandalo-com-a-nvidia-penaliza-bolsa-de-toquio/"
-    },
-    {
-     "titulo": "“É tempo de taxar os mais ricos”: ‘Mayor’ de Nova Iorque quer aumentar impostos dos mais ricos para programas sociais",
-     "motivo": "outro país: nova iorque",
-     "link": "https://jornaleconomico.sapo.pt/noticias/e-tempo-de-taxar-os-mais-ricos-mayor-de-nova-iorque-quer-aumentar-impostos-dos-mais-ricos-para-programas-sociais/"
-    },
-    {
-     "titulo": "Europa lança pacote para combater China",
-     "motivo": "outro país: china",
-     "link": "https://jornaleconomico.sapo.pt/noticias/europa-lanca-pacote-para-combater-china/"
+     "titulo": "Restrições dos EUA à exportação de semicondutores para a China prejudicam ambas as economias",
+     "motivo": "outro país: eua",
+     "link": "https://jornaleconomico.sapo.pt/noticias/restricoes-dos-eua-a-exportacao-de-semicondutores-para-a-china-prejudicam-ambas-as-economias/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 15,
-   "antigas": 0,
+   "recebidas": 23,
+   "antigas": 2,
    "sem_categoria": 8,
-   "aceites": 7,
-   "mais_recente": "2026-12-09T09:43+00:00",
+   "aceites": 13,
+   "mais_recente": "2026-12-09T10:54+00:00",
    "motivos": {
     "secção do jornal": 6,
     "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Coreia do Norte dispara vários mísseis balísticos de curto alcance para o Mar do Japão",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/coreia-do-norte-dispara-possvel-mssil-balstico-para-o-mar-do-japo"
+    },
     {
      "titulo": "Nancy Pelosi despede-se do Congresso dos EUA. \"Temos o dever de responder às necessidades das famílias trabalhadoras\"",
      "motivo": "secção do jornal: internacional",
@@ -299,11 +281,6 @@
      "titulo": "Ataque russo com drones atinge centro comercial e empresas no sudoeste da Ucrânia",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/ataque-russo-com-drones-atinge-centro-comercial-e-empresas-no-sudoeste-da-ucrnia"
-    },
-    {
-     "titulo": "Coreia do Norte dispara possível míssil balístico para o Mar do Japão",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/coreia-do-norte-dispara-possvel-mssil-balstico-para-o-mar-do-japo"
     }
    ]
   },
@@ -328,12 +305,12 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 604,
-   "sem_categoria": 21,
+   "antigas": 605,
+   "sem_categoria": 20,
    "aceites": 75,
-   "mais_recente": "2026-12-09T09:55+00:00",
+   "mais_recente": "2026-12-09T10:39+00:00",
    "motivos": {
-    "outro país": 21
+    "outro país": 20
    },
    "exemplos_fora": [
     {
@@ -367,39 +344,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 34,
-   "aceites": 16,
-   "mais_recente": "2026-12-09T09:57+00:00",
+   "sem_categoria": 29,
+   "aceites": 21,
+   "mais_recente": "2026-12-09T10:51+00:00",
    "motivos": {
-    "outro país": 12,
-    "sem palavras de nenhuma categoria": 19,
-    "título": 3
+    "outro país": 16,
+    "sem palavras de nenhuma categoria": 11,
+    "título": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Trump não quer que a Ucrânia ganhe a guerra, diz Zelensky: \"Se nós ganharmos, a Rússia perderá\"",
+     "titulo": "Kremlin está preocupado com a possibilidade de a União Europeia acabar por substituir a NATO",
+     "motivo": "outro país: kremlin",
+     "link": "https://cnnportugal.iol.pt/guerra/ucrania/kremlin-esta-preocupado-com-a-possibilidade-de-a-uniao-europeia-acabar-por-substituir-a-nato/20261209/6b1931da0cf22114c912a7a5"
+    },
+    {
+     "titulo": "\"Sente-se cansaço e receio\" perante investidas russas em Kiev",
+     "motivo": "outro país: kiev",
+     "link": "https://cnnportugal.iol.pt/videos/sente-se-cansaco-e-receio-perante-investidas-russas-em-kiev/6b1924460cf29f111c0f63c3"
+    },
+    {
+     "titulo": "Mesmo as cidades mais ocidentais para onde os ucranianos fogem \"estão a ser atacadas\"",
+     "motivo": "outro país: ucranianos",
+     "link": "https://cnnportugal.iol.pt/videos/mesmo-as-cidades-mais-ocidentais-para-onde-os-ucranianos-fogem-estao-a-ser-atacadas/6b1924b20cf294b9345ed439"
+    },
+    {
+     "titulo": "\"Não pode ser interpretado de outra forma que não os EUA a largarem a mão da Ucrânia\"",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/nao-pode-ser-interpretado-de-outra-forma-que-nao-os-eua-a-largarem-a-mao-da-ucrania/6b1927130cf22114c912a789"
+    },
+    {
+     "titulo": "Atribuiu a Trump o facto de estar viva, depois de recuperar de um cancro terminal: assistente pessoal do presidente está agora sob suspeita",
      "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/guerra/ucrania/trump-nao-quer-que-a-ucrania-ganhe-a-guerra-diz-zelensky-se-nos-ganharmos-a-russia-perdera/20261209/6b1924140cf22114c912a77b"
-    },
-    {
-     "titulo": "3 Minutos. Filipe Santos Costa questiona: quem controla o poder?",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/3-minutos-filipe-santos-costa-questiona-quem-controla-o-poder/6b182acc0cf294b9345ed383"
-    },
-    {
-     "titulo": "Ameaça de retirar tropas dos EUA da Europa é \"tática negocial para pressionar democratas a aprovar o orçamento\"",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/ameaca-de-retirar-tropas-dos-eua-da-europa-e-tatica-negocial-para-pressionar-democratas-a-aprovar-o-orcamento/6b19042b0cf294b9345ed412"
-    },
-    {
-     "titulo": "\"Mesmo que seja bluff, a imagem que passa é de que os EUA não apoiam os seus aliados\"",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/mesmo-que-seja-bluff-a-imagem-que-passa-e-de-que-os-eua-nao-apoiam-os-seus-aliados/6b1913460cf294b9345ed420"
-    },
-    {
-     "titulo": "Coreia do Norte lança vários mísseis balísticos de curto alcance no Mar do Japão",
-     "motivo": "outro país: japao",
-     "link": "https://cnnportugal.iol.pt/coreia-do-norte/china/coreia-do-norte-dispara-projetil-nao-identificado-em-direcao-ao-mar/20261209/6b1918480cf294b9345ed426"
+     "link": "https://cnnportugal.iol.pt/natalie-harp/donald-trump/atribuiu-a-trump-o-facto-de-estar-viva-depois-de-recuperar-de-um-cancro-terminal-assistente-pessoal-do-presidente-esta-agora-sob-suspeita/20261209/6b19208b0cf29f111c0f63bc"
     }
    ]
   }
