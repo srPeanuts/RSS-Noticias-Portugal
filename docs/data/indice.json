@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T18:01+00:00",
+ "atualizado": "2026-12-10T22:01+00:00",
  "hoje": "2026-12-10",
  "dias": [
   "2026-11-10",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 28,
+  "https://www.dn.pt/feed": 17,
   "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,37 +53,23 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-10T16:59+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-10T21:16+00:00",
    "motivos": {
-    "secção do jornal": 5
+    "secção do jornal": 1,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Do clássico ao salgado, panetone artesanal de brasileiros conquista Portugal",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.publico.pt/2026/12/10/publico-brasil/noticia/classico-salgado-panetone-artesanal-brasileiros-conquista-portugal-2197800"
-    },
-    {
-     "titulo": "Norm vendeu cerca de 30 mil cuecas menstruais em três anos e projecta internacionalização",
-     "motivo": "secção do jornal: moda",
-     "link": "https://www.publico.pt/2026/12/10/impar/noticia/norm-vendeu-cerca-30-mil-cuecas-menstruais-tres-anos-projecta-internacionalizacao-2197686"
-    },
-    {
-     "titulo": "Festival da Canção 2027 revela 16 canções. Uma delas já disse que não vai à Eurovisão",
-     "motivo": "secção do jornal: televisao",
-     "link": "https://www.publico.pt/2026/12/10/culturaipsilon/noticia/festival-cancao-2027-revela-16-concorrentes-2197856"
-    },
-    {
-     "titulo": "A pressa para vender a TAP e a demora a cair a ficha no jogo online",
+     "titulo": "Jogo online: De que tem medo Luís Montenegro?",
      "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/10/politica/noticia/pressa-vender-tap-demora-cair-ficha-jogo-online-2197827"
+     "link": "https://www.publico.pt/2026/12/10/politica/podcast/jogo-online-medo-luis-montenegro-2197913"
     },
     {
-     "titulo": "Margot Robbie e Jacob Elordi entre os anfitriões do próximo Met Gala",
-     "motivo": "secção do jornal: moda",
-     "link": "https://www.publico.pt/2026/12/10/impar/noticia/margot-robbie-jacob-elordi-anfitrioes-proximo-met-gala-2197854"
+     "titulo": "Como tornar uma democracia decadente com ajudas cúmplices",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/10/newsletter/diarios-republica"
     }
    ]
   },
@@ -91,49 +77,49 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 10,
-   "aceites": 40,
-   "mais_recente": "2026-12-10T17:30+00:00",
+   "sem_categoria": 7,
+   "aceites": 43,
+   "mais_recente": "2026-12-10T21:10+00:00",
    "motivos": {
-    "outro país": 2,
-    "secção do jornal": 5,
-    "sem palavras de nenhuma categoria": 3
+    "secção do jornal": 4,
+    "sem palavras de nenhuma categoria": 1,
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Geringonça israelita: Eisenkot torna-se primeiro-ministro de Israel com coligação de partidos muito diferentes",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/2026-12-10-geringonca-israelita-eisenkot-torna-se-primeiro-ministro-de-israel-com-coligacao-de-partidos-muito-diferentes-a84e4bd2"
+    },
+    {
+     "titulo": "Os desafios da inovação no tratamento do cancro",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/iniciativaseprodutos/projetos-expresso/2026-12-10-os-desafios-da-inovacao-no-tratamento-do-cancro-a73d0bc4"
+    },
+    {
+     "titulo": "Mísseis russos atingem Kiev e Dnipro, Moscovo diz que ataque ucraniano fez dois mortos",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://expresso.pt/guerra-ucrania/2026-12-10-misseis-russos-atingem-kiev-e-dnipro-moscovo-diz-que-ataque-ucraniano-fez-dois-mortos-70f88dca"
+    },
+    {
+     "titulo": "Sanchéz obriga Costa a adiar cimeira e Macron a rever o que diz",
+     "motivo": "outro país: sanchez",
+     "link": "https://expresso.pt/uniao-europeia/2026-12-10-sanchez-obriga-costa-a-adiar-cimeira-e-macron-a-rever-o-que-diz-80739cae-1"
+    },
     {
      "titulo": "João Lourenço e a tentação de imitar o “modelo Putin” em Angola",
      "motivo": "outro país: putin",
      "link": "https://expresso.pt/internacional/palop/angola/2026-12-10-joao-lourenco-e-a-tentacao-de-imitar-o-modelo-putin-em-angola-930f0afa"
-    },
-    {
-     "titulo": "Putin ordena a fortificação de Kaliningrado e ameaça a Europa: “Temos mais potencial nuclear do que toda a NATO”",
-     "motivo": "secção do jornal: russia",
-     "link": "https://expresso.pt/russia/2026-12-10-putin-ordena-a-fortificacao-de-kaliningrado-e-ameaca-a-europa-temos-mais-potencial-nuclear-do-que-toda-a-nato-7248a349"
-    },
-    {
-     "titulo": "Miguel Guilherme não gosta muito de contos, mas anda rendido a Clarice Lispector: “É daquelas autoras que fica para sempre”",
-     "motivo": "secção do jornal: video",
-     "link": "https://expresso.pt/multimedia/video/2026-12-10-video-miguel-guilherme-nao-gosta-muito-de-contos-mas-anda-rendido-a-clarice-lispector-e-daquelas-autoras-que-fica-para-sempre-a432c449"
-    },
-    {
-     "titulo": "Sánchez quer transição “exemplar”, mas exigências de Feijóo irritam os socialistas",
-     "motivo": "outro país: sanchez",
-     "link": "https://expresso.pt/espanha/2026-12-10-sanchez-quer-transicao-exemplar-mas-exigencias-de-feijoo-irritam-os-socialistas-bbdb62f4"
-    },
-    {
-     "titulo": "Presentes de Natal: da mesa à estante, mais de 30 ideias para uma surpresa inesquecível",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/revista/vicios/2026-12-10-presentes-de-natal-da-mesa-a-estante-mais-de-30-ideias-para-uma-surpresa-inesquecivel-59f01295"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 31,
+   "antigas": 28,
    "sem_categoria": 4,
-   "aceites": 15,
-   "mais_recente": "2026-12-10T17:19+00:00",
+   "aceites": 18,
+   "mais_recente": "2026-12-10T21:06+00:00",
    "motivos": {
     "secção do jornal": 4
    },
@@ -151,7 +137,7 @@
     {
      "titulo": "Zelensky sobre Trump: EUA \"não querem\" vitória da Ucrânia",
      "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/guerra-na-ucrania/zelensky-sobre-trump-eua-nao-querem-vitoria-da-ucrania_n1784258"
+     "link": "https://www.rtp.pt/noticias/mundo/zelensky-sobre-trump-eua-nao-querem-vitoria-da-ucrania_n1784258"
     },
     {
      "titulo": "Pirataria informática. Anthropic restringe novos modelos de IA",
@@ -166,7 +152,7 @@
    "antigas": 3,
    "sem_categoria": 15,
    "aceites": 32,
-   "mais_recente": "2026-12-10T15:35+00:00",
+   "mais_recente": "2026-12-10T20:53+00:00",
    "motivos": {
     "outro país": 15
    },
@@ -204,15 +190,15 @@
    "antigas": 0,
    "sem_categoria": 0,
    "aceites": 50,
-   "mais_recente": "2026-12-10T17:47+00:00"
+   "mais_recente": "2026-12-10T21:30+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 35,
+   "antigas": 36,
    "sem_categoria": 1,
-   "aceites": 14,
-   "mais_recente": "2026-12-10T16:54+00:00",
+   "aceites": 13,
+   "mais_recente": "2026-12-10T21:38+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -228,38 +214,17 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 15,
-   "mais_recente": "2026-12-10T17:25+00:00",
+   "sem_categoria": 1,
+   "aceites": 19,
+   "mais_recente": "2026-12-10T21:30+00:00",
    "motivos": {
-    "outro país": 4,
-    "título": 1
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Petróleo avança entre subida dos juros da Fed e novos ataques no Médio Oriente",
-     "motivo": "outro país: medio oriente",
-     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-investidores-a-reagiram-as-taxas-de-juro-da-fed"
-    },
-    {
-     "titulo": "MPLA escolhe Manuel Homem para candidato a Presidente da República de Angola",
-     "motivo": "outro país: angola",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/mpla-escolhe-manuel-homem-para-candidato-a-presidente-da-republica-de-angola"
-    },
-    {
-     "titulo": "Norte-americana Lenore volta à carga e quer a posição do \"Rei dos Frangos\" no Benfica",
-     "motivo": "título: benfica",
-     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/norte-americana-lenore-volta-a-carga-e-quer-a-posicao-do-rei-dos-frangos-no-benfica"
-    },
-    {
-     "titulo": "Merz lamenta adiamento de debate sobre orçamento comunitário",
-     "motivo": "outro país: merz",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/merz-lamenta-adiamento-de-debate-sobre-orcamento-comunitario"
-    },
-    {
-     "titulo": "Inflação nos EUA desacelera em novembro com alívio nos combustíveis e fixa-se em 3,7%",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/inflacao-nos-eua-desacelera-em-novembro-com-alivio-nos-combustiveis-e-fixa-se-em-3-7"
+     "titulo": "Eisenkot eleito primeiro-ministro de Israel",
+     "motivo": "outro país: israel",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/eisenkot-eleito-primeiro-ministro-de-israel"
     }
    ]
   },
@@ -267,70 +232,95 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 10,
-   "mais_recente": "2026-12-10T17:58+00:00"
-  },
-  "https://www.dn.pt/feed": {
-   "fonte": "Diário de Notícias",
-   "recebidas": 28,
-   "antigas": 2,
-   "sem_categoria": 7,
-   "aceites": 19,
-   "mais_recente": "2026-12-10T17:34+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-10T21:40+00:00",
    "motivos": {
-    "outro país": 1,
-    "secção do jornal": 5,
-    "secção Mundo, sem ligação a Portugal": 1
+    "outro país": 2,
+    "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Bolsa americana deve subir até 22% no próximo ano. PSI não deve passar os 8,7%",
-     "motivo": "outro país: americana",
-     "link": "http://dinheirovivo.dn.pt/mercados/bolsa-americana-deve-subir-at-22-no-prximo-ano-psi-no-deve-passar-os-87"
+     "titulo": "Irão deixou de exportar petróleo por via marítima, diz FMI",
+     "motivo": "outro país: irao",
+     "link": "https://jornaleconomico.sapo.pt/noticias/irao-deixou-de-exportar-petroleo-por-via-maritima-diz-fmi/"
     },
     {
-     "titulo": "Eisenkot: \"Israel precisa de uma nova liderança para encerrar o capítulo de 7 de Outubro\"",
+     "titulo": "Trabalhadores despedidos do Porto Canal aceitam indemnização proposta pelo FC Porto",
+     "motivo": "título: fc porto",
+     "link": "https://jornaleconomico.sapo.pt/noticias/trabalhadores-despedidos-do-porto-canal-aceitam-indemnizacao-proposta-pelo-fc-porto/"
+    },
+    {
+     "titulo": "Stellantis com novo plano para dar gás à Maserati com ajuda chinesa",
+     "motivo": "outro país: chinesa",
+     "link": "https://jornaleconomico.sapo.pt/noticias/stellantis-com-novo-plano-para-dar-gas-a-maserati-com-ajuda-chinesa/"
+    }
+   ]
+  },
+  "https://www.dn.pt/feed": {
+   "fonte": "Diário de Notícias",
+   "recebidas": 17,
+   "antigas": 0,
+   "sem_categoria": 5,
+   "aceites": 12,
+   "mais_recente": "2026-12-10T21:10+00:00",
+   "motivos": {
+    "secção do jornal": 4,
+    "outro país": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Putin insiste na ameaça fantasma franco-britânica",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/putin-insiste-na-ameaa-fantasma-franco-britnica"
+    },
+    {
+     "titulo": "Sp. Braga perde com o Brann na Noruega e complica apuramento direto para os oitavos da Liga Conferência",
+     "motivo": "secção do jornal: desporto",
+     "link": "https://www.dn.pt/11x11/sp-braga-perde-com-o-brann-na-noruega-e-complica-apuramento-direto-para-os-oitavos-da-liga-conferncia"
+    },
+    {
+     "titulo": "Eisenkot destrona Netanyahu com a promessa de “um novo capítulo” para sarar uma sociedade “ferida”",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/eisenkot-israel-precisa-de-uma-nova-liderana-para-encerrar-o-captulo-de-7-de-outubro"
     },
     {
-     "titulo": "Manuel Homem será o candidato do MPLA à presidência de Angola em 2027",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/manuel-homem-ser-o-candidato-do-mpla-presidncia-de-angola-em-2027"
+     "titulo": "Brasil reage com \"indignação\" à decisão da UE de manter restrição à exportação de frango e mel",
+     "motivo": "outro país: brasil",
+     "link": "https://dnbrasil.dn.pt/negcios-br/brasil-reage-com-indignao-deciso-da-ue-de-manter-restrio-exportao-de-frango-e-mel"
     },
     {
-     "titulo": "Processo \"muito difícil\", diz Dani Alves após Supremo Tribunal espanhol confirmar absolvição",
+     "titulo": "Autarca de Kiev diz que capital ucraniana está a ser atacada com mísseis balísticos",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/processo-muito-difcil-diz-dani-alves-aps-supremo-tribunal-espanhol-confirmar-absolvio"
-    },
-    {
-     "titulo": "Nobel da Paz Navi Pillay critica EUA e Rússia e lembra: \"Não pode haver paz sustentável sem justiça\"",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/nobel-da-paz-navi-pillay-critica-eua-e-rssia-e-lembra-no-pode-haver-paz-sustentvel-sem-justia"
+     "link": "https://www.dn.pt/internacional/autarca-de-kiev-diz-que-capital-ucraniana-est-a-ser-atacada-com-msseis-balsticos"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 434,
+   "antigas": 417,
    "sem_categoria": 0,
-   "aceites": 56,
-   "mais_recente": "2026-12-10T17:45+00:00"
+   "aceites": 73,
+   "mais_recente": "2026-12-10T20:50+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 376,
-   "sem_categoria": 30,
+   "antigas": 377,
+   "sem_categoria": 29,
    "aceites": 84,
-   "mais_recente": "2026-12-10T17:49+00:00",
+   "mais_recente": "2026-12-10T21:10+00:00",
    "motivos": {
-    "outro país": 29,
+    "outro país": 28,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Euro desce para 1,07 dólares após subida de juros nos EUA",
+     "motivo": "outro país: eua",
+     "link": "https://www.noticiasaominuto.com/economia/3097561/euro-desce-para-1-07-dolares-apos-subida-de-juros-nos-eua#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Bolsa de Nova Iorque em terreno negativo após divulgação da inflação",
      "motivo": "outro país: nova iorque",
@@ -350,11 +340,6 @@
      "titulo": "Inflação nos EUA sobe para 3,7% em novembro",
      "motivo": "outro país: eua",
      "link": "https://www.noticiasaominuto.com/economia/3097341/inflacao-nos-eua-sobe-para-3-7-em-novembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Bolsa de Tóquio fecha com Nikkei a ganhar 0,77%",
-     "motivo": "outro país: toquio",
-     "link": "https://www.noticiasaominuto.com/economia/3097061/bolsa-de-toquio-fecha-com-nikkei-a-ganhar-0-77#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -362,38 +347,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 27,
-   "aceites": 23,
-   "mais_recente": "2026-12-10T17:22+00:00",
+   "sem_categoria": 25,
+   "aceites": 25,
+   "mais_recente": "2026-12-10T21:32+00:00",
    "motivos": {
-    "outro país": 11,
-    "sem palavras de nenhuma categoria": 16
+    "outro país": 12,
+    "título": 1,
+    "sem palavras de nenhuma categoria": 12
    },
    "exemplos_fora": [
     {
-     "titulo": "Putin vai \"reforçar\" defesa de Kaliningrado para travar \"qualquer plano\" de anexação. Zelensky fala em 40.000 soldados",
-     "motivo": "outro país: putin",
-     "link": "https://cnnportugal.iol.pt/putin/kaliningrado/putin-diz-que-vai-reforcar-defesa-de-kaliningrado-para-travar-qualquer-plano-de-anexacao-zelensky-fala-em-40-000-soldados/20261210/6b1adec30cf29f111c0f6733"
+     "titulo": "Reforço russo da região de Kaliningrado é \"natural\" e a situação é \"extremamente perigosa\"",
+     "motivo": "outro país: russo",
+     "link": "https://cnnportugal.iol.pt/videos/reforco-russo-da-regiao-de-kaliningrado-e-natural-e-a-situacao-e-extremamente-perigosa/6b1b0fc40cf29f111c0f677a"
     },
     {
-     "titulo": "Dario Amodei, CEO da Anthropic, eleito personalidade do ano pela revista Time",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/dario-amodei/anthropic/dario-amodei-ceo-da-anthropic-eleito-personalidade-do-ano-pela-revista-time/20261210/6b1ada100cf2c0fc744b95bd"
+     "titulo": "Liga Europa: Benfica, 6 - OFI, 1 (a decorrer)",
+     "motivo": "título: benfica",
+     "link": "https://cnnportugal.iol.pt/benfica/ofi/liga-europa-benfica-ofi-20-00/20261210/6b1afc9cd34e442fdd39ee2f"
     },
     {
-     "titulo": "Gasóleo com forte descida para a semana, gasolina quase não mexe: estas são as previsões",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/gasoleo/queda-do-gasoleo/gasoleo-com-forte-descida-para-a-semana-gasolina-quase-nao-mexe-estas-sao-as-previsoes/20261210/6b1acf0c0cf2c0fc744b9599"
+     "titulo": "Piloto norte-americano confundiu caça F-16 com avião inimigo e apontou-lhe o radar antes de o identificar",
+     "motivo": "outro país: americano",
+     "link": "https://cnnportugal.iol.pt/estreito-de-ormuz/radar-do-caca/piloto-norte-americano-confundiu-caca-f-16-com-aviao-inimigo-e-apontou-lhe-o-radar-antes-de-o-identificar/20261210/6b1b05260cf2c0fc744b9604"
     },
     {
-     "titulo": "Ataque informático à EPAL acede a dados de trabalhadores e clientes",
+     "titulo": "Mosquitos sentem-se atraídos por pessoas que bebem cerveja, partilham a cama e não usam protetor solar",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/epal/ciberataque/ataque-informatico-a-epal-acede-a-dados-de-trabalhadores-e-clientes/20261210/6b1acc1a0cf22114c912aae6"
+     "link": "https://cnnportugal.iol.pt/mosquitos/cerveja/mosquitos-sentem-se-atraidos-por-pessoas-que-bebem-cerveja-partilham-a-cama-e-nao-usam-protetor-solar/20261210/6b1b14840cf22114c912ab61"
     },
     {
-     "titulo": "Escritor português Miguel d'Alte vence Prémio José Saramago 2026",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/miguel-d-alte/premio-jose-saramago/escritor-portugues-miguel-d-alte-vence-premio-jose-saramago-2026/20261210/6b1ac0d40cf29f111c0f66df"
+     "titulo": "Gadi Eisenkot eleito primeiro-ministro de Israel",
+     "motivo": "outro país: israel",
+     "link": "https://cnnportugal.iol.pt/geral/gadi-eisenkot-eleito-primeiro-ministro-de-israel/20261210/6b1b0970d34e08e17ee2d842"
     }
    ]
   }
