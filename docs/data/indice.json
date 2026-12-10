@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T12:02+00:00",
+ "atualizado": "2026-12-10T15:01+00:00",
  "hoje": "2026-12-10",
  "dias": [
   "2026-11-10",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 34,
+  "https://www.dn.pt/feed": 32,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,17 +53,23 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 9,
-   "mais_recente": "2026-12-10T11:16+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-10T14:45+00:00",
    "motivos": {
-    "secção do jornal": 1
+    "sem palavras de nenhuma categoria": 1,
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Para prevenir “planos de anexação”, Putin quer reforçar defesa de Kaliningrado",
-     "motivo": "secção do jornal: russia",
-     "link": "https://www.publico.pt/2026/12/10/mundo/noticia/prevenir-planos-anexacao-putin-quer-reforcar-defesa-kaliningrado-2197807"
+     "titulo": "Agora é que o Mouchão 2018 está top (também provámos os históricos 1974 e 1990)",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/10/terroir/noticia/mouchao-2018-top-tambem-provamos-historicos-1974-1990-2197482"
+    },
+    {
+     "titulo": "Inteligência artificial marca “nova era” militar e a Europa deve ter “autonomia estratégica”, alerta Macron",
+     "motivo": "outro país: macron",
+     "link": "https://www.publico.pt/2026/12/10/mundo/noticia/inteligencia-artificial-marca-nova-militar-europa-autonomia-estrategica-alerta-macron-2197831"
     }
    ]
   },
@@ -71,49 +77,49 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 16,
-   "aceites": 34,
-   "mais_recente": "2026-12-10T11:09+00:00",
+   "sem_categoria": 17,
+   "aceites": 33,
+   "mais_recente": "2026-12-10T14:40+00:00",
    "motivos": {
     "secção do jornal": 8,
-    "sem palavras de nenhuma categoria": 5,
-    "outro país": 3
+    "outro país": 2,
+    "sem palavras de nenhuma categoria": 7
    },
    "exemplos_fora": [
     {
-     "titulo": "Nvidia reduz salário anual de Jensen Huang para 1 dólar",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-10-nvidia-reduz-salario-anual-de-jensen-huang-para-1-dolar-42072385"
-    },
-    {
-     "titulo": "Conferência de final de ano de Putin: Rússia vai instalar sistemas de defesa em Kaliningrado para prevenir ataque europeu",
-     "motivo": "secção do jornal: russia",
-     "link": "https://expresso.pt/russia/2026-12-10-conferencia-de-final-de-ano-de-putin-russia-vai-instalar-sistemas-de-defesa-em-kaliningrado-para-prevenir-ataque-europeu-1b8c2941"
-    },
-    {
-     "titulo": "Todos os concertos marcados para 2026 e 2027 em Portugal",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/agenda/2026-12-10-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea"
-    },
-    {
-     "titulo": "“Os funerais são cada vez mais rápidos”: Paulo Carreira explica como mudou a forma de nos despedirmos dos mortos",
+     "titulo": "Miguel Guilherme não gosta muito de contos, mas anda rendido a Clarice Lispector: “É daquelas autoras que fica para sempre”",
      "motivo": "secção do jornal: video",
-     "link": "https://expresso.pt/multimedia/video/2026-12-10-video-os-funerais-sao-cada-vez-mais-rapidos-paulo-carreira-explica-como-mudou-a-forma-de-nos-despedirmos-dos-mortos-3667e558"
+     "link": "https://expresso.pt/multimedia/video/2026-12-10-video-miguel-guilherme-nao-gosta-muito-de-contos-mas-anda-rendido-a-clarice-lispector-e-daquelas-autoras-que-fica-para-sempre-a432c449"
     },
     {
-     "titulo": "“A minha missão é cumprir os meus sonhos, mas também os do meu irmão. Quando pisei a passarela da ModaLisboa, estava a fazê-lo por ele”",
+     "titulo": "Sánchez quer transição “exemplar”, mas exigências de Feijóo irritam os socialistas",
+     "motivo": "outro país: sanchez",
+     "link": "https://expresso.pt/espanha/2026-12-10-sanchez-quer-transicao-exemplar-mas-exigencias-de-feijoo-irritam-os-socialistas-bbdb62f4"
+    },
+    {
+     "titulo": "Presentes de Natal: da mesa à estante, mais de 30 ideias para uma surpresa inesquecível",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/irresistivel/2026-12-10-a-minha-missao-e-cumprir-os-meus-sonhos-mas-tambem-os-do-meu-irmao.-quando-pisei-a-passarela-da-modalisboa-estava-a-faze-lo-por-ele-29dc4a83"
+     "link": "https://expresso.pt/revista/vicios/2026-12-10-presentes-de-natal-da-mesa-a-estante-mais-de-30-ideias-para-uma-surpresa-inesquecivel-59f01295"
+    },
+    {
+     "titulo": "Inimigo Público. Jovens cometem crimes para assegurar T0 com tudo incluído no centro de Lisboa: a cela da prisão",
+     "motivo": "secção do jornal: inimigo publico",
+     "link": "https://expresso.pt/inimigo-publico/2026-12-10-inimigo-publico.-jovens-cometem-crimes-para-assegurar-t0-com-tudo-incluido-no-centro-de-lisboa-a-cela-da-prisao-0e821bd2"
+    },
+    {
+     "titulo": "Alunos preparam-se para explorar os desafios de viver fora da Terra",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/expressinho/2026-12-10-alunos-preparam-se-para-explorar-os-desafios-de-viver-fora-da-terra-00d1d22b"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 34,
+   "antigas": 32,
    "sem_categoria": 5,
-   "aceites": 11,
-   "mais_recente": "2026-12-10T10:57+00:00",
+   "aceites": 13,
+   "mais_recente": "2026-12-10T13:33+00:00",
    "motivos": {
     "secção do jornal": 5
    },
@@ -148,14 +154,24 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 11,
-   "sem_categoria": 13,
-   "aceites": 26,
-   "mais_recente": "2026-12-10T10:36+00:00",
+   "antigas": 5,
+   "sem_categoria": 15,
+   "aceites": 30,
+   "mais_recente": "2026-12-10T14:31+00:00",
    "motivos": {
-    "outro país": 13
+    "outro país": 15
    },
    "exemplos_fora": [
+    {
+     "titulo": "Fed ignora Trump e volta a subir as taxas de juro",
+     "motivo": "outro país: trump",
+     "link": "https://www.rtp.pt/noticias/economia/fed-ignora-trump-e-volta-a-subir-as-taxas-de-juro_v1784568"
+    },
+    {
+     "titulo": "António Costa adia decisão sobre próximo Orçamento Comunitário por causa de Espanha",
+     "motivo": "outro país: espanha",
+     "link": "https://www.rtp.pt/noticias/economia/antonio-costa-adia-decisao-sobre-proximo-orcamento-comunitario-por-causa-de-espanha_n1784538"
+    },
     {
      "titulo": "Empresas chinesas na UE rejeitam \"restrições discriminatórias\" do novo pacote comercial",
      "motivo": "outro país: chinesas",
@@ -170,44 +186,24 @@
      "titulo": "Moçambique prevê instalar 3,4 GW de capacidade de produção de eletricidade até 2030",
      "motivo": "outro país: mocambique",
      "link": "https://www.rtp.pt/noticias/economia/mocambique-preve-instalar-3-4-gw-de-capacidade-de-producao-de-eletricidade-ate-2030_n1784435"
-    },
-    {
-     "titulo": "Venezuela renova emergência económica por 60 dias",
-     "motivo": "outro país: venezuela",
-     "link": "https://www.rtp.pt/noticias/economia/venezuela-renova-emergencia-economica-por-60-dias_n1784426"
-    },
-    {
-     "titulo": "Austrália multa TikTok por incumprimento de regras sobre acesso de menores",
-     "motivo": "outro país: australia",
-     "link": "https://www.rtp.pt/noticias/economia/australia-multa-tiktok-por-incumprimento-de-regras-sobre-acesso-de-menores_n1784425"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 3,
-   "sem_categoria": 1,
-   "aceites": 46,
-   "mais_recente": "2026-12-10T11:55+00:00",
-   "motivos": {
-    "secção do jornal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Ministra do Ambiente defende que partilha de recursos de água entre países tem de ser melhor coordenada",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/ministra-do-ambiente-defende-que-partilha-de-recursos-de-agua-entre-paises-tem-de-ser-melhor-coordenada_n1784134"
-    }
-   ]
+   "antigas": 0,
+   "sem_categoria": 0,
+   "aceites": 50,
+   "mais_recente": "2026-12-10T14:35+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 35,
+   "antigas": 37,
    "sem_categoria": 1,
-   "aceites": 14,
-   "mais_recente": "2026-12-09T21:21+00:00",
+   "aceites": 12,
+   "mais_recente": "2026-12-10T12:28+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -223,17 +219,27 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 19,
-   "mais_recente": "2026-12-10T11:45+00:00",
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-10T14:36+00:00",
    "motivos": {
-    "endereço": 1
+    "outro país": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Cartoon SA 10-12-2026",
-     "motivo": "endereço: /cartoon",
-     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-10-12-2026"
+     "titulo": "Merz lamenta adiamento de debate sobre orçamento comunitário",
+     "motivo": "outro país: merz",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/merz-lamenta-adiamento-de-debate-sobre-orcamento-comunitario"
+    },
+    {
+     "titulo": "Inflação nos EUA desacelera em novembro com alívio nos combustíveis e fixa-se em 3,7%",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/inflacao-nos-eua-desacelera-em-novembro-com-alivio-nos-combustiveis-e-fixa-se-em-3-7"
+    },
+    {
+     "titulo": "Europa converge com os EUA nas insolvências, mas falhar continua a ser estigma",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/economia/justica/lex/detalhe/europa-converge-com-os-eua-nas-insolvencias-mas-falhar-continua-a-ser-estigma"
     }
    ]
   },
@@ -243,79 +249,84 @@
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 9,
-   "mais_recente": "2026-12-10T12:00+00:00",
+   "mais_recente": "2026-12-10T14:59+00:00",
    "motivos": {
-    "secção Mundo, sem ligação a Portugal": 1
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "“Há uma normalização da extrema-direita”. Veja “A Arte da Guerra” com Francisco Seixas da Costa",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://jornaleconomico.sapo.pt/noticias/ha-uma-normalizacao-da-extrema-direita-veja-a-arte-da-guerra-com-francisco-seixas-da-costa/"
+     "titulo": "XTB prevê subidas de juros até meados de 2027 e petróleo entre 75 e 85 dólares com acordo entre EUA e Irão",
+     "motivo": "outro país: eua",
+     "link": "https://jornaleconomico.sapo.pt/noticias/xtb-preve-subidas-de-juros-ate-meados-de-2027-e-petroleo-entre-75-e-85-dolares-com-acordo-entre-eua-e-irao/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 34,
-   "antigas": 1,
-   "sem_categoria": 18,
-   "aceites": 15,
-   "mais_recente": "2026-12-10T11:54+00:00",
+   "recebidas": 32,
+   "antigas": 0,
+   "sem_categoria": 11,
+   "aceites": 21,
+   "mais_recente": "2026-12-10T14:24+00:00",
    "motivos": {
-    "secção do jornal": 8,
-    "sem palavras de nenhuma categoria": 3,
-    "secção Mundo, sem ligação a Portugal": 2,
-    "outro país": 5
+    "secção Mundo, sem ligação a Portugal": 3,
+    "secção do jornal": 4,
+    "outro país": 1,
+    "sem palavras de nenhuma categoria": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Deputado bolsonarista quer que Lula faça teste de ADN para provar que não é sósia",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/deputado-bolsonarista-quer-que-lula-faateste-de-adn-para-provar-que-no-ssia"
-    },
-    {
-     "titulo": "Tesouro Nacional, Mais viagens no Arquivo do Diário de Notícias",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.dn.pt/videos-dn/tesouro-nacional-mais-viagens-no-arquivo-do-dirio-de-notcias"
-    },
-    {
-     "titulo": "Tesouro Nacional, Viagens no Arquivo do Diário de Notícias",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.dn.pt/videos-dn/tesouro-nacional-viagens-no-arquivo-do-dirio-de-notcias"
-    },
-    {
-     "titulo": "Familiares conseguem repatriar corpo de Raiane após união e solidariedade",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://dnbrasil.dn.pt/familiares-conseguem-repatriar-corpo-de-raiane-aps-unio-e-solidariedade"
-    },
-    {
-     "titulo": "Von der Leyen vê acordo sobre euro digital como independência financeira da Europa",
+     "titulo": "CEO da Anthropic é a personalidade do ano da revista 'Time'",
      "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://www.dn.pt/economia/von-der-leyen-v-acordo-sobre-euro-digital-como-independncia-financeira-da-europa"
+     "link": "https://www.dn.pt/internacional/ceo-da-anthropic-a-personalidade-do-ano-da-revista-time"
+    },
+    {
+     "titulo": "Debate sobre próximo orçamento da UE adiado para janeiro a pedido de Sánchez",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/debate-sobre-prximo-oramento-da-ue-adiado-para-janeiro-a-pedido-de-snchez"
+    },
+    {
+     "titulo": "Bolsa americana deve subir até 22% no próximo ano. PSI não deve passar os 8,7%",
+     "motivo": "outro país: americana",
+     "link": "http://dinheirovivo.dn.pt/mercados/bolsa-americana-deve-subir-at-22-no-prximo-ano-psi-no-deve-passar-os-87"
+    },
+    {
+     "titulo": "Comissão Europeia aperta cerco a produtos perigosos de fora da UE com nova taxa de fiscalização",
+     "motivo": "secção Mundo, sem ligação a Portugal",
+     "link": "https://www.dn.pt/economia/comisso-europeia-aperta-cerco-a-produtos-perigosos-de-fora-da-ue-com-nova-taxa-de-fiscalizao"
+    },
+    {
+     "titulo": "Macron alerta que desenvolvimento da IA ​​abre uma nova etapa na história da guerra",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/macron-alerta-que-desenvolvimento-da-ia-abre-uma-nova-etapa-na-histria-da-guerra"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 662,
+   "antigas": 659,
    "sem_categoria": 0,
-   "aceites": 38,
-   "mais_recente": "2026-12-10T11:07+00:00"
+   "aceites": 41,
+   "mais_recente": "2026-12-10T14:47+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 601,
+   "antigas": 592,
    "sem_categoria": 29,
-   "aceites": 70,
-   "mais_recente": "2026-12-10T11:49+00:00",
+   "aceites": 79,
+   "mais_recente": "2026-12-10T14:47+00:00",
    "motivos": {
     "outro país": 28,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Inflação nos EUA sobe para 3,7% em novembro",
+     "motivo": "outro país: eua",
+     "link": "https://www.noticiasaominuto.com/economia/3097341/inflacao-nos-eua-sobe-para-3-7-em-novembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Bolsa de Tóquio fecha com Nikkei a ganhar 0,77%",
      "motivo": "outro país: toquio",
@@ -335,11 +346,6 @@
      "titulo": "Bolsa de Tóquio abre com Nikkei a ganhar 0,44%",
      "motivo": "outro país: toquio",
      "link": "https://www.noticiasaominuto.com/economia/3097019/bolsa-de-toquio-abre-com-nikkei-a-ganhar-0-44#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Banco Central do Brasil mantém juros em 13,75%",
-     "motivo": "outro país: brasil",
-     "link": "https://www.noticiasaominuto.com/economia/3096993/banco-central-do-brasil-mantem-juros-em-13-75-e-eleva-previsao-de-inflacao-para-2027#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -347,38 +353,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 29,
-   "aceites": 21,
-   "mais_recente": "2026-12-10T11:31+00:00",
+   "sem_categoria": 30,
+   "aceites": 20,
+   "mais_recente": "2026-12-10T14:47+00:00",
    "motivos": {
-    "outro país": 22,
-    "sem palavras de nenhuma categoria": 7
+    "outro país": 17,
+    "sem palavras de nenhuma categoria": 13
    },
    "exemplos_fora": [
     {
-     "titulo": "Donald Trump diz que talvez ainda tenha um alvo a atingir no Irão: a Montanha de Kolang",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/donald-trump-diz-que-talvez-ainda-tenha-um-alvo-a-atingir-no-irao-a-montanha-de-kolang/6b1a88820cf22114c912a9f9"
-    },
-    {
-     "titulo": "Um homem desequilibrou-se na bicicleta, o outro foi ajudá-lo: morreram os dois atropelados por um comboio em Alhos Vedros",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/morte/comboio/um-homem-desequilibrou-se-na-bicicleta-o-outro-foi-ajuda-lo-morreram-os-dois-atropelados-por-um-comboio-em-alhos-vedros/20261210/6b1a8d130cf294b9345ed68f"
-    },
-    {
-     "titulo": "\"Que sentido faria atacar a Europa? Que interesse teríamos?\": Putin define as três linhas vermelhas da Rússia",
+     "titulo": "Explosão em central nuclear da Rússia matou dois cientistas que trabalhavam em projeto militar",
      "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/que-sentido-faria-atacar-a-europa-que-interesse-teriamos-putin-define-as-tres-linhas-vermelhas-da-russia/6b1a82920cf22114c912a98a"
+     "link": "https://cnnportugal.iol.pt/explosao-sarov/russia/explosao-em-central-nuclear-da-russia-matou-dois-cientistas-que-trabalhavam-em-projeto-militar/20261210/6b1ab7100cf2c0fc744b9548"
     },
     {
-     "titulo": "\"As nossas Forças Armadas estão a evoluir e sentem-se absolutamente seguras\"",
+     "titulo": "DGAV determina confinamento obrigatório das aves de capoeira face à gripe aviária",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/as-nossas-forcas-armadas-estao-a-evoluir-e-sentem-se-absolutamente-seguras/6b1a85540cf2c0fc744b94b3"
+     "link": "https://cnnportugal.iol.pt/aves/gripe-das-aves/dgav-determina-confinamento-obrigatorio-das-aves-de-capoeira-face-a-gripe-aviaria/20261210/6b1ab75f0cf294b9345ed70f"
     },
     {
-     "titulo": "Putin \"precisa de dividir a Europa\". Ainda não está a conseguir, mas Zelensky está preocupado",
-     "motivo": "outro país: putin",
-     "link": "https://cnnportugal.iol.pt/videos/putin-precisa-de-dividir-a-europa-ainda-nao-esta-a-conseguir-mas-zelensky-esta-preocupado/6b1a7d0f0cf294b9345ed60d"
+     "titulo": "CNN Portugal Summit: Cidades para Viver | A mobilidade como eixo central",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/cnn-portugal-summit-cidades-para-viver-a-mobilidade-como-eixo-central/6b1aae1d0cf22114c912aa84"
+    },
+    {
+     "titulo": "Esta é a árvore de Natal mais pequenina do mundo - e tem dedo português",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/ciencia/braga/esta-e-a-arvore-de-natal-mais-pequenina-do-mundo-e-tem-dedo-portugues/20261210/6b1aae370cf294b9345ed6ff"
+    },
+    {
+     "titulo": "Risco de pobreza sobe para 16,6% e agrava-se entre trabalhadores e famílias",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/pobreza/portugal/risco-de-pobreza-sobe-para-16-6-e-agrava-se-entre-trabalhadores-e-familias/20261210/6b1aab430cf2c0fc744b9535"
     }
    ]
   }
