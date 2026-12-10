@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T10:01+00:00",
+ "atualizado": "2026-12-10T11:01+00:00",
  "hoje": "2026-12-10",
  "dias": [
   "2026-11-10",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 17,
+  "https://www.dn.pt/feed": 25,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,37 +53,9 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-10T09:09+00:00",
-   "motivos": {
-    "sem palavras de nenhuma categoria": 1,
-    "secção do jornal": 1,
-    "outro país": 1,
-    "endereço": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Despertador: Portugal exposto a ciberataques, pessoas com deficiência enfrentam risco de pobreza",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/10/newsletter/despertador"
-    },
-    {
-     "titulo": "Le Pen, Meloni e a estratégia “perigosa” da direita radical para “tomar o poder” na Europa",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/10/mundo/noticia/le-pen-meloni-estrategia-perigosa-direita-radical-tomar-europa-2197711"
-    },
-    {
-     "titulo": "ONU avisa que centenas de presos políticos continuam detidos arbitrariamente na Venezuela",
-     "motivo": "outro país: venezuela",
-     "link": "https://www.publico.pt/2026/12/10/mundo/noticia/onu-avisa-centenas-presos-politicos-continuam-detidos-arbitrariamente-venezuela-2197784"
-    },
-    {
-     "titulo": "Sp. Braga quer quebrar o gelo dos “oitavos” na Noruega",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/10/desporto/noticia/sp-braga-quer-quebrar-gelo-oitavos-noruega-2197748"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 10,
+   "mais_recente": "2026-12-10T10:27+00:00"
   },
   "https://feeds.feedburner.com/expresso-geral": {
    "fonte": "Expresso",
@@ -128,18 +100,18 @@
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 36,
+   "antigas": 34,
    "sem_categoria": 5,
-   "aceites": 9,
-   "mais_recente": "2026-12-10T09:52+00:00",
+   "aceites": 11,
+   "mais_recente": "2026-12-10T10:57+00:00",
    "motivos": {
     "secção do jornal": 5
    },
    "exemplos_fora": [
     {
-     "titulo": "Putin ameaça responder a ataques contra navios russos no Báltico",
+     "titulo": "Putin ameaça responder a ataques a navios e acena com poderio nuclear",
      "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/guerra-na-ucrania/putin-ameaca-responder-a-ataques-contra-navios-russos-no-baltico_n1784477"
+     "link": "https://www.rtp.pt/noticias/mundo/putin-ameaca-responder-a-ataques-a-navios-e-acena-com-poderio-nuclear_n1784477"
     },
     {
      "titulo": "Rússia atinge embarcações com carga militar para a Ucrânia",
@@ -154,7 +126,7 @@
     {
      "titulo": "Pirataria informática. Anthropic restringe novos modelos de IA",
      "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/pirataria-informatica-anthropic-restringe-novos-modelos-de-ia_n1784223"
+     "link": "https://www.rtp.pt/noticias/politica/pirataria-informatica-anthropic-restringe-novos-modelos-de-ia_n1784223"
     },
     {
      "titulo": "Ministra do Ambiente defende que partilha de recursos de água entre países tem de ser melhor coordenada",
@@ -166,10 +138,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 12,
+   "antigas": 11,
    "sem_categoria": 13,
-   "aceites": 25,
-   "mais_recente": "2026-12-10T09:41+00:00",
+   "aceites": 26,
+   "mais_recente": "2026-12-10T10:36+00:00",
    "motivos": {
     "outro país": 13
    },
@@ -204,10 +176,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 5,
+   "antigas": 3,
    "sem_categoria": 1,
-   "aceites": 44,
-   "mais_recente": "2026-12-10T09:56+00:00",
+   "aceites": 46,
+   "mais_recente": "2026-12-10T10:19+00:00",
    "motivos": {
     "secção do jornal": 1
    },
@@ -241,23 +213,18 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 13,
-   "mais_recente": "2026-12-10T09:15+00:00",
+   "sem_categoria": 6,
+   "aceites": 14,
+   "mais_recente": "2026-12-10T10:34+00:00",
    "motivos": {
     "endereço": 1,
-    "outro país": 6
+    "outro país": 5
    },
    "exemplos_fora": [
     {
      "titulo": "Cartoon SA 10-12-2026",
      "motivo": "endereço: /cartoon",
      "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-10-12-2026"
-    },
-    {
-     "titulo": "Petróleo estabiliza com perspetivas de excedente e os ataques no Médio Oriente",
-     "motivo": "outro país: medio oriente",
-     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-investidores-a-reagiram-as-taxas-de-juro-da-fed"
     },
     {
      "titulo": "Congresso dos EUA aprova proibição para eleitos comprarem ações em bolsa",
@@ -273,6 +240,11 @@
      "titulo": "Empresas chinesas na UE rejeitam \"restrições discriminatórias\" do novo pacote comercial",
      "motivo": "outro país: chinesas",
      "link": "https://www.jornaldenegocios.pt/empresas/detalhe/empresas-chinesas-na-ue-rejeitam-restricoes-discriminatorias-do-novo-pacote-comercial"
+    },
+    {
+     "titulo": "Trump acusa Fed de querer \"matar\" a economia por ter subido os juros",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-acusa-fed-de-querer-matar-a-economia-por-ter-subido-os-juros"
     }
    ]
   },
@@ -280,11 +252,11 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-10T09:40+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-10T11:00+00:00",
    "motivos": {
-    "outro país": 2,
+    "outro país": 1,
     "secção Mundo, sem ligação a Portugal": 1
    },
    "exemplos_fora": [
@@ -297,61 +269,57 @@
      "titulo": "Telecomunicações europeias enfrentam aumento de custos e menor rentabilidade em 2027",
      "motivo": "secção Mundo, sem ligação a Portugal",
      "link": "https://jornaleconomico.sapo.pt/noticias/telecomunicacoes-europeias-enfrentam-aumento-de-custos-e-menor-rentabilidade-em-2027/"
-    },
-    {
-     "titulo": "China expulsa do Partido Comunista antigo alto responsável da indústria de defesa",
-     "motivo": "outro país: china",
-     "link": "https://jornaleconomico.sapo.pt/noticias/china-expulsa-do-partido-comunista-antigo-alto-responsavel-da-industria-de-defesa/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 17,
-   "antigas": 0,
-   "sem_categoria": 10,
-   "aceites": 7,
-   "mais_recente": "2026-12-10T09:37+00:00",
+   "recebidas": 25,
+   "antigas": 1,
+   "sem_categoria": 15,
+   "aceites": 9,
+   "mais_recente": "2026-12-10T10:47+00:00",
    "motivos": {
-    "outro país": 5,
-    "secção do jornal": 4,
-    "secção Mundo, sem ligação a Portugal": 1
+    "sem palavras de nenhuma categoria": 1,
+    "secção Mundo, sem ligação a Portugal": 2,
+    "secção do jornal": 7,
+    "outro país": 5
    },
    "exemplos_fora": [
     {
-     "titulo": "Primeiro-ministro polaco alerta China para risco de guerra comercial com União Europeia",
-     "motivo": "outro país: china",
-     "link": "https://www.dn.pt/internacional/primeiro-ministro-polaco-alerta-china-para-risco-de-guerra-comercial-com-unio-europeia"
+     "titulo": "Familiares conseguem repatriar corpo de Raiane após união e solidariedade",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://dnbrasil.dn.pt/familiares-conseguem-repatriar-corpo-de-raiane-aps-unio-e-solidariedade"
     },
     {
-     "titulo": "Segundo pacote fiscal de Lula avança no Congresso brasileiro",
-     "motivo": "outro país: brasileiro",
-     "link": "https://www.dn.pt/internacional/segundo-pacote-fiscal-de-lula-avana-no-congresso-brasileiro"
+     "titulo": "Von der Leyen vê acordo sobre euro digital como independência financeira da Europa",
+     "motivo": "secção Mundo, sem ligação a Portugal",
+     "link": "https://www.dn.pt/economia/von-der-leyen-v-acordo-sobre-euro-digital-como-independncia-financeira-da-europa"
     },
     {
-     "titulo": "União Europeia vai facilitar o trânsito de exércitos entre os territórios dos 27 Estados-membros",
+     "titulo": "Putin diz que Rússia vai reforçar presença militar em Kaliningrado para evitar um eventual ataque europeu",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/unio-europeia-vai-facilitar-o-trnsito-de-exrcitos-entre-os-territrios-dos-27-estados-membros"
+     "link": "https://www.dn.pt/internacional/putin-diz-que-rssia-vai-reforar-presena-militar-em-kaliningrado-para-evitar-um-eventual-ataque-europeu"
     },
     {
-     "titulo": "CEO da Nvidia abdica de 174 milhões em ações e reduz salário para um dólar após escândalo com a China",
-     "motivo": "outro país: china",
-     "link": "http://dinheirovivo.dn.pt/empresas/ceo-da-nvidia-abdica-de-174-milhes-em-aes-e-reduz-salrio-para-um-dlar-aps-escndalo-com-a-china"
+     "titulo": "Seul e Tóquio acusaram Pyongyang de ter disparado projétil para o Mar do Japão",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/seul-e-tquio-acusaram-pyongyang-de-ter-disparado-projtil-para-o-mar-do-japo"
     },
     {
-     "titulo": "Austrália multa TikTok por incumprimento de regras sobre acesso de menores",
-     "motivo": "outro país: australia",
-     "link": "https://www.dn.pt/internacional/austrlia-multa-tiktok-por-incumprimento-de-regras-sobre-acesso-de-menores"
+     "titulo": "Israel: Eisenkot inclui dois ministros ultraortodoxos no governo e pode suceder a Netanyahu esta quinta-feira",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/eisenkot-inclui-dois-ministros-ultraortodoxos-no-governo-e-pode-suceder-a-netanyahu-esta-quinta-feira"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 664,
+   "antigas": 663,
    "sem_categoria": 0,
-   "aceites": 36,
-   "mais_recente": "2026-12-10T09:18+00:00"
+   "aceites": 37,
+   "mais_recente": "2026-12-10T10:55+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
@@ -359,7 +327,7 @@
    "antigas": 603,
    "sem_categoria": 29,
    "aceites": 68,
-   "mais_recente": "2026-12-10T08:56+00:00",
+   "mais_recente": "2026-12-10T10:57+00:00",
    "motivos": {
     "outro país": 28,
     "endereço": 1
@@ -396,38 +364,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 30,
-   "aceites": 20,
-   "mais_recente": "2026-12-10T09:52+00:00",
+   "sem_categoria": 32,
+   "aceites": 18,
+   "mais_recente": "2026-12-10T10:58+00:00",
    "motivos": {
-    "outro país": 19,
-    "sem palavras de nenhuma categoria": 11
+    "sem palavras de nenhuma categoria": 9,
+    "outro país": 23
    },
    "exemplos_fora": [
     {
-     "titulo": "\"Putin está a mostrar as suas condições de negociação e a dizer que é o inimigo que não quer ceder\"",
-     "motivo": "outro país: putin",
-     "link": "https://cnnportugal.iol.pt/videos/putin-esta-a-mostrar-as-suas-condicoes-de-negociacao-e-a-dizer-que-e-o-inimigo-que-nao-quer-ceder/6b1a70e10cf22114c912a94c"
+     "titulo": "Homem estéril desde criança começou a produz espermatozoides após transplante de testículos pioneiro",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/ciencia/transplante/homem-esteril-desde-crianca-comecou-a-produz-espermatozoides-apos-transplante-de-testiculos-pioneiro/20261210/6b1a85fe0cf2c0fc744b94b5"
     },
     {
-     "titulo": "\"Tenta-se dar uma ideia de transparência, mas nesta espécie de conversas em família Vladimir Putin tem tudo sob controlo\"",
-     "motivo": "outro país: putin",
-     "link": "https://cnnportugal.iol.pt/videos/tenta-se-dar-uma-ideia-de-transparencia-mas-nesta-especie-de-conversas-em-familia-vladimir-putin-tem-tudo-sob-controlo/6b1a71a40cf22114c912a94e"
+     "titulo": "Exército israelita mata menino de 3 anos a tiro em Gaza",
+     "motivo": "outro país: israelita",
+     "link": "https://cnnportugal.iol.pt/israel/palestina/exercito-israelita-mata-menino-de-3-anos-a-tiro-em-gaza/20261210/6b1a83e10cf22114c912a9f2"
     },
     {
-     "titulo": "\"Há uma tentativa de Putin de vender uma imagem de estabilidade e também de se vitimizar relativamente àquilo que a Europa e a NATO estarão ",
+     "titulo": "\"Putin conseguiu erradicar qualquer tipo de contestação interna. Houve um silenciamento\"",
      "motivo": "outro país: putin",
-     "link": "https://cnnportugal.iol.pt/videos/ha-uma-tentativa-de-putin-de-vender-uma-imagem-de-estabilidade-e-tambem-de-se-vitimizar-relativamente-aquilo-que-a-europa-e-a-nato-estarao-a-fazer/6b1a745d0cf294b9345ed5ef"
+     "link": "https://cnnportugal.iol.pt/videos/putin-conseguiu-erradicar-qualquer-tipo-de-contestacao-interna-houve-um-silenciamento/6b1a74e30cf294b9345ed5f0"
     },
     {
-     "titulo": "Zelensky já está \"a falar para os democratas e para o novo ciclo político nos EUA\"",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/zelensky-ja-esta-a-falar-para-os-democratas-e-para-o-novo-ciclo-politico-nos-eua/6b1a62d10cf29f111c0f655b"
+     "titulo": "Um centro comercial, um jardim de infância, casas e carros: a destruição depois de uma noite de ataques em Chernihiv",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/um-centro-comercial-um-jardim-de-infancia-casas-e-carros-a-destruicao-depois-de-uma-noite-de-ataques-em-chernihiv/6b1a7a3a0cf29f111c0f6597"
     },
     {
-     "titulo": "\"Não se vislumbra uma solução pacífica\" para o conflito, mas Putin vai tentar \"exortar a sua liderança política e mostrar união e coesão nac",
+     "titulo": "\"Tomaremos as medidas necessárias\": Putin responde à ameaça europeia a Kaliningrado",
      "motivo": "outro país: putin",
-     "link": "https://cnnportugal.iol.pt/videos/nao-se-vislumbra-uma-solucao-pacifica-para-o-conflito-mas-putin-vai-tentar-exortar-a-sua-lideranca-politica-e-mostrar-uniao-e-coesao-nacional/6b1a56000cf294b9345ed5b1"
+     "link": "https://cnnportugal.iol.pt/videos/tomaremos-as-medidas-necessarias-putin-responde-a-ameaca-europeia-a-kaliningrado/6b1a7c350cf294b9345ed60a"
     }
    ]
   }
