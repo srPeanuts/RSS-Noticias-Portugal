@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T15:01+00:00",
+ "atualizado": "2026-12-10T18:01+00:00",
  "hoje": "2026-12-10",
  "dias": [
   "2026-11-10",
@@ -43,9 +43,9 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 32,
-  "https://www.noticiasaominuto.com/rss/politica": 700,
-  "https://www.noticiasaominuto.com/rss/economia": 700,
+  "https://www.dn.pt/feed": 28,
+  "https://www.noticiasaominuto.com/rss/politica": 490,
+  "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
  "diagnostico": {
@@ -53,23 +53,37 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-10T14:45+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-10T16:59+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 1,
-    "outro país": 1
+    "secção do jornal": 5
    },
    "exemplos_fora": [
     {
-     "titulo": "Agora é que o Mouchão 2018 está top (também provámos os históricos 1974 e 1990)",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/10/terroir/noticia/mouchao-2018-top-tambem-provamos-historicos-1974-1990-2197482"
+     "titulo": "Do clássico ao salgado, panetone artesanal de brasileiros conquista Portugal",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.publico.pt/2026/12/10/publico-brasil/noticia/classico-salgado-panetone-artesanal-brasileiros-conquista-portugal-2197800"
     },
     {
-     "titulo": "Inteligência artificial marca “nova era” militar e a Europa deve ter “autonomia estratégica”, alerta Macron",
-     "motivo": "outro país: macron",
-     "link": "https://www.publico.pt/2026/12/10/mundo/noticia/inteligencia-artificial-marca-nova-militar-europa-autonomia-estrategica-alerta-macron-2197831"
+     "titulo": "Norm vendeu cerca de 30 mil cuecas menstruais em três anos e projecta internacionalização",
+     "motivo": "secção do jornal: moda",
+     "link": "https://www.publico.pt/2026/12/10/impar/noticia/norm-vendeu-cerca-30-mil-cuecas-menstruais-tres-anos-projecta-internacionalizacao-2197686"
+    },
+    {
+     "titulo": "Festival da Canção 2027 revela 16 canções. Uma delas já disse que não vai à Eurovisão",
+     "motivo": "secção do jornal: televisao",
+     "link": "https://www.publico.pt/2026/12/10/culturaipsilon/noticia/festival-cancao-2027-revela-16-concorrentes-2197856"
+    },
+    {
+     "titulo": "A pressa para vender a TAP e a demora a cair a ficha no jogo online",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/10/politica/noticia/pressa-vender-tap-demora-cair-ficha-jogo-online-2197827"
+    },
+    {
+     "titulo": "Margot Robbie e Jacob Elordi entre os anfitriões do próximo Met Gala",
+     "motivo": "secção do jornal: moda",
+     "link": "https://www.publico.pt/2026/12/10/impar/noticia/margot-robbie-jacob-elordi-anfitrioes-proximo-met-gala-2197854"
     }
    ]
   },
@@ -77,15 +91,25 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 17,
-   "aceites": 33,
-   "mais_recente": "2026-12-10T14:40+00:00",
+   "sem_categoria": 10,
+   "aceites": 40,
+   "mais_recente": "2026-12-10T17:30+00:00",
    "motivos": {
-    "secção do jornal": 8,
     "outro país": 2,
-    "sem palavras de nenhuma categoria": 7
+    "secção do jornal": 5,
+    "sem palavras de nenhuma categoria": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "João Lourenço e a tentação de imitar o “modelo Putin” em Angola",
+     "motivo": "outro país: putin",
+     "link": "https://expresso.pt/internacional/palop/angola/2026-12-10-joao-lourenco-e-a-tentacao-de-imitar-o-modelo-putin-em-angola-930f0afa"
+    },
+    {
+     "titulo": "Putin ordena a fortificação de Kaliningrado e ameaça a Europa: “Temos mais potencial nuclear do que toda a NATO”",
+     "motivo": "secção do jornal: russia",
+     "link": "https://expresso.pt/russia/2026-12-10-putin-ordena-a-fortificacao-de-kaliningrado-e-ameaca-a-europa-temos-mais-potencial-nuclear-do-que-toda-a-nato-7248a349"
+    },
     {
      "titulo": "Miguel Guilherme não gosta muito de contos, mas anda rendido a Clarice Lispector: “É daquelas autoras que fica para sempre”",
      "motivo": "secção do jornal: video",
@@ -100,28 +124,18 @@
      "titulo": "Presentes de Natal: da mesa à estante, mais de 30 ideias para uma surpresa inesquecível",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/revista/vicios/2026-12-10-presentes-de-natal-da-mesa-a-estante-mais-de-30-ideias-para-uma-surpresa-inesquecivel-59f01295"
-    },
-    {
-     "titulo": "Inimigo Público. Jovens cometem crimes para assegurar T0 com tudo incluído no centro de Lisboa: a cela da prisão",
-     "motivo": "secção do jornal: inimigo publico",
-     "link": "https://expresso.pt/inimigo-publico/2026-12-10-inimigo-publico.-jovens-cometem-crimes-para-assegurar-t0-com-tudo-incluido-no-centro-de-lisboa-a-cela-da-prisao-0e821bd2"
-    },
-    {
-     "titulo": "Alunos preparam-se para explorar os desafios de viver fora da Terra",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/expressinho/2026-12-10-alunos-preparam-se-para-explorar-os-desafios-de-viver-fora-da-terra-00d1d22b"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 32,
-   "sem_categoria": 5,
-   "aceites": 13,
-   "mais_recente": "2026-12-10T13:33+00:00",
+   "antigas": 31,
+   "sem_categoria": 4,
+   "aceites": 15,
+   "mais_recente": "2026-12-10T17:19+00:00",
    "motivos": {
-    "secção do jornal": 5
+    "secção do jornal": 4
    },
    "exemplos_fora": [
     {
@@ -137,27 +151,22 @@
     {
      "titulo": "Zelensky sobre Trump: EUA \"não querem\" vitória da Ucrânia",
      "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/zelensky-sobre-trump-eua-nao-querem-vitoria-da-ucrania_n1784258"
+     "link": "https://www.rtp.pt/noticias/guerra-na-ucrania/zelensky-sobre-trump-eua-nao-querem-vitoria-da-ucrania_n1784258"
     },
     {
      "titulo": "Pirataria informática. Anthropic restringe novos modelos de IA",
      "motivo": "secção do jornal: mundo",
      "link": "https://www.rtp.pt/noticias/mundo/pirataria-informatica-anthropic-restringe-novos-modelos-de-ia_n1784223"
-    },
-    {
-     "titulo": "Ministra do Ambiente defende que partilha de recursos de água entre países tem de ser melhor coordenada",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/ministra-do-ambiente-defende-que-partilha-de-recursos-de-agua-entre-paises-tem-de-ser-melhor-coordenada_n1784134"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 5,
+   "antigas": 3,
    "sem_categoria": 15,
-   "aceites": 30,
-   "mais_recente": "2026-12-10T14:31+00:00",
+   "aceites": 32,
+   "mais_recente": "2026-12-10T15:35+00:00",
    "motivos": {
     "outro país": 15
    },
@@ -195,15 +204,15 @@
    "antigas": 0,
    "sem_categoria": 0,
    "aceites": 50,
-   "mais_recente": "2026-12-10T14:35+00:00"
+   "mais_recente": "2026-12-10T17:47+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 37,
+   "antigas": 35,
    "sem_categoria": 1,
-   "aceites": 12,
-   "mais_recente": "2026-12-10T12:28+00:00",
+   "aceites": 14,
+   "mais_recente": "2026-12-10T16:54+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -219,13 +228,29 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-10T14:36+00:00",
+   "sem_categoria": 5,
+   "aceites": 15,
+   "mais_recente": "2026-12-10T17:25+00:00",
    "motivos": {
-    "outro país": 3
+    "outro país": 4,
+    "título": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Petróleo avança entre subida dos juros da Fed e novos ataques no Médio Oriente",
+     "motivo": "outro país: medio oriente",
+     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-investidores-a-reagiram-as-taxas-de-juro-da-fed"
+    },
+    {
+     "titulo": "MPLA escolhe Manuel Homem para candidato a Presidente da República de Angola",
+     "motivo": "outro país: angola",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/mpla-escolhe-manuel-homem-para-candidato-a-presidente-da-republica-de-angola"
+    },
+    {
+     "titulo": "Norte-americana Lenore volta à carga e quer a posição do \"Rei dos Frangos\" no Benfica",
+     "motivo": "título: benfica",
+     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/norte-americana-lenore-volta-a-carga-e-quer-a-posicao-do-rei-dos-frangos-no-benfica"
+    },
     {
      "titulo": "Merz lamenta adiamento de debate sobre orçamento comunitário",
      "motivo": "outro país: merz",
@@ -235,11 +260,6 @@
      "titulo": "Inflação nos EUA desacelera em novembro com alívio nos combustíveis e fixa-se em 3,7%",
      "motivo": "outro país: eua",
      "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/inflacao-nos-eua-desacelera-em-novembro-com-alivio-nos-combustiveis-e-fixa-se-em-3-7"
-    },
-    {
-     "titulo": "Europa converge com os EUA nas insolvências, mas falhar continua a ser estigma",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/economia/justica/lex/detalhe/europa-converge-com-os-eua-nas-insolvencias-mas-falhar-continua-a-ser-estigma"
     }
    ]
   },
@@ -247,81 +267,85 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 9,
-   "mais_recente": "2026-12-10T14:59+00:00",
-   "motivos": {
-    "outro país": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "XTB prevê subidas de juros até meados de 2027 e petróleo entre 75 e 85 dólares com acordo entre EUA e Irão",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/xtb-preve-subidas-de-juros-ate-meados-de-2027-e-petroleo-entre-75-e-85-dolares-com-acordo-entre-eua-e-irao/"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 10,
+   "mais_recente": "2026-12-10T17:58+00:00"
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 32,
-   "antigas": 0,
-   "sem_categoria": 11,
-   "aceites": 21,
-   "mais_recente": "2026-12-10T14:24+00:00",
+   "recebidas": 28,
+   "antigas": 2,
+   "sem_categoria": 7,
+   "aceites": 19,
+   "mais_recente": "2026-12-10T17:34+00:00",
    "motivos": {
-    "secção Mundo, sem ligação a Portugal": 3,
-    "secção do jornal": 4,
     "outro país": 1,
-    "sem palavras de nenhuma categoria": 3
+    "secção do jornal": 5,
+    "secção Mundo, sem ligação a Portugal": 1
    },
    "exemplos_fora": [
-    {
-     "titulo": "CEO da Anthropic é a personalidade do ano da revista 'Time'",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://www.dn.pt/internacional/ceo-da-anthropic-a-personalidade-do-ano-da-revista-time"
-    },
-    {
-     "titulo": "Debate sobre próximo orçamento da UE adiado para janeiro a pedido de Sánchez",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/debate-sobre-prximo-oramento-da-ue-adiado-para-janeiro-a-pedido-de-snchez"
-    },
     {
      "titulo": "Bolsa americana deve subir até 22% no próximo ano. PSI não deve passar os 8,7%",
      "motivo": "outro país: americana",
      "link": "http://dinheirovivo.dn.pt/mercados/bolsa-americana-deve-subir-at-22-no-prximo-ano-psi-no-deve-passar-os-87"
     },
     {
-     "titulo": "Comissão Europeia aperta cerco a produtos perigosos de fora da UE com nova taxa de fiscalização",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://www.dn.pt/economia/comisso-europeia-aperta-cerco-a-produtos-perigosos-de-fora-da-ue-com-nova-taxa-de-fiscalizao"
+     "titulo": "Eisenkot: \"Israel precisa de uma nova liderança para encerrar o capítulo de 7 de Outubro\"",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/eisenkot-israel-precisa-de-uma-nova-liderana-para-encerrar-o-captulo-de-7-de-outubro"
     },
     {
-     "titulo": "Macron alerta que desenvolvimento da IA ​​abre uma nova etapa na história da guerra",
+     "titulo": "Manuel Homem será o candidato do MPLA à presidência de Angola em 2027",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/macron-alerta-que-desenvolvimento-da-ia-abre-uma-nova-etapa-na-histria-da-guerra"
+     "link": "https://www.dn.pt/internacional/manuel-homem-ser-o-candidato-do-mpla-presidncia-de-angola-em-2027"
+    },
+    {
+     "titulo": "Processo \"muito difícil\", diz Dani Alves após Supremo Tribunal espanhol confirmar absolvição",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/processo-muito-difcil-diz-dani-alves-aps-supremo-tribunal-espanhol-confirmar-absolvio"
+    },
+    {
+     "titulo": "Nobel da Paz Navi Pillay critica EUA e Rússia e lembra: \"Não pode haver paz sustentável sem justiça\"",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/nobel-da-paz-navi-pillay-critica-eua-e-rssia-e-lembra-no-pode-haver-paz-sustentvel-sem-justia"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 700,
-   "antigas": 659,
+   "recebidas": 490,
+   "antigas": 434,
    "sem_categoria": 0,
-   "aceites": 41,
-   "mais_recente": "2026-12-10T14:47+00:00"
+   "aceites": 56,
+   "mais_recente": "2026-12-10T17:45+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 700,
-   "antigas": 592,
-   "sem_categoria": 29,
-   "aceites": 79,
-   "mais_recente": "2026-12-10T14:47+00:00",
+   "recebidas": 490,
+   "antigas": 376,
+   "sem_categoria": 30,
+   "aceites": 84,
+   "mais_recente": "2026-12-10T17:49+00:00",
    "motivos": {
-    "outro país": 28,
+    "outro país": 29,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Bolsa de Nova Iorque em terreno negativo após divulgação da inflação",
+     "motivo": "outro país: nova iorque",
+     "link": "https://www.noticiasaominuto.com/economia/3097366/bolsa-de-nova-iorque-abre-em-terreno-negativo-apos-divulgacao-da-taxa-de-inflacao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Irão deixou de exportar petróleo por via marítima, diz FMI",
+     "motivo": "outro país: irao",
+     "link": "https://www.noticiasaominuto.com/economia/3097483/irao-deixou-de-exportar-petroleo-por-via-maritima-fmi#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Pedidos de subsídio de desemprego nos EUA sobem para 193.000",
+     "motivo": "outro país: eua",
+     "link": "https://www.noticiasaominuto.com/economia/3097471/pedidos-de-subsidio-de-desemprego-nos-eua-sobem-para-193000-na-semana-passada#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Inflação nos EUA sobe para 3,7% em novembro",
      "motivo": "outro país: eua",
@@ -331,21 +355,6 @@
      "titulo": "Bolsa de Tóquio fecha com Nikkei a ganhar 0,77%",
      "motivo": "outro país: toquio",
      "link": "https://www.noticiasaominuto.com/economia/3097061/bolsa-de-toquio-fecha-com-nikkei-a-ganhar-0-77#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Despesas com pessoal absorvem 61,2% dos custos do Estado moçambicano",
-     "motivo": "outro país: mocambicano",
-     "link": "https://www.noticiasaominuto.com/economia/3097052/despesas-com-pessoal-absorvem-61-2-dos-custos-do-estado-mocambicano-em-2027#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Macau e Hong Kong sobem taxas de juro pela segunda vez em três meses",
-     "motivo": "outro país: hong kong",
-     "link": "https://www.noticiasaominuto.com/economia/3097039/macau-e-hong-kong-sobem-taxas-de-juro-pela-segunda-vez-em-tres-meses#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Bolsa de Tóquio abre com Nikkei a ganhar 0,44%",
-     "motivo": "outro país: toquio",
-     "link": "https://www.noticiasaominuto.com/economia/3097019/bolsa-de-toquio-abre-com-nikkei-a-ganhar-0-44#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -353,38 +362,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 30,
-   "aceites": 20,
-   "mais_recente": "2026-12-10T14:47+00:00",
+   "sem_categoria": 27,
+   "aceites": 23,
+   "mais_recente": "2026-12-10T17:22+00:00",
    "motivos": {
-    "outro país": 17,
-    "sem palavras de nenhuma categoria": 13
+    "outro país": 11,
+    "sem palavras de nenhuma categoria": 16
    },
    "exemplos_fora": [
     {
-     "titulo": "Explosão em central nuclear da Rússia matou dois cientistas que trabalhavam em projeto militar",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/explosao-sarov/russia/explosao-em-central-nuclear-da-russia-matou-dois-cientistas-que-trabalhavam-em-projeto-militar/20261210/6b1ab7100cf2c0fc744b9548"
+     "titulo": "Putin vai \"reforçar\" defesa de Kaliningrado para travar \"qualquer plano\" de anexação. Zelensky fala em 40.000 soldados",
+     "motivo": "outro país: putin",
+     "link": "https://cnnportugal.iol.pt/putin/kaliningrado/putin-diz-que-vai-reforcar-defesa-de-kaliningrado-para-travar-qualquer-plano-de-anexacao-zelensky-fala-em-40-000-soldados/20261210/6b1adec30cf29f111c0f6733"
     },
     {
-     "titulo": "DGAV determina confinamento obrigatório das aves de capoeira face à gripe aviária",
+     "titulo": "Dario Amodei, CEO da Anthropic, eleito personalidade do ano pela revista Time",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/aves/gripe-das-aves/dgav-determina-confinamento-obrigatorio-das-aves-de-capoeira-face-a-gripe-aviaria/20261210/6b1ab75f0cf294b9345ed70f"
+     "link": "https://cnnportugal.iol.pt/dario-amodei/anthropic/dario-amodei-ceo-da-anthropic-eleito-personalidade-do-ano-pela-revista-time/20261210/6b1ada100cf2c0fc744b95bd"
     },
     {
-     "titulo": "CNN Portugal Summit: Cidades para Viver | A mobilidade como eixo central",
+     "titulo": "Gasóleo com forte descida para a semana, gasolina quase não mexe: estas são as previsões",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/cnn-portugal-summit-cidades-para-viver-a-mobilidade-como-eixo-central/6b1aae1d0cf22114c912aa84"
+     "link": "https://cnnportugal.iol.pt/gasoleo/queda-do-gasoleo/gasoleo-com-forte-descida-para-a-semana-gasolina-quase-nao-mexe-estas-sao-as-previsoes/20261210/6b1acf0c0cf2c0fc744b9599"
     },
     {
-     "titulo": "Esta é a árvore de Natal mais pequenina do mundo - e tem dedo português",
+     "titulo": "Ataque informático à EPAL acede a dados de trabalhadores e clientes",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/ciencia/braga/esta-e-a-arvore-de-natal-mais-pequenina-do-mundo-e-tem-dedo-portugues/20261210/6b1aae370cf294b9345ed6ff"
+     "link": "https://cnnportugal.iol.pt/epal/ciberataque/ataque-informatico-a-epal-acede-a-dados-de-trabalhadores-e-clientes/20261210/6b1acc1a0cf22114c912aae6"
     },
     {
-     "titulo": "Risco de pobreza sobe para 16,6% e agrava-se entre trabalhadores e famílias",
+     "titulo": "Escritor português Miguel d'Alte vence Prémio José Saramago 2026",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/pobreza/portugal/risco-de-pobreza-sobe-para-16-6-e-agrava-se-entre-trabalhadores-e-familias/20261210/6b1aab430cf2c0fc744b9535"
+     "link": "https://cnnportugal.iol.pt/miguel-d-alte/premio-jose-saramago/escritor-portugues-miguel-d-alte-vence-premio-jose-saramago-2026/20261210/6b1ac0d40cf29f111c0f66df"
     }
    ]
   }
