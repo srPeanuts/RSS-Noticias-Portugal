@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T10:01+00:00",
+ "atualizado": "2026-12-11T11:01+00:00",
  "hoje": "2026-12-11",
  "dias": [
   "2026-11-11",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 9,
+  "https://www.dn.pt/feed": 16,
   "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,28 +53,33 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-11T09:02+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-11T10:21+00:00",
    "motivos": {
-    "endereço": 1,
-    "sem palavras de nenhuma categoria": 2
+    "outro país": 1,
+    "secção do jornal": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "No Fundo, queremos que o papel passe à prática",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/11/desporto/opiniao/fundo-queremos-papel-passe-pratica-2197888"
+     "titulo": "Brasil cria reserva para jaguares com 45 mil hectares no Pantanal",
+     "motivo": "outro país: brasil",
+     "link": "https://www.publico.pt/2026/12/11/azul/noticia/brasil-cria-reserva-jaguares-45-mil-hectares-pantanal-2197938"
     },
     {
-     "titulo": "Álcool: o mito da moderação",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/11/ciencia/ensaio/alcool-mito-moderacao-2197698"
+     "titulo": "Parte de foguetão a reentrar na atmosfera criou fenómeno luminoso visível em Portugal",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/12/11/video/parte-foguetao-reentrar-atmosfera-criou-fenomeno-luminoso-visivel-portugal-20261211-101036"
     },
     {
-     "titulo": "“As sociedades continuam organizadas para vidas de há 50 anos”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/11/sociedade/entrevista/sociedades-continuam-organizadas-vidas-ha-50-anos-2197585"
+     "titulo": "Trump, agente honorário do FBI, pede força federal para 25 cidades e penas mais duras",
+     "motivo": "secção do jornal: eua",
+     "link": "https://www.publico.pt/2026/12/11/mundo/noticia/trump-agente-honorario-fbi-pede-forca-federal-25-cidades-penas-duras-2197931"
+    },
+    {
+     "titulo": "Esta garrafa portuguesa é tão resistente como uma garrafa de vinho, mas pesa menos 140g",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/12/11/video/garrafa-portuguesa-tao-resistente-garrafa-vinho-pesa-menos-140g-20261210-124903"
     }
    ]
   },
@@ -82,15 +87,25 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 17,
-   "aceites": 33,
-   "mais_recente": "2026-12-11T08:29+00:00",
+   "sem_categoria": 19,
+   "aceites": 31,
+   "mais_recente": "2026-12-11T10:01+00:00",
    "motivos": {
+    "sem palavras de nenhuma categoria": 9,
     "secção do jornal": 5,
-    "sem palavras de nenhuma categoria": 7,
     "outro país": 5
    },
    "exemplos_fora": [
+    {
+     "titulo": "Todos os concertos marcados para 2026 e 2027 em Portugal",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/agenda/2026-12-11-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea"
+    },
+    {
+     "titulo": "“Se eu morrer, o que acontece aos meus investimentos e como é que a minha mulher lhes pode aceder?”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/contas-poupanca/2026-12-11-se-eu-morrer-o-que-acontece-aos-meus-investimentos-e-como-e-que-a-minha-mulher-lhes-pode-aceder--24239c58"
+    },
     {
      "titulo": "Ataque russo com mísseis e drones provoca dois mortos em Kiev",
      "motivo": "secção do jornal: ucrania",
@@ -105,26 +120,16 @@
      "titulo": "Palavras Cruzadas nº 1620",
      "motivo": "secção do jornal: palavras cruzadas",
      "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-11-palavras-cruzadas-n-1620-2a15ff0d"
-    },
-    {
-     "titulo": "“Qualquer pessoa pode abrir um restaurante espanhol em qualquer canto do mundo e ser um sucesso. Porque é que um português não pode?”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/the-heart-and-hustle-of-portugal/2026-12-11-qualquer-pessoa-pode-abrir-um-restaurante-espanhol-em-qualquer-canto-do-mundo-e-ser-um-sucesso.-porque-e-que-um-portugues-nao-pode--d800f977"
-    },
-    {
-     "titulo": "Mr. Bifana: “Anyone can open a Spanish restaurant anywhere in the world and succeed. Why not Portuguese?”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/the-heart-and-hustle-of-portugal/2026-12-11-mr.-bifana-anyone-can-open-a-spanish-restaurant-anywhere-in-the-world-and-succeed.-why-not-portuguese--ab6cd304"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 27,
+   "antigas": 26,
    "sem_categoria": 3,
-   "aceites": 20,
-   "mais_recente": "2026-12-11T07:38+00:00",
+   "aceites": 21,
+   "mais_recente": "2026-12-11T10:55+00:00",
    "motivos": {
     "secção do jornal": 3
    },
@@ -152,7 +157,7 @@
    "antigas": 8,
    "sem_categoria": 12,
    "aceites": 30,
-   "mais_recente": "2026-12-11T09:21+00:00",
+   "mais_recente": "2026-12-11T10:55+00:00",
    "motivos": {
     "outro país": 12
    },
@@ -190,7 +195,7 @@
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 49,
-   "mais_recente": "2026-12-11T09:28+00:00",
+   "mais_recente": "2026-12-11T10:54+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -205,10 +210,10 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 32,
+   "antigas": 33,
    "sem_categoria": 1,
-   "aceites": 17,
-   "mais_recente": "2026-12-11T08:58+00:00",
+   "aceites": 16,
+   "mais_recente": "2026-12-11T10:29+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -226,7 +231,7 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 18,
-   "mais_recente": "2026-12-11T09:40+00:00",
+   "mais_recente": "2026-12-11T10:32+00:00",
    "motivos": {
     "endereço": 1,
     "outro país": 1
@@ -248,39 +253,59 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-11T10:00+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-11T10:51+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 1
+    "outro país": 2,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Teerão proíbe navegação no estreito de Ormuz de navios com escala em Israel",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/teerao-proibe-navegacao-no-estreito-de-ormuz-de-navios-com-escala-em-israel/"
+     "titulo": "Petróleo desce com saída de Netanyahu e com Congresso a colocar entraves à guerra",
+     "motivo": "outro país: netanyahu",
+     "link": "https://jornaleconomico.sapo.pt/noticias/petroleo-desce-com-saida-de-netanyahu/"
     },
     {
-     "titulo": "Pyongyang classifica desnuclearização como “inimiga” e critica reunião entre Seul e EUA",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/pyongyang-classifica-desnuclearizacao-como-inimiga-e-critica-reuniao-entre-seul-e-eua/"
+     "titulo": "China: chega ao fim a era de ouro do mercado de luxo",
+     "motivo": "outro país: china",
+     "link": "https://jornaleconomico.sapo.pt/noticias/china-chega-ao-fim-a-era-de-ouro-do-mercado-de-luxo/"
+    },
+    {
+     "titulo": "Europa: o que queremos construir? Ouça o podcast “Puxar pela Cabeça” com Henrique Burnay",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/europa-o-que-queremos-construir-ouca-o-podcast-puxar-pela-cabeca-com-henrique-burnay/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 9,
-   "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 6,
-   "mais_recente": "2026-12-11T09:39+00:00",
+   "recebidas": 16,
+   "antigas": 1,
+   "sem_categoria": 6,
+   "aceites": 9,
+   "mais_recente": "2026-12-11T10:39+00:00",
    "motivos": {
-    "secção do jornal": 1,
+    "secção do jornal": 4,
     "endereço": 1,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "China confirma presença de Xi Jinping na cimeira do G20 em Miami",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/china-confirma-presena-de-xi-jinping-na-cimeira-do-g20-em-miami"
+    },
+    {
+     "titulo": "Presidente da Colômbia anuncia quatro detenções e culpa dissidentes das FARC por ataque com drone",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/presidente-da-colmbia-anuncia-quatro-detenes-e-culpa-dissidentes-das-farc-por-ataque-com-drone"
+    },
+    {
+     "titulo": "Benjamin Netanyahu apela a protestos no sábado contra o novo governo de Israel",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/benjamin-netanyahu-apela-a-protestos-no-sbado-contra-o-novo-governo-de-israel"
+    },
     {
      "titulo": "Irão proíbe navegação no estreito de Ormuz de navios com escala em Israel",
      "motivo": "secção do jornal: internacional",
@@ -290,21 +315,16 @@
      "titulo": "Benfica e Liga reúnem-se esta sexta-feira após ação judicial contra centralização dos direitos televisivos",
      "motivo": "endereço: /desporto/",
      "link": "https://www.dn.pt/desporto/benfica-e-liga-renem-se-esta-sexta-feira-aps-ao-judicial-contra-centralizao-dos-direitos-televisivos"
-    },
-    {
-     "titulo": "Plataforma gratuita ajuda brasileiros a descobrir onde nasceram seus antepassados portugueses",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://dnbrasil.dn.pt/plataforma-gratuita-ajuda-brasileiros-a-descobrir-onde-nasceram-seus-antepassados-portugueses"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 416,
+   "antigas": 414,
    "sem_categoria": 0,
-   "aceites": 74,
-   "mais_recente": "2026-12-10T22:27+00:00"
+   "aceites": 76,
+   "mais_recente": "2026-12-11T10:43+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
@@ -312,7 +332,7 @@
    "antigas": 376,
    "sem_categoria": 29,
    "aceites": 85,
-   "mais_recente": "2026-12-11T09:47+00:00",
+   "mais_recente": "2026-12-11T10:43+00:00",
    "motivos": {
     "outro país": 28,
     "endereço": 1
@@ -349,39 +369,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 29,
-   "aceites": 21,
-   "mais_recente": "2026-12-11T09:46+00:00",
+   "sem_categoria": 22,
+   "aceites": 28,
+   "mais_recente": "2026-12-11T10:46+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 15,
-    "outro país": 13,
-    "título": 1
+    "sem palavras de nenhuma categoria": 13,
+    "outro país": 9
    },
    "exemplos_fora": [
     {
-     "titulo": "Conselho da Europa pede mais determinação a Portugal nas medidas anticorrupção",
+     "titulo": "\"O nosso problema não é se estamos a construir muito ou pouco, mas sim a ausência de oferta acessível\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/corrupcao/conselho-da-europa/conselho-da-europa-pede-mais-determinacao-a-portugal-nas-medidas-anticorrupcao/20261211/6b1bc0230cf22114c912abb9"
+     "link": "https://cnnportugal.iol.pt/videos/o-nosso-problema-nao-e-se-estamos-a-construir-muito-ou-pouco-mas-sim-a-ausencia-de-oferta-acessivel/6b1bc18c0cf29f111c0f67e4"
     },
     {
-     "titulo": "Morreu o macaco Punch",
+     "titulo": "\"A quantidade de procura ainda não atingiu um nível que colocasse a construção numa pressão de resposta que não entregasse\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/punch/macaco-punch/morreu-o-macaco-punch/20261211/6b1bbbd00cf22114c912abb2"
+     "link": "https://cnnportugal.iol.pt/videos/a-quantidade-de-procura-ainda-nao-atingiu-um-nivel-que-colocasse-a-construcao-numa-pressao-de-resposta-que-nao-entregasse/6b1bc55a0cf294b9345ed82b"
     },
     {
-     "titulo": "\"O nosso dever é promover a unidade entre o povo\", diz Gadi Eisenkot na sua primeira ação como primeiro-ministro de Israel",
+     "titulo": "Problemas no comércio e famílias separadas entre dois países: crise na fronteira entre Estónia e Rússia deixa cidadãos \"absolutamente desesp",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/videos/problemas-no-comercio-e-familias-separadas-entre-dois-paises-crise-na-fronteira-entre-estonia-e-russia-deixa-cidadaos-absolutamente-desesperados/6b1bcb610cf294b9345ed836"
+    },
+    {
+     "titulo": "Governo de Israel é uma \"geringonçona\" que inclui \"partidos de direita, esquerda, centro, árabes e isto cria grandes dificuldades\"",
      "motivo": "outro país: israel",
-     "link": "https://cnnportugal.iol.pt/israel/gadi-eisenkot/o-nosso-dever-e-promover-a-unidade-entre-o-povo-diz-gadi-eisenkot-nas-suas-primeiras-acoes-como-primeiro-ministro-de-israel/20261211/6b1bb6cd0cf29f111c0f67d1"
+     "link": "https://cnnportugal.iol.pt/videos/governo-de-israel-e-uma-geringoncona-que-inclui-partidos-de-direita-esquerda-centro-arabes-e-isto-cria-grandes-dificuldades/6b1bd1330cf22114c912ac17"
     },
     {
-     "titulo": "Romance inédito do escritor John Le Carré descoberto em biblioteca de Oxford",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/john-le-carre/escritor/romance-inedito-do-escritor-john-le-carre-descoberto-em-biblioteca-de-oxford/20261211/6b1bb1de0cf22114c912abac"
-    },
-    {
-     "titulo": "Reforma pode deixar de ser uma saída abrupta: CES propõe transição gradual face ao envelhecimento da população",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/ces/reforma-gradual/reforma-pode-deixar-de-ser-uma-saida-abrupta-ces-propoe-transicao-gradual-face-ao-envelhecimento-da-populacao/20261211/6b1ba73a0cf294b9345ed80e"
+     "titulo": "Vox diz que acordo de governo em Espanha com o PP \"nem sequer está perto de estar redigido\"",
+     "motivo": "outro país: espanha",
+     "link": "https://cnnportugal.iol.pt/vox/partido-popular/vox-diz-que-acordo-de-governo-em-espanha-com-o-pp-nem-sequer-esta-perto-de-estar-redigido/20261211/6b1bd0cf0cf2c0fc744b96b1"
     }
    ]
   }
