@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T18:01+00:00",
+ "atualizado": "2026-12-11T22:01+00:00",
  "hoje": "2026-12-11",
  "dias": [
   "2026-11-11",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 24,
+  "https://www.dn.pt/feed": 19,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -55,31 +55,32 @@
    "antigas": 0,
    "sem_categoria": 4,
    "aceites": 6,
-   "mais_recente": "2026-12-11T16:54+00:00",
+   "mais_recente": "2026-12-11T21:28+00:00",
    "motivos": {
+    "secção do jornal": 2,
     "sem palavras de nenhuma categoria": 1,
-    "secção do jornal": 3
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Cigarros, vapes e tabaco aquecido devem ficar mais caros a partir de 2028",
+     "titulo": "No Escuro: Club Kid dá-nos “autorização para chorar”",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/12/11/video/escuro-club-kid-danos-autorizacao-chorar-20261211-174716"
+    },
+    {
+     "titulo": "Tiroteio em centro islâmico de Milwaukee pode ter feito várias vítimas",
+     "motivo": "secção do jornal: eua",
+     "link": "https://www.publico.pt/2026/12/11/mundo/noticia/tiroteio-centro-islamico-milwaukee-varias-vitimas-2198078"
+    },
+    {
+     "titulo": "Falha de segurança expõe dados pessoais de 500 mil passageiros da Ryanair",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/11/sociedade/noticia/cigarros-vapes-tabaco-aquecido-ficar-caros-partir-2028-2198029"
+     "link": "https://www.publico.pt/2026/12/11/enter/noticia/falha-seguranca-expoe-dados-pessoais-500-mil-passageiros-ryanair-2198077"
     },
     {
-     "titulo": "Passado um ano da nova liderança, Kering continua com dificuldades na Gucci",
-     "motivo": "secção do jornal: moda",
-     "link": "https://www.publico.pt/2026/12/11/impar/noticia/passado-ano-nova-lideranca-kering-continua-dificuldades-gucci-2197987"
-    },
-    {
-     "titulo": "General ucraniano condecorado morto em “atentado terrorista” em Kiev",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.publico.pt/2026/12/11/mundo/noticia/general-ucraniano-condecorado-morto-atentado-terrorista-kiev-2198022"
-    },
-    {
-     "titulo": "Confederação da Agricultura do Brasil vê riscos de Justiça vetar acordo Mercosul-UE",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.publico.pt/2026/12/11/publico-brasil/noticia/confederacao-agricultura-brasil-ve-riscos-justica-vetar-acordo-mercosulue-2197985"
+     "titulo": "Deputada espetou agulha num boneco com a sigla “AfD” no Parlamento alemão? Falso, vídeo é artificial",
+     "motivo": "outro país: alemao",
+     "link": "https://www.publico.pt/2026/12/11/mundo/noticia/deputada-espetou-agulha-boneco-sigla-afd-parlamento-alemao-falso-video-artificial-2198043"
     }
    ]
   },
@@ -87,49 +88,50 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 15,
-   "aceites": 35,
-   "mais_recente": "2026-12-11T17:29+00:00",
+   "sem_categoria": 13,
+   "aceites": 37,
+   "mais_recente": "2026-12-11T21:20+00:00",
    "motivos": {
-    "secção do jornal": 8,
-    "outro país": 1,
-    "sem palavras de nenhuma categoria": 6
+    "sem palavras de nenhuma categoria": 4,
+    "endereço": 1,
+    "secção do jornal": 7,
+    "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Dados de meio milhão de passageiros da Ryanair expostos por falha de segurança",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/seguranca/2026-12-11-dados-de-meio-milhao-de-passageiros-da-ryanair-expostos-por-falha-de-seguranca-cebb5cca"
+    },
+    {
+     "titulo": "Luís Marques Mendes é o novo presidente do Conselho Superior da Federação Portuguesa de Futebol",
+     "motivo": "endereço: /desporto/",
+     "link": "https://expresso.pt/desporto/2026-12-11-luis-marques-mendes-e-o-novo-presidente-do-conselho-superior-da-federacao-portuguesa-de-futebol-ca0aaaab"
+    },
+    {
+     "titulo": "Trump anuncia acordo com Putin para tréguas na Ucrânia em dezembro e janeiro",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://expresso.pt/guerra-ucrania/2026-12-11-trump-anuncia-acordo-com-putin-para-treguas-na-ucrania-em-dezembro-e-janeiro-b068e3cd"
+    },
+    {
+     "titulo": "Do abandono pela mãe ao peluche que o tornou famoso: a curta vida de Punch",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-11-do-abandono-pela-mae-ao-peluche-que-o-tornou-famoso-a-curta-vida-de-punch-7e0fe611"
+    },
     {
      "titulo": "Inimigo Público: Lagarde entre o Fórum Económico Mundial e ser presidente do Sporting",
      "motivo": "secção do jornal: inimigo publico",
      "link": "https://expresso.pt/inimigo-publico/2026-12-11-inimigo-publico-lagarde-entre-o-forum-economico-mundial-e-ser-presidente-do-sporting-d6d59681"
-    },
-    {
-     "titulo": "Unicef: oito décadas de resposta “a uma das necessidades mais cruéis e urgentes” em guerra: proteger as crianças",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-11-unicef-oito-decadas-de-resposta-a-uma-das-necessidades-mais-crueis-e-urgentes-em-guerra-proteger-as-criancas-63870a0b"
-    },
-    {
-     "titulo": "Explosão de automóvel no centro de Kiev provoca quatro mortos",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-11-explosao-de-automovel-no-centro-de-kiev-provoca-quatro-mortos-6eadb317"
-    },
-    {
-     "titulo": "Passaportes de líderes mundiais e celebridades expostos após falhas no controlo de fronteiras de seis países",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-11-passaportes-de-lideres-mundiais-e-celebridades-expostos-apos-falhas-no-controlo-de-fronteiras-de-seis-paises-707f909b"
-    },
-    {
-     "titulo": "Mais de 400 pessoas e um elefante mobilizados para capturar tigre que fugiu de jardim zoológico na Índia",
-     "motivo": "outro país: india",
-     "link": "https://expresso.pt/india/2026-12-11-mais-de-400-pessoas-e-um-elefante-mobilizados-para-capturar-tigre-que-fugiu-de-jardim-zoologico-na-india-39d5e8ef"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 21,
+   "antigas": 24,
    "sem_categoria": 2,
-   "aceites": 27,
-   "mais_recente": "2026-12-11T14:20+00:00",
+   "aceites": 24,
+   "mais_recente": "2026-12-11T19:03+00:00",
    "motivos": {
     "secção do jornal": 2
    },
@@ -149,12 +151,12 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 5,
-   "sem_categoria": 12,
-   "aceites": 33,
-   "mais_recente": "2026-12-11T16:40+00:00",
+   "antigas": 9,
+   "sem_categoria": 11,
+   "aceites": 30,
+   "mais_recente": "2026-12-11T19:13+00:00",
    "motivos": {
-    "outro país": 12
+    "outro país": 11
    },
    "exemplos_fora": [
     {
@@ -190,7 +192,7 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 48,
-   "mais_recente": "2026-12-11T16:12+00:00",
+   "mais_recente": "2026-12-11T21:52+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -210,31 +212,38 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 34,
+   "antigas": 35,
    "sem_categoria": 0,
-   "aceites": 16,
-   "mais_recente": "2026-12-11T17:31+00:00"
+   "aceites": 15,
+   "mais_recente": "2026-12-11T21:13+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 18,
-   "mais_recente": "2026-12-11T17:23+00:00",
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-11T21:39+00:00",
    "motivos": {
-    "secção do jornal": 2
+    "título": 1,
+    "outro país": 1,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Taxa sobre lucros das petrolíferas e o \"imposto Sarmento\". Veja o programa Negócios no canal NOW",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/taxa-sobre-lucros-das-petroliferas-e-o-imposto-sarmento-veja-o-programa-negocios-no-canal-now"
+     "titulo": "Marques Mendes vai presidir ao Conselho Superior da Federação Portuguesa de Futebol",
+     "motivo": "título: futebol",
+     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/marques-mendes-vai-presidir-ao-conselho-superior-da-federacao-portuguesa-de-futebol"
     },
     {
-     "titulo": "\"O nosso dever é promover a unidade entre o povo\": Eisenkot visita Muro das Lamentações após tomada de posse",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/o-nosso-dever-e-promover-a-unidade-entre-o-povo-eisenkot-visita-muro-das-lamentacoes-apos-tomada-de-posse"
+     "titulo": "Netflix paga mais de 3 mil milhões de euros para garantir transmissão dos próximos dois Mundiais nos EUA",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/netflix-paga-mais-de-3-mil-milhoes-de-euros-para-garantir-transmissao-dos-proximos-dois-mundiais-nos-eua"
+    },
+    {
+     "titulo": "Trump diz que Putin concordou com dois cessar-fogos na quadra festiva",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/trump-diz-que-putin-concordou-com-dois-cessar-fogos-na-quadra-festiva"
     }
    ]
   },
@@ -242,99 +251,82 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-11T17:34+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-11T21:32+00:00",
    "motivos": {
-    "outro país": 2,
-    "secção do jornal": 3
+    "outro país": 1,
+    "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Trump diz que Putin concordou com cessar-fogo no Natal e Ano Novo e troca de prisioneiros na Ucrânia",
-     "motivo": "outro país: trump",
-     "link": "https://jornaleconomico.sapo.pt/noticias/trump-diz-que-putin-concordou-com-cessar-fogo-no-natal-e-ano-novo-e-troca-de-prisioneiros-na-ucrania/"
+     "titulo": "Moçambique e Egito relançam cooperação económica após 16 anos e preparam novos acordos",
+     "motivo": "outro país: mocambique",
+     "link": "https://jornaleconomico.sapo.pt/noticias/mocambique-e-egito-relancam-cooperacao-economica-apos-16-anos-e-preparam-novos-acordos/"
     },
     {
-     "titulo": "Trump pressiona líderes de Cuba a aceitar exílio na Turquia sob ameaça de intervenção militar",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/trump-pressiona-lideres-de-cuba/"
-    },
-    {
-     "titulo": "Japão pretende elevar despesas com Defesa para 3% do PIB até 2032",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/japao-pretende-elevar-despesas-com-defesa-para-3-do-pib-ate-2032/"
-    },
-    {
-     "titulo": "“A Arte da Guerra”: “Em Israel temos a direita, a direita e a direita”",
-     "motivo": "outro país: israel",
-     "link": "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-em-israel-temos-a-direita-a-direita-e-a-direita/"
-    },
-    {
-     "titulo": "Montenegro diz que fechará todos os capítulos este ano para aderir à UE em 2028",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/montenegro-diz-que-fechara-todos-os-capitulos-este-ano-para-aderir-a-ue-em-2028/"
+     "titulo": "MB Way e Sporting CP lançam edição limitada de porta-chaves para pagamentos contactless",
+     "motivo": "título: sporting",
+     "link": "https://jornaleconomico.sapo.pt/noticias/mb-way-e-sporting-cp-lancam-edicao-limitada-de-porta-chaves-para-pagamentos-contactless/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 24,
-   "antigas": 1,
+   "recebidas": 19,
+   "antigas": 0,
    "sem_categoria": 6,
-   "aceites": 17,
-   "mais_recente": "2026-12-11T17:23+00:00",
+   "aceites": 13,
+   "mais_recente": "2026-12-11T21:21+00:00",
    "motivos": {
-    "secção Mundo, sem ligação a Portugal": 1,
-    "endereço": 3,
-    "sem palavras de nenhuma categoria": 1,
-    "secção do jornal": 1
+    "secção do jornal": 5,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Líderes mundiais, estrelas de Hollywood e membros da realeza entre as personalidades com dados expostos",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://www.dn.pt/sociedade/lderes-mundiais-estrelas-de-hollywood-e-membros-da-realeza-entre-as-personalidades-com-dados-expostos"
-    },
-    {
-     "titulo": "The Best passa a ser 'online'. FIFA adia cerimónia de entrega de prémios para 2027",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/the-best-passa-a-ser-online-fifa-adia-cerimnia-de-entrega-de-prmios-para-2027"
-    },
-    {
-     "titulo": "Entrevista a João Massano: Bastonário da Ordem dos Advogados",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.dn.pt/videos-dn/entrevista-a-joao-massano-bastonario-da-ordem-dos-advogados"
-    },
-    {
-     "titulo": "Liga cancela reunião com Benfica e assume guerra em tribunal: \"A questão encontra-se em sede judicial\"",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/liga-cancela-reunio-com-benfica-e-assume-guerra-em-tribunal-a-questo-encontra-se-em-sede-judicial"
-    },
-    {
-     "titulo": "Japão instala mísseis de longo alcance perto da Rússia. \"Totalmente inaceitável\", diz Moscovo",
+     "titulo": "Tiroteio num centro islâmico nos EUA faz dois mortos, incluindo o suspeito de ser o atirador",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/japo-instala-msseis-de-longo-alcance-perto-da-rssia-totalmente-inaceitvel-diz-moscovo"
+     "link": "https://www.dn.pt/internacional/tiroteio-num-centro-islmico-nos-eua-faz-dois-mortos-incluindo-o-suspeito-de-ser-o-atirador"
+    },
+    {
+     "titulo": "Meio milhão de passageiros da Ryanair afetados em \"violação de dados\" de prestador externo",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/meio-milho-de-passageiros-da-ryanair-afetados-em-violao-de-dados-de-prestador-externo"
+    },
+    {
+     "titulo": "Marques Mendes escolhido para presidir ao Conselho Superior da Federação Portuguesa de Futebol",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/marques-mendes-escolhido-para-presidir-ao-conselho-superior-da-federao-portuguesa-de-futebol"
+    },
+    {
+     "titulo": "Carro-bomba mata general ucraniano em Kiev num dia marcado por 25 mortos em ataques a autocarros em Zaporíjia",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/carro-bomba-mata-general-ucraniano-em-kiev-num-dia-marcado-por-25-mortos-em-ataques-a-autocarros-em-zaporjia"
+    },
+    {
+     "titulo": "Após conversa telefónica, Trump diz que Putin concordou com dois cessar-fogos na quadra festiva",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/aps-conversa-telefnica-trump-diz-que-putin-concordou-com-dois-cessar-fogos-na-quadra-festiva"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 628,
+   "antigas": 631,
    "sem_categoria": 0,
-   "aceites": 72,
-   "mais_recente": "2026-12-11T17:53+00:00"
+   "aceites": 69,
+   "mais_recente": "2026-12-11T19:12+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 587,
-   "sem_categoria": 29,
-   "aceites": 84,
-   "mais_recente": "2026-12-11T17:19+00:00",
+   "antigas": 601,
+   "sem_categoria": 22,
+   "aceites": 77,
+   "mais_recente": "2026-12-11T21:05+00:00",
    "motivos": {
-    "outro país": 29
+    "outro país": 22
    },
    "exemplos_fora": [
     {
@@ -368,38 +360,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 21,
-   "aceites": 29,
-   "mais_recente": "2026-12-11T17:50+00:00",
+   "sem_categoria": 13,
+   "aceites": 37,
+   "mais_recente": "2026-12-11T21:59+00:00",
    "motivos": {
     "outro país": 7,
-    "sem palavras de nenhuma categoria": 14
+    "sem palavras de nenhuma categoria": 6
    },
    "exemplos_fora": [
     {
-     "titulo": "O primeiro dia de um gabinete diferente: estes são os desafios do novo governo de Israel",
-     "motivo": "outro país: israel",
-     "link": "https://cnnportugal.iol.pt/gadi-eisenkot/primeiro-ministro-de-israel/o-primeiro-dia-de-um-gabinete-diferente-estes-sao-os-desafios-do-novo-governo-de-israel/20261211/6b1c3531d34e442fdd39f011"
+     "titulo": "Criança que assistiu ao homicídio da mãe pelo irmão vai viver com a avó paterna no Brasil",
+     "motivo": "outro país: brasil",
+     "link": "https://cnnportugal.iol.pt/tribunal-de-cascais/crianca-homicidio-mae/crianca-que-assistiu-ao-homicidio-da-mae-pelo-irmao-vai-viver-com-a-avo-paterna-no-brasil/20261211/6b1c72440cf294b9345ed9ec"
     },
     {
-     "titulo": "Blockchain e a confiança nas transações digitais em debate",
+     "titulo": "Proposta de cessar-fogo \"não muda nada no essencial, mas interessa a Putin e a Trump\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/proposta-de-cessar-fogo-nao-muda-nada-no-essencial-mas-interessa-a-putin-e-a-trump/6b1c4c540cf2c0fc744b97ec"
+    },
+    {
+     "titulo": "\"Estamos a assistir à infiltração de centenas de elementos dentro do território ucraniano\"",
+     "motivo": "outro país: ucraniano",
+     "link": "https://cnnportugal.iol.pt/videos/estamos-a-assistir-a-infiltracao-de-centenas-de-elementos-dentro-do-territorio-ucraniano/6b1c4aef0cf294b9345ed9c6"
+    },
+    {
+     "titulo": "Luís Marques Mendes vai ter cargo na FPF",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/cnn-portugal/patrocinado/blockchain-e-a-confianca-nas-transacoes-digitais-em-debate/20261211/6b1c2a57d34e442fdd39ef8e"
+     "link": "https://cnnportugal.iol.pt/luis-marques-mendes/conselho-superior-fpf/luis-marques-mendes-vai-ter-cargo-na-fpf/20261211/6b1c4d4b0cf2c0fc744b97ee"
     },
     {
-     "titulo": "Casas sem condições, com falta de água e de luz: não é só preço das casas que preocupa a população",
+     "titulo": "\"Bruno Nunes põe a hipótese de haver uma falsificação da sua assinatura\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/casas-sem-condicoes-com-falta-de-agua-e-de-luz-nao-e-so-preco-das-casas-que-preocupa-a-populacao/6b1c12e40cf29f111c0f68c6"
-    },
-    {
-     "titulo": "\"Zelensky sente que lhe falta um escudo de proteção\", que \"tem sido retardado\" pelos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/zelensky-sente-que-lhe-falta-um-escudo-de-protecao-que-tem-sido-retardado-pelos-eua/6b1c12a20cf294b9345ed90e"
-    },
-    {
-     "titulo": "\"Vivemos numa situação muito precária\" no Bairro da Penajóia, que \"cresce todos os dias com autoconstrução\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/vivemos-numa-situacao-muito-precaria-no-bairro-da-penajoia-que-cresce-todos-os-dias-com-autoconstrucao/6b1bd6270cf294b9345ed88f"
+     "link": "https://cnnportugal.iol.pt/videos/bruno-nunes-poe-a-hipotese-de-haver-uma-falsificacao-da-sua-assinatura/6b1c43900cf22114c912ad2a"
     }
    ]
   }
