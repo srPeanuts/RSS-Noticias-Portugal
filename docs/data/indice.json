@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T09:01+00:00",
+ "atualizado": "2026-12-11T10:01+00:00",
  "hoje": "2026-12-11",
  "dias": [
   "2026-11-11",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 4,
+  "https://www.dn.pt/feed": 9,
   "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -55,20 +55,21 @@
    "antigas": 0,
    "sem_categoria": 3,
    "aceites": 7,
-   "mais_recente": "2026-12-11T07:30+00:00",
+   "mais_recente": "2026-12-11T09:02+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 3
+    "endereço": 1,
+    "sem palavras de nenhuma categoria": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "No Fundo, queremos que o papel passe à prática",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/11/desporto/opiniao/fundo-queremos-papel-passe-pratica-2197888"
+    },
     {
      "titulo": "Álcool: o mito da moderação",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://www.publico.pt/2026/12/11/ciencia/ensaio/alcool-mito-moderacao-2197698"
-    },
-    {
-     "titulo": "CES propõe entrada gradual na reforma para responder ao envelhecimento",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/11/sociedade/noticia/ces-propoe-entrada-gradual-reforma-responder-envelhecimento-2197606"
     },
     {
      "titulo": "“As sociedades continuam organizadas para vidas de há 50 anos”",
@@ -120,12 +121,12 @@
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 26,
-   "sem_categoria": 4,
+   "antigas": 27,
+   "sem_categoria": 3,
    "aceites": 20,
    "mais_recente": "2026-12-11T07:38+00:00",
    "motivos": {
-    "secção do jornal": 4
+    "secção do jornal": 3
    },
    "exemplos_fora": [
     {
@@ -142,21 +143,16 @@
      "titulo": "Zelensky sobre Trump: EUA \"não querem\" vitória da Ucrânia",
      "motivo": "secção do jornal: mundo",
      "link": "https://www.rtp.pt/noticias/mundo/zelensky-sobre-trump-eua-nao-querem-vitoria-da-ucrania_n1784258"
-    },
-    {
-     "titulo": "Pirataria informática. Anthropic restringe novos modelos de IA",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/pirataria-informatica-anthropic-restringe-novos-modelos-de-ia_n1784223"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 9,
+   "antigas": 8,
    "sem_categoria": 12,
-   "aceites": 29,
-   "mais_recente": "2026-12-11T08:07+00:00",
+   "aceites": 30,
+   "mais_recente": "2026-12-11T09:21+00:00",
    "motivos": {
     "outro país": 12
    },
@@ -192,9 +188,19 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 50,
-   "mais_recente": "2026-12-11T07:58+00:00"
+   "sem_categoria": 1,
+   "aceites": 49,
+   "mais_recente": "2026-12-11T09:28+00:00",
+   "motivos": {
+    "outro país": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "\"VOLT\". Russo detido em operação contra alegada fraude na mobilidade elétrica",
+     "motivo": "outro país: russo",
+     "link": "https://www.rtp.pt/noticias/pais/volt-russo-detido-em-operacao-contra-alegada-fraude-na-mobilidade-eletrica_n1784762"
+    }
+   ]
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -220,7 +226,7 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 18,
-   "mais_recente": "2026-12-11T08:21+00:00",
+   "mais_recente": "2026-12-11T09:40+00:00",
    "motivos": {
     "endereço": 1,
     "outro país": 1
@@ -242,12 +248,12 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-11T08:29+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-11T10:00+00:00",
    "motivos": {
     "secção do jornal": 1,
-    "outro país": 2
+    "outro país": 1
    },
    "exemplos_fora": [
     {
@@ -259,26 +265,27 @@
      "titulo": "Pyongyang classifica desnuclearização como “inimiga” e critica reunião entre Seul e EUA",
      "motivo": "outro país: eua",
      "link": "https://jornaleconomico.sapo.pt/noticias/pyongyang-classifica-desnuclearizacao-como-inimiga-e-critica-reuniao-entre-seul-e-eua/"
-    },
-    {
-     "titulo": "China ameaça com represálias se EUA impuserem novas restrições aos ‘chips’ e à IA",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/china-ameaca-com-represalias-se-eua-impuserem-novas-restricoes-aos-chips-e-a-ia/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 4,
+   "recebidas": 9,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 2,
-   "mais_recente": "2026-12-11T08:53+00:00",
+   "sem_categoria": 3,
+   "aceites": 6,
+   "mais_recente": "2026-12-11T09:39+00:00",
    "motivos": {
+    "secção do jornal": 1,
     "endereço": 1,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Irão proíbe navegação no estreito de Ormuz de navios com escala em Israel",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/iro-probe-navegao-no-estreito-de-ormuz-de-navios-com-escala-em-israel"
+    },
     {
      "titulo": "Benfica e Liga reúnem-se esta sexta-feira após ação judicial contra centralização dos direitos televisivos",
      "motivo": "endereço: /desporto/",
@@ -302,15 +309,20 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 371,
-   "sem_categoria": 30,
-   "aceites": 89,
-   "mais_recente": "2026-12-11T08:45+00:00",
+   "antigas": 376,
+   "sem_categoria": 29,
+   "aceites": 85,
+   "mais_recente": "2026-12-11T09:47+00:00",
    "motivos": {
-    "outro país": 29,
+    "outro país": 28,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Bolsas europeias em forte baixa arrastadas por Nova Iorque e pela Ásia",
+     "motivo": "outro país: asia",
+     "link": "https://www.noticiasaominuto.com/economia/3097872/bolsas-europeias-em-forte-baixa-arrastadas-por-nova-iorque-e-pela-asia#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Produção de eletricidade em Moçambique aumentou 16,5% em nove meses",
      "motivo": "outro país: mocambique",
@@ -330,11 +342,6 @@
      "titulo": "Economia de Timor-Leste cresce 4% em 2026 e desacelera para 3,7% em 2027",
      "motivo": "outro país: timor",
      "link": "https://www.noticiasaominuto.com/economia/3097753/economia-de-timor-leste-cresce-4-em-2026-e-desacelera-para-3-7-em-2027-fmi#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Euro desce para 1,07 dólares após subida de juros nos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://www.noticiasaominuto.com/economia/3097561/euro-desce-para-1-07-dolares-apos-subida-de-juros-nos-eua#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -342,17 +349,27 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 30,
-   "aceites": 20,
-   "mais_recente": "2026-12-11T08:38+00:00",
+   "sem_categoria": 29,
+   "aceites": 21,
+   "mais_recente": "2026-12-11T09:46+00:00",
    "motivos": {
+    "sem palavras de nenhuma categoria": 15,
     "outro país": 13,
-    "sem palavras de nenhuma categoria": 16,
     "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "\"O nosso dever é promover a unidade entre o povo\", diz Gadi Eisenkot nas suas primeiras ações como primeiro-ministro de Israel",
+     "titulo": "Conselho da Europa pede mais determinação a Portugal nas medidas anticorrupção",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/corrupcao/conselho-da-europa/conselho-da-europa-pede-mais-determinacao-a-portugal-nas-medidas-anticorrupcao/20261211/6b1bc0230cf22114c912abb9"
+    },
+    {
+     "titulo": "Morreu o macaco Punch",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/punch/macaco-punch/morreu-o-macaco-punch/20261211/6b1bbbd00cf22114c912abb2"
+    },
+    {
+     "titulo": "\"O nosso dever é promover a unidade entre o povo\", diz Gadi Eisenkot na sua primeira ação como primeiro-ministro de Israel",
      "motivo": "outro país: israel",
      "link": "https://cnnportugal.iol.pt/israel/gadi-eisenkot/o-nosso-dever-e-promover-a-unidade-entre-o-povo-diz-gadi-eisenkot-nas-suas-primeiras-acoes-como-primeiro-ministro-de-israel/20261211/6b1bb6cd0cf29f111c0f67d1"
     },
@@ -365,16 +382,6 @@
      "titulo": "Reforma pode deixar de ser uma saída abrupta: CES propõe transição gradual face ao envelhecimento da população",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://cnnportugal.iol.pt/ces/reforma-gradual/reforma-pode-deixar-de-ser-uma-saida-abrupta-ces-propoe-transicao-gradual-face-ao-envelhecimento-da-populacao/20261211/6b1ba73a0cf294b9345ed80e"
-    },
-    {
-     "titulo": "\"As câmaras beneficiam brutalmente desta especulação\": casas devolutas são um \"puzzle\" para economistas",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/habitacao/imobiliario/as-camaras-beneficiam-brutalmente-desta-especulacao-casas-devolutas-sao-um-puzzle-para-economistas/20261211/6b129cc80cf294b9345ecc6b"
-    },
-    {
-     "titulo": "Brasil cria nova reserva para jaguares no Pantanal, com uma área superior à da Bélgica",
-     "motivo": "outro país: brasil",
-     "link": "https://cnnportugal.iol.pt/pantanal/brasil/brasil-cria-nova-reserva-para-jaguares-no-pantanal-com-uma-area-superior-a-da-belgica/20261211/6b1b9a480cf29f111c0f67c3"
     }
    ]
   }
