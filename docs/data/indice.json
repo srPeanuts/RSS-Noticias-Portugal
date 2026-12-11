@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T12:02+00:00",
+ "atualizado": "2026-12-11T15:01+00:00",
  "hoje": "2026-12-11",
  "dias": [
   "2026-11-11",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 25,
+  "https://www.dn.pt/feed": 26,
   "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,28 +53,33 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-11T11:02+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-11T13:52+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "outro país": 1
+    "outro país": 2,
+    "sem palavras de nenhuma categoria": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Jornalista russo do Novaya Gazetaa condenado a mais de cinco anos de reclusão em colónia penal",
-     "motivo": "secção do jornal: russia",
-     "link": "https://www.publico.pt/2026/12/11/mundo/noticia/jornalista-russo-novaya-gazetaa-condenado-cinco-anos-reclusao-colonia-penal-2197942"
+     "titulo": "Estado sai do capital dos CTT enquanto grupo espanhol se torna no maior accionista",
+     "motivo": "outro país: espanhol",
+     "link": "https://www.publico.pt/2026/12/11/economia/noticia/estado-sai-capital-ctt-grupo-espanhol-torna-maior-accionista-2197962"
     },
     {
-     "titulo": "Brasil cria reserva para jaguares com 45 mil hectares no Pantanal",
-     "motivo": "outro país: brasil",
-     "link": "https://www.publico.pt/2026/12/11/azul/noticia/brasil-cria-reserva-jaguares-45-mil-hectares-pantanal-2197938"
+     "titulo": "A inteligência artificial já está a falar uma língua secreta para escapar ao controlo humano?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/11/enter/noticia/inteligencia-artificial-ja-falar-lingua-secreta-escapar-controlo-humano-2197833"
     },
     {
-     "titulo": "Parte de foguetão a reentrar na atmosfera criou fenómeno luminoso visível em Portugal",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/11/video/parte-foguetao-reentrar-atmosfera-criou-fenomeno-luminoso-visivel-portugal-20261211-101036"
+     "titulo": "Primeiro-ministro checo recusou apertar a mão de Netanyahu, como indica vídeo no X? Falso",
+     "motivo": "outro país: netanyahu",
+     "link": "https://www.publico.pt/2026/12/11/mundo/noticia/primeiroministro-checo-recusou-apertar-mao-netanyahu-indica-video-x-falso-2197803"
+    },
+    {
+     "titulo": "Romance inédito do escritor John Le Carré descoberto em biblioteca de Oxford",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/11/culturaipsilon/noticia/romance-inedito-escritor-john-le-carre-descoberto-biblioteca-oxford-2197969"
     }
    ]
   },
@@ -82,15 +87,25 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 17,
-   "aceites": 33,
-   "mais_recente": "2026-12-11T11:00+00:00",
+   "sem_categoria": 16,
+   "aceites": 34,
+   "mais_recente": "2026-12-11T14:05+00:00",
    "motivos": {
     "secção do jornal": 5,
-    "sem palavras de nenhuma categoria": 9,
-    "outro país": 3
+    "outro país": 2,
+    "sem palavras de nenhuma categoria": 9
    },
    "exemplos_fora": [
+    {
+     "titulo": "Passaportes de líderes mundiais e celebridades expostos após falhas no controlo de fronteiras de seis países",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-11-passaportes-de-lideres-mundiais-e-celebridades-expostos-apos-falhas-no-controlo-de-fronteiras-de-seis-paises-707f909b"
+    },
+    {
+     "titulo": "Mais de 400 pessoas e um elefante mobilizados para capturar tigre que fugiu de jardim zoológico na Índia",
+     "motivo": "outro país: india",
+     "link": "https://expresso.pt/india/2026-12-11-mais-de-400-pessoas-e-um-elefante-mobilizados-para-capturar-tigre-que-fugiu-de-jardim-zoologico-na-india-39d5e8ef"
+    },
     {
      "titulo": "“Há muito mais vida nos cemitérios do que imaginamos”: Sofia Esperto revela o quotidiano dos coveiros em Portugal",
      "motivo": "secção do jornal: video",
@@ -105,30 +120,25 @@
      "titulo": "Todos os concertos marcados para 2026 e 2027 em Portugal",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/blitz/agenda/2026-12-11-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea"
-    },
-    {
-     "titulo": "“Se eu morrer, o que acontece aos meus investimentos e como é que a minha mulher lhes pode aceder?”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/contas-poupanca/2026-12-11-se-eu-morrer-o-que-acontece-aos-meus-investimentos-e-como-e-que-a-minha-mulher-lhes-pode-aceder--24239c58"
-    },
-    {
-     "titulo": "Ataque russo com mísseis e drones provoca dois mortos em Kiev",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://expresso.pt/guerra-ucrania/2026-12-11-ataque-russo-com-misseis-e-drones-provoca-dois-mortos-em-kiev-939d4020"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 25,
+   "antigas": 20,
    "sem_categoria": 3,
-   "aceites": 22,
-   "mais_recente": "2026-12-11T11:54+00:00",
+   "aceites": 27,
+   "mais_recente": "2026-12-11T14:20+00:00",
    "motivos": {
     "secção do jornal": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Reino Unido. \"Hacker ético\" expõe dados de António Costa e outros líderes mundiais",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.rtp.pt/noticias/mundo/reino-unido-hacker-etico-expoe-dados-de-antonio-costa-e-outros-lideres-mundiais_n1784802"
+    },
     {
      "titulo": "Putin ameaça responder a ataques a navios e acena com poderio nuclear",
      "motivo": "secção do jornal: mundo",
@@ -138,21 +148,16 @@
      "titulo": "Rússia atinge embarcações com carga militar para a Ucrânia",
      "motivo": "secção do jornal: mundo",
      "link": "https://www.rtp.pt/noticias/mundo/russia-atinge-embarcacoes-com-carga-militar-para-a-ucrania_n1784463"
-    },
-    {
-     "titulo": "Zelensky sobre Trump: EUA \"não querem\" vitória da Ucrânia",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/zelensky-sobre-trump-eua-nao-querem-vitoria-da-ucrania_n1784258"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 7,
+   "antigas": 6,
    "sem_categoria": 12,
-   "aceites": 31,
-   "mais_recente": "2026-12-11T11:48+00:00",
+   "aceites": 32,
+   "mais_recente": "2026-12-11T14:45+00:00",
    "motivos": {
     "outro país": 12
    },
@@ -190,15 +195,14 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 48,
-   "mais_recente": "2026-12-11T11:23+00:00",
+   "mais_recente": "2026-12-11T14:35+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 1
+    "outro país": 2
    },
    "exemplos_fora": [
     {
      "titulo": "Papa incentiva católicos a denunciarem suspeitas de abuso sexual",
-     "motivo": "secção do jornal: mundo",
+     "motivo": "outro país: papa",
      "link": "https://www.rtp.pt/noticias/pais/papa-incentiva-catolicos-a-denunciarem-suspeitas-de-abuso-sexual_n1784795"
     },
     {
@@ -214,7 +218,7 @@
    "antigas": 33,
    "sem_categoria": 1,
    "aceites": 16,
-   "mais_recente": "2026-12-11T10:29+00:00",
+   "mais_recente": "2026-12-11T14:43+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -232,13 +236,17 @@
    "antigas": 0,
    "sem_categoria": 3,
    "aceites": 17,
-   "mais_recente": "2026-12-11T11:52+00:00",
+   "mais_recente": "2026-12-11T14:28+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 1,
-    "endereço": 1
+    "secção do jornal": 2,
+    "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Taxa sobre lucros das petrolíferas e o \"imposto Sarmento\". Veja o programa Negócios no canal NOW",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/taxa-sobre-lucros-das-petroliferas-e-o-imposto-sarmento-veja-o-programa-negocios-no-canal-now"
+    },
     {
      "titulo": "\"O nosso dever é promover a unidade entre o povo\": Eisenkot visita Muro das Lamentações após tomada de posse",
      "motivo": "secção do jornal: tv",
@@ -248,11 +256,6 @@
      "titulo": "Kiran Desai: “A retórica anti-imigração não vai desaparecer. Basta olhar para Espanha”",
      "motivo": "outro país: espanha",
      "link": "https://www.jornaldenegocios.pt/weekend/detalhe/kiran-desai-a-retorica-anti-imigracao-nao-vai-desaparecer-basta-olhar-para-espanha"
-    },
-    {
-     "titulo": "Cartoon SA 11-12-2026",
-     "motivo": "endereço: /cartoon",
-     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-11-12-2026"
     }
    ]
   },
@@ -260,70 +263,105 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 10,
-   "mais_recente": "2026-12-11T12:00+00:00"
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-11T14:59+00:00",
+   "motivos": {
+    "outro país": 3
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Wall Street abre mista após alívio no petróleo com mudanças em Israel e com tecnológicas a tentarem recuperar da queda forte",
+     "motivo": "outro país: israel",
+     "link": "https://jornaleconomico.sapo.pt/noticias/wall-street-abre-mista-apos-alivio-no-petroleo-com-mudancas-em-israel-e-com-tecnologicas-a-tentarem-recuperar-da-queda-forte/"
+    },
+    {
+     "titulo": "África do Sul diz que países do G20 devem contestar a sua exclusão da cimeira",
+     "motivo": "outro país: africa do sul",
+     "link": "https://jornaleconomico.sapo.pt/noticias/africa-do-sul-diz-que-paises-do-g20-devem-contestar-a-sua-exclusao-da-cimeira/"
+    },
+    {
+     "titulo": "Refinarias russas em mínimos pós-soviéticos com ataques da Ucrânia",
+     "motivo": "outro país: ucrania",
+     "link": "https://jornaleconomico.sapo.pt/noticias/refinarias-russas-em-minimos-pos-sovieticos-com-ataques-da-ucrania/"
+    }
+   ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 25,
-   "antigas": 1,
+   "recebidas": 26,
+   "antigas": 0,
    "sem_categoria": 9,
-   "aceites": 15,
-   "mais_recente": "2026-12-11T11:40+00:00",
+   "aceites": 17,
+   "mais_recente": "2026-12-11T14:47+00:00",
    "motivos": {
-    "outro país": 1,
-    "secção do jornal": 6,
-    "endereço": 2
+    "sem palavras de nenhuma categoria": 2,
+    "endereço": 3,
+    "secção do jornal": 3,
+    "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Entrevista a João Massano: Bastonário da Ordem dos Advogados",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.dn.pt/videos-dn/entrevista-a-joao-massano-bastonario-da-ordem-dos-advogados"
+    },
+    {
+     "titulo": "Liga cancela reunião com Benfica e assume guerra em tribunal: \"A questão encontra-se em sede judicial\"",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/liga-cancela-reunio-com-benfica-e-assume-guerra-em-tribunal-a-questo-encontra-se-em-sede-judicial"
+    },
+    {
+     "titulo": "Japão instala mísseis de longo alcance perto da Rússia. \"Totalmente inaceitável\", diz Moscovo",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/japo-instala-msseis-de-longo-alcance-perto-da-rssia-totalmente-inaceitvel-diz-moscovo"
+    },
+    {
+     "titulo": "Paulo Fonseca diz que Suárez vai continuar a ser titular, mas haverá um dia em que precisará de descansar",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/paulo-fonseca-diz-que-surez-vai-continuar-a-ser-titular-mas-haver-um-dia-em-que-precisar-de-descansar"
+    },
     {
      "titulo": "Ataques na Rússia e no Médio Oriente travam oferta e fazem recuar procura global de petróleo",
      "motivo": "outro país: russia",
      "link": "https://www.dn.pt/economia/ataques-na-rssia-e-no-mdio-oriente-travam-oferta-e-fazem-recuar-procura-global-de-petrleo"
-    },
-    {
-     "titulo": "Morreu Puch, o macaco rejeitado pela mãe que se agarrou a um peluche",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/morreu-puch-o-macaco-rejeitado-pela-me-que-se-agarrou-a-um-peluche"
-    },
-    {
-     "titulo": "Campanha internacional quer levar futsal aos Jogos Olímpicos de Brisbane 2032",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/campanha-internacional-quer-levar-futsal-aos-jogos-olmpicos-de-brisbane-2032"
-    },
-    {
-     "titulo": "Ataques russos com mísseis e drones fazem cinco mortos",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/ataques-russos-com-msseis-e-drones-fazem-cinco-mortos"
-    },
-    {
-     "titulo": "China confirma presença de Xi Jinping na cimeira do G20 em Miami",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/china-confirma-presena-de-xi-jinping-na-cimeira-do-g20-em-miami"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 411,
+   "antigas": 417,
    "sem_categoria": 0,
-   "aceites": 79,
-   "mais_recente": "2026-12-11T11:54+00:00"
+   "aceites": 73,
+   "mais_recente": "2026-12-11T14:57+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 380,
-   "sem_categoria": 29,
-   "aceites": 81,
-   "mais_recente": "2026-12-11T11:26+00:00",
+   "antigas": 375,
+   "sem_categoria": 28,
+   "aceites": 87,
+   "mais_recente": "2026-12-11T13:35+00:00",
    "motivos": {
-    "outro país": 28,
-    "endereço": 1
+    "outro país": 28
    },
    "exemplos_fora": [
+    {
+     "titulo": "TAAG inicia sábado ligação Luanda-Praia com duas frequências semanais",
+     "motivo": "outro país: luanda",
+     "link": "https://www.noticiasaominuto.com/economia/3098020/taag-inicia-sabado-ligacao-luanda-praia-com-duas-frequencias-semanais#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Exxon investe 91ME em projetos de desenvolvimento em Moçambique",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3097969/exxon-investe-91me-em-projetos-de-desenvolvimento-em-mocambique#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "UE aprova nova parcela de 3 mil milhões de financiamento para a Ucrânia",
+     "motivo": "outro país: ucrania",
+     "link": "https://www.noticiasaominuto.com/mundo/3097954/ucrania-ue-aprova-nova-parcela-de-3-mil-me-de-financiamento#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Bolsas europeias em forte baixa arrastadas por Nova Iorque e pela Ásia",
      "motivo": "outro país: asia",
@@ -333,21 +371,6 @@
      "titulo": "Produção de eletricidade em Moçambique aumentou 16,5% em nove meses",
      "motivo": "outro país: mocambique",
      "link": "https://www.noticiasaominuto.com/economia/3097784/producao-de-eletricidade-em-mocambique-aumentou-16-5-em-nove-meses#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Chinesa Suzhou Ribo licencia medicamentos à sueca Sobi",
-     "motivo": "outro país: chinesa",
-     "link": "https://www.noticiasaominuto.com/economia/3097781/chinesa-suzhou-ribo-licencia-medicamentos-a-sueca-sobi-por-ate-4084-milhoes-de-euros#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Bolsa de Tóquio abre com Nikkei a cair 2,99%",
-     "motivo": "outro país: toquio",
-     "link": "https://www.noticiasaominuto.com/economia/3097755/bolsa-de-toquio-abre-com-nikkei-a-cair-2-99#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Economia de Timor-Leste cresce 4% em 2026 e desacelera para 3,7% em 2027",
-     "motivo": "outro país: timor",
-     "link": "https://www.noticiasaominuto.com/economia/3097753/economia-de-timor-leste-cresce-4-em-2026-e-desacelera-para-3-7-em-2027-fmi#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -355,38 +378,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 22,
-   "aceites": 28,
-   "mais_recente": "2026-12-11T11:57+00:00",
+   "sem_categoria": 25,
+   "aceites": 25,
+   "mais_recente": "2026-12-11T14:50+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 11,
-    "outro país": 11
+    "outro país": 8,
+    "sem palavras de nenhuma categoria": 17
    },
    "exemplos_fora": [
     {
-     "titulo": "Lecornu sobrevive a duas moções de censura da esquerda com o apoio da extrema-direita",
+     "titulo": "Supremo mantém pena de 25 anos de prisão ao triplo homicida da Penha de França",
+     "motivo": "outro país: franca",
+     "link": "https://cnnportugal.iol.pt/supremo-tribunal-de-justica/25-anos-prisao/supremo-mantem-pena-de-25-anos-de-prisao-ao-triplo-homicida-da-penha-de-franca/20261211/6b1c05810cf29f111c0f68a5"
+    },
+    {
+     "titulo": "Santa Casa confirma ciberataque ao site e à app de jogos",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/franca/sebastien-lecornu/lecornu-sobrevive-a-duas-mocoes-de-censura-da-esquerda-com-o-apoio-da-extrema-direita/20261211/6b1be5520cf29f111c0f6878"
+     "link": "https://cnnportugal.iol.pt/santa-casa-misericordia-de-lisboa/ciberataque-jogos-santa-casa/santa-casa-confirma-ciberataque-ao-site-e-a-app-de-jogos/20261211/6b1c01080cf2c0fc744b9722"
     },
     {
-     "titulo": "A Rússia utilizou pelo menos 39 mísseis no seu último ataque à Ucrânia",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/guerra/ucrania/a-russia-utilizou-pelo-menos-39-misseis-no-seu-ultimo-ataque-a-ucrania/20261211/6b1be4a80cf29f111c0f6875"
-    },
-    {
-     "titulo": "\"Ato terrorista\" : pelo menos quatro mortos num carro armadilhado no centro de Kiev",
-     "motivo": "outro país: kiev",
-     "link": "https://cnnportugal.iol.pt/ucrania/kiev/ato-terrorista-pelo-menos-quatro-mortos-num-carro-armadilhado-no-centro-de-kiev/20261211/6b1be3280cf294b9345ed8c9"
-    },
-    {
-     "titulo": "Portal e aplicação dos Jogos Santa Casa \"em baixo\" sem previsão para quando voltam a estar ativos",
+     "titulo": "\"Para a classe média não se tem construído nada, tudo que se tem construído é para o segmento de luxo\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/jogos-santa-casa/aplicacao/portal-e-aplicacao-dos-jogos-santa-casa-em-baixo-sem-previsao-para-quando-voltam-a-estar-ativos/20261211/6b1bde4e0cf29f111c0f686c"
+     "link": "https://cnnportugal.iol.pt/videos/para-a-classe-media-nao-se-tem-construido-nada-tudo-que-se-tem-construido-e-para-o-segmento-de-luxo/6b1be1ce0cf29f111c0f6872"
     },
     {
-     "titulo": "\"O nosso problema não é se estamos a construir muito ou pouco, mas sim a ausência de oferta acessível\"",
+     "titulo": "“Mercado? Terá a ver com posições que podemos melhorar”",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/o-nosso-problema-nao-e-se-estamos-a-construir-muito-ou-pouco-mas-sim-a-ausencia-de-oferta-acessivel/6b1bc18c0cf29f111c0f67e4"
+     "link": "https://cnnportugal.iol.pt/videos/mercado-tera-a-ver-com-posicoes-que-podemos-melhorar/6b1bf4bb0cf2c0fc744b9712"
+    },
+    {
+     "titulo": "UE suspende importação de aves de quatro países devido a surtos de gripe aviária",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/gripe-aviaria/gripe-das-aves/ue-suspende-importacao-de-aves-de-quatro-paises-devido-a-surtos-de-gripe-aviaria/20261211/6b1bf2720cf2c0fc744b970e"
     }
    ]
   }
