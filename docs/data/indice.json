@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T11:01+00:00",
+ "atualizado": "2026-12-11T12:02+00:00",
  "hoje": "2026-12-11",
  "dias": [
   "2026-11-11",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 16,
+  "https://www.dn.pt/feed": 25,
   "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,14 +53,19 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-11T10:21+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-11T11:02+00:00",
    "motivos": {
-    "outro país": 1,
-    "secção do jornal": 3
+    "secção do jornal": 2,
+    "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Jornalista russo do Novaya Gazetaa condenado a mais de cinco anos de reclusão em colónia penal",
+     "motivo": "secção do jornal: russia",
+     "link": "https://www.publico.pt/2026/12/11/mundo/noticia/jornalista-russo-novaya-gazetaa-condenado-cinco-anos-reclusao-colonia-penal-2197942"
+    },
     {
      "titulo": "Brasil cria reserva para jaguares com 45 mil hectares no Pantanal",
      "motivo": "outro país: brasil",
@@ -70,16 +75,6 @@
      "titulo": "Parte de foguetão a reentrar na atmosfera criou fenómeno luminoso visível em Portugal",
      "motivo": "secção do jornal: video",
      "link": "https://www.publico.pt/2026/12/11/video/parte-foguetao-reentrar-atmosfera-criou-fenomeno-luminoso-visivel-portugal-20261211-101036"
-    },
-    {
-     "titulo": "Trump, agente honorário do FBI, pede força federal para 25 cidades e penas mais duras",
-     "motivo": "secção do jornal: eua",
-     "link": "https://www.publico.pt/2026/12/11/mundo/noticia/trump-agente-honorario-fbi-pede-forca-federal-25-cidades-penas-duras-2197931"
-    },
-    {
-     "titulo": "Esta garrafa portuguesa é tão resistente como uma garrafa de vinho, mas pesa menos 140g",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/11/video/garrafa-portuguesa-tao-resistente-garrafa-vinho-pesa-menos-140g-20261210-124903"
     }
    ]
   },
@@ -87,15 +82,25 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 19,
-   "aceites": 31,
-   "mais_recente": "2026-12-11T10:01+00:00",
+   "sem_categoria": 17,
+   "aceites": 33,
+   "mais_recente": "2026-12-11T11:00+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 9,
     "secção do jornal": 5,
-    "outro país": 5
+    "sem palavras de nenhuma categoria": 9,
+    "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "“Há muito mais vida nos cemitérios do que imaginamos”: Sofia Esperto revela o quotidiano dos coveiros em Portugal",
+     "motivo": "secção do jornal: video",
+     "link": "https://expresso.pt/multimedia/video/2026-12-11-video-ha-muito-mais-vida-nos-cemiterios-do-que-imaginamos-sofia-esperto-revela-o-quotidiano-dos-coveiros-em-portugal-4c1bb355"
+    },
+    {
+     "titulo": "Foguetão chinês reentra na atmosfera e causa fenómeno luminoso nos céus de Portugal: veja o vídeo",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/curtas/2026-12-11-foguetao-chines-reentra-na-atmosfera-e-causa-fenomeno-luminoso-nos-ceus-de-portugal-veja-o-video-8a859acf"
+    },
     {
      "titulo": "Todos os concertos marcados para 2026 e 2027 em Portugal",
      "motivo": "sem palavras de nenhuma categoria",
@@ -110,26 +115,16 @@
      "titulo": "Ataque russo com mísseis e drones provoca dois mortos em Kiev",
      "motivo": "secção do jornal: ucrania",
      "link": "https://expresso.pt/guerra-ucrania/2026-12-11-ataque-russo-com-misseis-e-drones-provoca-dois-mortos-em-kiev-939d4020"
-    },
-    {
-     "titulo": "Ricardo Araújo Pereira: “As frases que ouvi mais na minha vida foram: ‘está quieto’, ‘está calado’ e ‘não tens graça nenhuma.’ E ouvi as trê",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/a-minha-avo-portuguesa/2026-12-11-as-frases-que-ouvi-mais-na-minha-vida-foram-esta-quieto-esta-calado-e-nao-tens-graca-nenhuma.-e-ouvi-as-tres-da-minha-avo-2f6d96cd"
-    },
-    {
-     "titulo": "Palavras Cruzadas nº 1620",
-     "motivo": "secção do jornal: palavras cruzadas",
-     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-11-palavras-cruzadas-n-1620-2a15ff0d"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 26,
+   "antigas": 25,
    "sem_categoria": 3,
-   "aceites": 21,
-   "mais_recente": "2026-12-11T10:55+00:00",
+   "aceites": 22,
+   "mais_recente": "2026-12-11T11:54+00:00",
    "motivos": {
     "secção do jornal": 3
    },
@@ -154,10 +149,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 8,
+   "antigas": 7,
    "sem_categoria": 12,
-   "aceites": 30,
-   "mais_recente": "2026-12-11T10:55+00:00",
+   "aceites": 31,
+   "mais_recente": "2026-12-11T11:48+00:00",
    "motivos": {
     "outro país": 12
    },
@@ -193,13 +188,19 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 49,
-   "mais_recente": "2026-12-11T10:54+00:00",
+   "sem_categoria": 2,
+   "aceites": 48,
+   "mais_recente": "2026-12-11T11:23+00:00",
    "motivos": {
+    "secção do jornal": 1,
     "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Papa incentiva católicos a denunciarem suspeitas de abuso sexual",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.rtp.pt/noticias/pais/papa-incentiva-catolicos-a-denunciarem-suspeitas-de-abuso-sexual_n1784795"
+    },
     {
      "titulo": "\"VOLT\". Russo detido em operação contra alegada fraude na mobilidade elétrica",
      "motivo": "outro país: russo",
@@ -229,23 +230,29 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 18,
-   "mais_recente": "2026-12-11T10:32+00:00",
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-11T11:52+00:00",
    "motivos": {
-    "endereço": 1,
-    "outro país": 1
+    "secção do jornal": 1,
+    "outro país": 1,
+    "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "\"O nosso dever é promover a unidade entre o povo\": Eisenkot visita Muro das Lamentações após tomada de posse",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/o-nosso-dever-e-promover-a-unidade-entre-o-povo-eisenkot-visita-muro-das-lamentacoes-apos-tomada-de-posse"
+    },
+    {
+     "titulo": "Kiran Desai: “A retórica anti-imigração não vai desaparecer. Basta olhar para Espanha”",
+     "motivo": "outro país: espanha",
+     "link": "https://www.jornaldenegocios.pt/weekend/detalhe/kiran-desai-a-retorica-anti-imigracao-nao-vai-desaparecer-basta-olhar-para-espanha"
+    },
     {
      "titulo": "Cartoon SA 11-12-2026",
      "motivo": "endereço: /cartoon",
      "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-11-12-2026"
-    },
-    {
-     "titulo": "Eisenkot e Trump discutiram \"fortalecimento\" das relações bilaterais",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/eisenkot-e-trump-discutiram-fortalecimento-das-relacoes-bilaterais"
     }
    ]
   },
@@ -253,86 +260,65 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-11T10:51+00:00",
-   "motivos": {
-    "outro país": 2,
-    "secção do jornal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Petróleo desce com saída de Netanyahu e com Congresso a colocar entraves à guerra",
-     "motivo": "outro país: netanyahu",
-     "link": "https://jornaleconomico.sapo.pt/noticias/petroleo-desce-com-saida-de-netanyahu/"
-    },
-    {
-     "titulo": "China: chega ao fim a era de ouro do mercado de luxo",
-     "motivo": "outro país: china",
-     "link": "https://jornaleconomico.sapo.pt/noticias/china-chega-ao-fim-a-era-de-ouro-do-mercado-de-luxo/"
-    },
-    {
-     "titulo": "Europa: o que queremos construir? Ouça o podcast “Puxar pela Cabeça” com Henrique Burnay",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/europa-o-que-queremos-construir-ouca-o-podcast-puxar-pela-cabeca-com-henrique-burnay/"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 10,
+   "mais_recente": "2026-12-11T12:00+00:00"
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 16,
+   "recebidas": 25,
    "antigas": 1,
-   "sem_categoria": 6,
-   "aceites": 9,
-   "mais_recente": "2026-12-11T10:39+00:00",
+   "sem_categoria": 9,
+   "aceites": 15,
+   "mais_recente": "2026-12-11T11:40+00:00",
    "motivos": {
-    "secção do jornal": 4,
-    "endereço": 1,
-    "sem palavras de nenhuma categoria": 1
+    "outro país": 1,
+    "secção do jornal": 6,
+    "endereço": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Ataques na Rússia e no Médio Oriente travam oferta e fazem recuar procura global de petróleo",
+     "motivo": "outro país: russia",
+     "link": "https://www.dn.pt/economia/ataques-na-rssia-e-no-mdio-oriente-travam-oferta-e-fazem-recuar-procura-global-de-petrleo"
+    },
+    {
+     "titulo": "Morreu Puch, o macaco rejeitado pela mãe que se agarrou a um peluche",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/morreu-puch-o-macaco-rejeitado-pela-me-que-se-agarrou-a-um-peluche"
+    },
+    {
+     "titulo": "Campanha internacional quer levar futsal aos Jogos Olímpicos de Brisbane 2032",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/campanha-internacional-quer-levar-futsal-aos-jogos-olmpicos-de-brisbane-2032"
+    },
+    {
+     "titulo": "Ataques russos com mísseis e drones fazem cinco mortos",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/ataques-russos-com-msseis-e-drones-fazem-cinco-mortos"
+    },
     {
      "titulo": "China confirma presença de Xi Jinping na cimeira do G20 em Miami",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/china-confirma-presena-de-xi-jinping-na-cimeira-do-g20-em-miami"
-    },
-    {
-     "titulo": "Presidente da Colômbia anuncia quatro detenções e culpa dissidentes das FARC por ataque com drone",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/presidente-da-colmbia-anuncia-quatro-detenes-e-culpa-dissidentes-das-farc-por-ataque-com-drone"
-    },
-    {
-     "titulo": "Benjamin Netanyahu apela a protestos no sábado contra o novo governo de Israel",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/benjamin-netanyahu-apela-a-protestos-no-sbado-contra-o-novo-governo-de-israel"
-    },
-    {
-     "titulo": "Irão proíbe navegação no estreito de Ormuz de navios com escala em Israel",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/iro-probe-navegao-no-estreito-de-ormuz-de-navios-com-escala-em-israel"
-    },
-    {
-     "titulo": "Benfica e Liga reúnem-se esta sexta-feira após ação judicial contra centralização dos direitos televisivos",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/benfica-e-liga-renem-se-esta-sexta-feira-aps-ao-judicial-contra-centralizao-dos-direitos-televisivos"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 414,
+   "antigas": 411,
    "sem_categoria": 0,
-   "aceites": 76,
-   "mais_recente": "2026-12-11T10:43+00:00"
+   "aceites": 79,
+   "mais_recente": "2026-12-11T11:54+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 376,
+   "antigas": 380,
    "sem_categoria": 29,
-   "aceites": 85,
-   "mais_recente": "2026-12-11T10:43+00:00",
+   "aceites": 81,
+   "mais_recente": "2026-12-11T11:26+00:00",
    "motivos": {
     "outro país": 28,
     "endereço": 1
@@ -371,36 +357,36 @@
    "antigas": 0,
    "sem_categoria": 22,
    "aceites": 28,
-   "mais_recente": "2026-12-11T10:46+00:00",
+   "mais_recente": "2026-12-11T11:57+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 13,
-    "outro país": 9
+    "sem palavras de nenhuma categoria": 11,
+    "outro país": 11
    },
    "exemplos_fora": [
+    {
+     "titulo": "Lecornu sobrevive a duas moções de censura da esquerda com o apoio da extrema-direita",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/franca/sebastien-lecornu/lecornu-sobrevive-a-duas-mocoes-de-censura-da-esquerda-com-o-apoio-da-extrema-direita/20261211/6b1be5520cf29f111c0f6878"
+    },
+    {
+     "titulo": "A Rússia utilizou pelo menos 39 mísseis no seu último ataque à Ucrânia",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/guerra/ucrania/a-russia-utilizou-pelo-menos-39-misseis-no-seu-ultimo-ataque-a-ucrania/20261211/6b1be4a80cf29f111c0f6875"
+    },
+    {
+     "titulo": "\"Ato terrorista\" : pelo menos quatro mortos num carro armadilhado no centro de Kiev",
+     "motivo": "outro país: kiev",
+     "link": "https://cnnportugal.iol.pt/ucrania/kiev/ato-terrorista-pelo-menos-quatro-mortos-num-carro-armadilhado-no-centro-de-kiev/20261211/6b1be3280cf294b9345ed8c9"
+    },
+    {
+     "titulo": "Portal e aplicação dos Jogos Santa Casa \"em baixo\" sem previsão para quando voltam a estar ativos",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/jogos-santa-casa/aplicacao/portal-e-aplicacao-dos-jogos-santa-casa-em-baixo-sem-previsao-para-quando-voltam-a-estar-ativos/20261211/6b1bde4e0cf29f111c0f686c"
+    },
     {
      "titulo": "\"O nosso problema não é se estamos a construir muito ou pouco, mas sim a ausência de oferta acessível\"",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://cnnportugal.iol.pt/videos/o-nosso-problema-nao-e-se-estamos-a-construir-muito-ou-pouco-mas-sim-a-ausencia-de-oferta-acessivel/6b1bc18c0cf29f111c0f67e4"
-    },
-    {
-     "titulo": "\"A quantidade de procura ainda não atingiu um nível que colocasse a construção numa pressão de resposta que não entregasse\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/a-quantidade-de-procura-ainda-nao-atingiu-um-nivel-que-colocasse-a-construcao-numa-pressao-de-resposta-que-nao-entregasse/6b1bc55a0cf294b9345ed82b"
-    },
-    {
-     "titulo": "Problemas no comércio e famílias separadas entre dois países: crise na fronteira entre Estónia e Rússia deixa cidadãos \"absolutamente desesp",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/problemas-no-comercio-e-familias-separadas-entre-dois-paises-crise-na-fronteira-entre-estonia-e-russia-deixa-cidadaos-absolutamente-desesperados/6b1bcb610cf294b9345ed836"
-    },
-    {
-     "titulo": "Governo de Israel é uma \"geringonçona\" que inclui \"partidos de direita, esquerda, centro, árabes e isto cria grandes dificuldades\"",
-     "motivo": "outro país: israel",
-     "link": "https://cnnportugal.iol.pt/videos/governo-de-israel-e-uma-geringoncona-que-inclui-partidos-de-direita-esquerda-centro-arabes-e-isto-cria-grandes-dificuldades/6b1bd1330cf22114c912ac17"
-    },
-    {
-     "titulo": "Vox diz que acordo de governo em Espanha com o PP \"nem sequer está perto de estar redigido\"",
-     "motivo": "outro país: espanha",
-     "link": "https://cnnportugal.iol.pt/vox/partido-popular/vox-diz-que-acordo-de-governo-em-espanha-com-o-pp-nem-sequer-esta-perto-de-estar-redigido/20261211/6b1bd0cf0cf2c0fc744b96b1"
     }
    ]
   }
