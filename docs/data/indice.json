@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T11:01+00:00",
+ "atualizado": "2026-12-12T12:02+00:00",
  "hoje": "2026-12-12",
  "dias": [
   "2026-11-12",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 1,
+  "https://www.dn.pt/feed": 8,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,38 +53,39 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-12T10:17+00:00",
+   "sem_categoria": 7,
+   "aceites": 3,
+   "mais_recente": "2026-12-12T11:41+00:00",
    "motivos": {
-    "outro país": 3,
-    "sem palavras de nenhuma categoria": 2
+    "outro país": 4,
+    "secção do jornal": 2,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Puigdemont regressa a Espanha ao fim de nove anos de exílio",
+     "motivo": "outro país: espanha",
+     "link": "https://www.publico.pt/2026/12/12/mundo/noticia/puigdemont-regressa-espanha-fim-nove-anos-exilio-2198103"
+    },
+    {
+     "titulo": "Devastação após série de explosões em fábrica de materiais bélicos na Sérvia",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/12/12/video/devastacao-apos-serie-explosoes-fabrica-materiais-belicos-servia-20261212-114118"
+    },
+    {
+     "titulo": "Governo quer reforço do pilar europeu da NATO e Forças Armadas preparadas para era da IA",
+     "motivo": "outro país: nato",
+     "link": "https://www.publico.pt/2026/12/12/politica/noticia/governo-quer-reforco-pilar-europeu-nato-forcas-armadas-preparadas-ia-2198101"
+    },
+    {
+     "titulo": "As melhores dicas para utilizadores de carros eléctricos",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/12/enter/podcast/melhores-dicas-utilizadores-carros-electricos-2198061"
+    },
     {
      "titulo": "O “ouro branco” voltou ao Rio Grande do Norte. O algodão brasileiro que calça o mundo",
      "motivo": "outro país: brasileiro",
      "link": "https://www.publico.pt/2026/12/12/impar/reportagem/ouro-branco-voltou-rio-norte-algodao-brasileiro-calca-mundo-2197337"
-    },
-    {
-     "titulo": "Campeonato com novo cenário antes da Taça",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/12/newsletter/aquecimento"
-    },
-    {
-     "titulo": "Lutetia, o hotel que foi casa de exilados alemães, nazis e sobreviventes do Holocausto em Paris",
-     "motivo": "outro país: paris",
-     "link": "https://www.publico.pt/2026/12/12/fugas/noticia/lutetia-hotel-casa-exilados-alemaes-nazis-sobreviventes-holocausto-paris-2197490"
-    },
-    {
-     "titulo": "Fogo, a ilha que não se verga nem à lei da lava",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/12/fugas/reportagem/fogo-ilha-nao-verga-lei-lava-2197040"
-    },
-    {
-     "titulo": "Explosão em instalações militares na Sérvia deixa 700 feridos",
-     "motivo": "outro país: servia",
-     "link": "https://www.publico.pt/2026/12/12/mundo/noticia/explosao-instalacoes-militares-servia-deixa-700-feridos-2198093"
     }
    ]
   },
@@ -94,13 +95,18 @@
    "antigas": 0,
    "sem_categoria": 16,
    "aceites": 34,
-   "mais_recente": "2026-12-12T10:18+00:00",
+   "mais_recente": "2026-12-12T11:26+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 5,
-    "secção do jornal": 10,
+    "sem palavras de nenhuma categoria": 6,
+    "secção do jornal": 9,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Ex-futebolista do Bayern de Munique revela estar a namorar com Bill Kaulitz, dos Tokio Hotel",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/noticias/2026-12-12-ex-futebolista-do-bayern-de-munique-revela-estar-a-namorar-com-bill-kaulitz-dos-tokio-hotel-c6f7d9b1"
+    },
     {
      "titulo": "“Mãe, muda de profissão porque eu tenho vergonha do que tu fazes, os meus colegas gozam comigo”: o estigma de trabalhar numa funerária",
      "motivo": "sem palavras de nenhuma categoria",
@@ -117,14 +123,9 @@
      "link": "https://expresso.pt/internacional/2026-12-12-china-quer-reforcar-relacoes-com-o-reino-unido-e-elevar-cooperacao-a-um-novo-nivel-d1e2bb77"
     },
     {
-     "titulo": "Explosões em fábrica de explosivos na Sérvia provocam centenas de feridos e fazem disparar sismógrafos",
+     "titulo": "Mais de dez explosões em 15 minutos numa fábrica na Sérvia provocam centenas de feridos e deixam casas danificadas",
      "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-12-explosoes-em-fabrica-de-explosivos-na-servia-provocam-centenas-de-feridos-e-fazem-disparar-sismografos-6fdbb0ba"
-    },
-    {
-     "titulo": "EUA: Congresso evita paralisação do Governo federal antes do Natal",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-12-eua-congresso-evita-paralisacao-do-governo-federal-antes-do-natal-47dd42ad"
+     "link": "https://expresso.pt/internacional/2026-12-12-mais-de-dez-explosoes-em-15-minutos-numa-fabrica-na-servia-provocam-centenas-de-feridos-e-deixam-casas-danificadas-6fdbb0ba"
     }
    ]
   },
@@ -172,10 +173,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 0,
+   "antigas": 1,
    "sem_categoria": 2,
-   "aceites": 48,
-   "mais_recente": "2026-12-12T08:35+00:00",
+   "aceites": 47,
+   "mais_recente": "2026-12-12T11:25+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -195,10 +196,10 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 34,
+   "antigas": 33,
    "sem_categoria": 0,
-   "aceites": 16,
-   "mais_recente": "2026-12-12T08:53+00:00"
+   "aceites": 17,
+   "mais_recente": "2026-12-12T10:59+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
@@ -206,7 +207,7 @@
    "antigas": 0,
    "sem_categoria": 3,
    "aceites": 17,
-   "mais_recente": "2026-12-12T09:00+00:00",
+   "mais_recente": "2026-12-12T11:00+00:00",
    "motivos": {
     "título": 1,
     "outro país": 1,
@@ -234,48 +235,63 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-12T11:00+00:00",
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-12-12T12:00+00:00",
    "motivos": {
-    "outro país": 1,
-    "título": 1
+    "outro país": 1
    },
    "exemplos_fora": [
     {
      "titulo": "“A Arte da Guerra”: “Estados Unidos estão à espera que o Irão colapse”",
      "motivo": "outro país: estados unidos",
      "link": "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-estados-unidos-estao-a-espera-que-o-irao-colapse/"
-    },
-    {
-     "titulo": "Autódromo do Algarve recebe seis grandes eventos internacionais em 2027 com regresso da Fórmula 1",
-     "motivo": "título: formula 1",
-     "link": "https://jornaleconomico.sapo.pt/noticias/autodromo-do-algarve-recebe-seis-grandes-eventos-internacionais-em-2027-com-regresso-da-formula-1/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 1,
+   "recebidas": 8,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 1,
-   "mais_recente": "2026-12-12T10:10+00:00"
+   "sem_categoria": 3,
+   "aceites": 5,
+   "mais_recente": "2026-12-12T11:17+00:00",
+   "motivos": {
+    "secção do jornal": 1,
+    "endereço": 2
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Explosões numa fábrica de explosivos na Sérvia fazem pelo menos 700 feridos e um morto",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/exploses-numa-fbrica-de-explosivos-na-srvia-fazem-pelo-menos-700-feridos-e-um-morto"
+    },
+    {
+     "titulo": "De Rosa Mota a Susana Godinho Santos. A evolução da maratona até à época dos “recordes de salto alto”",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/de-rosa-mota-a-susana-godinho-santos-a-evoluo-da-maratona-at-poca-dos-recordes-de-salto-alto"
+    },
+    {
+     "titulo": "Susana Godinho Santos. A fisioterapeuta-maratonista que bateu o mais antigo recorde nacional",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/susana-godinho-santos-a-fisioterapeuta-maratonista-que-bateu-o-mais-antigo-recorde-nacional"
+    }
+   ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 635,
+   "antigas": 637,
    "sem_categoria": 0,
-   "aceites": 65,
+   "aceites": 63,
    "mais_recente": "2026-12-11T19:12+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 614,
+   "antigas": 618,
    "sem_categoria": 18,
-   "aceites": 68,
+   "aceites": 64,
    "mais_recente": "2026-12-12T10:01+00:00",
    "motivos": {
     "outro país": 18
@@ -314,12 +330,22 @@
    "antigas": 0,
    "sem_categoria": 26,
    "aceites": 24,
-   "mais_recente": "2026-12-12T10:47+00:00",
+   "mais_recente": "2026-12-12T11:28+00:00",
    "motivos": {
-    "outro país": 19,
-    "sem palavras de nenhuma categoria": 7
+    "sem palavras de nenhuma categoria": 7,
+    "outro país": 19
    },
    "exemplos_fora": [
+    {
+     "titulo": "Jennifer Lopez com concerto em Portugal",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/jennifer-lopez/concerto/jennifer-lopez-com-concerto-em-portugal/20261212/6b1d2d090cf2c0fc744b9866"
+    },
+    {
+     "titulo": "Encontrar o amor num robô? China propõe regulamento",
+     "motivo": "outro país: china",
+     "link": "https://cnnportugal.iol.pt/ia/robos/encontrar-o-amor-num-robo-china-propoe-regulamento/20261212/6b193ac90cf22114c912a7b8"
+    },
     {
      "titulo": "\"Sou russo, sinto stress e tenho medo da Rússia por causa de Vladimir Putin\"",
      "motivo": "outro país: russia",
@@ -334,16 +360,6 @@
      "titulo": "Depois de nove anos, Puigdemont volta à Catalunha \"com as convicções intactas e com vontade de continuar\"",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://cnnportugal.iol.pt/puigdemont/puigdemont-bruxelas/depois-de-nove-anos-puigdemont-volta-a-catalunha-com-as-conviccoes-intactas-e-com-vontade-de-continuar/20261212/6b1d1c360cf294b9345eda16"
-    },
-    {
-     "titulo": "\"Foi uma enorme explosão, com uma série de detonações muito poderosas\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/foi-uma-enorme-explosao-com-uma-serie-de-detonacoes-muito-poderosas/6b1d1b6f0cf2c0fc744b9855"
-    },
-    {
-     "titulo": "Puigdemont volta a Espanha após nove anos: \"Ele representa aquele espírito indomável dos independentista que nunca quiseram aceitar a derrot",
-     "motivo": "outro país: espanha",
-     "link": "https://cnnportugal.iol.pt/videos/puigdemont-volta-a-espanha-apos-nove-anos-ele-representa-aquele-espirito-indomavel-dos-independentista-que-nunca-quiseram-aceitar-a-derrota/6b1d163b0cf22114c912ada1"
     }
    ]
   }
