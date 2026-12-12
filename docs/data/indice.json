@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T10:01+00:00",
+ "atualizado": "2026-12-12T11:01+00:00",
  "hoje": "2026-12-12",
  "dias": [
   "2026-11-12",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 0,
+  "https://www.dn.pt/feed": 1,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,15 +53,29 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-12T08:31+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-12T10:17+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 1,
-    "outro país": 1,
-    "endereço": 1
+    "outro país": 3,
+    "sem palavras de nenhuma categoria": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "O “ouro branco” voltou ao Rio Grande do Norte. O algodão brasileiro que calça o mundo",
+     "motivo": "outro país: brasileiro",
+     "link": "https://www.publico.pt/2026/12/12/impar/reportagem/ouro-branco-voltou-rio-norte-algodao-brasileiro-calca-mundo-2197337"
+    },
+    {
+     "titulo": "Campeonato com novo cenário antes da Taça",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/12/newsletter/aquecimento"
+    },
+    {
+     "titulo": "Lutetia, o hotel que foi casa de exilados alemães, nazis e sobreviventes do Holocausto em Paris",
+     "motivo": "outro país: paris",
+     "link": "https://www.publico.pt/2026/12/12/fugas/noticia/lutetia-hotel-casa-exilados-alemaes-nazis-sobreviventes-holocausto-paris-2197490"
+    },
     {
      "titulo": "Fogo, a ilha que não se verga nem à lei da lava",
      "motivo": "sem palavras de nenhuma categoria",
@@ -71,11 +85,6 @@
      "titulo": "Explosão em instalações militares na Sérvia deixa 700 feridos",
      "motivo": "outro país: servia",
      "link": "https://www.publico.pt/2026/12/12/mundo/noticia/explosao-instalacoes-militares-servia-deixa-700-feridos-2198093"
-    },
-    {
-     "titulo": "Uma biografia futebolística de Michael Caine: West Ham, Chelsea, Inglaterra e aliados contra nazis",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/12/desporto/noticia/biografia-futebolistica-michael-caine-west-ham-chelsea-inglaterra-aliados-nazis-2197965"
     }
    ]
   },
@@ -83,12 +92,12 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 17,
-   "aceites": 33,
-   "mais_recente": "2026-12-12T09:00+00:00",
+   "sem_categoria": 16,
+   "aceites": 34,
+   "mais_recente": "2026-12-12T10:18+00:00",
    "motivos": {
     "sem palavras de nenhuma categoria": 5,
-    "secção do jornal": 11,
+    "secção do jornal": 10,
     "endereço": 1
    },
    "exemplos_fora": [
@@ -122,22 +131,27 @@
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 26,
+   "antigas": 28,
    "sem_categoria": 0,
-   "aceites": 24,
+   "aceites": 22,
    "mais_recente": "2026-12-11T19:03+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 28,
-   "sem_categoria": 3,
+   "antigas": 27,
+   "sem_categoria": 4,
    "aceites": 19,
-   "mais_recente": "2026-12-11T19:13+00:00",
+   "mais_recente": "2026-12-12T10:27+00:00",
    "motivos": {
-    "outro país": 3
+    "outro país": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "EUA restringem exportações de tecnologias quânticas",
+     "motivo": "outro país: eua",
+     "link": "https://www.rtp.pt/noticias/economia/eua-restringem-exportacoes-de-tecnologias-quanticas_n1785012"
+    },
     {
      "titulo": "Rede elétrica do Texas suspende 18 projetos de centros de dados destinados à IA",
      "motivo": "outro país: texas",
@@ -220,11 +234,11 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-12T10:00+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-12T11:00+00:00",
    "motivos": {
-    "outro país": 2,
+    "outro país": 1,
     "título": 1
    },
    "exemplos_fora": [
@@ -237,37 +251,32 @@
      "titulo": "Autódromo do Algarve recebe seis grandes eventos internacionais em 2027 com regresso da Fórmula 1",
      "motivo": "título: formula 1",
      "link": "https://jornaleconomico.sapo.pt/noticias/autodromo-do-algarve-recebe-seis-grandes-eventos-internacionais-em-2027-com-regresso-da-formula-1/"
-    },
-    {
-     "titulo": "Moçambique e Egito relançam cooperação económica após 16 anos e preparam novos acordos",
-     "motivo": "outro país: mocambique",
-     "link": "https://jornaleconomico.sapo.pt/noticias/mocambique-e-egito-relancam-cooperacao-economica-apos-16-anos-e-preparam-novos-acordos/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 0,
+   "recebidas": 1,
    "antigas": 0,
    "sem_categoria": 0,
-   "aceites": 0,
-   "mais_recente": null
+   "aceites": 1,
+   "mais_recente": "2026-12-12T10:10+00:00"
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 634,
+   "antigas": 635,
    "sem_categoria": 0,
-   "aceites": 66,
+   "aceites": 65,
    "mais_recente": "2026-12-11T19:12+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 611,
+   "antigas": 614,
    "sem_categoria": 18,
-   "aceites": 71,
-   "mais_recente": "2026-12-12T08:00+00:00",
+   "aceites": 68,
+   "mais_recente": "2026-12-12T10:01+00:00",
    "motivos": {
     "outro país": 18
    },
@@ -303,38 +312,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 23,
-   "aceites": 27,
-   "mais_recente": "2026-12-12T09:38+00:00",
+   "sem_categoria": 26,
+   "aceites": 24,
+   "mais_recente": "2026-12-12T10:47+00:00",
    "motivos": {
-    "outro país": 17,
-    "sem palavras de nenhuma categoria": 6
+    "outro país": 19,
+    "sem palavras de nenhuma categoria": 7
    },
    "exemplos_fora": [
+    {
+     "titulo": "\"Sou russo, sinto stress e tenho medo da Rússia por causa de Vladimir Putin\"",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/videos/sou-russo-sinto-stress-e-tenho-medo-da-russia-por-causa-de-vladimir-putin/6b1d26480cf2c0fc744b985d"
+    },
+    {
+     "titulo": "\"Os serviços secretos russos tinham identificado esta fábrica\", mas \"temos de aguardar\" para \"que não se crie teorias da conspiração\"",
+     "motivo": "outro país: russos",
+     "link": "https://cnnportugal.iol.pt/videos/os-servicos-secretos-russos-tinham-identificado-esta-fabrica-mas-temos-de-aguardar-para-que-nao-se-crie-teorias-da-conspiracao/6b1d1e230cf22114c912ada8"
+    },
+    {
+     "titulo": "Depois de nove anos, Puigdemont volta à Catalunha \"com as convicções intactas e com vontade de continuar\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/puigdemont/puigdemont-bruxelas/depois-de-nove-anos-puigdemont-volta-a-catalunha-com-as-conviccoes-intactas-e-com-vontade-de-continuar/20261212/6b1d1c360cf294b9345eda16"
+    },
+    {
+     "titulo": "\"Foi uma enorme explosão, com uma série de detonações muito poderosas\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/foi-uma-enorme-explosao-com-uma-serie-de-detonacoes-muito-poderosas/6b1d1b6f0cf2c0fc744b9855"
+    },
     {
      "titulo": "Puigdemont volta a Espanha após nove anos: \"Ele representa aquele espírito indomável dos independentista que nunca quiseram aceitar a derrot",
      "motivo": "outro país: espanha",
      "link": "https://cnnportugal.iol.pt/videos/puigdemont-volta-a-espanha-apos-nove-anos-ele-representa-aquele-espirito-indomavel-dos-independentista-que-nunca-quiseram-aceitar-a-derrota/6b1d163b0cf22114c912ada1"
-    },
-    {
-     "titulo": "O momento de uma explosão na fábrica na Sérvia",
-     "motivo": "outro país: servia",
-     "link": "https://cnnportugal.iol.pt/videos/o-momento-de-uma-explosao-na-fabrica-na-servia/6b1d13ba0cf22114c912ada0"
-    },
-    {
-     "titulo": "Ethel Caterham, a britânica que nasceu ainda antes da Primeira Guerra e carregava o título de pessoa mais velha do mundo, morre aos 117 anos",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/ethel-caterham/pessoa-mais-velha-do-mundo/ethel-caterham-a-britanica-que-nasceu-ainda-antes-da-primeira-guerra-e-carregava-o-titulo-de-pessoa-mais-velha-do-mundo-morre-aos-117-anos/20261212/6b1d11250cf22114c912ad9e"
-    },
-    {
-     "titulo": "Explosão em fábrica de explosivos na Sérvia",
-     "motivo": "outro país: servia",
-     "link": "https://cnnportugal.iol.pt/fotos/explosao-em-fabrica-de-explosivos-na-servia/6b1d0e310cf29f111c0f69d0"
-    },
-    {
-     "titulo": "As imagens do incêndio em fábrica de explosivos na Sérvia",
-     "motivo": "outro país: servia",
-     "link": "https://cnnportugal.iol.pt/videos/as-imagens-do-incendio-em-fabrica-de-explosivos-na-servia/6b1d05bb0cf22114c912ad98"
     }
    ]
   }
