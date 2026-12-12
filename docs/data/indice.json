@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T12:02+00:00",
+ "atualizado": "2026-12-12T15:01+00:00",
  "hoje": "2026-12-12",
  "dias": [
   "2026-11-12",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 8,
+  "https://www.dn.pt/feed": 15,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,39 +53,23 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 3,
-   "mais_recente": "2026-12-12T11:41+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-12T14:30+00:00",
    "motivos": {
-    "outro país": 4,
-    "secção do jornal": 2,
-    "sem palavras de nenhuma categoria": 1
+    "secção do jornal": 1,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Puigdemont regressa a Espanha ao fim de nove anos de exílio",
-     "motivo": "outro país: espanha",
-     "link": "https://www.publico.pt/2026/12/12/mundo/noticia/puigdemont-regressa-espanha-fim-nove-anos-exilio-2198103"
+     "titulo": "Chef paraense une ingredientes amazônicos e técnicas francesas para celebrar o Natal",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.publico.pt/2026/12/12/publico-brasil/noticia/chef-paraense-une-ingredientes-amazonicos-tecnicas-francesas-celebrar-natal-2198096"
     },
     {
-     "titulo": "Devastação após série de explosões em fábrica de materiais bélicos na Sérvia",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/12/video/devastacao-apos-serie-explosoes-fabrica-materiais-belicos-servia-20261212-114118"
-    },
-    {
-     "titulo": "Governo quer reforço do pilar europeu da NATO e Forças Armadas preparadas para era da IA",
-     "motivo": "outro país: nato",
-     "link": "https://www.publico.pt/2026/12/12/politica/noticia/governo-quer-reforco-pilar-europeu-nato-forcas-armadas-preparadas-ia-2198101"
-    },
-    {
-     "titulo": "As melhores dicas para utilizadores de carros eléctricos",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/12/enter/podcast/melhores-dicas-utilizadores-carros-electricos-2198061"
-    },
-    {
-     "titulo": "O “ouro branco” voltou ao Rio Grande do Norte. O algodão brasileiro que calça o mundo",
-     "motivo": "outro país: brasileiro",
-     "link": "https://www.publico.pt/2026/12/12/impar/reportagem/ouro-branco-voltou-rio-norte-algodao-brasileiro-calca-mundo-2197337"
+     "titulo": "Desta vez, os Spurs perderam a NBA Cup às mãos dos Celtics",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/12/desporto/noticia/spurs-perderam-nba-cup-maos-celtics-2198105"
     }
    ]
   },
@@ -93,15 +77,30 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 16,
-   "aceites": 34,
-   "mais_recente": "2026-12-12T11:26+00:00",
+   "sem_categoria": 19,
+   "aceites": 31,
+   "mais_recente": "2026-12-12T14:20+00:00",
    "motivos": {
+    "secção do jornal": 12,
     "sem palavras de nenhuma categoria": 6,
-    "secção do jornal": 9,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Localizada aeronave que caiu ao largo da Galiza com três portugueses a bordo",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-12-localizada-aeronave-que-caiu-ao-largo-da-galiza-com-tres-portugueses-a-bordo-cf30ac1a"
+    },
+    {
+     "titulo": "António Costa considera que trégua de Natal na Ucrânia é \"oportunidade para dar uma hipótese à diplomacia\"",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://expresso.pt/guerra-ucrania/2026-12-12-antonio-costa-considera-que-tregua-de-natal-na-ucrania-e-oportunidade-para-dar-uma-hipotese-a-diplomacia-6c49f016"
+    },
+    {
+     "titulo": "Primeiro-ministro belga vai apresentar demissão ao rei (pela segunda vez em dois meses) após novo fracasso nas negociações do Orçamento",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-12-primeiro-ministro-belga-vai-apresentar-demissao-ao-rei--pela-segunda-vez-em-dois-meses--apos-novo-fracasso-nas-negociacoes-do-orcamento-8b1216dc"
+    },
     {
      "titulo": "Ex-futebolista do Bayern de Munique revela estar a namorar com Bill Kaulitz, dos Tokio Hotel",
      "motivo": "sem palavras de nenhuma categoria",
@@ -111,21 +110,6 @@
      "titulo": "“Mãe, muda de profissão porque eu tenho vergonha do que tu fazes, os meus colegas gozam comigo”: o estigma de trabalhar numa funerária",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/podcasts/temos-tempo-para-morrer/2026-12-12-mae-muda-de-profissao-porque-eu-tenho-vergonha-do-que-tu-fazes-os-meus-colegas-gozam-comigo-o-estigma-de-trabalhar-numa-funeraria-19ee6040"
-    },
-    {
-     "titulo": "Presidente da Nicarágua, Daniel Ortega, encontra-se em estado de saúde grave",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-12-presidente-da-nicaragua-daniel-ortega-encontra-se-em-estado-de-saude-grave-33f18e8e"
-    },
-    {
-     "titulo": "China quer reforçar relações com o Reino Unido e elevar cooperação a “um novo nível”",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-12-china-quer-reforcar-relacoes-com-o-reino-unido-e-elevar-cooperacao-a-um-novo-nivel-d1e2bb77"
-    },
-    {
-     "titulo": "Mais de dez explosões em 15 minutos numa fábrica na Sérvia provocam centenas de feridos e deixam casas danificadas",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-12-mais-de-dez-explosoes-em-15-minutos-numa-fabrica-na-servia-provocam-centenas-de-feridos-e-deixam-casas-danificadas-6fdbb0ba"
     }
    ]
   },
@@ -135,17 +119,17 @@
    "antigas": 28,
    "sem_categoria": 0,
    "aceites": 22,
-   "mais_recente": "2026-12-11T19:03+00:00"
+   "mais_recente": "2026-12-12T13:53+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 27,
-   "sem_categoria": 4,
-   "aceites": 19,
-   "mais_recente": "2026-12-12T10:27+00:00",
+   "antigas": 32,
+   "sem_categoria": 2,
+   "aceites": 16,
+   "mais_recente": "2026-12-12T13:21+00:00",
    "motivos": {
-    "outro país": 4
+    "outro país": 2
    },
    "exemplos_fora": [
     {
@@ -157,26 +141,16 @@
      "titulo": "Rede elétrica do Texas suspende 18 projetos de centros de dados destinados à IA",
      "motivo": "outro país: texas",
      "link": "https://www.rtp.pt/noticias/economia/rede-eletrica-do-texas-suspende-18-projetos-de-centros-de-dados-destinados-a-ia_n1784730"
-    },
-    {
-     "titulo": "Fed ignora Trump e volta a subir as taxas de juro",
-     "motivo": "outro país: trump",
-     "link": "https://www.rtp.pt/noticias/economia/fed-ignora-trump-e-volta-a-subir-as-taxas-de-juro_v1784568"
-    },
-    {
-     "titulo": "António Costa adia decisão sobre próximo Orçamento Comunitário por causa de Espanha",
-     "motivo": "outro país: espanha",
-     "link": "https://www.rtp.pt/noticias/economia/antonio-costa-adia-decisao-sobre-proximo-orcamento-comunitario-por-causa-de-espanha_n1784538"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 1,
+   "antigas": 9,
    "sem_categoria": 2,
-   "aceites": 47,
-   "mais_recente": "2026-12-12T11:25+00:00",
+   "aceites": 39,
+   "mais_recente": "2026-12-12T14:27+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -196,24 +170,34 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 33,
+   "antigas": 32,
    "sem_categoria": 0,
-   "aceites": 17,
-   "mais_recente": "2026-12-12T10:59+00:00"
+   "aceites": 18,
+   "mais_recente": "2026-12-12T14:30+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-12T11:00+00:00",
+   "sem_categoria": 5,
+   "aceites": 15,
+   "mais_recente": "2026-12-12T14:10+00:00",
    "motivos": {
-    "título": 1,
-    "outro país": 1,
-    "secção do jornal": 1
+    "secção do jornal": 2,
+    "outro país": 2,
+    "título": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Ophelia: a carta que deu nome ao doce e à tradição",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.jornaldenegocios.pt/weekend/gastronomia/detalhe/ophelia-a-carta-que-deu-nome-ao-doce-e-a-tradicao"
+    },
+    {
+     "titulo": "Novo balanço. Explosão em fábrica de armamento na Sérvia faz 11 mortos e 1.600 feridos. Cidade evacuada",
+     "motivo": "outro país: servia",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/explosao-em-fabrica-de-armamento-na-servia-faz-mil-feridos-cidade-inteira-foi-evacuada"
+    },
     {
      "titulo": "Marques Mendes vai presidir ao Conselho Superior da Federação Portuguesa de Futebol",
      "motivo": "título: futebol",
@@ -235,36 +219,52 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 9,
-   "mais_recente": "2026-12-12T12:00+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-12T14:47+00:00",
    "motivos": {
-    "outro país": 1
+    "outro país": 1,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "“A Arte da Guerra”: “Estados Unidos estão à espera que o Irão colapse”",
-     "motivo": "outro país: estados unidos",
-     "link": "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-estados-unidos-estao-a-espera-que-o-irao-colapse/"
+     "titulo": "China ameaça último grande reduto europeu da construção naval de cruzeiros",
+     "motivo": "outro país: china",
+     "link": "https://jornaleconomico.sapo.pt/noticias/china-ameaca-ultimo-grande-reduto-europeu-da-construcao-naval-de-cruzeiros/"
+    },
+    {
+     "titulo": "Número de feridos em explosão em fábrica na Sérvia supera os 1.000",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/numero-de-feridos-em-explosao-em-fabrica-na-servia-supera-os-1-000/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 8,
+   "recebidas": 15,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 5,
-   "mais_recente": "2026-12-12T11:17+00:00",
+   "sem_categoria": 5,
+   "aceites": 10,
+   "mais_recente": "2026-12-12T13:47+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "endereço": 2
+    "endereço": 4,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Explosões numa fábrica de explosivos na Sérvia fazem pelo menos 700 feridos e um morto",
+     "titulo": "Estrela da Amadora quer igualar dimensão física do FC Porto para surpreender no Dragão",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/estrela-da-amadora-quer-igualar-dimenso-fsica-do-fc-porto-para-surpreender-no-drago"
+    },
+    {
+     "titulo": "Explosões numa fábrica da indústria de defesa da Sérvia fazem pelo menos 1300 feridos e 11 mortos",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/exploses-numa-fbrica-de-explosivos-na-srvia-fazem-pelo-menos-700-feridos-e-um-morto"
+     "link": "https://www.dn.pt/internacional/exploses-numa-fbrica-da-indstria-de-defesa-da-srvia-fazem-pelo-menos-mil-feridos-e-um-morto"
+    },
+    {
+     "titulo": "Neemias Queta ajuda Boston Celtics a conquistar NBA Cup",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/neemias-queta-ajuda-boston-celtics-a-conquistar-nba-cup"
     },
     {
      "titulo": "De Rosa Mota a Susana Godinho Santos. A evolução da maratona até à época dos “recordes de salto alto”",
@@ -281,20 +281,20 @@
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 637,
+   "antigas": 641,
    "sem_categoria": 0,
-   "aceites": 63,
-   "mais_recente": "2026-12-11T19:12+00:00"
+   "aceites": 59,
+   "mais_recente": "2026-12-12T12:54+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 618,
-   "sem_categoria": 18,
-   "aceites": 64,
-   "mais_recente": "2026-12-12T10:01+00:00",
+   "antigas": 628,
+   "sem_categoria": 17,
+   "aceites": 55,
+   "mais_recente": "2026-12-12T14:20+00:00",
    "motivos": {
-    "outro país": 18
+    "outro país": 17
    },
    "exemplos_fora": [
     {
@@ -328,38 +328,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 26,
-   "aceites": 24,
-   "mais_recente": "2026-12-12T11:28+00:00",
+   "sem_categoria": 36,
+   "aceites": 14,
+   "mais_recente": "2026-12-12T14:30+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 7,
+    "sem palavras de nenhuma categoria": 15,
+    "título": 2,
     "outro país": 19
    },
    "exemplos_fora": [
     {
-     "titulo": "Jennifer Lopez com concerto em Portugal",
+     "titulo": "E-mails, senhas e até informações de pagamento: companhias aéreas dizem que dados de milhares de passageiros foram comprometidos",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/jennifer-lopez/concerto/jennifer-lopez-com-concerto-em-portugal/20261212/6b1d2d090cf2c0fc744b9866"
+     "link": "https://cnnportugal.iol.pt/ciberataque/ciberseguranca/e-mails-senhas-e-ate-informacoes-de-pagamento-companhias-aereas-dizem-que-dados-de-milhares-de-passageiros-foram-comprometidos/20261212/6b1d59ca0cf2c0fc744b9892"
     },
     {
-     "titulo": "Encontrar o amor num robô? China propõe regulamento",
-     "motivo": "outro país: china",
-     "link": "https://cnnportugal.iol.pt/ia/robos/encontrar-o-amor-num-robo-china-propoe-regulamento/20261212/6b193ac90cf22114c912a7b8"
-    },
-    {
-     "titulo": "\"Sou russo, sinto stress e tenho medo da Rússia por causa de Vladimir Putin\"",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/sou-russo-sinto-stress-e-tenho-medo-da-russia-por-causa-de-vladimir-putin/6b1d26480cf2c0fc744b985d"
-    },
-    {
-     "titulo": "\"Os serviços secretos russos tinham identificado esta fábrica\", mas \"temos de aguardar\" para \"que não se crie teorias da conspiração\"",
-     "motivo": "outro país: russos",
-     "link": "https://cnnportugal.iol.pt/videos/os-servicos-secretos-russos-tinham-identificado-esta-fabrica-mas-temos-de-aguardar-para-que-nao-se-crie-teorias-da-conspiracao/6b1d1e230cf22114c912ada8"
-    },
-    {
-     "titulo": "Depois de nove anos, Puigdemont volta à Catalunha \"com as convicções intactas e com vontade de continuar\"",
+     "titulo": "\"Liverpool? Fui para o jogo ainda com o sabor do empate nos Açores\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/puigdemont/puigdemont-bruxelas/depois-de-nove-anos-puigdemont-volta-a-catalunha-com-as-conviccoes-intactas-e-com-vontade-de-continuar/20261212/6b1d1c360cf294b9345eda16"
+     "link": "https://cnnportugal.iol.pt/videos/liverpool-fui-para-o-jogo-ainda-com-o-sabor-do-empate-nos-acores/6b1d58ae0cf2c0fc744b9891"
+    },
+    {
+     "titulo": "\"Conheço bem o Bednarek, está próximo da sua melhor versão no FC Porto\"",
+     "motivo": "título: fc porto",
+     "link": "https://cnnportugal.iol.pt/videos/conheco-bem-o-bednarek-esta-proximo-da-sua-melhor-versao-no-fc-porto/6b1d58300cf294b9345eda40"
+    },
+    {
+     "titulo": "Farioli garante: \"Ninguém fica para trás\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/farioli-garante-ninguem-fica-para-tras/6b1d57e10cf22114c912add8"
+    },
+    {
+     "titulo": "Galp alerta que novo imposto favorece as refinarias espanholas",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/galp/imposto/galp-alerta-que-novo-imposto-favorece-as-refinarias-espanholas/20261212/6b1d53580cf2c0fc744b988c"
     }
    ]
   }
