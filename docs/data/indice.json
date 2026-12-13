@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T10:01+00:00",
+ "atualizado": "2026-12-13T11:01+00:00",
  "hoje": "2026-12-13",
  "dias": [
   "2026-11-13",
@@ -53,34 +53,29 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-13T08:32+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-13T10:09+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "sem palavras de nenhuma categoria": 1,
-    "outro país": 1
+    "outro país": 1,
+    "secção do jornal": 1,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
+     "titulo": "Explosão na Sérvia: a devastação em imagens",
+     "motivo": "outro país: servia",
+     "link": "https://www.publico.pt/2026/12/13/fotogaleria/explosao-servia-devastacao-imagens-416367"
+    },
+    {
      "titulo": "“Vestido da vingança” da princesa Diana foi comprado por museu no Chile",
      "motivo": "secção do jornal: moda",
-     "link": "https://www.publico.pt/2026/12/13/mundo/noticia/vestido-vinganca-princesa-diana-comprado-museu-chile-2198140"
+     "link": "https://www.publico.pt/2026/12/13/impar/noticia/vestido-vinganca-princesa-diana-comprado-museu-chile-2198140"
     },
     {
      "titulo": "Ilustrar e discutir a fome",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://www.publico.pt/2026/12/13/culturaipsilon/noticia/ilustrar-discutir-fome-2197664"
-    },
-    {
-     "titulo": "Grupo com 15 mil estudantes brasileiros no exterior quer garantir talentos ao Brasil",
-     "motivo": "outro país: brasil",
-     "link": "https://www.publico.pt/2026/12/13/publico-brasil/noticia/grupo-15-mil-estudantes-brasileiros-exterior-quer-garantir-talentos-brasil-2198102"
-    },
-    {
-     "titulo": "Teresa Violante: “Preocupa-me que o Chega seja interlocutor tanto da oposição como do Governo”",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/13/politica/entrevista/teresa-violante-preocupame-chega-interlocutor-tanto-oposicao-governo-2198020"
     }
    ]
   },
@@ -88,15 +83,25 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 22,
-   "aceites": 28,
-   "mais_recente": "2026-12-13T08:22+00:00",
+   "sem_categoria": 21,
+   "aceites": 29,
+   "mais_recente": "2026-12-13T10:15+00:00",
    "motivos": {
-    "secção do jornal": 15,
+    "secção do jornal": 16,
     "outro país": 1,
-    "sem palavras de nenhuma categoria": 6
+    "sem palavras de nenhuma categoria": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Irão diz que três petroleiros sofreram danos ao chocar com minas no Estreito de Ormuz",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-13-irao-diz-que-tres-petroleiros-sofreram-danos-ao-chocar-com-minas-no-estreito-de-ormuz-f0bf4eb4"
+    },
+    {
+     "titulo": "Republicanos vencem últimos escrutínios das eleições intercalares",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-13-republicanos-vencem-ultimos-escrutinios-das-eleicoes-intercalares-e2b331ef"
+    },
     {
      "titulo": "Donald Trump afirma não estar a considerar uma ação militar iminente em Cuba",
      "motivo": "secção do jornal: internacional",
@@ -111,34 +116,24 @@
      "titulo": "\"Sim à mudança, não ao ódio\": milhares manifestam-se em Telavive a favor do Governo de Eisenkot",
      "motivo": "secção do jornal: internacional",
      "link": "https://expresso.pt/internacional/2026-12-12-sim-a-mudanca-nao-ao-odio-milhares-manifestam-se-em-telavive-a-favor-do-governo-de-eisenkot-d1fbeb63"
-    },
-    {
-     "titulo": "Puigdemont regressa “sem pedir autorização nem perdão a ninguém” e disposto a reativar a independência da Catalunha",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-12-puigdemont-regressa-sem-pedir-autorizacao-nem-perdao-a-ninguem-e-disposto-a-reativar-a-independencia-da-catalunha-e9d40a84"
-    },
-    {
-     "titulo": "“Esta administração americana tem uma preferência de lado e essa é a Rússia”: João Maria Jonet analisa as ameaças de Trump à Ucrânia",
-     "motivo": "outro país: trump",
-     "link": "https://expresso.pt/podcasts/elefante-na-sala/2026-12-12-esta-administracao-americana-tem-uma-preferencia-de-lado-e-essa-e-a-russia-joao-maria-jonet-analisa-as-ameacas-de-trump-a-ucrania-ec458ea1"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 30,
+   "antigas": 31,
    "sem_categoria": 0,
-   "aceites": 20,
+   "aceites": 19,
    "mais_recente": "2026-12-13T09:35+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 37,
+   "antigas": 36,
    "sem_categoria": 1,
-   "aceites": 12,
-   "mais_recente": "2026-12-12T21:00+00:00",
+   "aceites": 13,
+   "mais_recente": "2026-12-13T10:49+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -153,9 +148,9 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 10,
+   "antigas": 11,
    "sem_categoria": 1,
-   "aceites": 39,
+   "aceites": 38,
    "mais_recente": "2026-12-13T08:43+00:00",
    "motivos": {
     "outro país": 1
@@ -171,22 +166,21 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 40,
+   "antigas": 41,
    "sem_categoria": 0,
-   "aceites": 10,
+   "aceites": 9,
    "mais_recente": "2026-12-12T14:30+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 16,
-   "mais_recente": "2026-12-13T09:00+00:00",
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-13T10:33+00:00",
    "motivos": {
     "outro país": 2,
-    "secção do jornal": 1,
-    "título": 1
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
@@ -203,11 +197,6 @@
      "titulo": "Explosão em fábrica na Sérvia faz 11 mortos e quase 1.800 feridos. Cidade evacuada",
      "motivo": "outro país: servia",
      "link": "https://www.jornaldenegocios.pt/economia/detalhe/explosao-em-fabrica-de-armamento-na-servia-faz-mil-feridos-cidade-inteira-foi-evacuada"
-    },
-    {
-     "titulo": "Marques Mendes vai presidir ao Conselho Superior da Federação Portuguesa de Futebol",
-     "motivo": "título: futebol",
-     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/marques-mendes-vai-presidir-ao-conselho-superior-da-federacao-portuguesa-de-futebol"
     }
    ]
   },
@@ -215,14 +204,19 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-13T10:00+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-13T10:46+00:00",
    "motivos": {
-    "secção Mundo, sem ligação a Portugal": 2,
-    "secção do jornal": 1
+    "secção do jornal": 2,
+    "secção Mundo, sem ligação a Portugal": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Lula da Silva pede empenho e mais apoio da bancada do PT no novo mandato",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/lula-da-silva-pede-empenho-e-mais-apoio-da-bancada-do-pt-no-novo-mandato/"
+    },
     {
      "titulo": "“A Arte da Guerra”: “Extrema-direita chega ao poder pela democracia”",
      "motivo": "secção Mundo, sem ligação a Portugal",
@@ -261,18 +255,18 @@
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 673,
+   "antigas": 674,
    "sem_categoria": 0,
-   "aceites": 27,
-   "mais_recente": "2026-12-13T01:55+00:00"
+   "aceites": 26,
+   "mais_recente": "2026-12-13T10:53+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 649,
+   "antigas": 652,
    "sem_categoria": 9,
-   "aceites": 42,
-   "mais_recente": "2026-12-13T09:49+00:00",
+   "aceites": 39,
+   "mais_recente": "2026-12-13T10:49+00:00",
    "motivos": {
     "outro país": 9
    },
@@ -308,39 +302,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 29,
-   "aceites": 21,
-   "mais_recente": "2026-12-13T09:29+00:00",
+   "sem_categoria": 30,
+   "aceites": 20,
+   "mais_recente": "2026-12-13T10:55+00:00",
    "motivos": {
-    "outro país": 11,
-    "sem palavras de nenhuma categoria": 16,
+    "outro país": 13,
+    "sem palavras de nenhuma categoria": 15,
     "título": 2
    },
    "exemplos_fora": [
     {
+     "titulo": "Finlândia vai lançar no mercado europeu uma proteína comestível produzida a partir de bactérias e do ar",
+     "motivo": "outro país: finlandia",
+     "link": "https://cnnportugal.iol.pt/proteina/proteina-comestivel/finlandia-vai-lancar-no-mercado-europeu-uma-proteina-comestivel-produzida-a-partir-de-bacterias-e-do-ar/20261213/6b1e79920cf29f111c0f6ab2"
+    },
+    {
+     "titulo": "Ex-príncipe André investigado por alegada mediação entre Epstein e antigo ditador",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/epstein/principe-andre/ex-principe-andre-investigado-por-alegada-mediacao-entre-epstein-e-antigo-ditador/20261213/6b1e756c0cf29f111c0f6aaf"
+    },
+    {
+     "titulo": "As tensões estão a agudizar-se em torno de uma parcela isolada de território russo na Europa de Leste. Eis a razão",
+     "motivo": "outro país: russo",
+     "link": "https://cnnportugal.iol.pt/guerra/ucrania/as-tensoes-estao-a-agudizar-se-em-torno-de-uma-parcela-isolada-de-territorio-russo-na-europa-de-leste-eis-a-razao/20261213/6b1e70ab0cf294b9345edade"
+    },
+    {
+     "titulo": "\"Na autoestrada, ainda é possível ver a destruição e o fumo a sair do que agora são ruínas\" após explosão na Sérvia",
+     "motivo": "outro país: servia",
+     "link": "https://cnnportugal.iol.pt/videos/na-autoestrada-ainda-e-possivel-ver-a-destruicao-e-o-fumo-a-sair-do-que-agora-sao-ruinas-apos-explosao-na-servia/6b1e6e960cf294b9345edadd"
+    },
+    {
      "titulo": "\"A diabolização dos árabes israelitas está na origem das manifestações\" a favor de Netanyahu que \"têm motivações racistas\"",
      "motivo": "outro país: netanyahu",
      "link": "https://cnnportugal.iol.pt/videos/a-diabolizacao-dos-arabes-israelitas-esta-na-origem-das-manifestacoes-a-favor-de-netanyahu-que-tem-motivacoes-racistas/6b1e58730cf29f111c0f6aa3"
-    },
-    {
-     "titulo": "\"Não houve muito por onde pegar de positivo na segunda parte\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/nao-houve-muito-por-onde-pegar-de-positivo-na-segunda-parte/6b1dda7e0cf29f111c0f6a90"
-    },
-    {
-     "titulo": "\"Não me recordo de uma oportunidade de golo do Sporting na primeira parte\"",
-     "motivo": "título: sporting",
-     "link": "https://cnnportugal.iol.pt/videos/nao-me-recordo-de-uma-oportunidade-de-golo-do-sporting-na-primeira-parte/6b1dda6a0cf294b9345edac3"
-    },
-    {
-     "titulo": "\"Penálti? Seria tremendamente injusto se sofrêssemos golo\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/penalti-seria-tremendamente-injusto-se-sofressemos-golo/6b1dd50b0cf294b9345edabe"
-    },
-    {
-     "titulo": "\"Kaique? É importante ter um guarda-redes decisivo\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/kaique-e-importante-ter-um-guarda-redes-decisivo/6b1dd50e0cf2c0fc744b990d"
     }
    ]
   }
