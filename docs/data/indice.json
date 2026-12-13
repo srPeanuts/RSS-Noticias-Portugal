@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T15:01+00:00",
+ "atualizado": "2026-12-13T18:01+00:00",
  "hoje": "2026-12-13",
  "dias": [
   "2026-11-13",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 14,
+  "https://www.dn.pt/feed": 10,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,40 +53,34 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 3,
-   "mais_recente": "2026-12-13T14:27+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-13T17:30+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "outro país": 2,
+    "secção do jornal": 1,
     "sem palavras de nenhuma categoria": 2,
     "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Autoridades procuram respostas para o ataque mortal ao centro islâmico de Milwaukee",
-     "motivo": "secção do jornal: eua",
-     "link": "https://www.publico.pt/2026/12/13/mundo/noticia/autoridades-procuram-respostas-ataque-mortal-centro-islamico-milwaukee-2198151"
+     "titulo": "Irão diz que cinco petroleiros detonaram minas no estreito de Ormuz",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://www.publico.pt/2026/12/13/mundo/noticia/irao-cinco-petroleiros-embateram-minas-estreito-ormuz-2198173"
     },
     {
-     "titulo": "Magnata venezuelano do petróleo ajudou Trump com sucessão de Maduro",
-     "motivo": "outro país: trump",
-     "link": "https://www.publico.pt/2026/12/13/mundo/noticia/magnata-venezuelano-petroleo-ajudou-trump-sucessao-maduro-2198148"
-    },
-    {
-     "titulo": "Queda de avião na Galiza: mergulhadores tentam recuperar aeronave com os corpos de três portugueses",
+     "titulo": "Daniel Shemie: “A natureza é o alicerce da nossa segurança hídrica”",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/13/sociedade/noticia/queda-aviao-galiza-mergulhadores-tentam-recuperar-aeronave-corpos-tres-portugueses-2198153"
+     "link": "https://www.publico.pt/2026/12/13/azul/entrevista/daniel-shemie-natureza-alicerce-seguranca-hidrica-2197876"
     },
     {
-     "titulo": "Das ruas do Sri Lanka a Londres: um chef à procura do lugar entre os melhores",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.publico.pt/2026/12/13/fugas/reportagem/ruas-sri-lanka-londres-chef-procura-lugar-melhores-2197143"
+     "titulo": "Portugal virou o “especial pré-Natal” do Porta dos Fundos, que volta às origens",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/13/publico-brasil/noticia/porta-fundos-faz-portugal-especial-prenatal-fala-novo-projeto-2198160"
     },
     {
-     "titulo": "Eisenkot nomeia novo embaixador nos EUA para fortalecer relações com Washington",
-     "motivo": "outro país: eua",
-     "link": "https://www.publico.pt/2026/12/13/mundo/noticia/eisenkot-nomeia-novo-embaixador-eua-fortalecer-relacoes-washington-2198150"
+     "titulo": "Lazio vence derby com Roma e reforça liderança em Itália",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/13/desporto/noticia/lazio-vence-derby-roma-reforca-lideranca-italia-2198163"
     }
    ]
   },
@@ -94,15 +88,25 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 22,
-   "aceites": 28,
-   "mais_recente": "2026-12-13T14:03+00:00",
+   "sem_categoria": 23,
+   "aceites": 27,
+   "mais_recente": "2026-12-13T17:29+00:00",
    "motivos": {
-    "outro país": 2,
+    "outro país": 3,
     "secção do jornal": 15,
     "sem palavras de nenhuma categoria": 5
    },
    "exemplos_fora": [
+    {
+     "titulo": "“Isto é como um casal que se está a dar mal e que se vai divorciar”: Nuno Rogeiro analisa a relação entre Trump e Zelensky",
+     "motivo": "outro país: trump",
+     "link": "https://expresso.pt/podcasts/leste-oeste-de-nuno-rogeiro/2026-12-13-isto-e-como-um-casal-que-se-esta-a-dar-mal-e-que-se-vai-divorciar-nuno-rogeiro-analisa-a-relacao-entre-trump-e-zelensky-6a63b58f"
+    },
+    {
+     "titulo": "Von der Leyen felicita novo primeiro-ministro de Israel e diz que UE está disposta a \"retomar relações\"",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-13-von-der-leyen-felicita-novo-primeiro-ministro-de-israel-e-diz-que-ue-esta-disposta-a-retomar-relacoes-cdaae482"
+    },
     {
      "titulo": "Leão XIV anuncia os primeiros sete cardeais do pontificado, entre eles o arcebispo angolano de Saurimo",
      "motivo": "outro país: angolano",
@@ -117,33 +121,23 @@
      "titulo": "“Os rapazes têm o privilégio de ter um espaço enorme para brincar, ao contrário das raparigas, com brincadeiras sempre mais contidas”",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/podcasts/temos-de-falar-com-eles/2026-12-13-os-rapazes-tem-o-privilegio-de-ter-um-espaco-enorme-para-brincar-ao-contrario-das-raparigas-com-brincadeiras-sempre-mais-contidas-fd381c8e"
-    },
-    {
-     "titulo": "Sobe para 13 o número de mortos nas explosões na Sérvia, enquanto prosseguem as buscas entre os escombros",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-13-sobe-para-13-o-numero-de-mortos-nas-explosoes-na-servia-enquanto-prosseguem-as-buscas-entre-os-escombros-9c039b8b"
-    },
-    {
-     "titulo": "Sara Correia: “Foi o momento mais difícil da minha vida. Não sabia se conseguia voltar a cantar, passaram-me muitas coisas pela cabeça”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/podcast/posto-emissor/2026-12-13-foi-o-momento-mais-dificil-da-minha-vida.-nao-sabia-se-conseguia-voltar-a-cantar-passaram-me-muitas-coisas-pela-cabeca-2b5df39a"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 38,
+   "antigas": 37,
    "sem_categoria": 0,
-   "aceites": 12,
-   "mais_recente": "2026-12-13T14:40+00:00"
+   "aceites": 13,
+   "mais_recente": "2026-12-13T15:01+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 40,
+   "antigas": 41,
    "sem_categoria": 1,
-   "aceites": 9,
+   "aceites": 8,
    "mais_recente": "2026-12-13T13:27+00:00",
    "motivos": {
     "outro país": 1
@@ -159,39 +153,34 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 24,
+   "antigas": 26,
    "sem_categoria": 0,
-   "aceites": 26,
-   "mais_recente": "2026-12-13T13:20+00:00"
+   "aceites": 24,
+   "mais_recente": "2026-12-13T16:30+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 41,
+   "antigas": 42,
    "sem_categoria": 0,
-   "aceites": 9,
+   "aceites": 8,
    "mais_recente": "2026-12-13T14:17+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 18,
-   "mais_recente": "2026-12-13T14:30+00:00",
+   "sem_categoria": 1,
+   "aceites": 19,
+   "mais_recente": "2026-12-13T17:25+00:00",
    "motivos": {
-    "outro país": 2
+    "outro país": 1
    },
    "exemplos_fora": [
     {
      "titulo": "Zelensky é o mais poderoso da Europa. Costa, “o mediador”, é o 20.º",
      "motivo": "outro país: zelensky",
      "link": "https://www.jornaldenegocios.pt/economia/detalhe/zelensky-e-o-mais-poderoso-da-europa-costa-o-mediador-e-o-20"
-    },
-    {
-     "titulo": "JPMorgan avança com projeto faraónico para nova sede em Londres",
-     "motivo": "outro país: londres",
-     "link": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/jpmorgan-avanca-com-projeto-faraonico-para-nova-sede-em-londres"
     }
    ]
   },
@@ -199,32 +188,42 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 9,
-   "mais_recente": "2026-12-13T14:51+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-13T17:44+00:00",
    "motivos": {
-    "secção do jornal": 1
+    "secção do jornal": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "2027 será provavelmente o ano mais quente já registado, diz serviço meteorológico do Reino Unido",
+     "titulo": "“É a paz que nos move”, afirma António José Seguro na Roménia",
      "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/2027-sera-provavelmente-o-ano-mais-quente-ja-registado-diz-servico-meteorologico-do-reino-unido/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/e-a-paz-que-nos-move-afirma-antonio-jose-seguro-na-romenia/"
+    },
+    {
+     "titulo": "Le Pen diz que Macron não tem “legitimidade” para assinar acordo sobre orçamento da UE",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/le-pen-diz-que-macron-nao-tem-legitimidade-para-assinar-acordo-sobre-orcamento-da-ue/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 14,
+   "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 8,
-   "mais_recente": "2026-12-13T14:42+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-13T16:05+00:00",
    "motivos": {
-    "secção do jornal": 4,
-    "endereço": 2
+    "endereço": 2,
+    "secção do jornal": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Franclim Carvalho quer Sp.Braga com “muita personalidade” frente ao Benfica",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/franclim-carvalho-quer-spbraga-com-muita-personalidade-frente-ao-benfica"
+    },
     {
      "titulo": "Papa Leão XIV anuncia os primeiros sete cardeais do seu pontificado, incluindo arcebispo angolano de Saurimo",
      "motivo": "secção do jornal: internacional",
@@ -236,39 +235,29 @@
      "link": "https://www.dn.pt/desporto/marco-silvaprecisamos-que-os-adeptos-criem-o-ambiente-certo-no-estdio-da-luz"
     },
     {
-     "titulo": "\"Não se esqueçam que a Rússia é o agressor\", apela Zelensky antes da reunião do G20",
+     "titulo": "\"Não se esqueçam de que a Rússia é o agressor\", apela Zelensky antes da reunião do G20",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/no-se-esqueam-que-a-rssia-o-agressor-apela-zelensky-antes-da-reunio-do-g20"
-    },
-    {
-     "titulo": "Coreia do Norte ameaça transformar em \"alvos\" bases japonesas com mísseis de longo alcance",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/coreia-do-norte-ameaa-transformar-em-alvos-bases-japonesas-com-msseis-de-longo-alcance"
-    },
-    {
-     "titulo": "1986. Na Luz e no Inatel era difícil exigir mais ao basquetebol nacional",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/1986-na-luz-e-no-inatel-era-difcil-exigir-mais-ao-basquetebol-nacional"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 680,
+   "antigas": 685,
    "sem_categoria": 0,
-   "aceites": 20,
-   "mais_recente": "2026-12-13T13:30+00:00"
+   "aceites": 15,
+   "mais_recente": "2026-12-13T15:00+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 668,
-   "sem_categoria": 4,
-   "aceites": 28,
-   "mais_recente": "2026-12-13T10:49+00:00",
+   "antigas": 675,
+   "sem_categoria": 2,
+   "aceites": 23,
+   "mais_recente": "2026-12-13T15:26+00:00",
    "motivos": {
-    "outro país": 4
+    "outro país": 2
    },
    "exemplos_fora": [
     {
@@ -280,16 +269,6 @@
      "titulo": "Venezuela prepara amnistia fiscal e avança com reforma tributária",
      "motivo": "outro país: venezuela",
      "link": "https://www.noticiasaominuto.com/mundo/3098449/venezuela-prepara-amnistia-fiscal-e-avanca-com-reforma-tributaria#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Angola. Banco Mundial disponibiliza milhões de euros para setor agrícola",
-     "motivo": "outro país: angola",
-     "link": "https://www.noticiasaominuto.com/mundo/3098162/banco-mundial-disponibiliza-276-milhoes-de-euros-para-setor-agricola-de-angola#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Pelo menos 15 bancos em Angola comprometem-se a avaliar riscos climáticos",
-     "motivo": "outro país: angola",
-     "link": "https://www.noticiasaominuto.com/economia/3098167/pelo-menos-15-bancos-em-angola-comprometem-se-a-avaliar-riscos-climaticos#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -299,37 +278,37 @@
    "antigas": 0,
    "sem_categoria": 34,
    "aceites": 16,
-   "mais_recente": "2026-12-13T14:39+00:00",
+   "mais_recente": "2026-12-13T17:48+00:00",
    "motivos": {
-    "outro país": 13,
-    "título": 3,
-    "sem palavras de nenhuma categoria": 18
+    "outro país": 17,
+    "título": 2,
+    "sem palavras de nenhuma categoria": 15
    },
    "exemplos_fora": [
     {
-     "titulo": "\"Parece que a memória de Trump e seus enviados especiais é curta\" e guerra na Ucrânia \"não é um jogo de golfe\"",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/parece-que-a-memoria-de-trump-e-seus-enviados-especiais-e-curta-e-guerra-na-ucrania-nao-e-um-jogo-de-golfe/6b1eae4b0cf22114c912ae8a"
+     "titulo": "\"Mais do que nunca, Putin vai ter de se agarrar ao presidente dos Estados Unidos\"",
+     "motivo": "outro país: estados unidos",
+     "link": "https://cnnportugal.iol.pt/videos/mais-do-que-nunca-putin-vai-ter-de-se-agarrar-ao-presidente-dos-estados-unidos/6b1ed9590cf294b9345edb60"
     },
     {
-     "titulo": "Se cessar-fogo partiu de Putin, \"tem a ver com o facto de Putin querer dar pequenos gestos de boa vontade a Donald Trump\"",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/se-cessar-fogo-partiu-de-putin-tem-a-ver-com-o-facto-de-putin-querer-dar-pequenos-gestos-de-boa-vontade-a-donald-trump/6b1eacf10cf29f111c0f6ada"
+     "titulo": "\"O facto de Xi considerar importante ir até Miami mostra que ainda há muitos assuntos para aclarar entre Washington e Pequim\"",
+     "motivo": "outro país: washington",
+     "link": "https://cnnportugal.iol.pt/videos/o-facto-de-xi-considerar-importante-ir-ate-miami-mostra-que-ainda-ha-muitos-assuntos-para-aclarar-entre-washington-e-pequim/6b1ed8d40cf29f111c0f6b16"
     },
     {
-     "titulo": "Taylor Swift está grávida? Travis Kelce alimenta os rumores",
-     "motivo": "título: taylor swift",
-     "link": "https://cnnportugal.iol.pt/taylor-swift/travis-kelce/taylor-swift-esta-gravida-travis-kelce-alimenta-os-rumores/20261213/6b1eac930cf29f111c0f6ad9"
+     "titulo": "Sérvia reforça segurança em instalações militares após explosões em fábrica",
+     "motivo": "outro país: servia",
+     "link": "https://cnnportugal.iol.pt/servia/explosoes/servia-reforca-seguranca-em-instalacoes-militares-apos-explosoes-em-fabrica/20261213/6b1ed33d0cf294b9345edb3e"
     },
     {
-     "titulo": "Ataques russos contra comandantes militares são \"um sinal para a Ucrânia mas também para toda a Europa\"",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/ataques-russos-contra-comandantes-militares-sao-um-sinal-para-a-ucrania-mas-tambem-para-toda-a-europa/6b1ea7f80cf22114c912ae86"
+     "titulo": "Porque é que a revolta dos adeptos do Manchester United é um sinal de alerta para todo o futebol",
+     "motivo": "título: futebol",
+     "link": "https://cnnportugal.iol.pt/manchester-united/old-trafford/porque-e-que-a-revolta-dos-adeptos-do-manchester-united-e-um-sinal-de-alerta-para-todo-o-futebol/20261213/6b1be2a6d34e08e17ee2d8c7"
     },
     {
-     "titulo": "\"Não me incomoda sofrer golos, incomoda a forma como sofremos\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/nao-me-incomoda-sofrer-golos-incomoda-a-forma-como-sofremos/6b1ea39d0cf22114c912ae83"
+     "titulo": "Carro-bomba em Kiev mata general ucraniano. Ucrânia aponta o dedo à Rússia",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/videos/carro-bomba-em-kiev-mata-general-ucraniano-ucrania-aponta-o-dedo-a-russia/6b1ece270cf294b9345edb3a"
     }
    ]
   }
