@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T09:01+00:00",
+ "atualizado": "2026-12-13T10:01+00:00",
  "hoje": "2026-12-13",
  "dias": [
   "2026-11-13",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 2,
+  "https://www.dn.pt/feed": 3,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -127,17 +127,17 @@
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 31,
+   "antigas": 30,
    "sem_categoria": 0,
-   "aceites": 19,
-   "mais_recente": "2026-12-13T08:39+00:00"
+   "aceites": 20,
+   "mais_recente": "2026-12-13T09:35+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 36,
+   "antigas": 37,
    "sem_categoria": 1,
-   "aceites": 13,
+   "aceites": 12,
    "mais_recente": "2026-12-12T21:00+00:00",
    "motivos": {
     "outro país": 1
@@ -153,23 +153,18 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 8,
-   "sem_categoria": 2,
-   "aceites": 40,
+   "antigas": 10,
+   "sem_categoria": 1,
+   "aceites": 39,
    "mais_recente": "2026-12-13T08:43+00:00",
    "motivos": {
-    "outro país": 2
+    "outro país": 1
    },
    "exemplos_fora": [
     {
      "titulo": "Papa incentiva católicos a denunciarem suspeitas de abuso sexual",
      "motivo": "outro país: papa",
-     "link": "https://www.rtp.pt/noticias/pais/papa-incentiva-catolicos-a-denunciarem-suspeitas-de-abuso-sexual_n1784795"
-    },
-    {
-     "titulo": "\"VOLT\". Russo detido em operação contra alegada fraude na mobilidade elétrica",
-     "motivo": "outro país: russo",
-     "link": "https://www.rtp.pt/noticias/pais/volt-russo-detido-em-operacao-contra-alegada-fraude-na-mobilidade-eletrica_n1784762"
+     "link": "https://www.rtp.pt/noticias/mundo/papa-incentiva-catolicos-a-denunciarem-suspeitas-de-abuso-sexual_n1784795"
     }
    ]
   },
@@ -185,11 +180,11 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 15,
-   "mais_recente": "2026-12-12T21:00+00:00",
+   "sem_categoria": 4,
+   "aceites": 16,
+   "mais_recente": "2026-12-13T09:00+00:00",
    "motivos": {
-    "outro país": 3,
+    "outro país": 2,
     "secção do jornal": 1,
     "título": 1
    },
@@ -213,11 +208,6 @@
      "titulo": "Marques Mendes vai presidir ao Conselho Superior da Federação Portuguesa de Futebol",
      "motivo": "título: futebol",
      "link": "https://www.jornaldenegocios.pt/empresas/detalhe/marques-mendes-vai-presidir-ao-conselho-superior-da-federacao-portuguesa-de-futebol"
-    },
-    {
-     "titulo": "Netflix paga mais de 3 mil milhões de euros para garantir transmissão dos próximos dois Mundiais nos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/netflix-paga-mais-de-3-mil-milhoes-de-euros-para-garantir-transmissao-dos-proximos-dois-mundiais-nos-eua"
     }
    ]
   },
@@ -225,44 +215,48 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-12T21:00+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-13T10:00+00:00",
    "motivos": {
-    "secção Mundo, sem ligação a Portugal": 1,
-    "outro país": 1,
-    "secção do jornal": 2
+    "secção Mundo, sem ligação a Portugal": 2,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "“A Arte da Guerra”: “Extrema-direita chega ao poder pela democracia”",
+     "motivo": "secção Mundo, sem ligação a Portugal",
+     "link": "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-extrema-direita-chega-ao-poder-pela-democracia/"
+    },
+    {
+     "titulo": "Tesouro francês sofre novo ciberataque após roubos de dados no verão",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/tesouro-frances-sofre-novo-ciberataque/"
+    },
     {
      "titulo": "Satélites da NASA detetam poluição de centro de dados de Elon Musk",
      "motivo": "secção Mundo, sem ligação a Portugal",
      "link": "https://jornaleconomico.sapo.pt/noticias/satelites-da-nasa-detetam-poluicao-de-centro-de-dados-de-elon-musk/"
-    },
-    {
-     "titulo": "Trégua de Natal na Ucrânia é “oportunidade para dar uma hipótese à diplomacia”, defende António Costa",
-     "motivo": "outro país: ucrania",
-     "link": "https://jornaleconomico.sapo.pt/noticias/tregua-de-natal-na-ucrania-e-oportunidade-para-dar-uma-hipotese-a-diplomacia-defende-antonio-costa/"
-    },
-    {
-     "titulo": "António José Seguro, transmitiu hoje condolências ao Presidente interino da Sérvia na sequência da explosão que matou pelo menos 11 pessoas",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/antonio-jose-seguro-transmitiu-hoje-condolencias-ao-presidente-interino-da-servia-na-sequencia-da-explosao-que-matou-pelo-menos-11-pessoas/"
-    },
-    {
-     "titulo": "Sérvia decreta luto nacional de três dias após explosão em fábrica de explosivos",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica-de-explosivos/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 2,
+   "recebidas": 3,
    "antigas": 0,
-   "sem_categoria": 0,
+   "sem_categoria": 1,
    "aceites": 2,
-   "mais_recente": "2026-12-13T08:25+00:00"
+   "mais_recente": "2026-12-13T09:00+00:00",
+   "motivos": {
+    "sem palavras de nenhuma categoria": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Férias de Natal. Veja dicas de atividades para crianças e jovens durante o recesso de fim de ano",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://dnbrasil.dn.pt/portugal-com-criancas-dn-brasil/frias-de-natal-veja-dicas-de-atividades-para-crianas-e-jovens-durante-o-recesso-de-fim-de-ano"
+    }
+   ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
@@ -275,12 +269,12 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 650,
-   "sem_categoria": 10,
-   "aceites": 40,
-   "mais_recente": "2026-12-13T08:00+00:00",
+   "antigas": 649,
+   "sem_categoria": 9,
+   "aceites": 42,
+   "mais_recente": "2026-12-13T09:49+00:00",
    "motivos": {
-    "outro país": 10
+    "outro país": 9
    },
    "exemplos_fora": [
     {
@@ -314,12 +308,12 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 31,
-   "aceites": 19,
-   "mais_recente": "2026-12-13T08:33+00:00",
+   "sem_categoria": 29,
+   "aceites": 21,
+   "mais_recente": "2026-12-13T09:29+00:00",
    "motivos": {
-    "outro país": 12,
-    "sem palavras de nenhuma categoria": 17,
+    "outro país": 11,
+    "sem palavras de nenhuma categoria": 16,
     "título": 2
    },
    "exemplos_fora": [
