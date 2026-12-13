@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T11:01+00:00",
+ "atualizado": "2026-12-13T12:02+00:00",
  "hoje": "2026-12-13",
  "dias": [
   "2026-11-13",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 3,
+  "https://www.dn.pt/feed": 7,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,13 +53,12 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-13T10:09+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-13T10:48+00:00",
    "motivos": {
     "outro país": 1,
-    "secção do jornal": 1,
-    "sem palavras de nenhuma categoria": 1
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
@@ -71,11 +70,6 @@
      "titulo": "“Vestido da vingança” da princesa Diana foi comprado por museu no Chile",
      "motivo": "secção do jornal: moda",
      "link": "https://www.publico.pt/2026/12/13/impar/noticia/vestido-vinganca-princesa-diana-comprado-museu-chile-2198140"
-    },
-    {
-     "titulo": "Ilustrar e discutir a fome",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/13/culturaipsilon/noticia/ilustrar-discutir-fome-2197664"
     }
    ]
   },
@@ -83,13 +77,13 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 21,
-   "aceites": 29,
-   "mais_recente": "2026-12-13T10:15+00:00",
+   "sem_categoria": 19,
+   "aceites": 31,
+   "mais_recente": "2026-12-13T11:47+00:00",
    "motivos": {
-    "secção do jornal": 16,
+    "secção do jornal": 15,
     "outro país": 1,
-    "sem palavras de nenhuma categoria": 4
+    "sem palavras de nenhuma categoria": 3
    },
    "exemplos_fora": [
     {
@@ -122,17 +116,17 @@
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 31,
+   "antigas": 32,
    "sem_categoria": 0,
-   "aceites": 19,
+   "aceites": 18,
    "mais_recente": "2026-12-13T09:35+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 36,
+   "antigas": 38,
    "sem_categoria": 1,
-   "aceites": 13,
+   "aceites": 11,
    "mais_recente": "2026-12-13T10:49+00:00",
    "motivos": {
     "outro país": 1
@@ -148,20 +142,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 11,
-   "sem_categoria": 1,
-   "aceites": 38,
-   "mais_recente": "2026-12-13T08:43+00:00",
-   "motivos": {
-    "outro país": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Papa incentiva católicos a denunciarem suspeitas de abuso sexual",
-     "motivo": "outro país: papa",
-     "link": "https://www.rtp.pt/noticias/mundo/papa-incentiva-catolicos-a-denunciarem-suspeitas-de-abuso-sexual_n1784795"
-    }
-   ]
+   "antigas": 13,
+   "sem_categoria": 0,
+   "aceites": 37,
+   "mais_recente": "2026-12-13T08:43+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -177,7 +161,7 @@
    "antigas": 0,
    "sem_categoria": 3,
    "aceites": 17,
-   "mais_recente": "2026-12-13T10:33+00:00",
+   "mais_recente": "2026-12-13T11:45+00:00",
    "motivos": {
     "outro país": 2,
     "secção do jornal": 1
@@ -204,12 +188,12 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-13T10:46+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-13T11:01+00:00",
    "motivos": {
     "secção do jornal": 2,
-    "secção Mundo, sem ligação a Portugal": 2
+    "secção Mundo, sem ligação a Portugal": 1
    },
    "exemplos_fora": [
     {
@@ -226,49 +210,61 @@
      "titulo": "Tesouro francês sofre novo ciberataque após roubos de dados no verão",
      "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/tesouro-frances-sofre-novo-ciberataque/"
-    },
-    {
-     "titulo": "Satélites da NASA detetam poluição de centro de dados de Elon Musk",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://jornaleconomico.sapo.pt/noticias/satelites-da-nasa-detetam-poluicao-de-centro-de-dados-de-elon-musk/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 3,
+   "recebidas": 7,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 2,
-   "mais_recente": "2026-12-13T09:00+00:00",
+   "sem_categoria": 4,
+   "aceites": 3,
+   "mais_recente": "2026-12-13T11:39+00:00",
    "motivos": {
+    "secção do jornal": 2,
+    "endereço": 1,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
+     "titulo": "Coreia do Norte ameaça transformar em \"alvos\" bases japonesas com mísseis de longo alcance",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/coreia-do-norte-ameaa-transformar-em-alvos-bases-japonesas-com-msseis-de-longo-alcance"
+    },
+    {
+     "titulo": "1986. Na Luz e no Inatel era difícil exigir mais ao basquetebol nacional",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/1986-na-luz-e-no-inatel-era-difcil-exigir-mais-ao-basquetebol-nacional"
+    },
+    {
      "titulo": "Férias de Natal. Veja dicas de atividades para crianças e jovens durante o recesso de fim de ano",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://dnbrasil.dn.pt/portugal-com-criancas-dn-brasil/frias-de-natal-veja-dicas-de-atividades-para-crianas-e-jovens-durante-o-recesso-de-fim-de-ano"
+    },
+    {
+     "titulo": "Explosões numa fábrica da indústria de defesa da Sérvia fazem pelo menos 13 mortos e 1800 feridos",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/exploses-numa-fbrica-da-indstria-de-defesa-da-srvia-fazem-pelo-menos-mil-feridos-e-um-morto"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 674,
+   "antigas": 677,
    "sem_categoria": 0,
-   "aceites": 26,
+   "aceites": 23,
    "mais_recente": "2026-12-13T10:53+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 652,
-   "sem_categoria": 9,
-   "aceites": 39,
+   "antigas": 654,
+   "sem_categoria": 8,
+   "aceites": 38,
    "mais_recente": "2026-12-13T10:49+00:00",
    "motivos": {
-    "outro país": 9
+    "outro país": 8
    },
    "exemplos_fora": [
     {
@@ -302,15 +298,30 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 30,
-   "aceites": 20,
-   "mais_recente": "2026-12-13T10:55+00:00",
+   "sem_categoria": 32,
+   "aceites": 18,
+   "mais_recente": "2026-12-13T11:36+00:00",
    "motivos": {
-    "outro país": 13,
     "sem palavras de nenhuma categoria": 15,
+    "outro país": 15,
     "título": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Navio e mergulhadores já empenhados na recuperação dos corpos e da aeronave que caiu na Galiza",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/galiza/aeronave/navio-e-mergulhadores-ja-empenhados-na-recuperacao-dos-corpos-e-da-aeronave-que-caiu-na-galiza/20261213/6b1e83490cf294b9345edae7"
+    },
+    {
+     "titulo": "Sérvia: número de mortos em explosão em fábrica sobe para 13",
+     "motivo": "outro país: servia",
+     "link": "https://cnnportugal.iol.pt/servia/explosao/servia-numero-de-mortos-em-explosao-em-fabrica-sobe-para-13/20261213/6b1e7e630cf29f111c0f6ab8"
+    },
+    {
+     "titulo": "Os edifícios históricos de Veneza enfrentam pressões crescentes. Poderão os drones e os gémeos digitais ajudar a protegê-los?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/veneza/edificios-historicos/os-edificios-historicos-de-veneza-enfrentam-pressoes-crescentes-poderao-os-drones-e-os-gemeos-digitais-ajudar-a-protege-los/20261213/6b0bf2fa0cf294b9345ec210"
+    },
     {
      "titulo": "Finlândia vai lançar no mercado europeu uma proteína comestível produzida a partir de bactérias e do ar",
      "motivo": "outro país: finlandia",
@@ -320,21 +331,6 @@
      "titulo": "Ex-príncipe André investigado por alegada mediação entre Epstein e antigo ditador",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://cnnportugal.iol.pt/epstein/principe-andre/ex-principe-andre-investigado-por-alegada-mediacao-entre-epstein-e-antigo-ditador/20261213/6b1e756c0cf29f111c0f6aaf"
-    },
-    {
-     "titulo": "As tensões estão a agudizar-se em torno de uma parcela isolada de território russo na Europa de Leste. Eis a razão",
-     "motivo": "outro país: russo",
-     "link": "https://cnnportugal.iol.pt/guerra/ucrania/as-tensoes-estao-a-agudizar-se-em-torno-de-uma-parcela-isolada-de-territorio-russo-na-europa-de-leste-eis-a-razao/20261213/6b1e70ab0cf294b9345edade"
-    },
-    {
-     "titulo": "\"Na autoestrada, ainda é possível ver a destruição e o fumo a sair do que agora são ruínas\" após explosão na Sérvia",
-     "motivo": "outro país: servia",
-     "link": "https://cnnportugal.iol.pt/videos/na-autoestrada-ainda-e-possivel-ver-a-destruicao-e-o-fumo-a-sair-do-que-agora-sao-ruinas-apos-explosao-na-servia/6b1e6e960cf294b9345edadd"
-    },
-    {
-     "titulo": "\"A diabolização dos árabes israelitas está na origem das manifestações\" a favor de Netanyahu que \"têm motivações racistas\"",
-     "motivo": "outro país: netanyahu",
-     "link": "https://cnnportugal.iol.pt/videos/a-diabolizacao-dos-arabes-israelitas-esta-na-origem-das-manifestacoes-a-favor-de-netanyahu-que-tem-motivacoes-racistas/6b1e58730cf29f111c0f6aa3"
     }
    ]
   }
