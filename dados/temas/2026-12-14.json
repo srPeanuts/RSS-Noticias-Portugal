@@ -4,10 +4,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "cinco manifestantes",
+   "manifestantes",
+   "cinco",
    "detidos",
-   "praca municipio",
-   "lisboa"
+   "acampada"
   ],
   "fontes": [
    "CNN Portugal",
@@ -17,8 +17,8 @@
    "RTP"
   ],
   "n_fontes": 5,
-  "n_artigos": 6,
-  "pontuacao": 21,
+  "n_artigos": 7,
+  "pontuacao": 22,
   "artigos": [
    {
     "titulo": "Polícia identifica cinco manifestantes pelo direito à habitação em Lisboa",
@@ -55,6 +55,12 @@
     "link": "https://cnnportugal.iol.pt/lisboa/praca-do-municipio/acampada-em-lisboa-pelo-menos-cinco-manifestantes-detidos-depois-de-entrarem-na-praca-do-municipio/20261214/6b1f3d50d34e08e17ee2dc52",
     "fonte": "CNN Portugal",
     "data": "2026-12-14T00:50:00+00:00"
+   },
+   {
+    "titulo": "As imagens dos confrontos entre manifestantes e polícia e detenções na Acampada em Lisboa",
+    "link": "https://cnnportugal.iol.pt/videos/as-imagens-dos-confrontos-entre-manifestantes-e-policia-e-detencoes-na-acampada-em-lisboa/6b1f37b10cf294b9345edc14",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-14T00:26:00+00:00"
    }
   ]
  },
@@ -64,8 +70,8 @@
   "categoria": "economia",
   "palavras": [
    "whatsapp",
-   "instagram",
    "meta",
+   "instagram",
    "plataformas"
   ],
   "fontes": [
@@ -123,53 +129,14 @@
   ]
  },
  {
-  "titulo": "CEO da Anthropic diz que risco de IA exterminar a humanidade é \"muito inferior\" a 10%",
-  "resumo": "",
-  "categoria": "economia",
-  "palavras": [
-   "humanidade",
-   "exterminar",
-   "inferior 10",
-   "anthropic"
-  ],
-  "fontes": [
-   "Diário de Notícias",
-   "Expresso",
-   "Jornal Económico"
-  ],
-  "n_fontes": 3,
-  "n_artigos": 3,
-  "pontuacao": 12,
-  "artigos": [
-   {
-    "titulo": "CEO da Anthropic diz que risco de IA exterminar a humanidade é \"muito inferior\" a 10%",
-    "link": "http://dinheirovivo.dn.pt/empresas/ceo-da-anthropic-diz-que-risco-de-ia-exterminar-a-humanidade-muito-inferior-a-10",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-14T08:52:31+00:00"
-   },
-   {
-    "titulo": "Diretor executivo da Anthropic faz contas: risco da inteligência artificial exterminar a humanidade é inferior a 10%",
-    "link": "https://expresso.pt/ia-inteligencia-artificial/2026-12-14-diretor-executivo-da-anthropic-faz-contas-risco-da-inteligencia-artificial-exterminar-a-humanidade-e-inferior-a-10-f4e333be",
-    "fonte": "Expresso",
-    "data": "2026-12-14T08:42:12+00:00"
-   },
-   {
-    "titulo": "Risco da IA exterminar a humanidade “é muito inferior a 10%”, garante CEO da Anthropic",
-    "link": "https://jornaleconomico.sapo.pt/noticias/risco-da-ia-exterminar-a-humanidade-e-muito-inferior-a-10-garante-ceo-da-anthropic/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-14T07:47:15+00:00"
-   }
-  ]
- },
- {
   "titulo": "PSP deteve mais de 2.000 estrangeiros nos primeiros 11 meses do ano",
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
    "estrangeiros",
    "11",
-   "meses",
-   "psp"
+   "psp",
+   "000"
   ],
   "fontes": [
    "CNN Portugal",
@@ -197,6 +164,45 @@
     "link": "https://cnnportugal.iol.pt/psp/detencao-de-estrangeiros/psp-deteve-mais-de-2-000-estrangeiros-nos-primeiros-11-meses-do-ano/20261214/6b1fa5ae0cf294b9345edc32",
     "fonte": "CNN Portugal",
     "data": "2026-12-14T08:15:42+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "CEO da Anthropic diz que risco de IA exterminar a humanidade é \"muito inferior\" a 10%",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "humanidade",
+   "anthropic",
+   "exterminar",
+   "inferior"
+  ],
+  "fontes": [
+   "Diário de Notícias",
+   "Expresso",
+   "Jornal Económico"
+  ],
+  "n_fontes": 3,
+  "n_artigos": 3,
+  "pontuacao": 12,
+  "artigos": [
+   {
+    "titulo": "CEO da Anthropic diz que risco de IA exterminar a humanidade é \"muito inferior\" a 10%",
+    "link": "http://dinheirovivo.dn.pt/empresas/ceo-da-anthropic-diz-que-risco-de-ia-exterminar-a-humanidade-muito-inferior-a-10",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-14T08:52:31+00:00"
+   },
+   {
+    "titulo": "Diretor executivo da Anthropic faz contas: risco da inteligência artificial exterminar a humanidade é inferior a 10%",
+    "link": "https://expresso.pt/ia-inteligencia-artificial/2026-12-14-diretor-executivo-da-anthropic-faz-contas-risco-da-inteligencia-artificial-exterminar-a-humanidade-e-inferior-a-10-f4e333be",
+    "fonte": "Expresso",
+    "data": "2026-12-14T08:42:12+00:00"
+   },
+   {
+    "titulo": "Risco da IA exterminar a humanidade “é muito inferior a 10%”, garante CEO da Anthropic",
+    "link": "https://jornaleconomico.sapo.pt/noticias/risco-da-ia-exterminar-a-humanidade-e-muito-inferior-a-10-garante-ceo-da-anthropic/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-14T07:47:15+00:00"
    }
   ]
  },
@@ -246,8 +252,8 @@
   "palavras": [
    "gripe",
    "milhares euros",
-   "centenas milhares",
-   "aves custar"
+   "centenas",
+   "custar"
   ],
   "fontes": [
    "Jornal Económico",
@@ -279,14 +285,160 @@
   ]
  },
  {
-  "titulo": "PSP recorreu a força \"ilegal e excessiva\" para dispersar acampadas",
-  "resumo": "A Amnistia Internacional considera que a PSP recorreu a força \"ilegal e excessiva\" nas operações para dispersar as acampadas pelo direito à habitação realizadas entre 15 de outubro e 1 de novembro no Porto e em Lisboa.",
+  "titulo": "Bolsas europeias sem rumo em semana de decisões de vários bancos centrais",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "bolsas europeias",
+   "semana",
+   "centrais",
+   "decisoes"
+  ],
+  "fontes": [
+   "Jornal de Negócios",
+   "Notícias ao Minuto"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "Bolsas europeias sem rumo em semana de decisões de vários bancos centrais",
+    "link": "https://www.noticiasaominuto.com/economia/3099095/bolsas-europeias-sem-rumo-em-semana-de-decisoes-de-varios-bancos-centrais#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-14T09:21:53+00:00"
+   },
+   {
+    "titulo": "Lisboa contraria bolsas europeias e abre em queda ligeira. Família EDP penaliza PSI",
+    "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/lisboa-contraria-bolsas-europeias-e-abre-em-queda-ligeira-familia-edp-penaliza-psi",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-14T08:21:00+00:00"
+   }
+  ],
+  "rubrica": true
+ },
+ {
+  "titulo": "O segundo plenário do HPP e a definição de prioridades",
+  "resumo": "Identificar desafios e estabelecer prioridades para a futura elaboração de propostas para a saúde em Portugal. Recorde, em imagens, mais uma etapa do projeto da Johnson & Johnson Innovative Medicine, da Universidade NOVA de Lisboa e da Microsoft, que conta com o Expresso como media partner",
+  "categoria": "sociedade",
+  "palavras": [
+   "johnson",
+   "hpp",
+   "plenario",
+   "imagens"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 5,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "Das prioridades às propostas no terceiro plenário do HPP",
+    "link": "https://expresso.pt/health-parliament-portugal/2026-12-14-das-prioridades-as-propostas-no-terceiro-plenario-do-hpp-ea648257",
+    "fonte": "Expresso",
+    "data": "2026-12-14T10:10:47+00:00"
+   },
+   {
+    "titulo": "O segundo plenário do HPP e a definição de prioridades",
+    "link": "https://expresso.pt/health-parliament-portugal/2026-12-14-o-segundo-plenario-do-hpp-e-a-definicao-de-prioridades-2be28373",
+    "fonte": "Expresso",
+    "data": "2026-12-14T10:09:39+00:00"
+   },
+   {
+    "titulo": "HPP: os momentos que marcaram o primeiro plenário",
+    "link": "https://expresso.pt/health-parliament-portugal/2026-12-14-hpp-os-momentos-que-marcaram-o-primeiro-plenario-717f6629",
+    "fonte": "Expresso",
+    "data": "2026-12-14T09:49:49+00:00"
+   },
+   {
+    "titulo": "Health Parliament Portugal: a sessão de formação em imagens",
+    "link": "https://expresso.pt/health-parliament-portugal/2026-12-14-health-parliament-portugal-a-sessao-de-formacao-em-imagens-376bc487",
+    "fonte": "Expresso",
+    "data": "2026-12-14T09:48:35+00:00"
+   },
+   {
+    "titulo": "Assim foi o lançamento da 3.ª edição do Health Parliament Portugal",
+    "link": "https://expresso.pt/health-parliament-portugal/2026-12-14-assim-foi-o-lancamento-da-3.-edicao-do-health-parliament-portugal-44da838c",
+    "fonte": "Expresso",
+    "data": "2026-12-14T09:46:05+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Imigrantes. Procuradora do Ministério Público suspeita de integrar milícia privada",
+  "resumo": "A procuradora do MP é suspeita de ter integrado a milícia privada constituída por pelo menos doze polícias que, alegadamente, vigiavam e maltratavam imigrantes em Beja.",
+  "categoria": "sociedade",
+  "palavras": [
+   "suspeita",
+   "procuradora",
+   "imigrantes",
+   "integrar"
+  ],
+  "fontes": [
+   "Jornal de Negócios",
+   "RTP"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "Imigrantes. Procuradora do Ministério Público suspeita de integrar milícia privada",
+    "link": "https://www.rtp.pt/noticias/pais/imigrantes-procuradora-do-ministerio-publico-suspeita-de-integrar-milicia-privada_n1785347",
+    "fonte": "RTP",
+    "data": "2026-12-14T10:32:49+00:00"
+   },
+   {
+    "titulo": "Procuradora do MP suspeita de integrar grupo de polícias que vigiava e maltratava imigrantes em Beja",
+    "link": "https://www.jornaldenegocios.pt/economia/justica/detalhe/procuradora-do-mp-suspeita-de-integrar-grupo-de-policias-que-vigiava-e-maltratava-imigrantes-em-beja",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-14T08:55:19+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "\"Não há europeus de primeira e de segunda linha\": Seguro defende responsabilidade comum na guerra na Ucrânia",
+  "resumo": "",
+  "categoria": "politica",
+  "palavras": [
+   "defende",
+   "segunda linha",
+   "ucrania",
+   "primeira"
+  ],
+  "fontes": [
+   "CNN Portugal",
+   "Diário de Notícias"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "Seguro defende que \"não há europeus de primeira e de segunda linha na defesa da paz\" na Ucrânia",
+    "link": "https://www.dn.pt/pol%C3%ADtica/seguro-defende-que-no-h-europeus-de-primeira-e-de-segunda-linha-na-defesa-da-paz-na-ucrnia",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-14T10:46:23+00:00"
+   },
+   {
+    "titulo": "\"Não há europeus de primeira e de segunda linha\": Seguro defende responsabilidade comum na guerra na Ucrânia",
+    "link": "https://cnnportugal.iol.pt/antonio-jose-seguro/guerra-na-ucrania/nao-ha-europeus-de-primeira-e-de-segunda-linha-seguro-defende-responsabilidade-comum-na-guerra-na-ucrania/20261214/6b1fc6f30cf294b9345edc76",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-14T10:37:39+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Amnistia Internacional acusa PSP de recorrer a força \"ilegal e excessiva\" para dispersar acampadas de outubro e novembro",
+  "resumo": "",
   "categoria": "sociedade",
   "palavras": [
    "dispersar",
-   "acampadas",
-   "ilegal excessiva",
-   "forca ilegal"
+   "excessiva",
+   "forca ilegal",
+   "acampadas"
   ],
   "fontes": [
    "CNN Portugal",
@@ -311,14 +463,77 @@
   ]
  },
  {
+  "titulo": "Número de alunos sem aulas \"seria maior\" se não houvesse professores a fazer horas extra",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "alunos aulas",
+   "missao escola",
+   "escola publica",
+   "publica alunos"
+  ],
+  "fontes": [
+   "CNN Portugal",
+   "Diário de Notícias"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "Missão Escola Pública diz que alunos sem aulas são mais do que o anunciado pelo ministro",
+    "link": "https://www.dn.pt/sociedade/misso-escola-pblica-diz-que-alunos-sem-aulas-so-mais-do-que-o-anunciado-pelo-ministro",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-14T10:30:00+00:00"
+   },
+   {
+    "titulo": "Número de alunos sem aulas \"seria maior\" se não houvesse professores a fazer horas extra",
+    "link": "https://cnnportugal.iol.pt/videos/numero-de-alunos-sem-aulas-seria-maior-se-nao-houvesse-professores-a-fazer-horas-extra/6b1fa6780cf294b9345edc33",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-14T09:29:02+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Margem Sul: dezenas de buscas e detenções por corrupção em centros de inspeção automóvel",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "corrupcao",
+   "inspecao",
+   "automovel",
+   "buscas"
+  ],
+  "fontes": [
+   "CNN Portugal",
+   "Diário de Notícias"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "PJ faz buscas por suspeitas de corrupção em centros de inspeção automóvel",
+    "link": "https://www.dn.pt/sociedade/pj-faz-buscas-por-suspeitas-de-corrupo-em-centros-de-inspeo-automvel",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-14T10:17:09+00:00"
+   },
+   {
+    "titulo": "Margem Sul: dezenas de buscas e detenções por corrupção em centros de inspeção automóvel",
+    "link": "https://cnnportugal.iol.pt/margem-sul/policia-judiciaria/margem-sul-dezenas-de-buscas-e-detencoes-por-corrupcao-em-centros-de-inspecao-automovel/20261214/6b1fb83d0cf22114c912af93",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-14T09:34:53+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "Reservas obrigatórias da banca moçambicana sobem em outubro após quatro meses de queda",
   "resumo": "As reservas obrigatórias da banca comercial moçambicana junto do Banco de Moçambique aumentaram 4,7% em outubro, para 309.816 milhões de meticais (4.803 milhões de euros), interrompendo quatro meses consecutivos de queda.",
   "categoria": "economia",
   "palavras": [
+   "reservas obrigatorias",
    "mocambicana",
-   "reservas",
-   "banca",
-   "obrigatorias"
+   "obrigatorias banca"
   ],
   "fontes": [
    "Notícias ao Minuto",
@@ -343,14 +558,14 @@
   ]
  },
  {
-  "titulo": "Poupanças dos moçambicanos recuperam em outubro após cinco meses de quedas",
-  "resumo": "As poupanças dos moçambicanos cresceram 1,4% em outubro, para 295.450 milhões de meticais (4.581 milhões de euros), interrompendo cinco meses consecutivos de quedas e afastando-se dos mínimos do ano, registados no mês anterior.",
+  "titulo": "Poupanças dos moçambicanos recuperam em outubro",
+  "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "mocambicanos",
-   "poupancas",
-   "recuperam",
-   "outubro"
+   "poupancas mocambicanos",
+   "recuperam outubro",
+   "mocambicanos recuperam",
+   "cinco meses"
   ],
   "fontes": [
    "Notícias ao Minuto",
@@ -375,14 +590,79 @@
   ]
  },
  {
+  "titulo": "Petrolífera BP vende operações no Mar do Norte por 3.348 milhões de euros",
+  "resumo": "A venda, que a BP espera que esteja concluída no final de 2027, inclui quatro ativos: o projeto Eastern Trough Area (ETAP), na zona central do Mar do Norte, o jazigo de Glen Lyon e os campos de Clair e Clair Ridge, situados a oeste das Ilhas Shetland.",
+  "categoria": "economia",
+  "palavras": [
+   "norte",
+   "bp",
+   "mar",
+   "vende"
+  ],
+  "fontes": [
+   "Jornal Económico",
+   "Notícias ao Minuto"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "Petrolífera BP vende operações no Mar do Norte por 3.348 milhões de euros",
+    "link": "https://jornaleconomico.sapo.pt/noticias/petrolifera-bp-vende-operacoes-no-mar-do-norte-por-3-348-milhoes-de-euros/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-14T10:43:36+00:00"
+   },
+   {
+    "titulo": "BP vende operações no Mar do Norte por 3.348 milhões de euros",
+    "link": "https://www.noticiasaominuto.com/economia/3099123/bp-vende-operacoes-no-mar-do-norte-por-3348-milhoes-de-euros#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-14T10:17:47+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Euribor sobe a três meses para máximo de dois anos",
+  "resumo": "A taxa Euribor subiu hoje a três meses, para um novo máximo de dois anos, e desceu a seis e a 12 meses em relação a sexta-feira. A taxa Euribor a seis meses, que passou em janeiro de 2024 a ser a mais utilizada em Portugal nos créditos à habitação com taxa variável, recuou hoje […]",
+  "categoria": "economia",
+  "palavras": [
+   "euribor",
+   "meses",
+   "maximo",
+   "sobe"
+  ],
+  "fontes": [
+   "Jornal Económico",
+   "Notícias ao Minuto"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "Euribor sobe a três meses para máximo de dois anos",
+    "link": "https://jornaleconomico.sapo.pt/noticias/euribor-sobe-a-tres-meses-para-maximo-de-dois-anos/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-14T10:59:05+00:00"
+   },
+   {
+    "titulo": "Euribor sobe a 3 meses para máximo de 2 anos e desce a 6 e 12 meses",
+    "link": "https://www.noticiasaominuto.com/economia/3099138/euribor-sobe-a-tres-meses-para-maximo-de-dois-anos-e-desce-a-seis-e-12-meses#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-14T10:55:40+00:00"
+   }
+  ],
+  "rubrica": true
+ },
+ {
   "titulo": "Juros da dívida sobem a dois e cinco anos e descem a 10 anos",
-  "resumo": "",
+  "resumo": "Às 08:30 em Lisboa, os juros a 10 anos baixavam para 3,533%, contra 3,536% na sexta-feira.",
   "categoria": "economia",
   "palavras": [
    "juros",
    "cinco descem",
-   "divida sobem",
-   "sobem dois"
+   "dois cinco",
+   "divida sobem"
   ],
   "fontes": [
    "Jornal Económico",
@@ -408,14 +688,14 @@
   "rubrica": true
  },
  {
-  "titulo": "Impasse no IVA zero dá força a eleições antecipadas",
-  "resumo": "A polémica em torno do IVA zero parece estar a desgastar a preferência dos portugueses pela estabilidade política e cresce o número daqueles que revelam cansaço e admitem já a realização de eleições legislativas antecipadas.",
-  "categoria": "politica",
+  "titulo": "APED: Se IVA zero avançar, “não conseguimos montar a operação toda até ao dia 2 de janeiro”",
+  "resumo": "Dada a demora e indefinição em torno do IVA zero, será impossível para os supermercados ter a medida pronta no início do ano, avisa o diretor-geral da APED. Gonçalo Lobo Xavier sublinha que isso só será possível uma semana e meia após o desenho definitivo.",
+  "categoria": "economia",
   "palavras": [
-   "iva",
-   "zero",
+   "iva zero",
    "eleicoes",
-   "antecipadas"
+   "aped",
+   "zero forca"
   ],
   "fontes": [
    "Jornal de Negócios"
@@ -439,14 +719,14 @@
   ]
  },
  {
-  "titulo": "Chuva regressa e temperaturas sobem esta semana",
+  "titulo": "Chuva intensa regressa ao continente já esta semana: saiba o que esperar",
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
    "chuva",
    "regressa",
    "semana",
-   "temperaturas sobem"
+   "temperaturas"
   ],
   "fontes": [
    "CNN Portugal"
@@ -470,13 +750,14 @@
   ]
  },
  {
-  "titulo": "Depois do PRR, de onde virá o crescimento?",
+  "titulo": "\"Ficaram por contar centenas, até milhares de alunos\": professores acusam ministro de \"maquilhar\" números",
   "resumo": "",
-  "categoria": "economia",
+  "categoria": "governo",
   "palavras": [
-   "prr",
-   "vira crescimento",
-   "onde"
+   "contar centenas",
+   "acusam ministro",
+   "milhares alunos",
+   "ficaram contar"
   ],
   "fontes": [
    "CNN Portugal"
@@ -486,111 +767,35 @@
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Depois do PRR, de onde virá o crescimento?",
-    "link": "https://cnnportugal.iol.pt/prr/crescimento-economico/marco-sequeira-depois-do-prr-de-onde-vira-o-crescimento/20261214/6b1fbaeb0cf2c0fc744b9a79",
+    "titulo": "\"Ficaram por contar centenas, até milhares de alunos\": professores acusam ministro de \"maquilhar\" números",
+    "link": "https://cnnportugal.iol.pt/escolas/alunos-sem-aulas/ficaram-por-contar-centenas-ate-milhares-de-alunos-professores-acusam-ministro-de-maquilhar-numeros/20261214/6b1fc44f0cf22114c912afbd",
     "fonte": "CNN Portugal",
-    "data": "2026-12-14T09:47:29+00:00"
+    "data": "2026-12-14T10:26:23+00:00"
    }
   ]
  },
  {
-  "titulo": "Revista de imprensa. Mais casamentos com separação de bens e Metro a atravessar o Tejo",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "tejo",
-   "casamentos separacao",
-   "bens metro",
-   "imprensa casamentos"
-  ],
-  "fontes": [
-   "Diário de Notícias"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Revista de imprensa. Mais casamentos com separação de bens e Metro a atravessar o Tejo",
-    "link": "https://www.dn.pt/media-geral/revista-de-imprensa-mais-casamentos-com-separao-de-bens-e-metro-a-atravessar-o-tejo",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-14T09:28:40+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Bolsa de Lisboa abre a cair 0,07%",
-  "resumo": "",
+  "titulo": "Portugal espera aumento na quantidade de bacalhau que vai poder pescar em 2027",
+  "resumo": "Em Bruxelas decidem-se as quotas de pesca e Portugal acredita que vai conseguir aumentos em vários tipos de peixes.",
   "categoria": "economia",
   "palavras": [
-   "abre cair",
-   "cair 07",
-   "bolsa lisboa",
-   "lisboa abre"
+   "pescar 2027",
+   "bacalhau",
+   "quantidade",
+   "aumento"
   ],
   "fontes": [
-   "Notícias ao Minuto"
+   "RTP"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Bolsa de Lisboa abre a cair 0,07%",
-    "link": "https://www.noticiasaominuto.com/economia/3099064/bolsa-de-lisboa-abre-a-cair-0-07#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
-    "fonte": "Notícias ao Minuto",
-    "data": "2026-12-14T08:04:02+00:00"
-   }
-  ],
-  "rubrica": true
- },
- {
-  "titulo": "Procuradora do MP suspeita de integrar grupo de polícias que vigiava e maltratava imigrantes em Beja",
-  "resumo": "A magistrada terá participado em ações de vigilância numa das propriedades de produção de olival, segundo a acusação da operação \"Safra Justa\", a que o Expresso teve acesso.",
-  "categoria": "sociedade",
-  "palavras": [
-   "imigrantes",
-   "procuradora mp",
-   "policias",
-   "suspeita integrar"
-  ],
-  "fontes": [
-   "Jornal de Negócios"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Procuradora do MP suspeita de integrar grupo de polícias que vigiava e maltratava imigrantes em Beja",
-    "link": "https://www.jornaldenegocios.pt/economia/justica/detalhe/procuradora-do-mp-suspeita-de-integrar-grupo-de-policias-que-vigiava-e-maltratava-imigrantes-em-beja",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-14T08:55:19+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Escolas: o problema do Seixal, a imigração em Albufeira e o estranho caso do Sabugal",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "estranho",
-   "caso sabugal",
-   "seixal imigracao",
-   "problema seixal"
-  ],
-  "fontes": [
-   "CNN Portugal"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Escolas: o problema do Seixal, a imigração em Albufeira e o estranho caso do Sabugal",
-    "link": "https://cnnportugal.iol.pt/nasa-escola/fernando-alexandre/escolas-o-problema-do-seixal-a-imigracao-em-albufeira-e-o-estranho-caso-do-sabugal/20261214/6b1f21dd0cf2c0fc744b9a29",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-14T07:01:00+00:00"
+    "titulo": "Portugal espera aumento na quantidade de bacalhau que vai poder pescar em 2027",
+    "link": "https://www.rtp.pt/noticias/uniao-europeia/portugal-espera-aumento-na-quantidade-de-bacalhau-que-vai-poder-pescar-em-2027_n1785351",
+    "fonte": "RTP",
+    "data": "2026-12-14T10:55:25+00:00"
    }
   ]
  },
@@ -599,9 +804,9 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "decide antes",
-   "juiz",
-   "decidir"
+   "juiz decidir",
+   "antes juiz",
+   "decide"
   ],
   "fontes": [
    "CNN Portugal"
@@ -619,14 +824,39 @@
   ]
  },
  {
-  "titulo": "Ouro perde terreno com avanço do crude. Dólar fixa-se perto de máximos de quase dois anos",
-  "resumo": "Acompanhe, ao minuto, a evolução dos mercados nesta segunda-feira.",
+  "titulo": "Depois do sucesso de “Astérix na Lusitânia”, há uma nova aventura a caminho em 2027",
+  "resumo": "“ Astérix na Lusitânia ” foi o livro mais vendido em Portugal em 2025",
+  "categoria": "sociedade",
+  "palavras": [
+   "lusitania",
+   "asterix",
+   "aventura",
+   "sucesso"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Depois do sucesso de “Astérix na Lusitânia”, há uma nova aventura a caminho em 2027",
+    "link": "https://expresso.pt/cultura/Livros/2026-12-14-depois-do-sucesso-de-asterix-na-lusitania-ha-uma-nova-aventura-a-caminho-em-2027-beb8eec7",
+    "fonte": "Expresso",
+    "data": "2026-12-14T10:40:42+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Cotações no site do Negócios indisponíveis",
+  "resumo": "Falha de um prestador de serviços externos está a comprometer a disponibilização da informação.",
   "categoria": "economia",
   "palavras": [
-   "quase dois",
-   "perde",
-   "avanco",
-   "crude"
+   "indisponiveis",
+   "negocios",
+   "site",
+   "cotacoes"
   ],
   "fontes": [
    "Jornal de Negócios"
@@ -636,22 +866,246 @@
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Ouro perde terreno com avanço do crude. Dólar fixa-se perto de máximos de quase dois anos",
-    "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-no-verde-em-arranque-de-semana-de-decisao-de-bancos-centrais-e-contas-de-tecnologicas",
+    "titulo": "Cotações no site do Negócios indisponíveis",
+    "link": "https://www.jornaldenegocios.pt/empresas/media/o-negocios/detalhe/20261214-102209-cotacoes-no-site-do-negocios-indisponiveis",
     "fonte": "Jornal de Negócios",
-    "data": "2026-12-14T08:44:00+00:00"
+    "data": "2026-12-14T10:22:00+00:00"
    }
   ]
+ },
+ {
+  "titulo": "IA ainda é \"ruído\" na saúde. Preocupação reside nos dados",
+  "resumo": "O debate do uso de IA na saúde é crítico, mas tem de ser gerido com cautela. A questão dos dados e da privacidade contrapõe, em muitas situações, o avanço da tecnologia nos processos, especialmente com o uso de ferramentas não autorizadas. Falta a disrupção que foi prometida desde o início.",
+  "categoria": "economia",
+  "palavras": [
+   "ia",
+   "dados",
+   "reside",
+   "ruido"
+  ],
+  "fontes": [
+   "Jornal de Negócios"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "IA ainda é \"ruído\" na saúde. Preocupação reside nos dados",
+    "link": "https://www.jornaldenegocios.pt/economia/detalhe/ia-ainda-e-ruido-na-saude-preocupacao-reside-nos-dados",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-14T10:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Os defeitos do Chega dão para tudo…",
+  "resumo": "",
+  "categoria": "politica",
+  "palavras": [
+   "chega dao",
+   "tudo",
+   "defeitos chega"
+  ],
+  "fontes": [
+   "CNN Portugal"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Os defeitos do Chega dão para tudo…",
+    "link": "https://cnnportugal.iol.pt/chega/andre-ventura/antonio-jose-vilela-os-defeitos-do-chega-dao-para-tudo/20261214/6b1fc4900cf294b9345edc71",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-14T10:28:38+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Seguro aos militares portugueses na Roménia: \"Um país que valoriza a sua liberdade tem de valorizar aqueles que a defendem\"",
+  "resumo": "",
+  "categoria": "politica",
+  "palavras": [
+   "defendem",
+   "valoriza",
+   "aqueles",
+   "seguro militares"
+  ],
+  "fontes": [
+   "CNN Portugal"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Seguro aos militares portugueses na Roménia: \"Um país que valoriza a sua liberdade tem de valorizar aqueles que a defendem\"",
+    "link": "https://cnnportugal.iol.pt/antonio-jose-seguro/militares-portugueses/seguro-aos-militares-portugueses-na-romenia-um-pais-que-valoriza-a-sua-liberdade-tem-de-valorizar-aqueles-que-a-defendem/20261214/6b1fc97e0cf2c0fc744b9aa4",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-14T10:48:30+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Douro comemora 25 anos de Património Mundial a olhar para o futuro",
+  "resumo": "O Douro quer discutir o futuro. Para isso divulga a esta hora em Peso da Régua os compromissos que fazem parte do Livro Verde Douro 2050.",
+  "categoria": "economia",
+  "palavras": [
+   "douro",
+   "futuro",
+   "comemora 25",
+   "olhar"
+  ],
+  "fontes": [
+   "RTP"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Douro comemora 25 anos de Património Mundial a olhar para o futuro",
+    "link": "https://www.rtp.pt/noticias/economia/douro-comemora-25-anos-de-patrimonio-mundial-a-olhar-para-o-futuro_n1785350",
+    "fonte": "RTP",
+    "data": "2026-12-14T10:41:50+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Lince Capital investe dois milhões de euros em empresa de inteligência artificial aplicada",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "lince capital",
+   "artificial aplicada",
+   "empresa inteligencia",
+   "investe dois"
+  ],
+  "fontes": [
+   "Diário de Notícias"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Lince Capital investe dois milhões de euros em empresa de inteligência artificial aplicada",
+    "link": "http://dinheirovivo.dn.pt/empresas/lince-capital-investe-dois-milhes-de-euros-em-empresa-de-inteligncia-artificial-aplicada",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-14T10:10:58+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Depois do PRR, de onde virá o crescimento?",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "prr",
+   "onde vira",
+   "vira crescimento"
+  ],
+  "fontes": [
+   "CNN Portugal"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Depois do PRR, de onde virá o crescimento?",
+    "link": "https://cnnportugal.iol.pt/prr/crescimento-economico/marco-sequeira-depois-do-prr-de-onde-vira-o-crescimento/20261214/6b1fbaeb0cf2c0fc744b9a79",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-14T09:47:29+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Lisboa abre semana sem tendência definida com Europa no verde",
+  "resumo": "Principais índices bolsistas europeus estão apostados em recuperar as perdas da semana passada. Nas matérias-primas, o petróleo parece querer recuperar das perdas que sofreu no final da semana.",
+  "categoria": "economia",
+  "palavras": [
+   "semana",
+   "recuperar",
+   "europa verde",
+   "definida"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Lisboa abre semana sem tendência definida com Europa no verde",
+    "link": "https://jornaleconomico.sapo.pt/noticias/lisboa-abre-semana-sem-tendencia-definida-com-europa-no-verde/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-14T08:05:26+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Imbamba, a surpreendente escolha angolana de Leão XIV para o Colégio dos Cardeais",
+  "resumo": "As ligações ao MPLA e ao ex-cardeal Angelo Becciu poderão ter contribuído para que o atual Arcebispo de Luanda tenha sido preterido pelo de Saurimo para ser o segundo cardeal da história de Angola",
+  "categoria": "sociedade",
+  "palavras": [
+   "imbamba surpreendente",
+   "cardeais",
+   "escolha angolana",
+   "colegio"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Imbamba, a surpreendente escolha angolana de Leão XIV para o Colégio dos Cardeais",
+    "link": "https://expresso.pt/religiao/2026-12-14-imbamba-a-surpreendente-escolha-angolana-de-leao-xiv-para-o-colegio-dos-cardeais-2436a751",
+    "fonte": "Expresso",
+    "data": "2026-12-14T07:17:50+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "PSI avança 0,05% e CTT lidera ganhos a subir mais de 2%",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "ctt lidera",
+   "subir",
+   "avanca 05",
+   "05 ctt"
+  ],
+  "fontes": [
+   "Notícias ao Minuto"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "PSI avança 0,05% e CTT lidera ganhos a subir mais de 2%",
+    "link": "https://www.noticiasaominuto.com/economia/3099126/psi-avanca-0-05-e-ctt-lidera-ganhos-a-subir-mais-de-2#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-14T10:26:16+00:00"
+   }
+  ],
+  "rubrica": true
  },
  {
   "titulo": "Combustíveis ficam hoje mais baratos. Nestes postos, poupa ainda mais",
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "ficam",
-   "postos poupa",
+   "combustiveis ficam",
+   "baratos",
    "nestes",
-   "baratos"
+   "poupa"
   ],
   "fontes": [
    "Notícias ao Minuto"
@@ -669,14 +1123,164 @@
   ]
  },
  {
-  "titulo": "Margem Sul: dezenas de buscas e detenções por corrupção em centros de inspeção automóvel",
+  "titulo": "“Tivemos um caso de um pai, com rendimento, que não conseguia fazer face às despesas da medicação para ele e para o filho”",
+  "resumo": "No podcast “Portugal Solidário”, Mariana Monteiro conversa com a Dra. Paula Dinis, Presidente da Direção da Associação Dignitude, e o Dr. Duarte Morgado, Provedor da Santa Casa da Misericórdia de Loures, que nos ajudam a compreender o impacto deste programa e a importância de uma sociedade que cuida de forma coletiva",
+  "categoria": "sociedade",
+  "palavras": [
+   "ele filho",
+   "medicacao ele",
+   "conseguia fazer",
+   "pai rendimento"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "“Tivemos um caso de um pai, com rendimento, que não conseguia fazer face às despesas da medicação para ele e para o filho”",
+    "link": "https://expresso.pt/podcasts/portugal-solidario-um-podcast-sic/2026-12-14-tivemos-um-caso-de-um-pai-com-rendimento-que-nao-conseguia-fazer-face-as-despesas-da-medicacao-para-ele-e-para-o-filho-c034fec8",
+    "fonte": "Expresso",
+    "data": "2026-12-14T08:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Subida da REN em Bolsa cobre dois terços do que o Estado pagou a mais para regressar à empresa",
+  "resumo": "Há quatro meses o Governo acordou comprar os 13,7% que a dona da Zara tinha na REN. Depois comprou mais 5,3% à Fidelidade. Em ambos os casos pagou pelas ações mais do que elas valiam em Bolsa, mas a cotação da REN tem vindo a subir, valorizando a posição do Estado e cobrindo parte substancial do prémio pago",
+  "categoria": "economia",
+  "palavras": [
+   "ren",
+   "pagou",
+   "bolsa",
+   "cobre"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Subida da REN em Bolsa cobre dois terços do que o Estado pagou a mais para regressar à empresa",
+    "link": "https://expresso.pt/economia/economia_energia/2026-12-14-subida-da-ren-em-bolsa-cobre-dois-tercos-do-que-o-estado-pagou-a-mais-para-regressar-a-empresa-199e51aa",
+    "fonte": "Expresso",
+    "data": "2026-12-14T07:15:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "G20 e quatro outras coisas que precisa de saber para começar o dia",
+  "resumo": "A última semana completa de negociação nas bolsas este ano começa com os líderes das maiores economias do mundo reunidos em Miami.",
+  "categoria": "economia",
+  "palavras": [
+   "precisa saber",
+   "quatro coisas",
+   "comecar",
+   "g20"
+  ],
+  "fontes": [
+   "Jornal de Negócios"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "G20 e quatro outras coisas que precisa de saber para começar o dia",
+    "link": "https://www.jornaldenegocios.pt/mercados/detalhe/g20-e-quatro-outras-coisas-que-precisa-de-saber-para-comecar-o-dia",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-14T06:45:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Bruno Nunes não sai da AR mas garante: \"Ninguém me apontou uma arma\"",
+  "resumo": "",
+  "categoria": "politica",
+  "palavras": [
+   "apontou arma",
+   "ninguem",
+   "bruno nunes",
+   "nao sai"
+  ],
+  "fontes": [
+   "Notícias ao Minuto"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Bruno Nunes não sai da AR mas garante: \"Ninguém me apontou uma arma\"",
+    "link": "https://www.noticiasaominuto.com/politica/3099074/bruno-nunes-nao-sai-da-ar-mas-garante-ninguem-me-apontou-uma-arma#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-14T08:56:27+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Diretores escolares pedem casas a preços acessíveis e carreira atrativa para travar falta de professores",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "acessiveis carreira",
+   "travar",
+   "precos",
+   "carreira atrativa"
+  ],
+  "fontes": [
+   "Diário de Notícias"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Diretores escolares pedem casas a preços acessíveis e carreira atrativa para travar falta de professores",
+    "link": "https://www.dn.pt/sociedade/diretores-escolares-pedem-casas-a-preos-acessveis-e-carreira-atrativa-para-travar-falta-de-professores",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-14T09:57:15+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Revista de imprensa. Mais casamentos com separação de bens e Metro a atravessar o Tejo",
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "sul dezenas",
-   "automovel",
-   "corrupcao centros",
-   "inspecao"
+   "imprensa",
+   "separacao",
+   "casamentos",
+   "metro atravessar"
+  ],
+  "fontes": [
+   "Diário de Notícias"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Revista de imprensa. Mais casamentos com separação de bens e Metro a atravessar o Tejo",
+    "link": "https://www.dn.pt/media-geral/revista-de-imprensa-mais-casamentos-com-separao-de-bens-e-metro-a-atravessar-o-tejo",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-14T09:28:40+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Escolas: o problema do Seixal, a imigração em Albufeira e o estranho caso do Sabugal",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "estranho",
+   "problema seixal",
+   "escolas problema",
+   "caso sabugal"
   ],
   "fontes": [
    "CNN Portugal"
@@ -686,35 +1290,85 @@
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Margem Sul: dezenas de buscas e detenções por corrupção em centros de inspeção automóvel",
-    "link": "https://cnnportugal.iol.pt/margem-sul/policia-judiciaria/margem-sul-dezenas-de-buscas-e-detencoes-por-corrupcao-em-centros-de-inspecao-automovel/20261214/6b1fb83d0cf22114c912af93",
+    "titulo": "Escolas: o problema do Seixal, a imigração em Albufeira e o estranho caso do Sabugal",
+    "link": "https://cnnportugal.iol.pt/nasa-escola/fernando-alexandre/escolas-o-problema-do-seixal-a-imigracao-em-albufeira-e-o-estranho-caso-do-sabugal/20261214/6b1f21dd0cf2c0fc744b9a29",
     "fonte": "CNN Portugal",
-    "data": "2026-12-14T09:34:53+00:00"
+    "data": "2026-12-14T07:01:00+00:00"
    }
   ]
  },
  {
-  "titulo": "MS Collection e o Moon & Sun querem expandir para o exterior",
-  "resumo": "O empresário Pedro Mesquita quer levar as suas duas marcas hoteleiras para Espanha e eventualmente para África num horizonte a três anos. Sem esquecer o Douro, o Algarve e a Madeira. Entretanto, está a investir 10 milhões em Albufeira.",
+  "titulo": "Planos para centros de dados disparam, mas ganho económico é incerto",
+  "resumo": "OCDE estima até 50 mil milhões de dólares de investimento até 2031, grande parte do qual poderá ter impacto “quase nulo” no PIB, sugere o CFP. Os ganhos para a economia materializam-se mais tarde, mas dependem em grande medida de a faturação dos serviços de computação ficar registada em Portugal.",
   "categoria": "economia",
   "palavras": [
-   "exterior",
-   "moon",
-   "ms collection",
-   "expandir"
+   "economico incerto",
+   "dados disparam",
+   "disparam ganho",
+   "centros dados"
   ],
   "fontes": [
-   "Jornal Económico"
+   "Jornal de Negócios"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "MS Collection e o Moon & Sun querem expandir para o exterior",
-    "link": "https://jornaleconomico.sapo.pt/noticias/ms-collection-e-o-moon-sun-querem-expandir-para-o-exterior/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-14T09:53:49+00:00"
+    "titulo": "Planos para centros de dados disparam, mas ganho económico é incerto",
+    "link": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/planos-para-centros-de-dados-disparam-mas-ganho-economico-e-incerto",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-14T08:30:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Formalizada extensão da garantia pública no crédito jovem até 31 de dezembro de 2027",
+  "resumo": "Como já tinha sido anunciado, o Governo vai prolongar por mais um ano a medida por \"assumir um papel relevante na resposta às dificuldades de acesso à habitação por parte das gerações mais jovens\".",
+  "categoria": "economia",
+  "palavras": [
+   "extensao garantia",
+   "jovem",
+   "31 dezembro",
+   "garantia publica"
+  ],
+  "fontes": [
+   "Jornal de Negócios"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Formalizada extensão da garantia pública no crédito jovem até 31 de dezembro de 2027",
+    "link": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/formalizada-extensao-da-garantia-publica-no-credito-jovem-ate-31-de-dezembro-de-2027",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-14T09:30:42+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Artur Torres Pereira: \"Não gostaria que os governos locais passassem a ter a instabilidade que existe a nível nacional\"",
+  "resumo": "O presidente das comemorações dos 50 anos das eleições autárquicas acha que não é o momento para falar de regionalização e coloca dúvidas a uma revisão da lei eleitoral autárquica como o PS propõe",
+  "categoria": "politica",
+  "palavras": [
+   "locais passassem",
+   "nivel nacional",
+   "nao gostaria",
+   "governos locais"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Artur Torres Pereira: \"Não gostaria que os governos locais passassem a ter a instabilidade que existe a nível nacional\"",
+    "link": "https://expresso.pt/poder-local/2026-12-14-artur-torres-pereira-nao-gostaria-que-os-governos-locais-passassem-a-ter-a-instabilidade-que-existe-a-nivel-nacional-b5356cc0",
+    "fonte": "Expresso",
+    "data": "2026-12-14T07:30:15+00:00"
    }
   ]
  },
@@ -723,9 +1377,9 @@
   "resumo": "A cantora de R&B, que no verão atuou no festival Afronation, em Portimão, está confirmada no palco principal do festival de Algés",
   "categoria": "sociedade",
   "palavras": [
-   "alive 2027",
-   "kehlani",
+   "alive",
    "atua",
+   "kehlani",
    "festival"
   ],
   "fontes": [
@@ -744,14 +1398,14 @@
   ]
  },
  {
-  "titulo": "Formalizada extensão da garantia pública no crédito jovem até 31 de dezembro de 2027",
-  "resumo": "Como já tinha sido anunciado, o Governo vai prolongar por mais um ano a medida por \"assumir um papel relevante na resposta às dificuldades de acesso à habitação por parte das gerações mais jovens\".",
+  "titulo": "Santander AM: economia sólida é “favorável” ao PSI em 2027, mas potencial é “limitado”",
+  "resumo": "Os analistas da gestora de ativos têm uma visão “construtiva, embora seletiva”, sobre as cotadas portuguesas no próximo ano, mas admitem que o potencial de valorização é limitado pelo bom desempenho de 2026.",
   "categoria": "economia",
   "palavras": [
-   "credito",
-   "publica",
-   "dezembro 2027",
-   "extensao garantia"
+   "limitado",
+   "potencial",
+   "economia solida",
+   "favoravel psi"
   ],
   "fontes": [
    "Jornal de Negócios"
@@ -761,10 +1415,234 @@
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Formalizada extensão da garantia pública no crédito jovem até 31 de dezembro de 2027",
-    "link": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/formalizada-extensao-da-garantia-publica-no-credito-jovem-ate-31-de-dezembro-de-2027",
+    "titulo": "Santander AM: economia sólida é “favorável” ao PSI em 2027, mas potencial é “limitado”",
+    "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/santander-am-economia-solida-e-favoravel-ao-psi-em-2027-mas-potencial-e-limitado",
     "fonte": "Jornal de Negócios",
-    "data": "2026-12-14T09:30:42+00:00"
+    "data": "2026-12-14T08:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "MS Collection e o Moon & Sun querem expandir para o exterior",
+  "resumo": "O empresário Pedro Mesquita quer levar as suas duas marcas hoteleiras para Espanha e eventualmente para África num horizonte a três anos. Sem esquecer o Douro, o Algarve e a Madeira. Entretanto, está a investir 10 milhões em Albufeira.",
+  "categoria": "economia",
+  "palavras": [
+   "querem expandir",
+   "expandir exterior",
+   "collection",
+   "moon"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "MS Collection e o Moon & Sun querem expandir para o exterior",
+    "link": "https://jornaleconomico.sapo.pt/noticias/ms-collection-e-o-moon-sun-querem-expandir-para-o-exterior/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-14T09:53:49+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Dispositivo espanhol retoma resgate de avioneta na Galiza após \"problema técnico\"",
+  "resumo": "O resgate dos corpos dos três portugueses que morreram na queda de uma avioneta ao largo da Galiza está a revelar-se complexo. As fortes correntes e o peso do aparelho, localizado a 76 metros de profundidade, dificultaram os trabalhos.",
+  "categoria": "sociedade",
+  "palavras": [
+   "resgate",
+   "avioneta",
+   "galiza",
+   "dispositivo espanhol"
+  ],
+  "fontes": [
+   "RTP"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Dispositivo espanhol retoma resgate de avioneta na Galiza após \"problema técnico\"",
+    "link": "https://www.rtp.pt/noticias/pais/dispositivo-espanhol-retoma-resgate-de-avioneta-na-galiza-apos-problema-tecnico_n1785301",
+    "fonte": "RTP",
+    "data": "2026-12-14T07:08:54+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Ouro perde terreno com avanço do crude. Dólar fixa-se perto de máximos de quase dois anos",
+  "resumo": "Acompanhe, ao minuto, a evolução dos mercados nesta segunda-feira.",
+  "categoria": "economia",
+  "palavras": [
+   "maximos",
+   "avanco crude",
+   "perto",
+   "crude dolar"
+  ],
+  "fontes": [
+   "Jornal de Negócios"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Ouro perde terreno com avanço do crude. Dólar fixa-se perto de máximos de quase dois anos",
+    "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-no-verde-em-arranque-de-semana-de-decisao-de-bancos-centrais-e-contas-de-tecnologicas",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-14T08:44:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Regresso dos porta-contentores ao Canal do Suez aumenta 80% e pode baixar fretes marítimos em 2027",
+  "resumo": "A retoma das rotas pelo Mar Vermelho está a acelerar, após três anos de desvios provocados pelos ataques dos Houthis.",
+  "categoria": "economia",
+  "palavras": [
+   "suez aumenta",
+   "80",
+   "maritimos 2027",
+   "fretes"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Regresso dos porta-contentores ao Canal do Suez aumenta 80% e pode baixar fretes marítimos em 2027",
+    "link": "https://jornaleconomico.sapo.pt/noticias/regresso-dos-porta-contentores-ao-canal-do-suez-aumenta-80-e-pode-baixar-fretes-maritimos-em-2027/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-14T10:28:22+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Despertador: Peritos pedem entrada gradual na reforma, hoje há greve de enfermeiros",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "peritos pedem",
+   "reforma",
+   "gradual",
+   "despertador peritos"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Despertador: Peritos pedem entrada gradual na reforma, hoje há greve de enfermeiros",
+    "link": "https://www.publico.pt/2026/12/14/newsletter/despertador",
+    "fonte": "Público",
+    "data": "2026-12-14T07:32:48+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Macau estreia-se em festival de teatro na China com \"Ensaio sobre a Cegueira\"",
+  "resumo": "Macau estreou-se num festival de teatro no sudoeste da China com uma adaptação de \"Ensaio sobre a Cegueira\", do escritor português José Saramago (1922-2010), apresentada por alunos da Escola de Teatro do Conservatório.",
+  "categoria": "sociedade",
+  "palavras": [
+   "teatro",
+   "china",
+   "ensaio",
+   "cegueira"
+  ],
+  "fontes": [
+   "RTP"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Macau estreia-se em festival de teatro na China com \"Ensaio sobre a Cegueira\"",
+    "link": "https://www.rtp.pt/noticias/cultura/macau-estreia-se-em-festival-de-teatro-na-china-com-ensaio-sobre-a-cegueira_n1785304",
+    "fonte": "RTP",
+    "data": "2026-12-14T07:33:41+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Bad Monkey está de volta, agora com John Malkovich",
+  "resumo": "Após dois anos de espera, a série da Apple TV regressa para nova temporada. Além de Vince Vaughn no papel de ex-detective da polícia, conta agora também com o lendário actor John Malkovich.",
+  "categoria": "sociedade",
+  "palavras": [
+   "john malkovich",
+   "agora",
+   "bad"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Bad Monkey está de volta, agora com John Malkovich",
+    "link": "https://www.publico.pt/2026/12/14/culturaipsilon/noticia/bad-monkey-volta-john-malkovich-2198012",
+    "fonte": "Público",
+    "data": "2026-12-14T09:30:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Estudo revela “interruptor” do açúcar que controla crescimento das plantas",
+  "resumo": "Investigação poderá ter implicações para a agricultura, abrindo caminho para melhorar a produtividade e resiliência de culturas economicamente importantes.",
+  "categoria": "economia",
+  "palavras": [
+   "crescimento plantas",
+   "estudo revela",
+   "revela interruptor",
+   "interruptor acucar"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Estudo revela “interruptor” do açúcar que controla crescimento das plantas",
+    "link": "https://www.publico.pt/2026/12/14/ciencia/noticia/estudo-revela-interruptor-acucar-controla-crescimento-plantas-2198060",
+    "fonte": "Público",
+    "data": "2026-12-14T07:15:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Manifestante da Acampada denuncia violência policial após ser libertado",
+  "resumo": "Tomás Gonçalves disse ter sido “brutalmente agarrado” e arrastado pela polícia quando não estavam a ser filmados por jornalistas.",
+  "categoria": "economia",
+  "palavras": [
+   "acampada denuncia",
+   "policial libertado",
+   "manifestante",
+   "denuncia violencia"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Manifestante da Acampada denuncia violência policial após ser libertado",
+    "link": "https://www.publico.pt/2026/12/14/sociedade/noticia/manifestante-acampada-denuncia-violencia-policial-apos-libertado-2198194",
+    "fonte": "Público",
+    "data": "2026-12-14T08:33:28+00:00"
    }
   ]
  },
@@ -794,64 +1672,14 @@
   ]
  },
  {
-  "titulo": "Subida da REN em Bolsa cobre dois terços do que o Estado pagou a mais para regressar à empresa",
-  "resumo": "Há quatro meses o Governo acordou comprar os 13,7% que a dona da Zara tinha na REN. Depois comprou mais 5,3% à Fidelidade. Em ambos os casos pagou pelas ações mais do que elas valiam em Bolsa, mas a cotação da REN tem vindo a subir, valorizando a posição do Estado e cobrindo parte substancial do prémio pago",
-  "categoria": "economia",
-  "palavras": [
-   "pagou",
-   "ren",
-   "bolsa",
-   "cobre dois"
-  ],
-  "fontes": [
-   "Expresso"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Subida da REN em Bolsa cobre dois terços do que o Estado pagou a mais para regressar à empresa",
-    "link": "https://expresso.pt/economia/economia_energia/2026-12-14-subida-da-ren-em-bolsa-cobre-dois-tercos-do-que-o-estado-pagou-a-mais-para-regressar-a-empresa-199e51aa",
-    "fonte": "Expresso",
-    "data": "2026-12-14T07:15:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Artur Torres Pereira: \"Não gostaria que os governos locais passassem a ter a instabilidade que existe a nível nacional\"",
-  "resumo": "O presidente das comemorações dos 50 anos das eleições autárquicas acha que não é o momento para falar de regionalização e coloca dúvidas a uma revisão da lei eleitoral autárquica como o PS propõe",
-  "categoria": "politica",
-  "palavras": [
-   "nacional",
-   "existe nivel",
-   "artur torres",
-   "locais passassem"
-  ],
-  "fontes": [
-   "Expresso"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Artur Torres Pereira: \"Não gostaria que os governos locais passassem a ter a instabilidade que existe a nível nacional\"",
-    "link": "https://expresso.pt/poder-local/2026-12-14-artur-torres-pereira-nao-gostaria-que-os-governos-locais-passassem-a-ter-a-instabilidade-que-existe-a-nivel-nacional-b5356cc0",
-    "fonte": "Expresso",
-    "data": "2026-12-14T07:30:15+00:00"
-   }
-  ]
- },
- {
   "titulo": "Incerteza trava consumo das famílias sobretudo em municípios mais turísticos",
   "resumo": "Estudo divulgado pelo Banco de Portugal revela que os concelhos mais dependentes da restauração, hotelaria e comércio estão mais vulneráveis a quedas no consumo em períodos de grande incerteza. Em contrapartida, a queda tende a ser menor onde o setor dominante é a indústria.",
   "categoria": "economia",
   "palavras": [
-   "consumo",
    "incerteza",
-   "turisticos",
-   "trava"
+   "consumo",
+   "municipios turisticos",
+   "sobretudo municipios"
   ],
   "fontes": [
    "Jornal de Negócios"
@@ -869,390 +1697,14 @@
   ]
  },
  {
-  "titulo": "Santander AM: economia sólida é “favorável” ao PSI em 2027, mas potencial é “limitado”",
-  "resumo": "Os analistas da gestora de ativos têm uma visão “construtiva, embora seletiva”, sobre as cotadas portuguesas no próximo ano, mas admitem que o potencial de valorização é limitado pelo bom desempenho de 2026.",
-  "categoria": "economia",
-  "palavras": [
-   "limitado",
-   "potencial",
-   "favoravel psi",
-   "santander am"
-  ],
-  "fontes": [
-   "Jornal de Negócios"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Santander AM: economia sólida é “favorável” ao PSI em 2027, mas potencial é “limitado”",
-    "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/santander-am-economia-solida-e-favoravel-ao-psi-em-2027-mas-potencial-e-limitado",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-14T08:00:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "G20 e quatro outras coisas que precisa de saber para começar o dia",
-  "resumo": "A última semana completa de negociação nas bolsas este ano começa com os líderes das maiores economias do mundo reunidos em Miami.",
-  "categoria": "economia",
-  "palavras": [
-   "precisa",
-   "saber comecar",
-   "g20 quatro",
-   "quatro coisas"
-  ],
-  "fontes": [
-   "Jornal de Negócios"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "G20 e quatro outras coisas que precisa de saber para começar o dia",
-    "link": "https://www.jornaldenegocios.pt/mercados/detalhe/g20-e-quatro-outras-coisas-que-precisa-de-saber-para-comecar-o-dia",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-14T06:45:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Bruno Nunes não sai da AR mas garante: \"Ninguém me apontou uma arma\"",
-  "resumo": "",
-  "categoria": "politica",
-  "palavras": [
-   "apontou",
-   "ar",
-   "nunes",
-   "sai"
-  ],
-  "fontes": [
-   "Notícias ao Minuto"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Bruno Nunes não sai da AR mas garante: \"Ninguém me apontou uma arma\"",
-    "link": "https://www.noticiasaominuto.com/politica/3099074/bruno-nunes-nao-sai-da-ar-mas-garante-ninguem-me-apontou-uma-arma#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
-    "fonte": "Notícias ao Minuto",
-    "data": "2026-12-14T08:56:27+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Despertador: Peritos pedem entrada gradual na reforma, hoje há greve de enfermeiros",
-  "resumo": "",
-  "categoria": "economia",
-  "palavras": [
-   "entrada gradual",
-   "gradual reforma",
-   "pedem",
-   "enfermeiros"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Despertador: Peritos pedem entrada gradual na reforma, hoje há greve de enfermeiros",
-    "link": "https://www.publico.pt/2026/12/14/newsletter/despertador",
-    "fonte": "Público",
-    "data": "2026-12-14T07:32:48+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Supremo Tribunal indica posição favorável a cidadãos da CPLP contra a AIMA",
-  "resumo": "Em despacho sobre caso envolvendo brasileira, STA indica que deve criar jurisprudência orientando AIMA a analisar pedidos de residência pela CPLP mesmo que cidadão não tenha optado por esse regime.",
-  "categoria": "sociedade",
-  "palavras": [
-   "aima",
-   "cplp",
-   "indica",
-   "favoravel cidadaos"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Supremo Tribunal indica posição favorável a cidadãos da CPLP contra a AIMA",
-    "link": "https://www.publico.pt/2026/12/14/publico-brasil/noticia/supremo-tribunal-indica-posicao-favoravel-cidadaos-cplp-aima-2198166",
-    "fonte": "Público",
-    "data": "2026-12-14T07:27:59+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Planos para centros de dados disparam, mas ganho económico é incerto",
-  "resumo": "OCDE estima até 50 mil milhões de dólares de investimento até 2031, grande parte do qual poderá ter impacto “quase nulo” no PIB, sugere o CFP. Os ganhos para a economia materializam-se mais tarde, mas dependem em grande medida de a faturação dos serviços de computação ficar registada em Portugal.",
-  "categoria": "economia",
-  "palavras": [
-   "planos",
-   "disparam",
-   "economico",
-   "ganho"
-  ],
-  "fontes": [
-   "Jornal de Negócios"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Planos para centros de dados disparam, mas ganho económico é incerto",
-    "link": "https://www.jornaldenegocios.pt/economia/conjuntura/detalhe/planos-para-centros-de-dados-disparam-mas-ganho-economico-e-incerto",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-14T08:30:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Dispositivo espanhol conta retomar resgate de avioneta na Galiza após \"problema técnico\"",
-  "resumo": "O resgate dos corpos dos três portugueses que morreram na queda de uma avioneta ao largo da Galiza está a revelar-se complexo. As fortes correntes e o peso do aparelho, localizado a 76 metros de profundidade, dificultaram os trabalhos.",
-  "categoria": "sociedade",
-  "palavras": [
-   "galiza",
-   "avioneta",
-   "resgate",
-   "espanhol conta"
-  ],
-  "fontes": [
-   "RTP"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Dispositivo espanhol conta retomar resgate de avioneta na Galiza após \"problema técnico\"",
-    "link": "https://www.rtp.pt/noticias/pais/dispositivo-espanhol-conta-retomar-resgate-de-avioneta-na-galiza-apos-problema-tecnico_n1785301",
-    "fonte": "RTP",
-    "data": "2026-12-14T07:08:54+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Imbamba, a surpreendente escolha angolana de Leão XIV para o Colégio dos Cardeais",
-  "resumo": "As ligações ao MPLA e ao ex-cardeal Angelo Becciu poderão ter contribuído para que o atual Arcebispo de Luanda tenha sido preterido pelo de Saurimo para ser o segundo cardeal da história de Angola",
-  "categoria": "sociedade",
-  "palavras": [
-   "xiv colegio",
-   "angolana",
-   "colegio cardeais",
-   "imbamba"
-  ],
-  "fontes": [
-   "Expresso"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Imbamba, a surpreendente escolha angolana de Leão XIV para o Colégio dos Cardeais",
-    "link": "https://expresso.pt/religiao/2026-12-14-imbamba-a-surpreendente-escolha-angolana-de-leao-xiv-para-o-colegio-dos-cardeais-2436a751",
-    "fonte": "Expresso",
-    "data": "2026-12-14T07:17:50+00:00"
-   }
-  ]
- },
- {
-  "titulo": "“Tivemos um caso de um pai, com rendimento, que não conseguia fazer face às despesas da medicação para ele e para o filho”",
-  "resumo": "No podcast “Portugal Solidário”, Mariana Monteiro conversa com a Dra. Paula Dinis, Presidente da Direção da Associação Dignitude, e o Dr. Duarte Morgado, Provedor da Santa Casa da Misericórdia de Loures, que nos ajudam a compreender o impacto deste programa e a importância de uma sociedade que cuida de forma coletiva",
-  "categoria": "sociedade",
-  "palavras": [
-   "caso pai",
-   "nao conseguia",
-   "despesas medicacao",
-   "face despesas"
-  ],
-  "fontes": [
-   "Expresso"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "“Tivemos um caso de um pai, com rendimento, que não conseguia fazer face às despesas da medicação para ele e para o filho”",
-    "link": "https://expresso.pt/podcasts/portugal-solidario-um-podcast-sic/2026-12-14-tivemos-um-caso-de-um-pai-com-rendimento-que-nao-conseguia-fazer-face-as-despesas-da-medicacao-para-ele-e-para-o-filho-c034fec8",
-    "fonte": "Expresso",
-    "data": "2026-12-14T08:00:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Número de alunos sem aulas \"seria maior\" se não houvesse professores a fazer horas extra",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "numero alunos",
-   "professores fazer",
-   "maior",
-   "nao houvesse"
-  ],
-  "fontes": [
-   "CNN Portugal"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Número de alunos sem aulas \"seria maior\" se não houvesse professores a fazer horas extra",
-    "link": "https://cnnportugal.iol.pt/videos/numero-de-alunos-sem-aulas-seria-maior-se-nao-houvesse-professores-a-fazer-horas-extra/6b1fa6780cf294b9345edc33",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-14T09:29:02+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Bolsas europeias sem rumo em semana de decisões de vários bancos centrais",
-  "resumo": "",
-  "categoria": "economia",
-  "palavras": [
-   "centrais",
-   "europeias rumo",
-   "semana decisoes",
-   "varios bancos"
-  ],
-  "fontes": [
-   "Notícias ao Minuto"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Bolsas europeias sem rumo em semana de decisões de vários bancos centrais",
-    "link": "https://www.noticiasaominuto.com/economia/3099095/bolsas-europeias-sem-rumo-em-semana-de-decisoes-de-varios-bancos-centrais#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
-    "fonte": "Notícias ao Minuto",
-    "data": "2026-12-14T09:21:53+00:00"
-   }
-  ],
-  "rubrica": true
- },
- {
-  "titulo": "Macau estreia-se em festival de teatro na China com \"Ensaio sobre a Cegueira\"",
-  "resumo": "Macau estreou-se num festival de teatro no sudoeste da China com uma adaptação de \"Ensaio sobre a Cegueira\", do escritor português José Saramago (1922-2010), apresentada por alunos da Escola de Teatro do Conservatório.",
-  "categoria": "sociedade",
-  "palavras": [
-   "teatro",
-   "macau",
-   "ensaio cegueira",
-   "china"
-  ],
-  "fontes": [
-   "RTP"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Macau estreia-se em festival de teatro na China com \"Ensaio sobre a Cegueira\"",
-    "link": "https://www.rtp.pt/noticias/cultura/macau-estreia-se-em-festival-de-teatro-na-china-com-ensaio-sobre-a-cegueira_n1785304",
-    "fonte": "RTP",
-    "data": "2026-12-14T07:33:41+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Estudo revela “interruptor” do açúcar que controla crescimento das plantas",
-  "resumo": "Investigação poderá ter implicações para a agricultura, abrindo caminho para melhorar a produtividade e resiliência de culturas economicamente importantes.",
-  "categoria": "economia",
-  "palavras": [
-   "crescimento plantas",
-   "interruptor",
-   "acucar controla",
-   "controla crescimento"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Estudo revela “interruptor” do açúcar que controla crescimento das plantas",
-    "link": "https://www.publico.pt/2026/12/14/ciencia/noticia/estudo-revela-interruptor-acucar-controla-crescimento-plantas-2198060",
-    "fonte": "Público",
-    "data": "2026-12-14T07:15:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Bad Monkey está de volta, agora com John Malkovich",
-  "resumo": "Após dois anos de espera, a série da Apple TV regressa para nova temporada. Além de Vince Vaughn no papel de ex-detective da polícia, conta agora também com o lendário actor John Malkovich.",
-  "categoria": "sociedade",
-  "palavras": [
-   "agora",
-   "malkovich",
-   "john",
-   "monkey volta"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Bad Monkey está de volta, agora com John Malkovich",
-    "link": "https://www.publico.pt/2026/12/14/culturaipsilon/noticia/bad-monkey-volta-john-malkovich-2198012",
-    "fonte": "Público",
-    "data": "2026-12-14T09:30:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Manifestante da Acampada denuncia violência policial após ser libertado",
-  "resumo": "Tomás Gonçalves disse ter sido “brutalmente agarrado” e arrastado pela polícia quando não estavam a ser filmados por jornalistas.",
-  "categoria": "economia",
-  "palavras": [
-   "libertado",
-   "acampada denuncia",
-   "manifestante acampada",
-   "policial"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Manifestante da Acampada denuncia violência policial após ser libertado",
-    "link": "https://www.publico.pt/2026/12/14/sociedade/noticia/manifestante-acampada-denuncia-violencia-policial-apos-libertado-2198194",
-    "fonte": "Público",
-    "data": "2026-12-14T08:33:28+00:00"
-   }
-  ]
- },
- {
   "titulo": "APED critica politização do cabaz alimentar",
   "resumo": "A Associação Portuguesa de Empresas de Distribuição alerta que a discussão em torno do IVA zero tornou-se demasiado política e apela ao bom senso na definição dos produtos abrangidos.",
   "categoria": "economia",
   "palavras": [
-   "cabaz",
    "aped critica",
-   "politizacao",
-   "alimentar"
+   "politizacao cabaz",
+   "cabaz alimentar",
+   "critica politizacao"
   ],
   "fontes": [
    "RTP"
@@ -1270,13 +1722,39 @@
   ]
  },
  {
+  "titulo": "Bolsa de Lisboa abre a cair 0,07%",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "07",
+   "abre cair",
+   "bolsa lisboa",
+   "lisboa abre"
+  ],
+  "fontes": [
+   "Notícias ao Minuto"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Bolsa de Lisboa abre a cair 0,07%",
+    "link": "https://www.noticiasaominuto.com/economia/3099064/bolsa-de-lisboa-abre-a-cair-0-07#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-14T08:04:02+00:00"
+   }
+  ],
+  "rubrica": true
+ },
+ {
   "titulo": "Dólar forte e juros da dívida elevados ameaçam retoma do ouro",
   "resumo": "O metal amarelo mantém um potencial de subida em 2027, mesmo que os atuais desafios persistam, diz o Conselho Mundial do Ouro - que, ainda assim, destaca cenários divergentes para os potenciais resultados do ouro no próximo ano.",
   "categoria": "economia",
   "palavras": [
    "ouro",
    "ameacam retoma",
-   "forte juros",
+   "dolar forte",
    "divida elevados"
   ],
   "fontes": [
@@ -1295,77 +1773,71 @@
   ]
  },
  {
-  "titulo": "Lisboa abre semana sem tendência definida com Europa no verde",
-  "resumo": "Principais índices bolsistas europeus estão apostados em recuperar as perdas da semana passada. Nas matérias-primas, o petróleo parece querer recuperar das perdas que sofreu no final da semana.",
-  "categoria": "economia",
-  "palavras": [
-   "semana",
-   "verde",
-   "tendencia definida",
-   "europa"
-  ],
-  "fontes": [
-   "Jornal Económico"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Lisboa abre semana sem tendência definida com Europa no verde",
-    "link": "https://jornaleconomico.sapo.pt/noticias/lisboa-abre-semana-sem-tendencia-definida-com-europa-no-verde/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-14T08:05:26+00:00"
-   }
-  ]
- },
- {
-  "titulo": "As imagens dos confrontos entre manifestantes e polícia e detenções na Acampada em Lisboa",
-  "resumo": "",
+  "titulo": "Supremo Tribunal indica posição favorável a cidadãos da CPLP contra a AIMA",
+  "resumo": "Em despacho sobre caso envolvendo brasileira, STA indica que deve criar jurisprudência orientando AIMA a analisar pedidos de residência pela CPLP mesmo que cidadão não tenha optado por esse regime.",
   "categoria": "sociedade",
   "palavras": [
-   "manifestantes policia",
-   "policia detencoes",
-   "detencoes acampada",
-   "confrontos"
+   "cplp",
+   "aima",
+   "indica",
+   "tribunal"
   ],
   "fontes": [
-   "CNN Portugal"
+   "Público"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "As imagens dos confrontos entre manifestantes e polícia e detenções na Acampada em Lisboa",
-    "link": "https://cnnportugal.iol.pt/videos/as-imagens-dos-confrontos-entre-manifestantes-e-policia-e-detencoes-na-acampada-em-lisboa/6b1f37b10cf294b9345edc14",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-14T00:26:00+00:00"
+    "titulo": "Supremo Tribunal indica posição favorável a cidadãos da CPLP contra a AIMA",
+    "link": "https://www.publico.pt/2026/12/14/publico-brasil/noticia/supremo-tribunal-indica-posicao-favoravel-cidadaos-cplp-aima-2198166",
+    "fonte": "Público",
+    "data": "2026-12-14T07:27:59+00:00"
    }
   ]
  },
  {
-  "titulo": "Lisboa contraria bolsas europeias e abre em queda ligeira. Família EDP penaliza PSI",
-  "resumo": "A praça portuguesa começa a semana em vermelho, mas com perdas contidas. Entre as 16 cotadas, apenas seis estão em terreno negativo.",
-  "categoria": "economia",
-  "palavras": [
-   "ligeira",
-   "europeias abre",
-   "lisboa contraria",
-   "contraria bolsas"
-  ],
+  "titulo": "Grandes talentos, pequenas ambições",
+  "resumo": "Portugal não precisa de provar ao mundo que os portugueses são dos melhores. Precisa de deixar de desperdiçar, dentro de portas, aquilo que tão bem demonstra lá fora.",
+  "categoria": "opiniao",
+  "autor": "jng@negocios.pt (Jornal de Negócios)",
+  "data": "2026-12-14T10:30:00+00:00",
+  "palavras": [],
   "fontes": [
    "Jornal de Negócios"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
-  "pontuacao": 4,
+  "pontuacao": 0,
   "artigos": [
    {
-    "titulo": "Lisboa contraria bolsas europeias e abre em queda ligeira. Família EDP penaliza PSI",
-    "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/lisboa-contraria-bolsas-europeias-e-abre-em-queda-ligeira-familia-edp-penaliza-psi",
+    "titulo": "Grandes talentos, pequenas ambições",
+    "link": "https://www.jornaldenegocios.pt/opiniao/colunistas/antonio-moita/detalhe/grandes-talentos-pequenas-ambicoes",
     "fonte": "Jornal de Negócios",
-    "data": "2026-12-14T08:21:00+00:00"
+    "data": "2026-12-14T10:30:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Fundos europeus: possíveis também a brasileiros em Portugal",
+  "resumo": "",
+  "categoria": "opiniao",
+  "autor": "Rogério Tadeu",
+  "data": "2026-12-14T10:04:01+00:00",
+  "palavras": [],
+  "fontes": [
+   "Diário de Notícias"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 0,
+  "artigos": [
+   {
+    "titulo": "Fundos europeus: possíveis também a brasileiros em Portugal",
+    "link": "https://dnbrasil.dn.pt/opini%C3%A3o-dn-brasil/fundos-europeus-possveis-tambm-a-brasileiros",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-14T10:04:01+00:00"
    }
   ]
  },
@@ -1458,10 +1930,10 @@
   ]
  },
  {
-  "titulo": "A semântica de Marraquexe é um balão de ensaio",
-  "resumo": "A prudência aconselharia a avaliar a gestão da Lufthansa na TAP antes de entregar o controlo integral. Mas, semânticas à parte, também custa a perceber a falta de seriedade processual",
+  "titulo": "O conhecimento não tem disciplinas de primeira e de segunda",
+  "resumo": "O discurso sobre as “disciplinas estruturantes” recupera uma velha concepção curricular, próxima do Back to Basics . Mas democratizar a escola não é reduzir o conhecimento ao que se considera fundamental ou facilmente mensurável",
   "categoria": "opiniao",
-  "autor": "Hugo Oliveira e Carlos Pereira",
+  "autor": "António Teodoro",
   "data": "2026-12-14T07:00:00+00:00",
   "palavras": [],
   "fontes": [
@@ -1472,8 +1944,8 @@
   "pontuacao": 0,
   "artigos": [
    {
-    "titulo": "A semântica de Marraquexe é um balão de ensaio",
-    "link": "https://expresso.pt/opiniao/2026-12-14-a-semantica-de-marraquexe-e-um-balao-de-ensaio-bc9d1ed1",
+    "titulo": "O conhecimento não tem disciplinas de primeira e de segunda",
+    "link": "https://expresso.pt/opiniao/2026-12-14-o-conhecimento-nao-tem-disciplinas-de-primeira-e-de-segunda-b35751bb",
     "fonte": "Expresso",
     "data": "2026-12-14T07:00:00+00:00"
    }

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T10:01+00:00",
+ "atualizado": "2026-12-14T11:01+00:00",
  "hoje": "2026-12-14",
  "dias": [
   "2026-11-14",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 12,
+  "https://www.dn.pt/feed": 20,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -87,24 +87,29 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 21,
-   "aceites": 29,
-   "mais_recente": "2026-12-14T09:30+00:00",
+   "sem_categoria": 17,
+   "aceites": 33,
+   "mais_recente": "2026-12-14T10:40+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 9,
-    "secção do jornal": 9,
+    "sem palavras de nenhuma categoria": 7,
+    "secção do jornal": 7,
     "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Benjamin Clementine acrescenta novos concertos à sua longa digressão portuguesa",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/2026-12-14-benjamin-clementine-acrescenta-novos-concertos-a-sua-longa-digressao-portuguesa-599d6a2d"
+    },
     {
      "titulo": "Todos os concertos marcados para 2026 e 2027 em Portugal",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/blitz/agenda/2026-12-14-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea"
     },
     {
-     "titulo": "Londres acusa Moscovo de ataque informático contra sistema elétrico britânico",
+     "titulo": "Londres acusa Moscovo de ataque informático contra sistema elétrico, Burnham promete confrontar Putin na cimeira do G20",
      "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-14-londres-acusa-moscovo-de-ataque-informatico-contra-sistema-eletrico-britanico-02413a60"
+     "link": "https://expresso.pt/internacional/2026-12-14-londres-acusa-moscovo-de-ataque-informatico-contra-sistema-eletrico-burnham-promete-confrontar-putin-na-cimeira-do-g20-02413a60-1"
     },
     {
      "titulo": "Sismo no noroeste da China faz pelo menos 61 mortos. Há 41 pessoas soterradas",
@@ -115,11 +120,6 @@
      "titulo": "A AfD governa a Saxónia-Anhalt, mas chegar a Berlim é “extraordinariamente improvável”",
      "motivo": "secção do jornal: mundo",
      "link": "https://expresso.pt/podcasts/o-mundo-a-seus-pes/2026-12-14-a-afd-governa-a-saxonia-anhalt-mas-chegar-a-berlim-e-extraordinariamente-improvavel-2a20c90b"
-    },
-    {
-     "titulo": "Palavras Cruzadas nº 1621",
-     "motivo": "secção do jornal: palavras cruzadas",
-     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-14-palavras-cruzadas-n-1621-3a1be40b"
     }
    ]
   },
@@ -135,11 +135,11 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 29,
-   "sem_categoria": 7,
-   "aceites": 14,
-   "mais_recente": "2026-12-14T09:15+00:00",
+   "sem_categoria": 6,
+   "aceites": 15,
+   "mais_recente": "2026-12-14T10:55+00:00",
    "motivos": {
-    "outro país": 7
+    "outro país": 6
    },
    "exemplos_fora": [
     {
@@ -172,31 +172,43 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 23,
+   "antigas": 22,
    "sem_categoria": 0,
-   "aceites": 27,
-   "mais_recente": "2026-12-14T08:59+00:00"
+   "aceites": 28,
+   "mais_recente": "2026-12-14T10:32+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 42,
+   "antigas": 43,
    "sem_categoria": 0,
-   "aceites": 8,
+   "aceites": 7,
    "mais_recente": "2026-12-14T07:33+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 16,
-   "mais_recente": "2026-12-14T09:38+00:00",
+   "sem_categoria": 6,
+   "aceites": 14,
+   "mais_recente": "2026-12-14T10:50+00:00",
    "motivos": {
+    "título": 1,
+    "secção do jornal": 1,
     "endereço": 2,
     "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Tetraneto do \"pai do futebol português\" investe 28 milhões no Estoril",
+     "motivo": "título: futebol",
+     "link": "https://www.jornaldenegocios.pt/empresas/imobiliario/detalhe/tetraneto-do-pai-do-futebol-portugues-investe-28-milhoes-no-estoril"
+    },
+    {
+     "titulo": "Momentos de tensão entre manifestantes pela habitação em Lisboa e a polícia",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/momentos-de-tensao-entre-manifestantes-pela-habitacao-em-lisboa-e-a-policia"
+    },
     {
      "titulo": "Fred Vasseur demite-se como chefe de equipa da Ferrari quatro anos depois",
      "motivo": "endereço: /desporto/",
@@ -211,11 +223,6 @@
      "titulo": "Bolsa de Hong Kong exclui subsidiária de veículos elétricos da Evergrande",
      "motivo": "outro país: hong kong",
      "link": "https://www.jornaldenegocios.pt/mercados/detalhe/bolsa-de-hong-kong-exclui-subsidiaria-de-veiculos-eletricos-da-evergrande"
-    },
-    {
-     "titulo": "Xi Jinping diz que China \"não é a fonte dos problemas\" da UE e defende diálogo",
-     "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/xi-jinping-diz-que-china-nao-e-a-fonte-dos-problemas-da-ue-e-defende-dialogo"
     }
    ]
   },
@@ -223,43 +230,65 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-14T09:53+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-14T10:59+00:00",
    "motivos": {
-    "título": 1,
-    "outro país": 2
+    "secção do jornal": 1,
+    "outro país": 3,
+    "título": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "António José Seguro: “Ucrânia? Não há europeus de primeira e de segunda linha na defesa da paz”",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/antonio-jose-seguro-ucrania-nao-ha-europeus-de-primeira-e-de-segunda-linha-na-defesa-da-paz/"
+    },
+    {
+     "titulo": "Kremlin rejeita acusações de ter realizado ciberataque contra Londres",
+     "motivo": "outro país: kremlin",
+     "link": "https://jornaleconomico.sapo.pt/noticias/kremlin-rejeita-acusacoes-de-ter-realizado-ciberataque-contra-londres/"
+    },
+    {
+     "titulo": "Governo espanhol em final de funções aprova aumento das pensões",
+     "motivo": "outro país: espanhol",
+     "link": "https://jornaleconomico.sapo.pt/noticias/governo-espanhol-em-final-de-funcoes-aprova-aumento-das-pensoes/"
+    },
     {
      "titulo": "Teixeira Duarte reforça aposta na reabilitação urbana com novos espaços de comércio em Benfica",
      "motivo": "título: benfica",
      "link": "https://jornaleconomico.sapo.pt/noticias/teixeira-duarte-reforca-aposta-na-reabilitacao-urbana-com-novos-espacos-de-comercio-em-benfica/"
     },
     {
-     "titulo": "Eisenkot diz que Hamas será desarmando dentro de um ano e meio",
+     "titulo": "Eisenkot diz que Hamas será desarmado dentro de um ano e meio",
      "motivo": "outro país: hamas",
      "link": "https://jornaleconomico.sapo.pt/noticias/eisenkot-diz-que-hamas-sera-desarmando-dentro-de-um-ano-e-meio/"
-    },
-    {
-     "titulo": "Sanções à Rússia: UE vai aprovar novo pacote que incide sobre criptomoedas, energia e banca",
-     "motivo": "outro país: russia",
-     "link": "https://jornaleconomico.sapo.pt/noticias/sancoes-a-russia-ue-vai-aprovar-novo-pacote-que-incide-sobre-criptomoedas-energia-e-banca/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 12,
+   "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 7,
-   "mais_recente": "2026-12-14T09:33+00:00",
+   "sem_categoria": 7,
+   "aceites": 13,
+   "mais_recente": "2026-12-14T10:46+00:00",
    "motivos": {
-    "secção do jornal": 2,
+    "secção do jornal": 3,
+    "endereço": 1,
     "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Huthis acusam Arábia Saudita de ataque que matou sete em hospital do Iémen",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/huthis-acusam-arbia-saudita-de-ataque-que-matou-sete-em-hospital-do-imen"
+    },
+    {
+     "titulo": "F1: Fred Vasseur demite-se da Ferrari",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/f1-fred-vasseur-demite-se-da-ferrari"
+    },
     {
      "titulo": "Sismo no noroeste da China provoca mais de 60 mortos",
      "motivo": "secção do jornal: internacional",
@@ -274,16 +303,6 @@
      "titulo": "Sucessor de Netanyahu dá prazo de um ano e meio para neutralizar o Hamas",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/sucessor-de-netanyahu-d-prazo-de-um-ano-e-meio-para-neutralizar-o-hamas"
-    },
-    {
-     "titulo": "Bruxelas deve alargar sanções à Rússia para três anos e fechar portas ao desporto",
-     "motivo": "outro país: russia",
-     "link": "https://www.dn.pt/internacional/bruxelas-deve-alargar-sanes-rssia-para-seis-anos-e-fechar-portas-ao-desporto"
-    },
-    {
-     "titulo": "Grupo de teatro do improviso criado por brasileiro é espaço de aprendizado e integração",
-     "motivo": "outro país: brasileiro",
-     "link": "https://dnbrasil.dn.pt/cultura-dn-brasil/grupo-de-teatro-do-improviso-criado-por-brasileiro-espao-de-aprendizado-e-integrao"
     }
    ]
   },
@@ -298,10 +317,10 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 676,
+   "antigas": 674,
    "sem_categoria": 6,
-   "aceites": 18,
-   "mais_recente": "2026-12-14T09:21+00:00",
+   "aceites": 20,
+   "mais_recente": "2026-12-14T10:55+00:00",
    "motivos": {
     "outro país": 6
    },
@@ -337,39 +356,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 31,
-   "aceites": 19,
-   "mais_recente": "2026-12-14T09:47+00:00",
+   "sem_categoria": 30,
+   "aceites": 20,
+   "mais_recente": "2026-12-14T10:48+00:00",
    "motivos": {
-    "outro país": 12,
-    "sem palavras de nenhuma categoria": 18,
-    "título": 1
+    "outro país": 16,
+    "sem palavras de nenhuma categoria": 14
    },
    "exemplos_fora": [
+    {
+     "titulo": "O G20 é um fórum que \"agrada a homens como Donald Trump\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/o-g20-e-um-forum-que-agrada-a-homens-como-donald-trump/6b1fba780cf22114c912af9c"
+    },
+    {
+     "titulo": "\"A ausência da Ucrânia na cimeira do G20 causa estranheza\"",
+     "motivo": "outro país: ucrania",
+     "link": "https://cnnportugal.iol.pt/videos/a-ausencia-da-ucrania-na-cimeira-do-g20-causa-estranheza/6b1fb7a20cf22114c912af91"
+    },
+    {
+     "titulo": "Agostinho Costa antecipa \"clima bastante tenso\" no G20: \"Não se compreende porque Zelensky não vai estar presente\"",
+     "motivo": "outro país: zelensky",
+     "link": "https://cnnportugal.iol.pt/videos/agostinho-costa-antecipa-clima-bastante-tenso-no-g20-nao-se-compreende-porque-zelensky-nao-vai-estar-presente/6b1fb6d70cf294b9345edc48"
+    },
+    {
+     "titulo": "Escândalo da Nvidia chega ao círculo de Trump e coloca secretário do Comércio sob pressão no Senado",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/trump/nvidia/escandalo-da-nvidia-chega-ao-circulo-de-trump-e-coloca-secretario-do-comercio-sob-pressao-no-senado/20261214/6b1fbd2fd34e442fdd39f27e"
+    },
     {
      "titulo": "Rússia vai multar quem publicar publicidade no Telegram e no YouTube",
      "motivo": "outro país: russia",
      "link": "https://cnnportugal.iol.pt/russia-multas/servico-federal-antimonopolio/russia-vai-multar-quem-publicar-publicidade-no-telegram-e-no-youtube/20261214/6b1fb7460cf2c0fc744b9a70"
-    },
-    {
-     "titulo": "\"A Ucrânia é um tema omnipresente\" com ou sem Zelensky em Mar-a-Lago",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/a-ucrania-e-um-tema-omnipresente-com-ou-sem-zelensky-em-mar-a-lago/6b1faaf00cf29f111c0f6bc6"
-    },
-    {
-     "titulo": "Previsões meteorológicas antecipam Natal de \"bom tempo e estabilidade\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/previsoes-meteorologicas-antecipam-natal-de-bom-tempo-e-estabilidade/6b1fa18d0cf29f111c0f6bbf"
-    },
-    {
-     "titulo": "Cimeira do G20 foi espelho de uma \"diplomacia que é mais Trumpiana do que norte-americana\"",
-     "motivo": "outro país: americana",
-     "link": "https://cnnportugal.iol.pt/videos/cimeira-do-g20-foi-espelho-de-uma-diplomacia-que-e-mais-trumpiana-do-que-norte-americana/6b1fa0c00cf29f111c0f6bbe"
-    },
-    {
-     "titulo": "Trump prepara-se para receber a cimeira do G20, enquanto várias nuvens negras pairam sobre o evento",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/trump/g20/trump-prepara-se-para-receber-a-cimeira-do-g20-enquanto-varias-nuvens-negras-pairam-sobre-o-evento/20261214/6b1fa5e0d34e08e17ee2dc53"
     }
    ]
   }
