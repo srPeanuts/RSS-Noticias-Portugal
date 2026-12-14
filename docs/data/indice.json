@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-13T22:01+00:00",
- "hoje": "2026-12-13",
+ "atualizado": "2026-12-14T09:01+00:00",
+ "hoje": "2026-12-14",
  "dias": [
-  "2026-11-13",
   "2026-11-14",
   "2026-11-15",
   "2026-11-16",
@@ -32,7 +31,8 @@
   "2026-12-10",
   "2026-12-11",
   "2026-12-12",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-14"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 14,
+  "https://www.dn.pt/feed": 2,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,33 +53,22 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-13T21:16+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-14T08:14+00:00",
    "motivos": {
-    "secção do jornal": 2,
     "outro país": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Triplicou o voto das mulheres jovens no Vox: consideram Abascal um homem íntegro",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/13/video/triplicou-voto-mulheres-jovens-vox-consideram-abascal-homem-integro-20261213-085328"
+     "titulo": "Pelo menos 61 mortos em sismo de magnitude 5,8 na China",
+     "motivo": "outro país: china",
+     "link": "https://www.publico.pt/2026/12/14/mundo/noticia/menos-61-mortos-sismo-magnitude-58-china-2198195"
     },
     {
-     "titulo": "Vox cresce entre as mulheres jovens: “É o melhor que podia acontecer a Espanha”",
-     "motivo": "outro país: espanha",
-     "link": "https://www.publico.pt/2026/12/13/mundo/reportagem/vox-procura-voto-mulheres-jovens-melhor-acontecer-espanha-2198048"
-    },
-    {
-     "titulo": "Lisnard, o “terceiro homem” que quer levar o ultraliberalismo para França",
-     "motivo": "outro país: franca",
-     "link": "https://www.publico.pt/2026/12/13/mundo/noticia/lisnard-terceiro-homem-quer-levar-ultraliberalismo-franca-2198175"
-    },
-    {
-     "titulo": "Irão diz que cinco petroleiros detonaram minas no estreito de Ormuz",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://www.publico.pt/2026/12/13/mundo/noticia/irao-cinco-petroleiros-embateram-minas-estreito-ormuz-2198173"
+     "titulo": "Instagram e WhatsApp estiveram indisponíveis para milhares de utilizadores nos EUA",
+     "motivo": "outro país: eua",
+     "link": "https://www.publico.pt/2026/12/14/enter/noticia/instagram-whatsapp-indisponiveis-milhares-utilizadores-eua-2198191"
     }
    ]
   },
@@ -87,39 +76,39 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 22,
-   "aceites": 28,
-   "mais_recente": "2026-12-13T21:30+00:00",
+   "sem_categoria": 19,
+   "aceites": 31,
+   "mais_recente": "2026-12-14T08:13+00:00",
    "motivos": {
-    "secção do jornal": 14,
     "outro país": 3,
-    "sem palavras de nenhuma categoria": 5
+    "secção do jornal": 9,
+    "sem palavras de nenhuma categoria": 7
    },
    "exemplos_fora": [
     {
-     "titulo": "Despiste de autocarro na Alemanha provoca dois mortos e 20 feridos",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-13-despiste-de-autocarro-na-alemanha-provoca-dois-mortos-e-20-feridos-ca41eadd"
+     "titulo": "Sismo no noroeste da China faz pelo menos 61 mortos. Há 41 pessoas soterradas",
+     "motivo": "outro país: china",
+     "link": "https://expresso.pt/china/2026-12-14-sismo-de-magnitude-58-no-noroeste-da-china-provoca-pelo-menos-61-mortos-db6f6271"
     },
     {
-     "titulo": "“Isto é como um casal que se está a dar mal e que se vai divorciar”: Nuno Rogeiro analisa a relação entre Trump e Zelensky",
-     "motivo": "outro país: trump",
-     "link": "https://expresso.pt/podcasts/leste-oeste-de-nuno-rogeiro/2026-12-13-isto-e-como-um-casal-que-se-esta-a-dar-mal-e-que-se-vai-divorciar-nuno-rogeiro-analisa-a-relacao-entre-trump-e-zelensky-6a63b58f"
+     "titulo": "A AfD governa a Saxónia-Anhalt, mas chegar a Berlim é “extraordinariamente improvável”",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://expresso.pt/podcasts/o-mundo-a-seus-pes/2026-12-14-a-afd-governa-a-saxonia-anhalt-mas-chegar-a-berlim-e-extraordinariamente-improvavel-2a20c90b"
     },
     {
-     "titulo": "Von der Leyen felicita novo primeiro-ministro de Israel e diz que UE está disposta a \"retomar relações\"",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-13-von-der-leyen-felicita-novo-primeiro-ministro-de-israel-e-diz-que-ue-esta-disposta-a-retomar-relacoes-cdaae482"
+     "titulo": "Palavras Cruzadas nº 1621",
+     "motivo": "secção do jornal: palavras cruzadas",
+     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-14-palavras-cruzadas-n-1621-3a1be40b"
     },
     {
-     "titulo": "Leão XIV anuncia os primeiros sete cardeais do pontificado, entre eles o arcebispo angolano de Saurimo",
-     "motivo": "outro país: angolano",
-     "link": "https://expresso.pt/religiao/2026-12-13-leao-xiv-anuncia-os-primeiros-sete-cardeais-do-pontificado-entre-eles-o-arcebispo-angolano-de-saurimo-b7e23583"
+     "titulo": "Sandro Cardoso, CEO da Mondelēz Portugal: “Tenho pena que em Portugal as pessoas, muitas vezes, sejam os cargos que ocupam”",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://expresso.pt/podcasts/o-ceo-e-o-limite/2026-12-14-tenho-pena-que-em-portugal-as-pessoas-muitas-vezes-sejam-os-cargos-que-ocupam-75e7ffaf"
     },
     {
-     "titulo": "Ministro dos Negócios Estrangeiros de Israel promete nova abordagem e lamenta violência na Cisjordânia",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-13-ministro-dos-negocios-estrangeiros-de-israel-promete-nova-abordagem-e-lamenta-violencia-na-cisjordania-5f0385c4"
+     "titulo": "Ana Pacífico: “No primeiro date com o meu namorado tive que tomar 9 Imodium, para não entrar em pânico. Achei que ele não me ia falar mais”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/tok-tok-quem-fala-/2026-12-14-ana-pacifico-no-primeiro-date-com-o-meu-namorado-tive-que-tomar-9-imodium-para-nao-entrar-em-panico.-achei-que-ele-nao-me-ia-falar-mais-adc73b17"
     }
    ]
   },
@@ -134,28 +123,48 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 41,
-   "sem_categoria": 1,
-   "aceites": 8,
-   "mais_recente": "2026-12-13T18:28+00:00",
+   "antigas": 31,
+   "sem_categoria": 7,
+   "aceites": 12,
+   "mais_recente": "2026-12-14T08:36+00:00",
    "motivos": {
-    "outro país": 1
+    "outro país": 7
    },
    "exemplos_fora": [
     {
-     "titulo": "EUA restringem exportações de tecnologias quânticas",
-     "motivo": "outro país: eua",
-     "link": "https://www.rtp.pt/noticias/economia/eua-restringem-exportacoes-de-tecnologias-quanticas_n1785012"
+     "titulo": "Kallas prevê que UE vai aprovar hoje 22.º pacote de sanções à Rússia",
+     "motivo": "outro país: russia",
+     "link": "https://www.rtp.pt/noticias/economia/kallas-preve-que-ue-vai-aprovar-hoje-22o-pacote-de-sancoes-a-russia_n1785311"
+    },
+    {
+     "titulo": "Estudo chinês estima em 23,3 biliões de euros \"dívida climática\" dos países ricos à China",
+     "motivo": "outro país: china",
+     "link": "https://www.rtp.pt/noticias/economia/estudo-chines-estima-em-23-3-bilioes-de-euros-divida-climatica-dos-paises-ricos-a-china_n1785302"
+    },
+    {
+     "titulo": "Moçambique fechou 18 acordos de financiamento externo de 963,9 ME",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.rtp.pt/noticias/economia/mocambique-fechou-18-acordos-de-financiamento-externo-de-963-9-me_n1785299"
+    },
+    {
+     "titulo": "Japão aprova redução do imposto sobre alimentos para atenuar impacto da inflação",
+     "motivo": "outro país: japao",
+     "link": "https://www.rtp.pt/noticias/economia/japao-aprova-reducao-do-imposto-sobre-alimentos-para-atenuar-impacto-da-inflacao_n1785298"
+    },
+    {
+     "titulo": "Bolsa de Hong Kong exclui subsidiária de veículos elétricos da Evergrande",
+     "motivo": "outro país: hong kong",
+     "link": "https://www.rtp.pt/noticias/economia/bolsa-de-hong-kong-exclui-subsidiaria-de-veiculos-eletricos-da-evergrande_n1785293"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 28,
+   "antigas": 24,
    "sem_categoria": 0,
-   "aceites": 22,
-   "mais_recente": "2026-12-13T21:01+00:00"
+   "aceites": 26,
+   "mais_recente": "2026-12-14T08:31+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -163,23 +172,34 @@
    "antigas": 42,
    "sem_categoria": 0,
    "aceites": 8,
-   "mais_recente": "2026-12-13T21:12+00:00"
+   "mais_recente": "2026-12-14T07:33+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 19,
-   "mais_recente": "2026-12-13T21:30+00:00",
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-14T08:44+00:00",
    "motivos": {
-    "outro país": 1
+    "endereço": 1,
+    "outro país": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Zelensky é o mais poderoso da Europa. Costa, “o mediador”, é o 20.º",
-     "motivo": "outro país: zelensky",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/zelensky-e-o-mais-poderoso-da-europa-costa-o-mediador-e-o-20"
+     "titulo": "Cartoon SA 14-12-2026",
+     "motivo": "endereço: /cartoon",
+     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-14-12-2026"
+    },
+    {
+     "titulo": "Bolsa de Hong Kong exclui subsidiária de veículos elétricos da Evergrande",
+     "motivo": "outro país: hong kong",
+     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/bolsa-de-hong-kong-exclui-subsidiaria-de-veiculos-eletricos-da-evergrande"
+    },
+    {
+     "titulo": "Xi Jinping diz que China \"não é a fonte dos problemas\" da UE e defende diálogo",
+     "motivo": "outro país: china",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/xi-jinping-diz-que-china-nao-e-a-fonte-dos-problemas-da-ue-e-defende-dialogo"
     }
    ]
   },
@@ -187,98 +207,96 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-13T21:49+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-14T08:49+00:00",
    "motivos": {
-    "secção do jornal": 3
+    "outro país": 4
    },
    "exemplos_fora": [
     {
-     "titulo": "Von der Leyen felicita novo PM de Israel e diz que UE está disposta a “retomar relações”",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/von-der-leyen-felicita-novo-pm-de-israel-e-diz-que-ue-esta-disposta-a-retomar-relacoes/"
+     "titulo": "Sanções à Rússia: UE vai aprovar novo pacote que incide sobre criptomoedas, energia e banca",
+     "motivo": "outro país: russia",
+     "link": "https://jornaleconomico.sapo.pt/noticias/sancoes-a-russia-ue-vai-aprovar-novo-pacote-que-incide-sobre-criptomoedas-energia-e-banca/"
     },
     {
-     "titulo": "“É a paz que nos move”, afirma António José Seguro na Roménia",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/e-a-paz-que-nos-move-afirma-antonio-jose-seguro-na-romenia/"
+     "titulo": "Xi Jinping lembra que a China não é “fonte dos problemas” da UE",
+     "motivo": "outro país: china",
+     "link": "https://jornaleconomico.sapo.pt/noticias/xi-jinping-lembra-que-a-china-nao-e-fonte-dos-problemas-da-ue/"
     },
     {
-     "titulo": "Le Pen diz que Macron não tem “legitimidade” para assinar acordo sobre orçamento da UE",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/le-pen-diz-que-macron-nao-tem-legitimidade-para-assinar-acordo-sobre-orcamento-da-ue/"
+     "titulo": "Líderes europeus pedem a Xi Jinping maior abertura do mercado chinês",
+     "motivo": "outro país: chines",
+     "link": "https://jornaleconomico.sapo.pt/noticias/lideres-europeus-pedem-a-xi-jinping-maior-abertura-do-mercado-chines/"
+    },
+    {
+     "titulo": "Japão aprova redução do imposto sobre alimentos para atenuar impacto da inflação",
+     "motivo": "outro país: japao",
+     "link": "https://jornaleconomico.sapo.pt/noticias/japao-aprova-reducao-do-imposto-sobre-alimentos-para-atenuar-impacto-da-inflacao/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 14,
+   "recebidas": 2,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 8,
-   "mais_recente": "2026-12-13T21:32+00:00",
+   "sem_categoria": 1,
+   "aceites": 1,
+   "mais_recente": "2026-12-14T08:13+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 2,
-    "endereço": 3,
-    "secção do jornal": 1
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "CEO da Riberalves: preço do bacalhau pode baixar em 2027",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.dn.pt/videos-dn/ceo-da-riberalves-preo-do-bacalhau-pode-baixar-em-2027"
-    },
-    {
-     "titulo": "CEO da Riberalves: \"O bacalhau que estamos a vender agora no Natal foi todo comprado e pago no início do ano\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.dn.pt/videos-dn/ceo-da-riberalves-o-bacalhau-que-estamos-a-vender-agora-no-natal-foi-todo-comprado-e-pago-no-incio-do-ano"
-    },
-    {
-     "titulo": "14-0. Sporting goleia Alverca e segue na Taça de Portugal feminina",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/14-0-sporting-goleia-alverca-e-segue-na-taa-de-portugal-feminina"
-    },
-    {
-     "titulo": "Rodrigo Giesteira de Almeida fecha a Roménia com dois pódios",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/rodrigo-giesteira-de-almeida-fecha-a-romnia-com-dois-pdios"
-    },
-    {
-     "titulo": "Zelensky critica regresso de Putin ao G20 e lembra que a Rússia “é o agressor”",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/zelensky-critica-regresso-de-putin-ao-g20-e-lembra-que-a-rssia-o-agressor"
+     "titulo": "Grupo de teatro do improviso criado por brasileiro é espaço de aprendizado e integração",
+     "motivo": "outro país: brasileiro",
+     "link": "https://dnbrasil.dn.pt/cultura-dn-brasil/grupo-de-teatro-do-improviso-criado-por-brasileiro-espao-de-aprendizado-e-integrao"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 688,
+   "antigas": 686,
    "sem_categoria": 0,
-   "aceites": 12,
-   "mais_recente": "2026-12-13T18:22+00:00"
+   "aceites": 14,
+   "mais_recente": "2026-12-14T08:56+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 683,
-   "sem_categoria": 2,
-   "aceites": 15,
-   "mais_recente": "2026-12-13T15:26+00:00",
+   "antigas": 677,
+   "sem_categoria": 6,
+   "aceites": 17,
+   "mais_recente": "2026-12-14T08:36+00:00",
    "motivos": {
-    "outro país": 2
+    "outro país": 6
    },
    "exemplos_fora": [
     {
-     "titulo": "Banco de Cabo Verde eleva taxa diretora para 3% após nova subida de juros",
-     "motivo": "outro país: cabo verde",
-     "link": "https://www.noticiasaominuto.com/economia/3098668/banco-de-cabo-verde-eleva-taxa-diretora-para-3-apos-nova-subida-de-juros#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+     "titulo": "Bolsa de Tóquio fecha com Nikkei a ganhar 1,94%",
+     "motivo": "outro país: toquio",
+     "link": "https://www.noticiasaominuto.com/economia/3099055/bolsa-de-toquio-fecha-com-nikkei-a-ganhar-1-94#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     },
     {
-     "titulo": "Venezuela prepara amnistia fiscal e avança com reforma tributária",
-     "motivo": "outro país: venezuela",
-     "link": "https://www.noticiasaominuto.com/mundo/3098449/venezuela-prepara-amnistia-fiscal-e-avanca-com-reforma-tributaria#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+     "titulo": "Estudo estima em 23,3 biliões \"dívida climática\" dos países à China",
+     "motivo": "outro país: china",
+     "link": "https://www.noticiasaominuto.com/mundo/3099038/estudo-chines-estima-em-23-3-bilioes-de-euros-divida-climatica-dos-paises-ricos-a-china#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Moçambique fechou 18 acordos de financiamento externo",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3099034/mocambique-fechou-18-acordos-de-financiamento-externo-de-963-9-me#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Japão aprova redução do imposto sobre alimentos para atenuar inflação",
+     "motivo": "outro país: japao",
+     "link": "https://www.noticiasaominuto.com/economia/3099033/japao-aprova-reducao-do-imposto-sobre-alimentos-para-atenuar-impacto-da-inflacao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Bolsa de Hong Kong exclui subsidiária de veículos elétricos da Evergrande",
+     "motivo": "outro país: hong kong",
+     "link": "https://www.noticiasaominuto.com/auto/3099012/bolsa-de-hong-kong-exclui-subsidiaria-de-veiculos-eletricos-da-evergrande#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -286,39 +304,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 36,
-   "aceites": 14,
-   "mais_recente": "2026-12-13T21:54+00:00",
+   "sem_categoria": 31,
+   "aceites": 19,
+   "mais_recente": "2026-12-14T08:46+00:00",
    "motivos": {
-    "outro país": 15,
-    "sem palavras de nenhuma categoria": 18,
-    "título": 3
+    "outro país": 10,
+    "sem palavras de nenhuma categoria": 19,
+    "título": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "\"A Rússia está a voltar a reciclar as propostas de 2021\"",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/a-russia-esta-a-voltar-a-reciclar-as-propostas-de-2021/6b1f09ef0cf2c0fc744b9a05"
+     "titulo": "Pressão do PP espanhol leva UE a adiar votação sobre levantamento de sanções a Delcy Rodríguez",
+     "motivo": "outro país: espanhol",
+     "link": "https://cnnportugal.iol.pt/delcy-rodriguez/sancoes-ue-venezuela/pressao-do-pp-espanhol-leva-ue-a-adiar-votacao-sobre-levantamento-de-sancoes-a-delcy-rodriguez/20261214/6b1faced0cf22114c912af80"
     },
     {
-     "titulo": "Na Artemis II, aquilo que os astronautas viram com os próprios olhos também fez história. Entrevista exclusiva à cientista-chefe da missão",
+     "titulo": "Instagram, WhatsApp e outras plataformas da Meta estão a registar falhas",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/na-artemis-ii-aquilo-que-os-astronautas-viram-com-os-proprios-olhos-tambem-fez-historia-entrevista-exclusiva-a-cientista-chefe-da-missao/6b1ed0440cf22114c912aebc"
+     "link": "https://cnnportugal.iol.pt/instagram-falhou/facebook-falhas/instagram-whatsapp-e-outras-plataformas-da-meta-estao-a-registar-falhas/20261214/6b1faca20cf29f111c0f6bc8"
     },
     {
-     "titulo": "\"Os russos entraram no Donbass com uma força muito pequena. Houve foi histeria no Ocidente\"",
-     "motivo": "outro país: russos",
-     "link": "https://cnnportugal.iol.pt/videos/os-russos-entraram-no-donbass-com-uma-forca-muito-pequena-houve-foi-histeria-no-ocidente/6b1f0a8d0cf22114c912af34"
-    },
-    {
-     "titulo": "\"Um aluno que não tem um professor a uma disciplina está privado de aprendizagens\", reconhece Fernando Alexandre",
+     "titulo": "PODCAST | O Princípio da Incerteza",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/um-aluno-que-nao-tem-um-professor-a-uma-disciplina-esta-privado-de-aprendizagens-reconhece-fernando-alexandre/6b1f03c20cf22114c912af2b"
+     "link": "https://cnnportugal.iol.pt/podcast/o-principio-da-incerteza/podcast-o-principio-da-incerteza/20260413/664ca206d34ebf9bbb3dc8aa"
     },
     {
-     "titulo": "Hulk homenageado no Dragão antes do FC Porto-Estrela",
-     "motivo": "título: fc porto",
-     "link": "https://cnnportugal.iol.pt/videos/hulk-homenageado-no-dragao-antes-do-fc-porto-estrela/6b1efdaa0cf2c0fc744b99fa"
+     "titulo": "Precisa-se de mais de dois mil professores de Francês e Inglês (e de padres)",
+     "motivo": "outro país: frances",
+     "link": "https://cnnportugal.iol.pt/meci/nasa-escolas-publicas/precisa-se-de-mais-de-dois-mil-professores-de-frances-e-ingles-e-de-padres/20261214/6b1f2cfa0cf2c0fc744b9a34"
+    },
+    {
+     "titulo": "Tem filhos menores? Airbnb pode estar a cobrar-lhe uma taxa turística que não devia pagar",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/airbnb-taxa-turistica/taxa-turistica/tem-filhos-menores-airbnb-pode-estar-a-cobrar-lhe-uma-taxa-turistica-que-nao-devia-pagar/20261214/6b1f9df50cf22114c912af7a"
     }
    ]
   }
