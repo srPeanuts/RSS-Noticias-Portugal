@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T15:01+00:00",
+ "atualizado": "2026-12-14T18:01+00:00",
  "hoje": "2026-12-14",
  "dias": [
   "2026-11-14",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 35,
+  "https://www.dn.pt/feed": 23,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,44 +53,38 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-14T14:08+00:00",
-   "motivos": {
-    "sem palavras de nenhuma categoria": 2,
-    "secção do jornal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Morreu Alexandre Cancela D’Abreu, nome fundamental da arquitectura paisagista em Portugal",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/14/culturaipsilon/noticia/morreu-alexandre-cancela-dabreu-nome-fundamental-arquitectura-paisagista-portugal-2198216"
-    },
-    {
-     "titulo": "Europa recomenda prisões mais próximas das famílias, mas Portugal concentra reclusas em apenas duas prisões",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/14/sociedade/noticia/europa-recomenda-prisoes-proximas-familias-portugal-concentra-reclusas-apenas-duas-prisoes-2198046"
-    },
-    {
-     "titulo": "Luís Marques Mendes regressa ao comentário televisivo na SIC ao domingo",
-     "motivo": "secção do jornal: televisao",
-     "link": "https://www.publico.pt/2026/12/14/politica/noticia/luis-marques-mendes-regressa-comentario-televisivo-sic-domingo-2198228"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 10,
+   "mais_recente": "2026-12-14T17:03+00:00"
   },
   "https://feeds.feedburner.com/expresso-geral": {
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 17,
-   "aceites": 33,
-   "mais_recente": "2026-12-14T13:44+00:00",
+   "sem_categoria": 15,
+   "aceites": 35,
+   "mais_recente": "2026-12-14T16:49+00:00",
    "motivos": {
+    "sem palavras de nenhuma categoria": 6,
     "secção do jornal": 7,
-    "sem palavras de nenhuma categoria": 8,
     "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Sobem para 24 os concertos de Benjamin Clementine em Portugal em 2027: saiba onde pode vê-lo",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/agenda/2026-12-14-sobem-para-24-os-concertos-de-benjamin-clementine-em-portugal-em-2027-saiba-onde-pode-ve-lo-599d6a2d"
+    },
+    {
+     "titulo": "Inimigo Público. Constitucionalistas contrariam Chega: “Mandatos de deputados são pessoais e não do TikTok de Ventura”",
+     "motivo": "secção do jornal: inimigo publico",
+     "link": "https://expresso.pt/inimigo-publico/2026-12-14-inimigo-publico.-constitucionalistas-contrariam-chega-mandatos-de-deputados-sao-pessoais-e-nao-do-tiktok-de-ventura-8d80f8fc"
+    },
+    {
+     "titulo": "Chef Rita Gomes: “Acabamos sempre por voltar às nossas raízes”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/boa-cama-boa-mesa/restaurantes-gastronomia/sabores-portugal/2026-12-14-chef-rita-gomes-acabamos-sempre-por-voltar-as-nossas-raizes-4ce14e81"
+    },
     {
      "titulo": "Inimigo Público: Portugal conquista 16 Óscares do Turismo, incluindo um Óscar de Carreira para o Algarve",
      "motivo": "secção do jornal: inimigo publico",
@@ -100,21 +94,6 @@
      "titulo": "Gadi Eisenkot não é uma pomba e o seu Governo tem falcões. Quais são os novos rostos do poder em Israel?",
      "motivo": "secção do jornal: medio oriente",
      "link": "https://expresso.pt/medio-oriente/2026-12-14-gadi-eisenkot-nao-e-uma-pomba-e-o-seu-governo-tem-falcoes.-quais-sao-os-novos-rostos-do-poder-em-israel--a449b5f6"
-    },
-    {
-     "titulo": "Morreu Deen Castronovo, baterista dos Journey",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/noticias/2026-12-14-morreu-deen-castronovo-baterista-dos-journey-11e1b765"
-    },
-    {
-     "titulo": "Tigre em fuga há mais de uma semana na Índia foi capturado",
-     "motivo": "outro país: india",
-     "link": "https://expresso.pt/india/2026-12-14-tigre-em-fuga-ha-mais-de-uma-semana-na-india-foi-capturado-2ae0304d"
-    },
-    {
-     "titulo": "Morreu Tracy Marander, antiga namorada de Kurt Cobain e autora da capa de “Bleach”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/noticias/2026-12-14-morreu-tracy-marander-antiga-namorada-de-kurt-cobain-e-autora-da-capa-de-bleach-f7b1363b"
     }
    ]
   },
@@ -124,15 +103,15 @@
    "antigas": 38,
    "sem_categoria": 0,
    "aceites": 12,
-   "mais_recente": "2026-12-14T13:43+00:00"
+   "mais_recente": "2026-12-14T16:17+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 26,
+   "antigas": 25,
    "sem_categoria": 6,
-   "aceites": 18,
-   "mais_recente": "2026-12-14T13:13+00:00",
+   "aceites": 19,
+   "mais_recente": "2026-12-14T17:48+00:00",
    "motivos": {
     "outro país": 6
    },
@@ -167,10 +146,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 14,
+   "antigas": 16,
    "sem_categoria": 0,
-   "aceites": 36,
-   "mais_recente": "2026-12-14T14:44+00:00"
+   "aceites": 34,
+   "mais_recente": "2026-12-14T17:39+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -184,28 +163,22 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-14T14:46+00:00",
+   "sem_categoria": 2,
+   "aceites": 18,
+   "mais_recente": "2026-12-14T17:37+00:00",
    "motivos": {
-    "outro país": 1,
-    "secção do jornal": 2
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Rússia e Ucrânia \"querem chegar a acordo\", garante Trump no G20",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/russia-e-ucrania-querem-chegar-a-acordo-garante-trump-no-g20"
+    },
     {
      "titulo": "IMF – Inflação dos EUA abrandou em novembro",
      "motivo": "outro país: eua",
      "link": "https://www.jornaldenegocios.pt/mercados/analise-tecnica/detalhe/imf-inflacao-dos-eua-abrandou-em-novembro"
-    },
-    {
-     "titulo": "Entrevista na íntegra a Gonçalo Lobo Xavier, Secretário-Geral da Associação das Empresas de Distribuição (APED)",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/entrevista-na-integra-a-goncalo-lobo-xavier-secretario-geral-da-associacao-das-empresas-de-distribuicao-aped"
-    },
-    {
-     "titulo": "Imagens de satélite mostram destruição após explosão em fábrica de explosivos na Sérvia",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/imagens-de-satelite-mostram-destruicao-apos-explosao-em-fabrica-de-explosivos-na-servia"
     }
    ]
   },
@@ -215,39 +188,45 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 8,
-   "mais_recente": "2026-12-14T14:59+00:00",
+   "mais_recente": "2026-12-14T17:56+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 1
+    "outro país": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "ICE usa Pai Natal feito em IA para pressionar imigrantes",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/ice-usa-pai-natal-feito-em-ia-para-pressionar-imigrantes/"
+     "titulo": "Energia no topo das prioridades do novo Governo de São Tomé e Príncipe",
+     "motivo": "outro país: sao tome",
+     "link": "https://jornaleconomico.sapo.pt/noticias/energia-no-topo-das-prioridades-do-novo-governo-de-sao-tome-e-principe/"
     },
     {
-     "titulo": "Preços em Moçambique aumentam 0,36% em novembro",
-     "motivo": "outro país: mocambique",
-     "link": "https://jornaleconomico.sapo.pt/noticias/precos-em-mocambique-aumentam-036-em-novembro/"
+     "titulo": "PSI fecha em queda em sessão europeia de baixa volatilidade em dia de Putin no G20",
+     "motivo": "outro país: putin",
+     "link": "https://jornaleconomico.sapo.pt/noticias/psi-fecha-em-queda-em-sessao-europeia-de-baixa-volatilidade-em-dia-de-putin-no-g20/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 35,
-   "antigas": 1,
-   "sem_categoria": 10,
-   "aceites": 24,
-   "mais_recente": "2026-12-14T14:38+00:00",
+   "recebidas": 23,
+   "antigas": 0,
+   "sem_categoria": 5,
+   "aceites": 18,
+   "mais_recente": "2026-12-14T16:42+00:00",
    "motivos": {
-    "secção Mundo, sem ligação a Portugal": 3,
     "secção do jornal": 3,
-    "outro país": 2,
-    "endereço": 1,
-    "sem palavras de nenhuma categoria": 1
+    "secção Mundo, sem ligação a Portugal": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Ventura: \"Protestos por habitação? Forças de segurança estiveram bem e até têm demasiada paciência\"",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/ventura-protestos-por-habitao-foras-de-segurana-estiveram-bem-e-at-tm-demasiada-pacincia"
+    },
+    {
+     "titulo": "Operação internacional desmantela grupo que extorquiu 355 milhões de euros em ataques informáticos",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/operao-internacional-desmantela-grupo-que-extorquiu-355-milhes-de-euros-em-ataques-informticos"
+    },
     {
      "titulo": "Barril de referência da OPEP cai mais de 23 dólares em novembro com subida da produção",
      "motivo": "secção Mundo, sem ligação a Portugal",
@@ -262,38 +241,38 @@
      "titulo": "Crescimento homólogo do PIB do G20 acelera para 3,3% no 3.º trimestre",
      "motivo": "secção Mundo, sem ligação a Portugal",
      "link": "https://www.dn.pt/economia/crescimento-homlogo-do-pib-do-g20-acelera-para-33-no-3-trimestre"
-    },
-    {
-     "titulo": "Vinte monges e uma freira são feitos reféns no Rio de Janeiro",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://www.dn.pt/internacional/vinte-monges-e-uma-freira-so-feitos-refns-no-rio-de-janeiro"
-    },
-    {
-     "titulo": "Sánchez e Feijóo estiveram reunidos duas horas para preparar transição de poder",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/snchez-e-feijo-estiveram-reunidos-duas-horas-para-preparar-transio-de-poder"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 680,
+   "antigas": 672,
    "sem_categoria": 0,
-   "aceites": 20,
-   "mais_recente": "2026-12-14T14:24+00:00"
+   "aceites": 28,
+   "mais_recente": "2026-12-14T17:57+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 661,
-   "sem_categoria": 7,
-   "aceites": 32,
-   "mais_recente": "2026-12-14T14:40+00:00",
+   "antigas": 653,
+   "sem_categoria": 9,
+   "aceites": 38,
+   "mais_recente": "2026-12-14T17:16+00:00",
    "motivos": {
-    "outro país": 7
+    "outro país": 9
    },
    "exemplos_fora": [
+    {
+     "titulo": "Bolsa de Nova Iorque negoceia a subir no início da sessão",
+     "motivo": "outro país: nova iorque",
+     "link": "https://www.noticiasaominuto.com/economia/3099329/bolsa-de-nova-iorque-negoceia-a-subir-no-inicio-da-sessao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Moçambique concede incentivo ao caju para garantir abastecimento",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3099328/mocambique-concede-incentivo-ao-caju-para-garantir-abastecimento#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Moçambique espera megaprojeto de gás da Exxon em janeiro",
      "motivo": "outro país: mocambique",
@@ -308,16 +287,6 @@
      "titulo": "Estudo estima em 23,3 biliões \"dívida climática\" dos países à China",
      "motivo": "outro país: china",
      "link": "https://www.noticiasaominuto.com/mundo/3099038/estudo-chines-estima-em-23-3-bilioes-de-euros-divida-climatica-dos-paises-ricos-a-china#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Moçambique fechou 18 acordos de financiamento externo",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3099034/mocambique-fechou-18-acordos-de-financiamento-externo-de-963-9-me#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Japão aprova redução do imposto sobre alimentos para atenuar inflação",
-     "motivo": "outro país: japao",
-     "link": "https://www.noticiasaominuto.com/economia/3099033/japao-aprova-reducao-do-imposto-sobre-alimentos-para-atenuar-impacto-da-inflacao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -325,38 +294,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 26,
-   "aceites": 24,
-   "mais_recente": "2026-12-14T14:58+00:00",
+   "sem_categoria": 21,
+   "aceites": 29,
+   "mais_recente": "2026-12-14T17:38+00:00",
    "motivos": {
-    "outro país": 18,
-    "sem palavras de nenhuma categoria": 8
+    "outro país": 14,
+    "sem palavras de nenhuma categoria": 7
    },
    "exemplos_fora": [
     {
-     "titulo": "Não foi só a fábrica. Uma escola perto do local da tragédia na Sérvia ficou assim",
-     "motivo": "outro país: servia",
-     "link": "https://cnnportugal.iol.pt/videos/nao-foi-so-a-fabrica-uma-escola-perto-do-local-da-tragedia-na-servia-ficou-assim/6b1ffe770cf2c0fc744b9b26"
+     "titulo": "Zelensky pede aos aliados que não façam Putin sentir-se \"bem-vindo no palco internacional\"",
+     "motivo": "outro país: putin",
+     "link": "https://cnnportugal.iol.pt/videos/zelensky-pede-aos-aliados-que-nao-facam-putin-sentir-se-bem-vindo-no-palco-internacional/6b2018d70cf29f111c0f6cd7"
     },
     {
-     "titulo": "Reino Unido acusa a Rússia de lançar um ataque ciberataque à rede energética britânica",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/reino-unido/russia/reino-unido-acusa-a-russia-de-lancar-um-ataque-ciberataque-a-rede-energetica-britanica/20261214/6b1ff2f9d34e08e17ee2dc91"
-    },
-    {
-     "titulo": "\"Pareciam estrelas no céu, sem ligação nenhuma\". A \"tarefa ciclópica\" que permitiu revelar 4.417 alunos sem aulas",
+     "titulo": "Estrela de \"Lupin\" multada após discussão por causa de um cão num comboio",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/nasa-agse/alunos-sem-aulas/a-tarefa-ciclopica-que-permitiu-revelar-4-417-alunos-sem-aulas/20261214/6b1ffa250cf294b9345edced"
+     "link": "https://cnnportugal.iol.pt/omar-sy/lupin/estrela-de-lupin-multada-apos-discussao-por-causa-de-um-cao-num-comboio/20261214/6b201988d34e442fdd39f2bb"
     },
     {
-     "titulo": "Novo MNE de Israel promete mudanças radicais nas suas primeiras declarações",
-     "motivo": "outro país: israel",
-     "link": "https://cnnportugal.iol.pt/yair-lapid/ministro-dos-negocios-estrangeiros/novo-mne-de-israel-promete-mudancas-radicais-nas-suas-primeiras-declaracoes/20261214/6b1fcce3d34e442fdd39f28a"
+     "titulo": "Perderam o filho de 19 anos na Volta a Portugal. Quatro meses depois, continuam sem respostas",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/finlay-tarling/volta-a-portugal/perderam-o-filho-de-19-anos-na-volta-a-portugal-quatro-meses-depois-continuam-sem-respostas/20261214/6b20138c0cf2c0fc744b9b74"
     },
     {
-     "titulo": "Há um \"intensificar da escalada\" na guerra da Ucrânia",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/ha-um-intensificar-da-escalada-na-guerra-da-ucrania/6b1fd6820cf29f111c0f6c34"
+     "titulo": "Usaram a sua cara ou partilharam conteúdos seus sem autorização? Há uma entidade portuguesa com poder para mandar apagar em toda a Europa",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/mapinet/anacom/usaram-a-sua-cara-ou-partilharam-conteudos-seus-sem-autorizacao-ha-uma-entidade-portuguesa-com-poder-para-mandar-apagar-em-toda-a-europa/20261214/6b20111c0cf2c0fc744b9b71"
+    },
+    {
+     "titulo": "Comprar casa onde trabalham está cada vez mais fora do alcance dos jovens portugueses",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/credito-habitacao/jovens-habitacao/comprar-casa-onde-trabalham-esta-cada-vez-mais-fora-do-alcance-dos-jovens-portugueses/20261214/6b2012450cf29f111c0f6ccf"
     }
    ]
   }
