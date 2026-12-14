@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T11:01+00:00",
+ "atualizado": "2026-12-14T12:02+00:00",
  "hoje": "2026-12-14",
  "dias": [
   "2026-11-14",
@@ -43,9 +43,9 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 20,
+  "https://www.dn.pt/feed": 29,
   "https://www.noticiasaominuto.com/rss/politica": 700,
-  "https://www.noticiasaominuto.com/rss/economia": 700,
+  "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
  "diagnostico": {
@@ -89,55 +89,55 @@
    "antigas": 0,
    "sem_categoria": 17,
    "aceites": 33,
-   "mais_recente": "2026-12-14T10:40+00:00",
+   "mais_recente": "2026-12-14T11:17+00:00",
    "motivos": {
+    "outro país": 3,
     "sem palavras de nenhuma categoria": 7,
-    "secção do jornal": 7,
-    "outro país": 3
+    "secção do jornal": 7
    },
    "exemplos_fora": [
     {
-     "titulo": "Benjamin Clementine acrescenta novos concertos à sua longa digressão portuguesa",
+     "titulo": "Tigre em fuga há mais de uma semana na Índia foi capturado",
+     "motivo": "outro país: india",
+     "link": "https://expresso.pt/india/2026-12-14-tigre-em-fuga-ha-mais-de-uma-semana-na-india-foi-capturado-2ae0304d"
+    },
+    {
+     "titulo": "Morreu Tracy Marander, antiga namorada de Kurt Cobain e autora da capa de “Bleach”",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/2026-12-14-benjamin-clementine-acrescenta-novos-concertos-a-sua-longa-digressao-portuguesa-599d6a2d"
+     "link": "https://expresso.pt/blitz/noticias/2026-12-14-morreu-tracy-marander-antiga-namorada-de-kurt-cobain-e-autora-da-capa-de-bleach-f7b1363b"
+    },
+    {
+     "titulo": "Hezbollah evita falar em guerra civil. População organiza greve geral contra o Governo em várias cidades do Líbano",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/2026-12-14-hezbollah-evita-falar-em-guerra-civil.-populacao-organiza-greve-geral-contra-o-governo-em-varias-cidades-do-libano-08c3e941"
+    },
+    {
+     "titulo": "Benjamin Clementine acrescenta mais concertos à sua longa digressão portuguesa",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/2026-12-14-benjamin-clementine-acrescenta-mais-concertos-a-sua-longa-digressao-portuguesa-599d6a2d"
     },
     {
      "titulo": "Todos os concertos marcados para 2026 e 2027 em Portugal",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/blitz/agenda/2026-12-14-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea"
-    },
-    {
-     "titulo": "Londres acusa Moscovo de ataque informático contra sistema elétrico, Burnham promete confrontar Putin na cimeira do G20",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-14-londres-acusa-moscovo-de-ataque-informatico-contra-sistema-eletrico-burnham-promete-confrontar-putin-na-cimeira-do-g20-02413a60-1"
-    },
-    {
-     "titulo": "Sismo no noroeste da China faz pelo menos 61 mortos. Há 41 pessoas soterradas",
-     "motivo": "outro país: china",
-     "link": "https://expresso.pt/china/2026-12-14-sismo-de-magnitude-58-no-noroeste-da-china-provoca-pelo-menos-61-mortos-db6f6271"
-    },
-    {
-     "titulo": "A AfD governa a Saxónia-Anhalt, mas chegar a Berlim é “extraordinariamente improvável”",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://expresso.pt/podcasts/o-mundo-a-seus-pes/2026-12-14-a-afd-governa-a-saxonia-anhalt-mas-chegar-a-berlim-e-extraordinariamente-improvavel-2a20c90b"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 38,
+   "antigas": 37,
    "sem_categoria": 0,
-   "aceites": 12,
-   "mais_recente": "2026-12-13T20:50+00:00"
+   "aceites": 13,
+   "mais_recente": "2026-12-14T11:26+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 29,
+   "antigas": 27,
    "sem_categoria": 6,
-   "aceites": 15,
-   "mais_recente": "2026-12-14T10:55+00:00",
+   "aceites": 17,
+   "mais_recente": "2026-12-14T11:40+00:00",
    "motivos": {
     "outro país": 6
    },
@@ -172,33 +172,37 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 22,
+   "antigas": 20,
    "sem_categoria": 0,
-   "aceites": 28,
-   "mais_recente": "2026-12-14T10:32+00:00"
+   "aceites": 30,
+   "mais_recente": "2026-12-14T11:55+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 43,
+   "antigas": 42,
    "sem_categoria": 0,
-   "aceites": 7,
-   "mais_recente": "2026-12-14T07:33+00:00"
+   "aceites": 8,
+   "mais_recente": "2026-12-14T11:32+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 14,
-   "mais_recente": "2026-12-14T10:50+00:00",
+   "sem_categoria": 4,
+   "aceites": 16,
+   "mais_recente": "2026-12-14T11:49+00:00",
    "motivos": {
+    "secção do jornal": 2,
     "título": 1,
-    "secção do jornal": 1,
-    "endereço": 2,
-    "outro país": 2
+    "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Imagens de satélite mostram destruição após explosão em fábrica de explosivos na Sérvia",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/imagens-de-satelite-mostram-destruicao-apos-explosao-em-fabrica-de-explosivos-na-servia"
+    },
     {
      "titulo": "Tetraneto do \"pai do futebol português\" investe 28 milhões no Estoril",
      "motivo": "título: futebol",
@@ -213,16 +217,6 @@
      "titulo": "Fred Vasseur demite-se como chefe de equipa da Ferrari quatro anos depois",
      "motivo": "endereço: /desporto/",
      "link": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/fred-vasseur-demite-se-como-chefe-de-equipa-da-ferrari-quatro-anos-depois"
-    },
-    {
-     "titulo": "Cartoon SA 14-12-2026",
-     "motivo": "endereço: /cartoon",
-     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-14-12-2026"
-    },
-    {
-     "titulo": "Bolsa de Hong Kong exclui subsidiária de veículos elétricos da Evergrande",
-     "motivo": "outro país: hong kong",
-     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/bolsa-de-hong-kong-exclui-subsidiaria-de-veiculos-eletricos-da-evergrande"
     }
    ]
   },
@@ -230,15 +224,24 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-14T10:59+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-14T11:59+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 3,
-    "título": 1
+    "outro país": 2,
+    "secção do jornal": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Preços em Moçambique aumentam 0,36% em novembro",
+     "motivo": "outro país: mocambique",
+     "link": "https://jornaleconomico.sapo.pt/noticias/precos-em-mocambique-aumentam-036-em-novembro/"
+    },
+    {
+     "titulo": "Moçambique espera megaprojeto de gás da Exxon em janeiro e Total já emprega 10 mil",
+     "motivo": "outro país: mocambique",
+     "link": "https://jornaleconomico.sapo.pt/noticias/mocambique-espera-megaprojeto-de-gas-da-exxon-em-janeiro-e-total-ja-emprega-10-mil/"
+    },
     {
      "titulo": "António José Seguro: “Ucrânia? Não há europeus de primeira e de segunda linha na defesa da paz”",
      "motivo": "secção do jornal: mundo",
@@ -246,39 +249,39 @@
     },
     {
      "titulo": "Kremlin rejeita acusações de ter realizado ciberataque contra Londres",
-     "motivo": "outro país: kremlin",
+     "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/kremlin-rejeita-acusacoes-de-ter-realizado-ciberataque-contra-londres/"
-    },
-    {
-     "titulo": "Governo espanhol em final de funções aprova aumento das pensões",
-     "motivo": "outro país: espanhol",
-     "link": "https://jornaleconomico.sapo.pt/noticias/governo-espanhol-em-final-de-funcoes-aprova-aumento-das-pensoes/"
-    },
-    {
-     "titulo": "Teixeira Duarte reforça aposta na reabilitação urbana com novos espaços de comércio em Benfica",
-     "motivo": "título: benfica",
-     "link": "https://jornaleconomico.sapo.pt/noticias/teixeira-duarte-reforca-aposta-na-reabilitacao-urbana-com-novos-espacos-de-comercio-em-benfica/"
-    },
-    {
-     "titulo": "Eisenkot diz que Hamas será desarmado dentro de um ano e meio",
-     "motivo": "outro país: hamas",
-     "link": "https://jornaleconomico.sapo.pt/noticias/eisenkot-diz-que-hamas-sera-desarmando-dentro-de-um-ano-e-meio/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 20,
+   "recebidas": 29,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 13,
-   "mais_recente": "2026-12-14T10:46+00:00",
+   "sem_categoria": 10,
+   "aceites": 19,
+   "mais_recente": "2026-12-14T11:48+00:00",
    "motivos": {
-    "secção do jornal": 3,
-    "endereço": 1,
+    "secção do jornal": 5,
+    "endereço": 2,
     "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Sánchez e Feijóo estiveram reunidos duas horas para preparar transição de poder",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/snchez-e-feijo-estiveram-reunidos-duas-horas-para-preparar-transio-de-poder"
+    },
+    {
+     "titulo": "Taiwan considera cooperação militar com EUA essencial para paz no Indo-Pacífico",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/taiwan-considera-cooperao-militar-com-eua-essencial-para-paz-no-indo-pacfico"
+    },
+    {
+     "titulo": "Mercado de inverno: cinco destaques do Brasileirão ao alcance dos clubes portugueses",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/mercado-de-inverno-cinco-destaques-do-brasileiro-ao-alcance-dos-clubes-portugueses"
+    },
     {
      "titulo": "Huthis acusam Arábia Saudita de ataque que matou sete em hospital do Iémen",
      "motivo": "secção do jornal: internacional",
@@ -288,43 +291,33 @@
      "titulo": "F1: Fred Vasseur demite-se da Ferrari",
      "motivo": "endereço: /desporto/",
      "link": "https://www.dn.pt/desporto/f1-fred-vasseur-demite-se-da-ferrari"
-    },
-    {
-     "titulo": "Sismo no noroeste da China provoca mais de 60 mortos",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/sismo-no-noroeste-da-china-provoca-mais-de-60-mortos"
-    },
-    {
-     "titulo": "Falha global no Microsoft Azure provoca cancelamento de quase 300 voos na Índia",
-     "motivo": "outro país: india",
-     "link": "http://dinheirovivo.dn.pt/empresas/falha-global-no-microsoft-azure-provoca-cancelamento-de-quase-300-voos-na-ndia"
-    },
-    {
-     "titulo": "Sucessor de Netanyahu dá prazo de um ano e meio para neutralizar o Hamas",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/sucessor-de-netanyahu-d-prazo-de-um-ano-e-meio-para-neutralizar-o-hamas"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 686,
+   "antigas": 685,
    "sem_categoria": 0,
-   "aceites": 14,
-   "mais_recente": "2026-12-14T08:56+00:00"
+   "aceites": 15,
+   "mais_recente": "2026-12-14T11:52+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 700,
-   "antigas": 674,
-   "sem_categoria": 6,
-   "aceites": 20,
-   "mais_recente": "2026-12-14T10:55+00:00",
+   "recebidas": 490,
+   "antigas": 456,
+   "sem_categoria": 7,
+   "aceites": 27,
+   "mais_recente": "2026-12-14T11:58+00:00",
    "motivos": {
-    "outro país": 6
+    "outro país": 7
    },
    "exemplos_fora": [
+    {
+     "titulo": "Moçambique espera megaprojeto de gás da Exxon em janeiro",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3099162/mocambique-espera-megaprojeto-de-gas-da-exxon-em-janeiro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Bolsa de Tóquio fecha com Nikkei a ganhar 1,94%",
      "motivo": "outro país: toquio",
@@ -344,11 +337,6 @@
      "titulo": "Japão aprova redução do imposto sobre alimentos para atenuar inflação",
      "motivo": "outro país: japao",
      "link": "https://www.noticiasaominuto.com/economia/3099033/japao-aprova-reducao-do-imposto-sobre-alimentos-para-atenuar-impacto-da-inflacao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Bolsa de Hong Kong exclui subsidiária de veículos elétricos da Evergrande",
-     "motivo": "outro país: hong kong",
-     "link": "https://www.noticiasaominuto.com/auto/3099012/bolsa-de-hong-kong-exclui-subsidiaria-de-veiculos-eletricos-da-evergrande#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -356,38 +344,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 30,
-   "aceites": 20,
-   "mais_recente": "2026-12-14T10:48+00:00",
+   "sem_categoria": 31,
+   "aceites": 19,
+   "mais_recente": "2026-12-14T11:34+00:00",
    "motivos": {
-    "outro país": 16,
-    "sem palavras de nenhuma categoria": 14
+    "outro país": 18,
+    "sem palavras de nenhuma categoria": 13
    },
    "exemplos_fora": [
+    {
+     "titulo": "Cimeira do G20 demonstra que \"Trump se está a distanciar cada vez mais dos parceiros e aliados europeus\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/cimeira-do-g20-demonstra-que-trump-se-esta-a-distanciar-cada-vez-mais-dos-parceiros-e-aliados-europeus/6b1fc7b10cf294b9345edc78"
+    },
+    {
+     "titulo": "Peso acrescido, 76 metros de profundidade e a desestruturação da aeronave: o que está a dificultar as operações de resgate na Galiza",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/peso-acrescido-76-metros-de-profundidade-e-a-desestruturacao-da-aeronave-o-que-esta-a-dificultar-as-operacoes-de-resgate-na-galiza/6b1fc28b0cf22114c912afb1"
+    },
+    {
+     "titulo": "Cimeira do G20 é o tipo de \"área em que Donald Trump se vê feliz\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/cimeira-do-g20-e-o-tipo-de-area-em-que-donald-trump-se-ve-feliz/6b1fbc7f0cf2c0fc744b9a8a"
+    },
+    {
+     "titulo": "WhatsApp, Instagram e Facebook começam a voltar à normalidade após falha mundial",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/whatsapp/instagram/whatsapp-instagram-e-facebook-comecam-a-voltar-a-normalidade-apos-falha-mundial/20261214/6b1fcc0c0cf29f111c0f6c19"
+    },
     {
      "titulo": "O G20 é um fórum que \"agrada a homens como Donald Trump\"",
      "motivo": "outro país: trump",
      "link": "https://cnnportugal.iol.pt/videos/o-g20-e-um-forum-que-agrada-a-homens-como-donald-trump/6b1fba780cf22114c912af9c"
-    },
-    {
-     "titulo": "\"A ausência da Ucrânia na cimeira do G20 causa estranheza\"",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/a-ausencia-da-ucrania-na-cimeira-do-g20-causa-estranheza/6b1fb7a20cf22114c912af91"
-    },
-    {
-     "titulo": "Agostinho Costa antecipa \"clima bastante tenso\" no G20: \"Não se compreende porque Zelensky não vai estar presente\"",
-     "motivo": "outro país: zelensky",
-     "link": "https://cnnportugal.iol.pt/videos/agostinho-costa-antecipa-clima-bastante-tenso-no-g20-nao-se-compreende-porque-zelensky-nao-vai-estar-presente/6b1fb6d70cf294b9345edc48"
-    },
-    {
-     "titulo": "Escândalo da Nvidia chega ao círculo de Trump e coloca secretário do Comércio sob pressão no Senado",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/trump/nvidia/escandalo-da-nvidia-chega-ao-circulo-de-trump-e-coloca-secretario-do-comercio-sob-pressao-no-senado/20261214/6b1fbd2fd34e442fdd39f27e"
-    },
-    {
-     "titulo": "Rússia vai multar quem publicar publicidade no Telegram e no YouTube",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/russia-multas/servico-federal-antimonopolio/russia-vai-multar-quem-publicar-publicidade-no-telegram-e-no-youtube/20261214/6b1fb7460cf2c0fc744b9a70"
     }
    ]
   }
