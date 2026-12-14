@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T09:01+00:00",
+ "atualizado": "2026-12-14T10:01+00:00",
  "hoje": "2026-12-14",
  "dias": [
   "2026-11-14",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 2,
+  "https://www.dn.pt/feed": 12,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,22 +53,33 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-14T08:14+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-14T09:39+00:00",
    "motivos": {
-    "outro país": 2
+    "outro país": 3,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Falha global no Microsoft Azure provoca cancelamento de quase 300 voos na Índia",
+     "motivo": "outro país: india",
+     "link": "https://www.publico.pt/2026/12/14/enter/noticia/falha-global-microsoft-azure-provoca-cancelamento-quase-300-voos-india-2198202"
+    },
+    {
+     "titulo": "Tânia Graça: “A digitalização da vida tornou as pessoas mais descartáveis”",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/14/sociedade/podcast/tania-graca-digitalizacao-vida-tornou-pessoas-descartaveis-2198201"
+    },
+    {
+     "titulo": "Vietname aprova construção de Trump Tower antes de acordo comercial com EUA",
+     "motivo": "outro país: eua",
+     "link": "https://www.publico.pt/2026/12/14/mundo/noticia/vietname-aprova-construcao-trump-tower-acordo-comercial-eua-2198198"
+    },
     {
      "titulo": "Pelo menos 61 mortos em sismo de magnitude 5,8 na China",
      "motivo": "outro país: china",
      "link": "https://www.publico.pt/2026/12/14/mundo/noticia/menos-61-mortos-sismo-magnitude-58-china-2198195"
-    },
-    {
-     "titulo": "Instagram e WhatsApp estiveram indisponíveis para milhares de utilizadores nos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://www.publico.pt/2026/12/14/enter/noticia/instagram-whatsapp-indisponiveis-milhares-utilizadores-eua-2198191"
     }
    ]
   },
@@ -76,15 +87,25 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 19,
-   "aceites": 31,
-   "mais_recente": "2026-12-14T08:13+00:00",
+   "sem_categoria": 21,
+   "aceites": 29,
+   "mais_recente": "2026-12-14T09:30+00:00",
    "motivos": {
-    "outro país": 3,
+    "sem palavras de nenhuma categoria": 9,
     "secção do jornal": 9,
-    "sem palavras de nenhuma categoria": 7
+    "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Todos os concertos marcados para 2026 e 2027 em Portugal",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/agenda/2026-12-14-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea"
+    },
+    {
+     "titulo": "Londres acusa Moscovo de ataque informático contra sistema elétrico britânico",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-14-londres-acusa-moscovo-de-ataque-informatico-contra-sistema-eletrico-britanico-02413a60"
+    },
     {
      "titulo": "Sismo no noroeste da China faz pelo menos 61 mortos. Há 41 pessoas soterradas",
      "motivo": "outro país: china",
@@ -99,16 +120,6 @@
      "titulo": "Palavras Cruzadas nº 1621",
      "motivo": "secção do jornal: palavras cruzadas",
      "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-14-palavras-cruzadas-n-1621-3a1be40b"
-    },
-    {
-     "titulo": "Sandro Cardoso, CEO da Mondelēz Portugal: “Tenho pena que em Portugal as pessoas, muitas vezes, sejam os cargos que ocupam”",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://expresso.pt/podcasts/o-ceo-e-o-limite/2026-12-14-tenho-pena-que-em-portugal-as-pessoas-muitas-vezes-sejam-os-cargos-que-ocupam-75e7ffaf"
-    },
-    {
-     "titulo": "Ana Pacífico: “No primeiro date com o meu namorado tive que tomar 9 Imodium, para não entrar em pânico. Achei que ele não me ia falar mais”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/tok-tok-quem-fala-/2026-12-14-ana-pacifico-no-primeiro-date-com-o-meu-namorado-tive-que-tomar-9-imodium-para-nao-entrar-em-panico.-achei-que-ele-nao-me-ia-falar-mais-adc73b17"
     }
    ]
   },
@@ -123,10 +134,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 31,
+   "antigas": 29,
    "sem_categoria": 7,
-   "aceites": 12,
-   "mais_recente": "2026-12-14T08:36+00:00",
+   "aceites": 14,
+   "mais_recente": "2026-12-14T09:15+00:00",
    "motivos": {
     "outro país": 7
    },
@@ -134,7 +145,7 @@
     {
      "titulo": "Kallas prevê que UE vai aprovar hoje 22.º pacote de sanções à Rússia",
      "motivo": "outro país: russia",
-     "link": "https://www.rtp.pt/noticias/economia/kallas-preve-que-ue-vai-aprovar-hoje-22o-pacote-de-sancoes-a-russia_n1785311"
+     "link": "https://www.rtp.pt/noticias/guerra-na-ucrania/kallas-preve-que-ue-vai-aprovar-hoje-22o-pacote-de-sancoes-a-russia_n1785311"
     },
     {
      "titulo": "Estudo chinês estima em 23,3 biliões de euros \"dívida climática\" dos países ricos à China",
@@ -161,10 +172,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 24,
+   "antigas": 23,
    "sem_categoria": 0,
-   "aceites": 26,
-   "mais_recente": "2026-12-14T08:31+00:00"
+   "aceites": 27,
+   "mais_recente": "2026-12-14T08:59+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -178,14 +189,19 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-14T08:44+00:00",
+   "sem_categoria": 4,
+   "aceites": 16,
+   "mais_recente": "2026-12-14T09:38+00:00",
    "motivos": {
-    "endereço": 1,
+    "endereço": 2,
     "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Fred Vasseur demite-se como chefe de equipa da Ferrari quatro anos depois",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/fred-vasseur-demite-se-como-chefe-de-equipa-da-ferrari-quatro-anos-depois"
+    },
     {
      "titulo": "Cartoon SA 14-12-2026",
      "motivo": "endereço: /cartoon",
@@ -207,46 +223,63 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-14T08:49+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-14T09:53+00:00",
    "motivos": {
-    "outro país": 4
+    "título": 1,
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Teixeira Duarte reforça aposta na reabilitação urbana com novos espaços de comércio em Benfica",
+     "motivo": "título: benfica",
+     "link": "https://jornaleconomico.sapo.pt/noticias/teixeira-duarte-reforca-aposta-na-reabilitacao-urbana-com-novos-espacos-de-comercio-em-benfica/"
+    },
+    {
+     "titulo": "Eisenkot diz que Hamas será desarmando dentro de um ano e meio",
+     "motivo": "outro país: hamas",
+     "link": "https://jornaleconomico.sapo.pt/noticias/eisenkot-diz-que-hamas-sera-desarmando-dentro-de-um-ano-e-meio/"
+    },
     {
      "titulo": "Sanções à Rússia: UE vai aprovar novo pacote que incide sobre criptomoedas, energia e banca",
      "motivo": "outro país: russia",
      "link": "https://jornaleconomico.sapo.pt/noticias/sancoes-a-russia-ue-vai-aprovar-novo-pacote-que-incide-sobre-criptomoedas-energia-e-banca/"
-    },
-    {
-     "titulo": "Xi Jinping lembra que a China não é “fonte dos problemas” da UE",
-     "motivo": "outro país: china",
-     "link": "https://jornaleconomico.sapo.pt/noticias/xi-jinping-lembra-que-a-china-nao-e-fonte-dos-problemas-da-ue/"
-    },
-    {
-     "titulo": "Líderes europeus pedem a Xi Jinping maior abertura do mercado chinês",
-     "motivo": "outro país: chines",
-     "link": "https://jornaleconomico.sapo.pt/noticias/lideres-europeus-pedem-a-xi-jinping-maior-abertura-do-mercado-chines/"
-    },
-    {
-     "titulo": "Japão aprova redução do imposto sobre alimentos para atenuar impacto da inflação",
-     "motivo": "outro país: japao",
-     "link": "https://jornaleconomico.sapo.pt/noticias/japao-aprova-reducao-do-imposto-sobre-alimentos-para-atenuar-impacto-da-inflacao/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 2,
+   "recebidas": 12,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 1,
-   "mais_recente": "2026-12-14T08:13+00:00",
+   "sem_categoria": 5,
+   "aceites": 7,
+   "mais_recente": "2026-12-14T09:33+00:00",
    "motivos": {
-    "outro país": 1
+    "secção do jornal": 2,
+    "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Sismo no noroeste da China provoca mais de 60 mortos",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/sismo-no-noroeste-da-china-provoca-mais-de-60-mortos"
+    },
+    {
+     "titulo": "Falha global no Microsoft Azure provoca cancelamento de quase 300 voos na Índia",
+     "motivo": "outro país: india",
+     "link": "http://dinheirovivo.dn.pt/empresas/falha-global-no-microsoft-azure-provoca-cancelamento-de-quase-300-voos-na-ndia"
+    },
+    {
+     "titulo": "Sucessor de Netanyahu dá prazo de um ano e meio para neutralizar o Hamas",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/sucessor-de-netanyahu-d-prazo-de-um-ano-e-meio-para-neutralizar-o-hamas"
+    },
+    {
+     "titulo": "Bruxelas deve alargar sanções à Rússia para três anos e fechar portas ao desporto",
+     "motivo": "outro país: russia",
+     "link": "https://www.dn.pt/internacional/bruxelas-deve-alargar-sanes-rssia-para-seis-anos-e-fechar-portas-ao-desporto"
+    },
     {
      "titulo": "Grupo de teatro do improviso criado por brasileiro é espaço de aprendizado e integração",
      "motivo": "outro país: brasileiro",
@@ -265,10 +298,10 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 677,
+   "antigas": 676,
    "sem_categoria": 6,
-   "aceites": 17,
-   "mais_recente": "2026-12-14T08:36+00:00",
+   "aceites": 18,
+   "mais_recente": "2026-12-14T09:21+00:00",
    "motivos": {
     "outro país": 6
    },
@@ -306,37 +339,37 @@
    "antigas": 0,
    "sem_categoria": 31,
    "aceites": 19,
-   "mais_recente": "2026-12-14T08:46+00:00",
+   "mais_recente": "2026-12-14T09:47+00:00",
    "motivos": {
-    "outro país": 10,
-    "sem palavras de nenhuma categoria": 19,
-    "título": 2
+    "outro país": 12,
+    "sem palavras de nenhuma categoria": 18,
+    "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Pressão do PP espanhol leva UE a adiar votação sobre levantamento de sanções a Delcy Rodríguez",
-     "motivo": "outro país: espanhol",
-     "link": "https://cnnportugal.iol.pt/delcy-rodriguez/sancoes-ue-venezuela/pressao-do-pp-espanhol-leva-ue-a-adiar-votacao-sobre-levantamento-de-sancoes-a-delcy-rodriguez/20261214/6b1faced0cf22114c912af80"
+     "titulo": "Rússia vai multar quem publicar publicidade no Telegram e no YouTube",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/russia-multas/servico-federal-antimonopolio/russia-vai-multar-quem-publicar-publicidade-no-telegram-e-no-youtube/20261214/6b1fb7460cf2c0fc744b9a70"
     },
     {
-     "titulo": "Instagram, WhatsApp e outras plataformas da Meta estão a registar falhas",
+     "titulo": "\"A Ucrânia é um tema omnipresente\" com ou sem Zelensky em Mar-a-Lago",
+     "motivo": "outro país: ucrania",
+     "link": "https://cnnportugal.iol.pt/videos/a-ucrania-e-um-tema-omnipresente-com-ou-sem-zelensky-em-mar-a-lago/6b1faaf00cf29f111c0f6bc6"
+    },
+    {
+     "titulo": "Previsões meteorológicas antecipam Natal de \"bom tempo e estabilidade\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/instagram-falhou/facebook-falhas/instagram-whatsapp-e-outras-plataformas-da-meta-estao-a-registar-falhas/20261214/6b1faca20cf29f111c0f6bc8"
+     "link": "https://cnnportugal.iol.pt/videos/previsoes-meteorologicas-antecipam-natal-de-bom-tempo-e-estabilidade/6b1fa18d0cf29f111c0f6bbf"
     },
     {
-     "titulo": "PODCAST | O Princípio da Incerteza",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/podcast/o-principio-da-incerteza/podcast-o-principio-da-incerteza/20260413/664ca206d34ebf9bbb3dc8aa"
+     "titulo": "Cimeira do G20 foi espelho de uma \"diplomacia que é mais Trumpiana do que norte-americana\"",
+     "motivo": "outro país: americana",
+     "link": "https://cnnportugal.iol.pt/videos/cimeira-do-g20-foi-espelho-de-uma-diplomacia-que-e-mais-trumpiana-do-que-norte-americana/6b1fa0c00cf29f111c0f6bbe"
     },
     {
-     "titulo": "Precisa-se de mais de dois mil professores de Francês e Inglês (e de padres)",
-     "motivo": "outro país: frances",
-     "link": "https://cnnportugal.iol.pt/meci/nasa-escolas-publicas/precisa-se-de-mais-de-dois-mil-professores-de-frances-e-ingles-e-de-padres/20261214/6b1f2cfa0cf2c0fc744b9a34"
-    },
-    {
-     "titulo": "Tem filhos menores? Airbnb pode estar a cobrar-lhe uma taxa turística que não devia pagar",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/airbnb-taxa-turistica/taxa-turistica/tem-filhos-menores-airbnb-pode-estar-a-cobrar-lhe-uma-taxa-turistica-que-nao-devia-pagar/20261214/6b1f9df50cf22114c912af7a"
+     "titulo": "Trump prepara-se para receber a cimeira do G20, enquanto várias nuvens negras pairam sobre o evento",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/trump/g20/trump-prepara-se-para-receber-a-cimeira-do-g20-enquanto-varias-nuvens-negras-pairam-sobre-o-evento/20261214/6b1fa5e0d34e08e17ee2dc53"
     }
    ]
   }
