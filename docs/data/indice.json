@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T18:01+00:00",
+ "atualizado": "2026-12-14T22:01+00:00",
  "hoje": "2026-12-14",
  "dias": [
   "2026-11-14",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 23,
+  "https://www.dn.pt/feed": 14,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,23 +53,69 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 10,
-   "mais_recente": "2026-12-14T17:03+00:00"
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-14T21:05+00:00",
+   "motivos": {
+    "outro país": 4,
+    "secção do jornal": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Putin no ecrã, Zelensky fora da sala e a guerra na Ucrânia a dominar o G20 de Trump",
+     "motivo": "outro país: trump",
+     "link": "https://www.publico.pt/2026/12/14/mundo/noticia/putin-ecra-zelensky-sala-guerra-ucrania-dominar-g20-trump-2198292"
+    },
+    {
+     "titulo": "Morreu o cacique Raoni, líder dos indígenas brasileiros ouvido por presidentes",
+     "motivo": "outro país: brasileiros",
+     "link": "https://www.publico.pt/2026/12/14/azul/noticia/morreu-cacique-raoni-lider-indigenas-brasileiros-ouvido-presidentes-2198302"
+    },
+    {
+     "titulo": "Sérvia não exclui sabotagem após destruição de uma das últimas fábricas de TNT da Europa",
+     "motivo": "outro país: servia",
+     "link": "https://www.publico.pt/2026/12/14/mundo/noticia/servia-nao-exclui-sabotagem-apos-destruicao-ultimas-fabricas-tnt-europa-2198299"
+    },
+    {
+     "titulo": "Uma dança antes de deixar o poder: Fabian Picardo sai após 15 anos a governar Gibraltar",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/12/14/video/danca-deixar-fabian-picardo-sai-apos-15-anos-governar-gibraltar-20261214-180502"
+    },
+    {
+     "titulo": "Feijóo quer incluir o Vox nas conversas com o Governo de Sánchez para a transição de poder",
+     "motivo": "outro país: sanchez",
+     "link": "https://www.publico.pt/2026/12/14/mundo/noticia/feijoo-quer-incluir-vox-conversas-governo-sanchez-transicao-2198297"
+    }
+   ]
   },
   "https://feeds.feedburner.com/expresso-geral": {
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 15,
-   "aceites": 35,
-   "mais_recente": "2026-12-14T16:49+00:00",
+   "sem_categoria": 12,
+   "aceites": 38,
+   "mais_recente": "2026-12-14T21:00+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 6,
-    "secção do jornal": 7,
-    "outro país": 2
+    "outro país": 4,
+    "sem palavras de nenhuma categoria": 4,
+    "secção do jornal": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "O 2026 de Xi Jinping: a “série de sucessos” para a qual contribuiu o “demérito” dos EUA",
+     "motivo": "outro país: eua",
+     "link": "https://expresso.pt/china/2026-12-14-o-2026-de-xi-jinping-a-serie-de-sucessos-para-a-qual-contribuiu-o-demerito-dos-eua-1c0b3d7b"
+    },
+    {
+     "titulo": "Putin nega a invasão da Ucrânia no G20 de Trump e é confrontado pelo primeiro-ministro britânico",
+     "motivo": "outro país: trump",
+     "link": "https://expresso.pt/geopolitica/2026-12-14-putin-nega-a-invasao-da-ucrania-no-g20-de-trump-e-e-confrontado-pelo-primeiro-ministro-britanico-1e7bc431"
+    },
+    {
+     "titulo": "Um G20 à imagem de Trump: elogios a Xi Jiping, \"comércio, guerra e paz\" e uma estátua dourada",
+     "motivo": "outro país: trump",
+     "link": "https://expresso.pt/geopolitica/2026-12-14-um-g20-a-imagem-de-trump-elogios-a-xi-jiping-comercio-guerra-e-paz-e-uma-estatua-dourada-9799d177"
+    },
     {
      "titulo": "Sobem para 24 os concertos de Benjamin Clementine em Portugal em 2027: saiba onde pode vê-lo",
      "motivo": "sem palavras de nenhuma categoria",
@@ -79,39 +125,24 @@
      "titulo": "Inimigo Público. Constitucionalistas contrariam Chega: “Mandatos de deputados são pessoais e não do TikTok de Ventura”",
      "motivo": "secção do jornal: inimigo publico",
      "link": "https://expresso.pt/inimigo-publico/2026-12-14-inimigo-publico.-constitucionalistas-contrariam-chega-mandatos-de-deputados-sao-pessoais-e-nao-do-tiktok-de-ventura-8d80f8fc"
-    },
-    {
-     "titulo": "Chef Rita Gomes: “Acabamos sempre por voltar às nossas raízes”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/boa-cama-boa-mesa/restaurantes-gastronomia/sabores-portugal/2026-12-14-chef-rita-gomes-acabamos-sempre-por-voltar-as-nossas-raizes-4ce14e81"
-    },
-    {
-     "titulo": "Inimigo Público: Portugal conquista 16 Óscares do Turismo, incluindo um Óscar de Carreira para o Algarve",
-     "motivo": "secção do jornal: inimigo publico",
-     "link": "https://expresso.pt/inimigo-publico/2026-12-14-inimigo-publico-portugal-conquista-16-oscares-do-turismo-incluindo-um-oscar-de-carreira-para-o-algarve-65f92c5a"
-    },
-    {
-     "titulo": "Gadi Eisenkot não é uma pomba e o seu Governo tem falcões. Quais são os novos rostos do poder em Israel?",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/2026-12-14-gadi-eisenkot-nao-e-uma-pomba-e-o-seu-governo-tem-falcoes.-quais-sao-os-novos-rostos-do-poder-em-israel--a449b5f6"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 38,
+   "antigas": 37,
    "sem_categoria": 0,
-   "aceites": 12,
-   "mais_recente": "2026-12-14T16:17+00:00"
+   "aceites": 13,
+   "mais_recente": "2026-12-14T20:55+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 25,
+   "antigas": 23,
    "sem_categoria": 6,
-   "aceites": 19,
-   "mais_recente": "2026-12-14T17:48+00:00",
+   "aceites": 21,
+   "mais_recente": "2026-12-14T20:48+00:00",
    "motivos": {
     "outro país": 6
    },
@@ -119,7 +150,7 @@
     {
      "titulo": "Kallas prevê que UE vai aprovar hoje 22.º pacote de sanções à Rússia",
      "motivo": "outro país: russia",
-     "link": "https://www.rtp.pt/noticias/guerra-na-ucrania/kallas-preve-que-ue-vai-aprovar-hoje-22o-pacote-de-sancoes-a-russia_n1785311"
+     "link": "https://www.rtp.pt/noticias/economia/kallas-preve-que-ue-vai-aprovar-hoje-22o-pacote-de-sancoes-a-russia_n1785311"
     },
     {
      "titulo": "Estudo chinês estima em 23,3 biliões de euros \"dívida climática\" dos países ricos à China",
@@ -146,10 +177,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 16,
+   "antigas": 17,
    "sem_categoria": 0,
-   "aceites": 34,
-   "mais_recente": "2026-12-14T17:39+00:00"
+   "aceites": 33,
+   "mais_recente": "2026-12-14T21:07+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -159,110 +190,98 @@
    "aceites": 7,
    "mais_recente": "2026-12-14T14:46+00:00"
   },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 18,
-   "mais_recente": "2026-12-14T17:37+00:00",
-   "motivos": {
-    "outro país": 2
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Rússia e Ucrânia \"querem chegar a acordo\", garante Trump no G20",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/russia-e-ucrania-querem-chegar-a-acordo-garante-trump-no-g20"
-    },
-    {
-     "titulo": "IMF – Inflação dos EUA abrandou em novembro",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/mercados/analise-tecnica/detalhe/imf-inflacao-dos-eua-abrandou-em-novembro"
-    }
-   ]
-  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 8,
-   "mais_recente": "2026-12-14T17:56+00:00",
+   "mais_recente": "2026-12-14T21:52+00:00",
    "motivos": {
-    "outro país": 2
+    "secção do jornal": 1,
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Energia no topo das prioridades do novo Governo de São Tomé e Príncipe",
-     "motivo": "outro país: sao tome",
-     "link": "https://jornaleconomico.sapo.pt/noticias/energia-no-topo-das-prioridades-do-novo-governo-de-sao-tome-e-principe/"
+     "titulo": "Venezuela: Presidente interina anuncia que produção petrolífera atinge 1,303 milhões de barris por dia",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/venezuela-presidente-interina-anuncia-que-producao-petrolifera-atinge-1303-milhoes-de-barris-por-dia/"
     },
     {
-     "titulo": "PSI fecha em queda em sessão europeia de baixa volatilidade em dia de Putin no G20",
-     "motivo": "outro país: putin",
-     "link": "https://jornaleconomico.sapo.pt/noticias/psi-fecha-em-queda-em-sessao-europeia-de-baixa-volatilidade-em-dia-de-putin-no-g20/"
+     "titulo": "EDP fecha acordo no Brasil para adquirir distribuidora e reforçar operação no estado do Espírito Santo",
+     "motivo": "outro país: brasil",
+     "link": "https://jornaleconomico.sapo.pt/noticias/edp-fecha-acordo-no-brasil-para-adquirir-distribuidora-e-reforcar-operacao-no-estado-do-espirito-santo/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 23,
-   "antigas": 0,
+   "recebidas": 14,
+   "antigas": 2,
    "sem_categoria": 5,
-   "aceites": 18,
-   "mais_recente": "2026-12-14T16:42+00:00",
+   "aceites": 7,
+   "mais_recente": "2026-12-14T20:22+00:00",
    "motivos": {
     "secção do jornal": 3,
-    "secção Mundo, sem ligação a Portugal": 2
+    "outro país": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Ventura: \"Protestos por habitação? Forças de segurança estiveram bem e até têm demasiada paciência\"",
+     "titulo": "Içada aeronave que caiu na Galiza e recuperados dois corpos",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/ventura-protestos-por-habitao-foras-de-segurana-estiveram-bem-e-at-tm-demasiada-pacincia"
+     "link": "https://www.dn.pt/internacional/iada-aeronave-que-caiu-na-galiza-e-recuperados-dois-corpos"
     },
     {
-     "titulo": "Operação internacional desmantela grupo que extorquiu 355 milhões de euros em ataques informáticos",
+     "titulo": "Governo da AFD em Saxónia-Anhalt quer rescindir contrato com emissora pública",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/operao-internacional-desmantela-grupo-que-extorquiu-355-milhes-de-euros-em-ataques-informticos"
+     "link": "https://www.dn.pt/internacional/governo-da-afd-em-saxnia-anhalt-quer-rescindir-contrato-com-emissora-pblica"
     },
     {
-     "titulo": "Barril de referência da OPEP cai mais de 23 dólares em novembro com subida da produção",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://www.dn.pt/economia/barril-de-referncia-da-opep-cai-mais-de-23-dlares-em-novembro-com-subida-da-produo"
+     "titulo": "EDP fecha acordo para adquirir distribuidora e reforçar operação no estado brasileiro do Espírito Santo",
+     "motivo": "outro país: brasileiro",
+     "link": "http://dinheirovivo.dn.pt/neg%C3%B3cios/edp-fecha-acordo-para-adquirir-distribuidora-e-reforar-operao-no-estado-brasileiro-do-esprito-santo"
     },
     {
-     "titulo": "Exército russo confirma três cessar-fogos na Ucrânia no período natalício",
+     "titulo": "Joias brasileiras chegam às galerias de arte e buscam reconhecimento como obras",
+     "motivo": "outro país: brasileiras",
+     "link": "https://dnbrasil.dn.pt/negcios-br/joias-brasileiras-chegam-s-galerias-de-arte-e-buscam-reconhecimento-como-obras"
+    },
+    {
+     "titulo": "Morre Raoni, um dos maiores líderes indígenas do planeta, aos 94 anos",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/exrcito-russo-confirma-trs-cessar-fogos-na-ucrnia-no-perodo-natalcio"
-    },
-    {
-     "titulo": "Crescimento homólogo do PIB do G20 acelera para 3,3% no 3.º trimestre",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://www.dn.pt/economia/crescimento-homlogo-do-pib-do-g20-acelera-para-33-no-3-trimestre"
+     "link": "https://www.dn.pt/internacional/morre-raoni-um-dos-maiores-lderesindgenas-do-planeta-aos-94-anos"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 672,
+   "antigas": 666,
    "sem_categoria": 0,
-   "aceites": 28,
-   "mais_recente": "2026-12-14T17:57+00:00"
+   "aceites": 34,
+   "mais_recente": "2026-12-14T19:57+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 653,
-   "sem_categoria": 9,
-   "aceites": 38,
-   "mais_recente": "2026-12-14T17:16+00:00",
+   "antigas": 637,
+   "sem_categoria": 10,
+   "aceites": 53,
+   "mais_recente": "2026-12-14T20:43+00:00",
    "motivos": {
-    "outro país": 9
+    "outro país": 10
    },
    "exemplos_fora": [
+    {
+     "titulo": "EDP assina acordo para aquisição de empresa brasileira",
+     "motivo": "outro país: brasileira",
+     "link": "https://www.noticiasaominuto.com/economia/3099536/edp-assina-acordo-para-aquisicao-de-empresa-brasileira#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Afreximbank concede 5 milhões de euros a PME de Cabo Verde",
+     "motivo": "outro país: cabo verde",
+     "link": "https://www.noticiasaominuto.com/economia/3099535/afreximbank-concede-5-milhoes-de-euros-a-pme-de-cabo-verde#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Bolsa de Nova Iorque negoceia a subir no início da sessão",
      "motivo": "outro país: nova iorque",
@@ -277,16 +296,6 @@
      "titulo": "Moçambique espera megaprojeto de gás da Exxon em janeiro",
      "motivo": "outro país: mocambique",
      "link": "https://www.noticiasaominuto.com/economia/3099162/mocambique-espera-megaprojeto-de-gas-da-exxon-em-janeiro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Bolsa de Tóquio fecha com Nikkei a ganhar 1,94%",
-     "motivo": "outro país: toquio",
-     "link": "https://www.noticiasaominuto.com/economia/3099055/bolsa-de-toquio-fecha-com-nikkei-a-ganhar-1-94#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Estudo estima em 23,3 biliões \"dívida climática\" dos países à China",
-     "motivo": "outro país: china",
-     "link": "https://www.noticiasaominuto.com/mundo/3099038/estudo-chines-estima-em-23-3-bilioes-de-euros-divida-climatica-dos-paises-ricos-a-china#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -294,40 +303,44 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 21,
-   "aceites": 29,
-   "mais_recente": "2026-12-14T17:38+00:00",
+   "sem_categoria": 25,
+   "aceites": 25,
+   "mais_recente": "2026-12-14T20:44+00:00",
    "motivos": {
-    "outro país": 14,
-    "sem palavras de nenhuma categoria": 7
+    "outro país": 16,
+    "sem palavras de nenhuma categoria": 9
    },
    "exemplos_fora": [
     {
-     "titulo": "Zelensky pede aos aliados que não façam Putin sentir-se \"bem-vindo no palco internacional\"",
-     "motivo": "outro país: putin",
-     "link": "https://cnnportugal.iol.pt/videos/zelensky-pede-aos-aliados-que-nao-facam-putin-sentir-se-bem-vindo-no-palco-internacional/6b2018d70cf29f111c0f6cd7"
+     "titulo": "\"O argumento de que não havia democracias na fila da frente na foto do G20 tem um pé de barro: Macron estava lá\"",
+     "motivo": "outro país: macron",
+     "link": "https://cnnportugal.iol.pt/videos/o-argumento-de-que-nao-havia-democracias-na-fila-da-frente-na-foto-do-g20-tem-um-pe-de-barro-macron-estava-la/6b20430e0cf294b9345eddb0"
     },
     {
-     "titulo": "Estrela de \"Lupin\" multada após discussão por causa de um cão num comboio",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/omar-sy/lupin/estrela-de-lupin-multada-apos-discussao-por-causa-de-um-cao-num-comboio/20261214/6b201988d34e442fdd39f2bb"
+     "titulo": "Trump sugeriu o nome da filha para embaixadora dos EUA na ONU. Ivanka diz que não quer",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/ivanka-trump/donald-trump/trump-sugeriu-o-nome-da-filha-para-embaixadora-dos-eua-na-onu-ivanka-diz-que-nao-quer/20261214/6b2053680cf29f111c0f6d6a"
     },
     {
-     "titulo": "Perderam o filho de 19 anos na Volta a Portugal. Quatro meses depois, continuam sem respostas",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/finlay-tarling/volta-a-portugal/perderam-o-filho-de-19-anos-na-volta-a-portugal-quatro-meses-depois-continuam-sem-respostas/20261214/6b20138c0cf2c0fc744b9b74"
+     "titulo": "Xi Jinping \"não pode deixar de estar em destaque\" no G20",
+     "motivo": "outro país: xi jinping",
+     "link": "https://cnnportugal.iol.pt/videos/xi-jinping-nao-pode-deixar-de-estar-em-destaque-no-g20/6b202b420cf294b9345edd7b"
     },
     {
-     "titulo": "Usaram a sua cara ou partilharam conteúdos seus sem autorização? Há uma entidade portuguesa com poder para mandar apagar em toda a Europa",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/mapinet/anacom/usaram-a-sua-cara-ou-partilharam-conteudos-seus-sem-autorizacao-ha-uma-entidade-portuguesa-com-poder-para-mandar-apagar-em-toda-a-europa/20261214/6b20111c0cf2c0fc744b9b71"
+     "titulo": "Este detalhe \"mostra como Trump fez do G20 uma cimeira sua, desrespeitando o protocolo\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/este-detalhe-mostra-como-trump-fez-do-g20-uma-cimeira-sua-desrespeitando-o-protocolo/6b20428f0cf22114c912b0ef"
     },
     {
-     "titulo": "Comprar casa onde trabalham está cada vez mais fora do alcance dos jovens portugueses",
+     "titulo": "\"Uma brincadeira\" ou \"temos razões para acreditar que é verdade\": fuga de dados de 11 milhões de portugueses é mesmo real?",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/credito-habitacao/jovens-habitacao/comprar-casa-onde-trabalham-esta-cada-vez-mais-fora-do-alcance-dos-jovens-portugueses/20261214/6b2012450cf29f111c0f6ccf"
+     "link": "https://cnnportugal.iol.pt/fuga-de-dados/11-milhoes-portugueses/uma-brincadeira-ou-temos-razoes-para-acreditar-que-e-verdade-fuga-de-dados-de-11-milhoes-de-portugueses-e-mesmo-real/20261214/6b203d160cf29f111c0f6d47"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
