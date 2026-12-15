@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T18:01+00:00",
+ "atualizado": "2026-12-15T22:01+00:00",
  "hoje": "2026-12-15",
  "dias": [
   "2026-11-15",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 27,
+  "https://www.dn.pt/feed": 18,
   "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,39 +53,34 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 4,
-   "mais_recente": "2026-12-15T16:34+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-15T21:49+00:00",
    "motivos": {
     "secção do jornal": 2,
-    "outro país": 3,
-    "sem palavras de nenhuma categoria": 1
+    "outro país": 1,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "No G20, líderes europeus pressionam a Rússia para acabar com a guerra na Ucrânia",
+     "titulo": "Vai haver consenso para a reforma da justiça?",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/15/politica/podcast/vai-haver-consenso-reforma-justica-2198452"
+    },
+    {
+     "titulo": "Conselho Europeu com pouco mais do que conforto para oferecer à Ucrânia",
+     "motivo": "outro país: ucrania",
+     "link": "https://www.publico.pt/2026/12/15/mundo/noticia/conselho-europeu-conforto-oferecer-ucrania-2198437"
+    },
+    {
+     "titulo": "Lazio domina em Itália: de desastre anunciado a candidato ao título",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/15/desporto/noticia/lazio-domina-italia-desastre-anunciado-candidato-titulo-2198440"
+    },
+    {
+     "titulo": "Desanimação: é melhor pôr despertador para acordar",
      "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/15/video/g20-lideres-europeus-pressionam-russia-acabar-guerra-ucrania-20261215-152837"
-    },
-    {
-     "titulo": "De cada 10 brasileiros de alta renda, 4 pretendem gastar € 8 mil por pessoa em viagem",
-     "motivo": "outro país: brasileiros",
-     "link": "https://www.publico.pt/2026/12/15/publico-brasil/noticia/10-brasileiros-alta-renda-4-pretendem-gastar-8-mil-pessoa-viagem-2198391"
-    },
-    {
-     "titulo": "Celebrações de Ano Novo de 2026 foram canceladas em França, Alemanha e Austrália? Falso",
-     "motivo": "outro país: franca",
-     "link": "https://www.publico.pt/2026/12/15/mundo/noticia/celebracoes-ano-novo-2026-canceladas-franca-alemanha-australia-falso-2198362"
-    },
-    {
-     "titulo": "Agência europeia defende restrição alargada do uso de compostos de “químicos eternos”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/15/azul/noticia/agencia-europeia-defende-restricao-alargada-uso-compostos-quimicos-eternos-2198290"
-    },
-    {
-     "titulo": "Colômbia corta relações diplomáticas com Cuba e Nicarágua: De la Espriella quer proteger a democracia",
-     "motivo": "outro país: colombia",
-     "link": "https://www.publico.pt/2026/12/15/mundo/noticia/colombia-corta-relacoes-diplomaticas-cuba-nicaragua-espriella-quer-proteger-democracia-2198380"
+     "link": "https://www.publico.pt/2026/12/15/video/desanimacao-melhor-despertador-acordar-20261215-163213"
     }
    ]
   },
@@ -93,50 +88,49 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 14,
-   "aceites": 36,
-   "mais_recente": "2026-12-15T17:33+00:00",
+   "sem_categoria": 13,
+   "aceites": 37,
+   "mais_recente": "2026-12-15T21:00+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 5,
-    "secção do jornal": 6,
-    "outro país": 2,
-    "título": 1
+    "secção do jornal": 7,
+    "sem palavras de nenhuma categoria": 4,
+    "outro país": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Sara Correia: “A vida de hotel é difícil, uma cama diferente todos os dias. Tenho estado tão cansada que sempre que me encosto, durmo”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/podcast/posto-emissor/2026-12-15-sara-correia-a-vida-de-hotel-e-dificil-uma-cama-diferente-todos-os-dias.-tenho-estado-tao-cansada-que-sempre-que-me-encosto-durmo-6962c41a"
+     "titulo": "Agente de inteligência artificial foi utilizado para atacar quatro organismos públicos portugueses",
+     "motivo": "secção do jornal: tecnologia",
+     "link": "https://expresso.pt/sociedade/tecnologia/2026-12-15-agente-de-inteligencia-artificial-foi-utilizado-para-atacar-quatro-organismos-publicos-portugueses-829805bb"
     },
     {
-     "titulo": "Inimigo Público: Portugueses indignados porque mau tempo que está a chegar não tem nome próprio",
+     "titulo": "Trump e Xi com jantar marcado: de que podem falar à mesa?",
+     "motivo": "secção do jornal: estados unidos",
+     "link": "https://expresso.pt/eua/2026-12-15-trump-e-xi-com-jantar-marcado-de-que-podem-falar-a-mesa--1d76bc8e"
+    },
+    {
+     "titulo": "Classificação da 1.º Decisão - 2.ª Volta do Global Management Challenge 2026",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/arquivo/economia/worldgmc/2026-12-15-classificacao-da-1.-decisao---2.-volta-do-global-management-challenge-2026-9a7e8bf8"
+    },
+    {
+     "titulo": "Encontrado o corpo da terceira vítima da queda de avioneta ao largo da Galiza",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-15-encontrado-o-corpo-da-terceira-vitima-da-queda-de-avioneta-ao-largo-da-galiza-46696e74"
+    },
+    {
+     "titulo": "Inimigo Público. Notas de Euro com pássaros: portugueses preferiam imagens de frango assado, pipis e arroz de pato",
      "motivo": "secção do jornal: inimigo publico",
-     "link": "https://expresso.pt/inimigo-publico/2026-12-15-inimigo-publico-portugueses-indignados-porque-mau-tempo-que-esta-a-chegar-nao-tem-nome-proprio-dc559306"
-    },
-    {
-     "titulo": "Revista BLITZ – O Boom do Rock Português chega às bancas sexta-feira mas pode recebê-la já em casa",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/noticias/2026-12-15-revista-blitz--o-boom-do-rock-portugues-chega-as-bancas-sexta-feira-mas-pode-recebe-la-ja-em-casa-fee59070"
-    },
-    {
-     "titulo": "Quem é Yair Lapid, o ministro dos Negócios Estrangeiros de Israel que considera uma “tragédia humana” o destino dos habitantes de Gaza",
-     "motivo": "outro país: israel",
-     "link": "https://expresso.pt/revista/fisga/2026-12-15-quem-e-yair-lapid-o-ministro-dos-negocios-estrangeiros-de-israel-que-considera-uma-tragedia-humana-o-destino-dos-habitantes-de-gaza-49cf6c09"
-    },
-    {
-     "titulo": "Alheiras, chouriças e salpicão: fumeiro de Montalegre abre a época do Cozido Barrosão",
-     "motivo": "secção do jornal: boa cama boa mesa",
-     "link": "https://expresso.pt/boa-cama-boa-mesa/2026-12-15-alheiras-chouricas-e-salpicao-fumeiro-de-montalegre-abre-a-epoca-do-cozido-barrosao-5ebd3f7b"
+     "link": "https://expresso.pt/inimigo-publico/2026-12-15-inimigo-publico.-notas-de-euro-com-passaros-portugueses-preferiam-imagens-de-frango-assado-pipis-e-arroz-de-pato-05f01759"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 38,
+   "antigas": 37,
    "sem_categoria": 1,
-   "aceites": 11,
-   "mais_recente": "2026-12-15T17:26+00:00",
+   "aceites": 12,
+   "mais_recente": "2026-12-15T18:58+00:00",
    "motivos": {
     "endereço": 1
    },
@@ -151,14 +145,19 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 1,
-   "sem_categoria": 20,
-   "aceites": 29,
-   "mais_recente": "2026-12-15T15:00+00:00",
+   "antigas": 0,
+   "sem_categoria": 16,
+   "aceites": 34,
+   "mais_recente": "2026-12-15T21:40+00:00",
    "motivos": {
-    "outro país": 20
+    "outro país": 16
    },
    "exemplos_fora": [
+    {
+     "titulo": "Brasil, Canadá e México anunciam aliança focada no comércio e minerais críticos",
+     "motivo": "outro país: brasil",
+     "link": "https://www.rtp.pt/noticias/economia/brasil-canada-e-mexico-anunciam-alianca-focada-no-comercio-e-minerais-criticos_n1785665"
+    },
     {
      "titulo": "Aprovado Orçamento de Angola para 2027 com críticas à \"sangria\" da dívida",
      "motivo": "outro país: angola",
@@ -178,11 +177,6 @@
      "titulo": "Banco de Moçambique retira dinheiro de circulação pelo segundo mês consecutivo",
      "motivo": "outro país: mocambique",
      "link": "https://www.rtp.pt/noticias/economia/banco-de-mocambique-retira-dinheiro-de-circulacao-pelo-segundo-mes-consecutivo_n1785537"
-    },
-    {
-     "titulo": "Trump recebe líderes tecnológicos em jantar do G20 sem presidente da Nvidia",
-     "motivo": "outro país: trump",
-     "link": "https://www.rtp.pt/noticias/economia/trump-recebe-lideres-tecnologicos-em-jantar-do-g20-sem-presidente-da-nvidia_n1785529"
     }
    ]
   },
@@ -192,113 +186,105 @@
    "antigas": 0,
    "sem_categoria": 0,
    "aceites": 50,
-   "mais_recente": "2026-12-15T17:50+00:00"
+   "mais_recente": "2026-12-15T21:57+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 42,
+   "antigas": 41,
    "sem_categoria": 0,
-   "aceites": 8,
-   "mais_recente": "2026-12-15T14:58+00:00"
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 16,
-   "mais_recente": "2026-12-15T17:36+00:00",
-   "motivos": {
-    "outro país": 3,
-    "secção do jornal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Banco central da Austrália vende quase metade das reservas de ouro",
-     "motivo": "outro país: australia",
-     "link": "https://www.jornaldenegocios.pt/mercados/materias-primas/detalhe/banco-central-da-australia-vende-quase-metade-das-reservas-de-ouro"
-    },
-    {
-     "titulo": "61% dos investidores dos Estados Unidos antecipam crescimento no ESG",
-     "motivo": "outro país: estados unidos",
-     "link": "https://www.jornaldenegocios.pt/sustentabilidade/governacao/detalhe/61-dos-investidores-dos-estados-unidos-antecipam-crescimento-no-esg"
-    },
-    {
-     "titulo": "Veja como vão ser as novas notas de euro",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/veja-como-vao-ser-as-novas-notas-de-euro"
-    },
-    {
-     "titulo": "Risco de França deixa BlackRock “cética” em relação à dívida pública da Zona Euro",
-     "motivo": "outro país: franca",
-     "link": "https://www.jornaldenegocios.pt/mercados/obrigacoes/detalhe/risco-de-franca-deixa-blackrock-cetica-em-relacao-a-divida-publica-da-zona-euro"
-    }
-   ]
+   "aceites": 9,
+   "mais_recente": "2026-12-15T21:24+00:00"
   },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 10,
-   "mais_recente": "2026-12-15T17:44+00:00"
-  },
-  "https://www.dn.pt/feed": {
-   "fonte": "Diário de Notícias",
-   "recebidas": 27,
-   "antigas": 1,
-   "sem_categoria": 10,
-   "aceites": 16,
-   "mais_recente": "2026-12-15T17:07+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-15T21:56+00:00",
    "motivos": {
-    "secção do jornal": 7,
     "outro país": 2,
-    "secção Mundo, sem ligação a Portugal": 1
+    "secção Mundo, sem ligação a Portugal": 1,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Trump propõe enviar o petróleo dos EUA para as refinarias na China e admite salvaguardas na IA",
+     "titulo": "Trump diz rejeitar “categoricamente” qualquer forma de regulação global da IA",
+     "motivo": "outro país: trump",
+     "link": "https://jornaleconomico.sapo.pt/noticias/trump-diz-rejeitar-categoricamente-qualquer-forma-de-regulacao-global-da-ia/"
+    },
+    {
+     "titulo": "G20 lança declaração sem apoio do Brasil e menção às guerras na Ucrânia e Irão",
+     "motivo": "outro país: ucrania",
+     "link": "https://jornaleconomico.sapo.pt/noticias/g20-lanca-declaracao-sem-apoio-do-brasil-e-mencao-as-guerras-na-ucrania-e-irao/"
+    },
+    {
+     "titulo": "Mulheres lideram mais de 35% das exportadoras apoiadas pela ApexBrasil em 2026",
+     "motivo": "secção Mundo, sem ligação a Portugal",
+     "link": "https://jornaleconomico.sapo.pt/noticias/mulheres-lideram-mais-de-35-das-exportadoras-apoiadas-pela-apexbrasil-em-2026-segundo-apexbrasil/"
+    },
+    {
+     "titulo": "Faculdade de Ciências da ULisboa lidera projeto de investigação em materiais que podem transformar a eletrónica",
+     "motivo": "secção do jornal: europa",
+     "link": "https://jornaleconomico.sapo.pt/noticias/faculdade-de-ciencias-da-ulisboa-lidera-projeto-de-investigacao-em-materiais-que-podem-transformar-a-eletronica/"
+    }
+   ]
+  },
+  "https://www.dn.pt/feed": {
+   "fonte": "Diário de Notícias",
+   "recebidas": 18,
+   "antigas": 1,
+   "sem_categoria": 5,
+   "aceites": 12,
+   "mais_recente": "2026-12-15T21:45+00:00",
+   "motivos": {
+    "secção do jornal": 4,
+    "endereço": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Declaração final da Cimeira do G20 não contou com assinatura do Brasil",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/trump-prope-enviar-o-petrleo-dos-eua-para-as-refinarias-na-china-e-admite-salvaguardas-na-ia"
+     "link": "https://www.dn.pt/internacional/declarao-final-da-cimeira-do-g20-no-contou-com-assinatura-do-brasil"
     },
     {
-     "titulo": "BlackRock: obrigações de empresas em nível \"muito interessante\", mas dívida de França liga sirenes",
-     "motivo": "outro país: franca",
-     "link": "http://dinheirovivo.dn.pt/mercados/blackrock-obrigaes-de-empresas-em-nvel-muito-interessante-mas-dvida-de-frana-liga-sirenes"
-    },
-    {
-     "titulo": "Gabinete para coordenar deportações em massa e fim de apoios a ONG: o plano da AfD para a Saxónia-Anhalt",
+     "titulo": "Uma 'Gruta de Ali Babá' em Bruxelas: busca revela fortuna em dinheiro, ouro e diamantes em mansão",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/gabinete-para-coordenar-deportaes-em-massa-e-fim-de-apoios-a-ong-o-plano-da-afd-para-a-saxnia-anhalt"
+     "link": "https://www.dn.pt/internacional/uma-gruta-de-ali-bab-em-bruxelas-busca-revela-fortuna-em-dinheiro-ouro-e-diamantes-em-manso"
     },
     {
-     "titulo": "Final four da Taça da Liga vai ter fora de jogo semiautomático",
-     "motivo": "secção do jornal: desporto",
-     "link": "https://www.dn.pt/11x11/final-four-da-taa-da-liga-vai-ter-fora-de-jogo-semiautomtico"
-    },
-    {
-     "titulo": "\"Passo histórico\". Parlamento Europeu aprova nova lei contra abuso sexual infantil e alarga prazos de prescrição",
+     "titulo": "Lavrov diz que EUA rejeitaram tentativas de incluir Ucrânia em declaração final do G20",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/passo-histrico-parlamento-europeu-aprova-nova-lei-contra-abuso-sexual-infantil-e-alarga-prazos-de-prescrio"
+     "link": "https://www.dn.pt/internacional/lavrov-diz-que-eua-rejeitaram-tentativas-de-incluir-ucrnia-em-declarao-final-do-g20"
+    },
+    {
+     "titulo": "Futsal continua na corrida olímpica e golfe e equitação ficam em risco para Brisbane 2032",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/futsal-continua-na-corrida-olmpica-e-golfe-e-equitao-ficam-em-risco-para-brisbane-2032"
+    },
+    {
+     "titulo": "Tributo a Guterres na ONU marcado por críticas dos Estados Unidos",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/tributo-a-guterres-na-onu-marcado-por-crticas-dos-estados-unidos"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 449,
+   "antigas": 441,
    "sem_categoria": 0,
-   "aceites": 41,
-   "mais_recente": "2026-12-15T17:48+00:00"
+   "aceites": 49,
+   "mais_recente": "2026-12-15T21:57+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 385,
+   "antigas": 376,
    "sem_categoria": 21,
-   "aceites": 84,
-   "mais_recente": "2026-12-15T17:50+00:00",
+   "aceites": 93,
+   "mais_recente": "2026-12-15T21:46+00:00",
    "motivos": {
     "outro país": 21
    },
@@ -334,40 +320,44 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 30,
-   "aceites": 20,
-   "mais_recente": "2026-12-15T17:50+00:00",
+   "sem_categoria": 32,
+   "aceites": 18,
+   "mais_recente": "2026-12-15T20:52+00:00",
    "motivos": {
-    "outro país": 13,
-    "sem palavras de nenhuma categoria": 17
+    "sem palavras de nenhuma categoria": 18,
+    "outro país": 14
    },
    "exemplos_fora": [
     {
-     "titulo": "Joias, obras de arte e mais de 90 toneladas de ouro: Roménia exige à Rússia a devolução do seu Tesouro Nacional",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/tesouro-nacional-romenia/tesouro-romeno/joias-obras-de-arte-e-mais-de-90-toneladas-de-ouro-romenia-exige-a-russia-a-devolucao-do-seu-tesouro-nacional/20261215/6b217bc90cf2c0fc744b9e03"
-    },
-    {
-     "titulo": "Já há datas para os exames nacionais de 2027: consulte o calendário das provas",
+     "titulo": "\"Tsunami de Cocaína\". Mais de mil toneladas de cocaína continuam por apreender no Atlântico desde 2025 por falta de meios",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/exames-nacionais/calendario-exames/ja-ha-datas-para-os-exames-nacionais-de-2027-consulte-o-calendario-das-provas/20261215/6b2163b20cf22114c912b2e9"
+     "link": "https://cnnportugal.iol.pt/cocaina/toneladas-cocaina/tsunami-de-cocaina-mais-de-mil-toneladas-de-cocaina-continuam-por-apreender-no-atlantico-desde-2025-por-falta-de-meios/20261215/6b219ba00cf29f111c0f6fc2"
     },
     {
-     "titulo": "Já é conhecida a figura do gestor escolar: Amândio Azevedo é o nome escolhido",
+     "titulo": "Euromilhões: esta é a chave vencedora desta terça-feira",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/gestor-escolar/amandio-azevedo/ja-e-conhecida-a-figura-do-gestor-escolar-amandio-azevedo-e-o-nome-escolhido/20261215/6b2161820cf2c0fc744b9d9b"
+     "link": "https://cnnportugal.iol.pt/euromilhoes/euromilhoes-terca-feira/euromilhoes-esta-e-a-chave-vencedora-desta-terca-feira/20261215/6b21a3df0cf22114c912b391"
     },
     {
-     "titulo": "\"Trump abriu novamente a passadeira vermelha das relações multilaterais à Rússia\"",
+     "titulo": "\"Ao contrário de vocês, estamos mesmo junto à placa\". Brigada russa fabricou avanço na Ucrânia com imagem de IA. Militares foram capturados",
+     "motivo": "outro país: russa",
+     "link": "https://cnnportugal.iol.pt/zaporizhzhia/russia-ucrania/ao-contrario-de-voces-estamos-mesmo-junto-a-placa-brigada-russa-fabricou-avanco-na-ucrania-com-imagem-de-ia-militares-foram-capturados/20261215/6b219d6d0cf29f111c0f6fc4"
+    },
+    {
+     "titulo": "\"É impressionante pensarmos que há pessoas que estão detidas desde 2022 com o estatuto de prisioneiros de guerra\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/e-impressionante-pensarmos-que-ha-pessoas-que-estao-detidas-desde-2022-com-o-estatuto-de-prisioneiros-de-guerra/6b218fe50cf294b9345ee048"
+    },
+    {
+     "titulo": "\"De alguma forma, existe quem acredite que a cimeira do G20 correu muito bem a Donald Trump\"",
      "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/trump-abriu-novamente-a-passadeira-vermelha-das-relacoes-multilaterais-a-russia/6b2153c40cf2c0fc744b9d67"
-    },
-    {
-     "titulo": "Rio de Janeiro reforça vigilância nas praias. Quem vai passar o Réveillon ou o Carnaval deve estar atento às novas regras",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/rio-de-janeiro/fiscalizacao-nas-praias/rio-de-janeiro-reforca-vigilancia-nas-praias-quem-vai-passar-o-reveillon-ou-o-carnaval-deve-estar-atento-as-novas-regras/20261215/6b2158b60cf2c0fc744b9d7d"
+     "link": "https://cnnportugal.iol.pt/videos/de-alguma-forma-existe-quem-acredite-que-a-cimeira-do-g20-correu-muito-bem-a-donald-trump/6b2190920cf2c0fc744b9e2e"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
