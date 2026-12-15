@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T09:01+00:00",
+ "atualizado": "2026-12-15T10:01+00:00",
  "hoje": "2026-12-15",
  "dias": [
   "2026-11-15",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 7,
+  "https://www.dn.pt/feed": 15,
   "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,15 +53,25 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-15T07:45+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-15T08:13+00:00",
    "motivos": {
-    "secção do jornal": 1,
+    "secção do jornal": 3,
     "título": 1,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Dois aviões colidiram no aeroporto internacional JFK, em Nova Iorque: há três feridos",
+     "motivo": "secção do jornal: eua",
+     "link": "https://www.publico.pt/2026/12/15/mundo/noticia/dois-avioes-colidiram-aeroporto-internacional-jfk-nova-iorque-ha-tres-feridos-2198325"
+    },
+    {
+     "titulo": "Rússia e Ucrânia preparam maior troca de prisioneiros: mais de 3400",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.publico.pt/2026/12/15/mundo/noticia/russia-ucrania-preparam-maior-troca-prisioneiros-3400-2198324"
+    },
     {
      "titulo": "Gosto brasileiro incentiva produção de tender e chester em Portugal",
      "motivo": "secção do jornal: gastronomia",
@@ -83,48 +93,48 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 11,
-   "aceites": 39,
-   "mais_recente": "2026-12-15T07:35+00:00",
+   "sem_categoria": 13,
+   "aceites": 37,
+   "mais_recente": "2026-12-15T09:00+00:00",
    "motivos": {
-    "secção do jornal": 6,
-    "outro país": 3,
-    "sem palavras de nenhuma categoria": 2
+    "sem palavras de nenhuma categoria": 2,
+    "secção do jornal": 8,
+    "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "“O meu problema era que nunca queria preocupar ninguém. Hoje vejo que pedir ajuda não é fraqueza, é um sinal de inteligência”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/whats-up-com-carolina-patrocinio/2026-12-15-o-meu-problema-era-que-nunca-queria-preocupar-ninguem.-hoje-vejo-que-pedir-ajuda-nao-e-fraqueza-e-um-sinal-de-inteligencia-773fe96d"
+    },
+    {
+     "titulo": "Trump reuniu líderes tecnológicos no jantar do G20, mas CEO da Nvidia faltou",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-15-trump-reuniu-lideres-tecnologicos-no-jantar-do-g20-mas-ceo-da-nvidia-faltou-445549e7"
+    },
+    {
+     "titulo": "Rússia e Ucrânia preparam a maior troca de prisioneiros da guerra",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://expresso.pt/guerra-ucrania/2026-12-15-russia-e-ucrania-preparam-troca-de-mais-de-3400-prisioneiros-2db81942"
+    },
+    {
+     "titulo": "Palavras Cruzadas nº 1622",
+     "motivo": "secção do jornal: palavras cruzadas",
+     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-15-palavras-cruzadas-n-1622-27e188fa"
+    },
     {
      "titulo": "Jovem acusado de matar cozinheiro chinês em Nova Iorque declara-se inocente",
      "motivo": "secção do jornal: internacional",
      "link": "https://expresso.pt/internacional/2026-12-15-jovem-acusado-de-matar-cozinheiro-chines-em-nova-iorque-declara-se-inocente-26a36a57"
-    },
-    {
-     "titulo": "Zelensky agradece aos líderes que confrontaram Putin no G20",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://expresso.pt/guerra-ucrania/2026-12-14-zelensky-agradece-aos-lideres-que-confrontaram-putin-no-g20-e7d52afa"
-    },
-    {
-     "titulo": "Kallas viaja para Israel para recomeço das relações com o governo de Eisenkot",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-14-kallas-viaja-para-israel-para-recomeco-das-relacoes-com-o-governo-de-eisenkot-0c8d090b"
-    },
-    {
-     "titulo": "Recuperados dois corpos de portugueses que morreram em queda de avioneta na Galiza",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-14-recuperados-dois-corpos-de-portugueses-que-morreram-em-queda-de-avioneta-na-galiza-c46b0515"
-    },
-    {
-     "titulo": "O 2026 de Xi Jinping: a “série de sucessos” para a qual contribuiu o “demérito” dos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://expresso.pt/china/2026-12-14-o-2026-de-xi-jinping-a-serie-de-sucessos-para-a-qual-contribuiu-o-demerito-dos-eua-1c0b3d7b"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 35,
+   "antigas": 36,
    "sem_categoria": 1,
-   "aceites": 14,
+   "aceites": 13,
    "mais_recente": "2026-12-15T07:11+00:00",
    "motivos": {
     "endereço": 1
@@ -140,10 +150,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 4,
+   "antigas": 3,
    "sem_categoria": 19,
-   "aceites": 27,
-   "mais_recente": "2026-12-15T08:06+00:00",
+   "aceites": 28,
+   "mais_recente": "2026-12-15T09:38+00:00",
    "motivos": {
     "outro país": 19
    },
@@ -178,32 +188,42 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 15,
+   "antigas": 12,
    "sem_categoria": 0,
-   "aceites": 35,
-   "mais_recente": "2026-12-15T08:08+00:00"
+   "aceites": 38,
+   "mais_recente": "2026-12-15T09:37+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 43,
+   "antigas": 42,
    "sem_categoria": 0,
-   "aceites": 7,
-   "mais_recente": "2026-12-14T14:46+00:00"
+   "aceites": 8,
+   "mais_recente": "2026-12-15T09:45+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 8,
-   "aceites": 12,
-   "mais_recente": "2026-12-15T08:40+00:00",
+   "sem_categoria": 7,
+   "aceites": 13,
+   "mais_recente": "2026-12-15T09:48+00:00",
    "motivos": {
-    "outro país": 6,
-    "endereço": 1,
-    "secção do jornal": 1
+    "secção do jornal": 2,
+    "outro país": 4,
+    "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Aviões colidem na pista do Aeroporto John F. Kennedy em Nova Iorque",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/avioes-colidem-na-pista-do-aeroporto-john-f-kennedy-em-nova-iorque"
+    },
+    {
+     "titulo": "Rússia e Ucrânia preparam troca de mais de 3.400 prisioneiros",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/russia-e-ucrania-preparam-troca-de-mais-de-3-400-prisioneiros"
+    },
     {
      "titulo": "Dois aviões colidem em pista no Aeroporto John F. Kennedy em Nova Iorque",
      "motivo": "outro país: nova iorque",
@@ -218,16 +238,6 @@
      "titulo": "Xi diz a Macron que China e UE devem fazer \"escolha certa\" sobre relações",
      "motivo": "outro país: china",
      "link": "https://www.jornaldenegocios.pt/economia/detalhe/xi-diz-a-macron-que-china-e-ue-devem-fazer-escolha-certa-sobre-relacoes"
-    },
-    {
-     "titulo": "Crescimento da produção industrial chinesa abranda para 4,6% em novembro",
-     "motivo": "outro país: chinesa",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/crescimento-da-producao-industrial-chinesa-abranda-para-4-6-em-novembro"
-    },
-    {
-     "titulo": "Japão pede à UE que não discrimine veículos elétricos japoneses",
-     "motivo": "outro país: japao",
-     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/japao-pede-a-ue-que-nao-discrimine-veiculos-eletricos-japoneses"
     }
    ]
   },
@@ -235,44 +245,54 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-15T08:48+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-15T09:54+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 2
+    "outro país": 1,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Pressão orçamental e economia fraca afastam Brasil do grau de investimento, dizem agências",
+     "motivo": "outro país: brasil",
+     "link": "https://jornaleconomico.sapo.pt/noticias/pressao-orcamental-e-economia-fraca-afastam-brasil-do-grau-de-investimento-dizem-agencias/"
+    },
     {
      "titulo": "Brasil converge com China na oposição à agenda comercial dos EUA no G20",
      "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/brasil-converge-com-china-na-oposicao-a-agenda-comercial-dos-eua-no-g20/"
-    },
-    {
-     "titulo": "Putin diz-se pronto para um acordo de paz com os EUA e a Europa mas não com Zelensky",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/putin-diz-se-pronto-para-um-acordo-de-paz-com-os-eua-e-a-europa-mas-nao-com-zelensky/"
-    },
-    {
-     "titulo": "Trade Republic atinge 2,5 milhões de clientes e 25 mil milhões de euros em ativos em Espanha",
-     "motivo": "outro país: espanha",
-     "link": "https://jornaleconomico.sapo.pt/noticias/trade-republic-atinge-25-milhoes-de-clientes-e-25-mil-milhoes-de-euros-em-ativos-em-espanha/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 7,
+   "recebidas": 15,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 3,
-   "mais_recente": "2026-12-15T08:41+00:00",
+   "sem_categoria": 7,
+   "aceites": 8,
+   "mais_recente": "2026-12-15T09:31+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "outro país": 1,
-    "sem palavras de nenhuma categoria": 1
+    "secção do jornal": 4,
+    "sem palavras de nenhuma categoria": 2,
+    "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Centro europeu avisa que casos de gripe estão a aumentar e alerta para a adoção de medidas preventivas",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/centro-europeu-avisa-que-casos-de-gripe-esto-a-aumentar-e-alerta-para-a-adoo-de-medidas-preventivas"
+    },
+    {
+     "titulo": "Revista de imprensa. Luís Neves declara dois novos imóveis e faltam educadores de infância",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.dn.pt/media-geral/revista-de-imprensa-lus-neves-declara-dois-novos-imveis-e-faltam-educadores-de-infncia"
+    },
+    {
+     "titulo": "Dois aviões colidem na pista do aeroporto internacional JFK, em Nova Iorque",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/dois-avies-colidem-na-pista-do-aeroporto-internacional-jfk-em-nova-iorque"
+    },
     {
      "titulo": "Milhares de desalojados enfrentam frio intenso após sismo na China",
      "motivo": "secção do jornal: internacional",
@@ -282,16 +302,6 @@
      "titulo": "Rússia e Ucrânia preparam troca de mais de 3.400 prisioneiros",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/rssia-e-ucrnia-preparam-troca-de-mais-de-3400-prisioneiros"
-    },
-    {
-     "titulo": "Brasil converge com China na oposição à agenda comercial dos EUA no G20",
-     "motivo": "outro país: eua",
-     "link": "https://www.dn.pt/internacional/brasil-converge-com-china-na-oposio-agenda-comercial-dos-eua-no-g20"
-    },
-    {
-     "titulo": "Cartão português, Revolut, Pix ou dinheiro vivo: qual a melhor forma de pagar nas férias no Brasil",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://dnbrasil.dn.pt/carto-portugus-revolut-pix-ou-dinheiro-vivo-qual-a-melhor-forma-de-pagar-nas-frias-no-brasil"
     }
    ]
   },
@@ -306,14 +316,19 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 413,
-   "sem_categoria": 17,
-   "aceites": 60,
-   "mais_recente": "2026-12-15T08:48+00:00",
+   "antigas": 411,
+   "sem_categoria": 18,
+   "aceites": 61,
+   "mais_recente": "2026-12-15T09:48+00:00",
    "motivos": {
-    "outro país": 17
+    "outro país": 18
    },
    "exemplos_fora": [
+    {
+     "titulo": "Inflação em Espanha nos 4% em novembro",
+     "motivo": "outro país: espanha",
+     "link": "https://www.noticiasaominuto.com/economia/3099739/inflacao-em-espanha-nos-4-em-novembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Bolsa de Tóquio fecha com Nikkei em queda seguindo tendência asiática",
      "motivo": "outro país: toquio",
@@ -333,11 +348,6 @@
      "titulo": "EUA e Índia fecham acordo para duplicar trocas comerciais até 2030",
      "motivo": "outro país: eua",
      "link": "https://www.noticiasaominuto.com/economia/3099654/eua-e-india-fecham-acordo-para-duplicar-trocas-comerciais-ate-2030#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Crescimento da produção industrial chinesa abranda para 4,6%",
-     "motivo": "outro país: chinesa",
-     "link": "https://www.noticiasaominuto.com/economia/3099648/crescimento-da-producao-industrial-chinesa-abranda-para-4-6-em-novembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -345,39 +355,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 32,
-   "aceites": 18,
-   "mais_recente": "2026-12-15T08:50+00:00",
+   "sem_categoria": 37,
+   "aceites": 13,
+   "mais_recente": "2026-12-15T09:40+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 10,
-    "outro país": 21,
+    "outro país": 25,
+    "sem palavras de nenhuma categoria": 11,
     "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Casos de gripe estão a aumentar na Europa: como proteger a família neste Natal",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/casos-de-gripe/aumento-da-gripe/casos-de-gripe-estao-a-aumentar-na-europa-como-proteger-a-familia-neste-natal/20261215/6b20ff510cf294b9345ede1f"
+     "titulo": "Europa prepara-se para a ameaça dos mísseis russos: Alemanha quer instalar radares na fronteira da NATO",
+     "motivo": "outro país: alemanha",
+     "link": "https://cnnportugal.iol.pt/radares-antimisseis/russia/europa-prepara-se-para-a-ameaca-dos-misseis-russos-alemanha-quer-instalar-radares-na-fronteira-da-nato/20261215/6b1be9ac0cf22114c912ac5a"
     },
     {
-     "titulo": "Gigante energética australiana vítima de ataque informático",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/origin-australia/ataque-informatico/gigante-energetica-australiana-vitima-de-ataque-informatico/20261215/6b20fd6a0cf2c0fc744b9c4c"
+     "titulo": "\"As lideranças que confrontaram Putin estão em fim de ciclo\"",
+     "motivo": "outro país: putin",
+     "link": "https://cnnportugal.iol.pt/videos/as-liderancas-que-confrontaram-putin-estao-em-fim-de-ciclo/6b2107180cf294b9345ede7d"
     },
     {
-     "titulo": "CEO da Anthropic não tem \"compaixão pela humanidade\". \"Devia ser substituído imediatamente\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/ceo-da-anthropic-nao-tem-compaixao-pela-humanidade-devia-ser-substituido-imediatamente/6b20f5f70cf22114c912b14d"
-    },
-    {
-     "titulo": "\"Mesmo líderes que sempre tentaram ter proximidade a Trump, neste momento, afastam-se\"",
+     "titulo": "\"Há dois anos\" que cimeiras como a do G20 \"são um tipo de dança à volta de Trump\"",
      "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/mesmo-lideres-que-sempre-tentaram-ter-proximidade-a-trump-neste-momento-afastam-se/6b20ec620cf22114c912b14a"
+     "link": "https://cnnportugal.iol.pt/videos/ha-dois-anos-que-cimeiras-como-a-do-g20-sao-um-tipo-de-danca-a-volta-de-trump/6b20fd860cf2c0fc744b9c4d"
     },
     {
-     "titulo": "Colisão entre dois aviões no aeroporto Internacional John F. Kennedy, em Nova Iorque, faz três feridos",
-     "motivo": "outro país: nova iorque",
-     "link": "https://cnnportugal.iol.pt/colisao-avioes/aeroporto-jfk/colisao-entre-dois-avioes-no-aeroporto-internacional-john-f-kennedy-em-nova-iorque-faz-tres-feridos/20261215/6b20ef080cf294b9345ede0c"
+     "titulo": "\"A Europa tem sido subestimada pela Rússia\"",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/videos/a-europa-tem-sido-subestimada-pela-russia/6b2108090cf2c0fc744b9c92"
+    },
+    {
+     "titulo": "Familiares, funcionários, fundações e jornalistas na generosa lista: revelado o surpreendente testamento de Warren Buffett",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/testamento-de-warren-buffett/fortuna-de-warren-buffett/familiares-funcionarios-fundacoes-e-jornalistas-na-generosa-lista-revelado-o-surpreendente-testamento-de-warren-buffett/20261215/6b2106bb0cf2c0fc744b9c90"
     }
    ]
   }
