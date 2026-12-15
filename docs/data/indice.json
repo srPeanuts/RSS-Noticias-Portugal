@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-14T22:01+00:00",
- "hoje": "2026-12-14",
+ "atualizado": "2026-12-15T09:01+00:00",
+ "hoje": "2026-12-15",
  "dias": [
-  "2026-11-14",
   "2026-11-15",
   "2026-11-16",
   "2026-11-17",
@@ -32,7 +31,8 @@
   "2026-12-11",
   "2026-12-12",
   "2026-12-13",
-  "2026-12-14"
+  "2026-12-14",
+  "2026-12-15"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -41,11 +41,11 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
+  "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 14,
-  "https://www.noticiasaominuto.com/rss/politica": 700,
-  "https://www.noticiasaominuto.com/rss/economia": 700,
+  "https://www.dn.pt/feed": 7,
+  "https://www.noticiasaominuto.com/rss/politica": 490,
+  "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
  "diagnostico": {
@@ -53,38 +53,29 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-14T21:05+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-15T07:45+00:00",
    "motivos": {
-    "outro país": 4,
-    "secção do jornal": 1
+    "secção do jornal": 1,
+    "título": 1,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Putin no ecrã, Zelensky fora da sala e a guerra na Ucrânia a dominar o G20 de Trump",
-     "motivo": "outro país: trump",
-     "link": "https://www.publico.pt/2026/12/14/mundo/noticia/putin-ecra-zelensky-sala-guerra-ucrania-dominar-g20-trump-2198292"
+     "titulo": "Gosto brasileiro incentiva produção de tender e chester em Portugal",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.publico.pt/2026/12/15/publico-brasil/noticia/gosto-brasileiro-incentiva-producao-tender-chester-portugal-2198215"
     },
     {
-     "titulo": "Morreu o cacique Raoni, líder dos indígenas brasileiros ouvido por presidentes",
-     "motivo": "outro país: brasileiros",
-     "link": "https://www.publico.pt/2026/12/14/azul/noticia/morreu-cacique-raoni-lider-indigenas-brasileiros-ouvido-presidentes-2198302"
+     "titulo": "Feira Nacional de Vinil de Benfica antecipa 12.ª edição com especial de Natal",
+     "motivo": "título: benfica",
+     "link": "https://www.publico.pt/2026/12/15/culturaipsilon/noticia/feira-nacional-vinil-benfica-antecipa-12-edicao-especial-natal-2198229"
     },
     {
-     "titulo": "Sérvia não exclui sabotagem após destruição de uma das últimas fábricas de TNT da Europa",
-     "motivo": "outro país: servia",
-     "link": "https://www.publico.pt/2026/12/14/mundo/noticia/servia-nao-exclui-sabotagem-apos-destruicao-ultimas-fabricas-tnt-europa-2198299"
-    },
-    {
-     "titulo": "Uma dança antes de deixar o poder: Fabian Picardo sai após 15 anos a governar Gibraltar",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/14/video/danca-deixar-fabian-picardo-sai-apos-15-anos-governar-gibraltar-20261214-180502"
-    },
-    {
-     "titulo": "Feijóo quer incluir o Vox nas conversas com o Governo de Sánchez para a transição de poder",
-     "motivo": "outro país: sanchez",
-     "link": "https://www.publico.pt/2026/12/14/mundo/noticia/feijoo-quer-incluir-vox-conversas-governo-sanchez-transicao-2198297"
+     "titulo": "Os espantalhos de Jorge Barros guardam a paisagem e um mundo a desaparecer",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/15/culturaipsilon/noticia/espantalhos-jorge-barros-guardam-paisagem-mundo-desaparecer-2198162"
     }
    ]
   },
@@ -92,95 +83,105 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 12,
-   "aceites": 38,
-   "mais_recente": "2026-12-14T21:00+00:00",
+   "sem_categoria": 11,
+   "aceites": 39,
+   "mais_recente": "2026-12-15T07:35+00:00",
    "motivos": {
-    "outro país": 4,
-    "sem palavras de nenhuma categoria": 4,
-    "secção do jornal": 4
+    "secção do jornal": 6,
+    "outro país": 3,
+    "sem palavras de nenhuma categoria": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Jovem acusado de matar cozinheiro chinês em Nova Iorque declara-se inocente",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-15-jovem-acusado-de-matar-cozinheiro-chines-em-nova-iorque-declara-se-inocente-26a36a57"
+    },
+    {
+     "titulo": "Zelensky agradece aos líderes que confrontaram Putin no G20",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://expresso.pt/guerra-ucrania/2026-12-14-zelensky-agradece-aos-lideres-que-confrontaram-putin-no-g20-e7d52afa"
+    },
+    {
+     "titulo": "Kallas viaja para Israel para recomeço das relações com o governo de Eisenkot",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-14-kallas-viaja-para-israel-para-recomeco-das-relacoes-com-o-governo-de-eisenkot-0c8d090b"
+    },
+    {
+     "titulo": "Recuperados dois corpos de portugueses que morreram em queda de avioneta na Galiza",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-14-recuperados-dois-corpos-de-portugueses-que-morreram-em-queda-de-avioneta-na-galiza-c46b0515"
+    },
     {
      "titulo": "O 2026 de Xi Jinping: a “série de sucessos” para a qual contribuiu o “demérito” dos EUA",
      "motivo": "outro país: eua",
      "link": "https://expresso.pt/china/2026-12-14-o-2026-de-xi-jinping-a-serie-de-sucessos-para-a-qual-contribuiu-o-demerito-dos-eua-1c0b3d7b"
-    },
-    {
-     "titulo": "Putin nega a invasão da Ucrânia no G20 de Trump e é confrontado pelo primeiro-ministro britânico",
-     "motivo": "outro país: trump",
-     "link": "https://expresso.pt/geopolitica/2026-12-14-putin-nega-a-invasao-da-ucrania-no-g20-de-trump-e-e-confrontado-pelo-primeiro-ministro-britanico-1e7bc431"
-    },
-    {
-     "titulo": "Um G20 à imagem de Trump: elogios a Xi Jiping, \"comércio, guerra e paz\" e uma estátua dourada",
-     "motivo": "outro país: trump",
-     "link": "https://expresso.pt/geopolitica/2026-12-14-um-g20-a-imagem-de-trump-elogios-a-xi-jiping-comercio-guerra-e-paz-e-uma-estatua-dourada-9799d177"
-    },
-    {
-     "titulo": "Sobem para 24 os concertos de Benjamin Clementine em Portugal em 2027: saiba onde pode vê-lo",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/agenda/2026-12-14-sobem-para-24-os-concertos-de-benjamin-clementine-em-portugal-em-2027-saiba-onde-pode-ve-lo-599d6a2d"
-    },
-    {
-     "titulo": "Inimigo Público. Constitucionalistas contrariam Chega: “Mandatos de deputados são pessoais e não do TikTok de Ventura”",
-     "motivo": "secção do jornal: inimigo publico",
-     "link": "https://expresso.pt/inimigo-publico/2026-12-14-inimigo-publico.-constitucionalistas-contrariam-chega-mandatos-de-deputados-sao-pessoais-e-nao-do-tiktok-de-ventura-8d80f8fc"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 37,
-   "sem_categoria": 0,
-   "aceites": 13,
-   "mais_recente": "2026-12-14T20:55+00:00"
+   "antigas": 35,
+   "sem_categoria": 1,
+   "aceites": 14,
+   "mais_recente": "2026-12-15T07:11+00:00",
+   "motivos": {
+    "endereço": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Estádio de Alvalade fora do Mundial? Governo reconhece pressões e diz que está a acompanhar de perto",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.rtp.pt/noticias/desporto/estadio-de-alvalade-fora-do-mundial-governo-reconhece-pressoes-e-diz-que-esta-a-acompanhar-de-perto_v1785421"
+    }
+   ]
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 23,
-   "sem_categoria": 6,
-   "aceites": 21,
-   "mais_recente": "2026-12-14T20:48+00:00",
+   "antigas": 4,
+   "sem_categoria": 19,
+   "aceites": 27,
+   "mais_recente": "2026-12-15T08:06+00:00",
    "motivos": {
-    "outro país": 6
+    "outro país": 19
    },
    "exemplos_fora": [
     {
-     "titulo": "Kallas prevê que UE vai aprovar hoje 22.º pacote de sanções à Rússia",
-     "motivo": "outro país: russia",
-     "link": "https://www.rtp.pt/noticias/economia/kallas-preve-que-ue-vai-aprovar-hoje-22o-pacote-de-sancoes-a-russia_n1785311"
+     "titulo": "Brasil converge com China na oposição à agenda comercial dos EUA no G20",
+     "motivo": "outro país: eua",
+     "link": "https://www.rtp.pt/noticias/economia/brasil-converge-com-china-na-oposicao-a-agenda-comercial-dos-eua-no-g20_n1785540"
     },
     {
-     "titulo": "Estudo chinês estima em 23,3 biliões de euros \"dívida climática\" dos países ricos à China",
-     "motivo": "outro país: china",
-     "link": "https://www.rtp.pt/noticias/economia/estudo-chines-estima-em-23-3-bilioes-de-euros-divida-climatica-dos-paises-ricos-a-china_n1785302"
+     "titulo": "Macau alarga subsídio à infância a famílias mistas para estimular natalidade",
+     "motivo": "outro país: macau",
+     "link": "https://www.rtp.pt/noticias/economia/macau-alarga-subsidio-a-infancia-a-familias-mistas-para-estimular-natalidade_n1785539"
     },
     {
-     "titulo": "Moçambique fechou 18 acordos de financiamento externo de 963,9 ME",
+     "titulo": "Banco de Moçambique retira dinheiro de circulação pelo segundo mês consecutivo",
      "motivo": "outro país: mocambique",
-     "link": "https://www.rtp.pt/noticias/economia/mocambique-fechou-18-acordos-de-financiamento-externo-de-963-9-me_n1785299"
+     "link": "https://www.rtp.pt/noticias/economia/banco-de-mocambique-retira-dinheiro-de-circulacao-pelo-segundo-mes-consecutivo_n1785537"
     },
     {
-     "titulo": "Japão aprova redução do imposto sobre alimentos para atenuar impacto da inflação",
-     "motivo": "outro país: japao",
-     "link": "https://www.rtp.pt/noticias/economia/japao-aprova-reducao-do-imposto-sobre-alimentos-para-atenuar-impacto-da-inflacao_n1785298"
+     "titulo": "Trump recebe líderes tecnológicos em jantar do G20 sem presidente da Nvidia",
+     "motivo": "outro país: trump",
+     "link": "https://www.rtp.pt/noticias/economia/trump-recebe-lideres-tecnologicos-em-jantar-do-g20-sem-presidente-da-nvidia_n1785529"
     },
     {
-     "titulo": "Bolsa de Hong Kong exclui subsidiária de veículos elétricos da Evergrande",
-     "motivo": "outro país: hong kong",
-     "link": "https://www.rtp.pt/noticias/economia/bolsa-de-hong-kong-exclui-subsidiaria-de-veiculos-eletricos-da-evergrande_n1785293"
+     "titulo": "Moçambique captou 2.458 ME em investimento estrangeiro em nove meses",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.rtp.pt/noticias/economia/mocambique-captou-2-458-me-em-investimento-estrangeiro-em-nove-meses_n1785528"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 17,
+   "antigas": 15,
    "sem_categoria": 0,
-   "aceites": 33,
-   "mais_recente": "2026-12-14T21:07+00:00"
+   "aceites": 35,
+   "mais_recente": "2026-12-15T08:08+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -190,112 +191,153 @@
    "aceites": 7,
    "mais_recente": "2026-12-14T14:46+00:00"
   },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "recebidas": 20,
+   "antigas": 0,
+   "sem_categoria": 8,
+   "aceites": 12,
+   "mais_recente": "2026-12-15T08:40+00:00",
+   "motivos": {
+    "outro país": 6,
+    "endereço": 1,
+    "secção do jornal": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Dois aviões colidem em pista no Aeroporto John F. Kennedy em Nova Iorque",
+     "motivo": "outro país: nova iorque",
+     "link": "https://www.jornaldenegocios.pt/empresas/transportes/aviacao/detalhe/dois-avioes-colidem-em-pista-no-aeroporto-john-f-kennedy-em-nova-iorque"
+    },
+    {
+     "titulo": "Cartoon SA 15-12-2026",
+     "motivo": "endereço: /cartoon",
+     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-15-12-2026"
+    },
+    {
+     "titulo": "Xi diz a Macron que China e UE devem fazer \"escolha certa\" sobre relações",
+     "motivo": "outro país: china",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/xi-diz-a-macron-que-china-e-ue-devem-fazer-escolha-certa-sobre-relacoes"
+    },
+    {
+     "titulo": "Crescimento da produção industrial chinesa abranda para 4,6% em novembro",
+     "motivo": "outro país: chinesa",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/crescimento-da-producao-industrial-chinesa-abranda-para-4-6-em-novembro"
+    },
+    {
+     "titulo": "Japão pede à UE que não discrimine veículos elétricos japoneses",
+     "motivo": "outro país: japao",
+     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/japao-pede-a-ue-que-nao-discrimine-veiculos-eletricos-japoneses"
+    }
+   ]
+  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-14T21:52+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-15T08:48+00:00",
    "motivos": {
     "secção do jornal": 1,
-    "outro país": 1
+    "outro país": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Venezuela: Presidente interina anuncia que produção petrolífera atinge 1,303 milhões de barris por dia",
+     "titulo": "Brasil converge com China na oposição à agenda comercial dos EUA no G20",
      "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/venezuela-presidente-interina-anuncia-que-producao-petrolifera-atinge-1303-milhoes-de-barris-por-dia/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/brasil-converge-com-china-na-oposicao-a-agenda-comercial-dos-eua-no-g20/"
     },
     {
-     "titulo": "EDP fecha acordo no Brasil para adquirir distribuidora e reforçar operação no estado do Espírito Santo",
-     "motivo": "outro país: brasil",
-     "link": "https://jornaleconomico.sapo.pt/noticias/edp-fecha-acordo-no-brasil-para-adquirir-distribuidora-e-reforcar-operacao-no-estado-do-espirito-santo/"
+     "titulo": "Putin diz-se pronto para um acordo de paz com os EUA e a Europa mas não com Zelensky",
+     "motivo": "outro país: eua",
+     "link": "https://jornaleconomico.sapo.pt/noticias/putin-diz-se-pronto-para-um-acordo-de-paz-com-os-eua-e-a-europa-mas-nao-com-zelensky/"
+    },
+    {
+     "titulo": "Trade Republic atinge 2,5 milhões de clientes e 25 mil milhões de euros em ativos em Espanha",
+     "motivo": "outro país: espanha",
+     "link": "https://jornaleconomico.sapo.pt/noticias/trade-republic-atinge-25-milhoes-de-clientes-e-25-mil-milhoes-de-euros-em-ativos-em-espanha/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 14,
-   "antigas": 2,
-   "sem_categoria": 5,
-   "aceites": 7,
-   "mais_recente": "2026-12-14T20:22+00:00",
+   "recebidas": 7,
+   "antigas": 0,
+   "sem_categoria": 4,
+   "aceites": 3,
+   "mais_recente": "2026-12-15T08:41+00:00",
    "motivos": {
-    "secção do jornal": 3,
-    "outro país": 2
+    "secção do jornal": 2,
+    "outro país": 1,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Içada aeronave que caiu na Galiza e recuperados dois corpos",
+     "titulo": "Milhares de desalojados enfrentam frio intenso após sismo na China",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/iada-aeronave-que-caiu-na-galiza-e-recuperados-dois-corpos"
+     "link": "https://www.dn.pt/internacional/milhares-de-desalojados-enfrentam-frio-intenso-aps-sismo-na-china"
     },
     {
-     "titulo": "Governo da AFD em Saxónia-Anhalt quer rescindir contrato com emissora pública",
+     "titulo": "Rússia e Ucrânia preparam troca de mais de 3.400 prisioneiros",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/governo-da-afd-em-saxnia-anhalt-quer-rescindir-contrato-com-emissora-pblica"
+     "link": "https://www.dn.pt/internacional/rssia-e-ucrnia-preparam-troca-de-mais-de-3400-prisioneiros"
     },
     {
-     "titulo": "EDP fecha acordo para adquirir distribuidora e reforçar operação no estado brasileiro do Espírito Santo",
-     "motivo": "outro país: brasileiro",
-     "link": "http://dinheirovivo.dn.pt/neg%C3%B3cios/edp-fecha-acordo-para-adquirir-distribuidora-e-reforar-operao-no-estado-brasileiro-do-esprito-santo"
+     "titulo": "Brasil converge com China na oposição à agenda comercial dos EUA no G20",
+     "motivo": "outro país: eua",
+     "link": "https://www.dn.pt/internacional/brasil-converge-com-china-na-oposio-agenda-comercial-dos-eua-no-g20"
     },
     {
-     "titulo": "Joias brasileiras chegam às galerias de arte e buscam reconhecimento como obras",
-     "motivo": "outro país: brasileiras",
-     "link": "https://dnbrasil.dn.pt/negcios-br/joias-brasileiras-chegam-s-galerias-de-arte-e-buscam-reconhecimento-como-obras"
-    },
-    {
-     "titulo": "Morre Raoni, um dos maiores líderes indígenas do planeta, aos 94 anos",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/morre-raoni-um-dos-maiores-lderesindgenas-do-planeta-aos-94-anos"
+     "titulo": "Cartão português, Revolut, Pix ou dinheiro vivo: qual a melhor forma de pagar nas férias no Brasil",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://dnbrasil.dn.pt/carto-portugus-revolut-pix-ou-dinheiro-vivo-qual-a-melhor-forma-de-pagar-nas-frias-no-brasil"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 700,
-   "antigas": 666,
+   "recebidas": 490,
+   "antigas": 456,
    "sem_categoria": 0,
    "aceites": 34,
-   "mais_recente": "2026-12-14T19:57+00:00"
+   "mais_recente": "2026-12-15T08:23+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 700,
-   "antigas": 637,
-   "sem_categoria": 10,
-   "aceites": 53,
-   "mais_recente": "2026-12-14T20:43+00:00",
+   "recebidas": 490,
+   "antigas": 413,
+   "sem_categoria": 17,
+   "aceites": 60,
+   "mais_recente": "2026-12-15T08:48+00:00",
    "motivos": {
-    "outro país": 10
+    "outro país": 17
    },
    "exemplos_fora": [
     {
-     "titulo": "EDP assina acordo para aquisição de empresa brasileira",
-     "motivo": "outro país: brasileira",
-     "link": "https://www.noticiasaominuto.com/economia/3099536/edp-assina-acordo-para-aquisicao-de-empresa-brasileira#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+     "titulo": "Bolsa de Tóquio fecha com Nikkei em queda seguindo tendência asiática",
+     "motivo": "outro país: toquio",
+     "link": "https://www.noticiasaominuto.com/economia/3099702/bolsa-de-toquio-fecha-com-nikkei-em-queda-seguindo-tendencia-asiatica#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     },
     {
-     "titulo": "Afreximbank concede 5 milhões de euros a PME de Cabo Verde",
-     "motivo": "outro país: cabo verde",
-     "link": "https://www.noticiasaominuto.com/economia/3099535/afreximbank-concede-5-milhoes-de-euros-a-pme-de-cabo-verde#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Bolsa de Nova Iorque negoceia a subir no início da sessão",
-     "motivo": "outro país: nova iorque",
-     "link": "https://www.noticiasaominuto.com/economia/3099329/bolsa-de-nova-iorque-negoceia-a-subir-no-inicio-da-sessao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Moçambique concede incentivo ao caju para garantir abastecimento",
+     "titulo": "Banco de Moçambique retira dinheiro de circulação no 2.º mês consecutivo",
      "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3099328/mocambique-concede-incentivo-ao-caju-para-garantir-abastecimento#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+     "link": "https://www.noticiasaominuto.com/economia/3099683/banco-de-mocambique-retira-dinheiro-de-circulacao-pelo-segundo-mes-consecutivo#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     },
     {
-     "titulo": "Moçambique espera megaprojeto de gás da Exxon em janeiro",
+     "titulo": "Moçambique captou 2.458 milhões em investimento estrangeiro em nove meses",
      "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3099162/mocambique-espera-megaprojeto-de-gas-da-exxon-em-janeiro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+     "link": "https://www.noticiasaominuto.com/economia/3099670/mocambique-captou-2458-me-em-investimento-estrangeiro-em-nove-meses#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "EUA e Índia fecham acordo para duplicar trocas comerciais até 2030",
+     "motivo": "outro país: eua",
+     "link": "https://www.noticiasaominuto.com/economia/3099654/eua-e-india-fecham-acordo-para-duplicar-trocas-comerciais-ate-2030#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Crescimento da produção industrial chinesa abranda para 4,6%",
+     "motivo": "outro país: chinesa",
+     "link": "https://www.noticiasaominuto.com/economia/3099648/crescimento-da-producao-industrial-chinesa-abranda-para-4-6-em-novembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -303,44 +345,41 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 25,
-   "aceites": 25,
-   "mais_recente": "2026-12-14T20:44+00:00",
+   "sem_categoria": 32,
+   "aceites": 18,
+   "mais_recente": "2026-12-15T08:50+00:00",
    "motivos": {
-    "outro país": 16,
-    "sem palavras de nenhuma categoria": 9
+    "sem palavras de nenhuma categoria": 10,
+    "outro país": 21,
+    "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "\"O argumento de que não havia democracias na fila da frente na foto do G20 tem um pé de barro: Macron estava lá\"",
-     "motivo": "outro país: macron",
-     "link": "https://cnnportugal.iol.pt/videos/o-argumento-de-que-nao-havia-democracias-na-fila-da-frente-na-foto-do-g20-tem-um-pe-de-barro-macron-estava-la/6b20430e0cf294b9345eddb0"
-    },
-    {
-     "titulo": "Trump sugeriu o nome da filha para embaixadora dos EUA na ONU. Ivanka diz que não quer",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/ivanka-trump/donald-trump/trump-sugeriu-o-nome-da-filha-para-embaixadora-dos-eua-na-onu-ivanka-diz-que-nao-quer/20261214/6b2053680cf29f111c0f6d6a"
-    },
-    {
-     "titulo": "Xi Jinping \"não pode deixar de estar em destaque\" no G20",
-     "motivo": "outro país: xi jinping",
-     "link": "https://cnnportugal.iol.pt/videos/xi-jinping-nao-pode-deixar-de-estar-em-destaque-no-g20/6b202b420cf294b9345edd7b"
-    },
-    {
-     "titulo": "Este detalhe \"mostra como Trump fez do G20 uma cimeira sua, desrespeitando o protocolo\"",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/este-detalhe-mostra-como-trump-fez-do-g20-uma-cimeira-sua-desrespeitando-o-protocolo/6b20428f0cf22114c912b0ef"
-    },
-    {
-     "titulo": "\"Uma brincadeira\" ou \"temos razões para acreditar que é verdade\": fuga de dados de 11 milhões de portugueses é mesmo real?",
+     "titulo": "Casos de gripe estão a aumentar na Europa: como proteger a família neste Natal",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/fuga-de-dados/11-milhoes-portugueses/uma-brincadeira-ou-temos-razoes-para-acreditar-que-e-verdade-fuga-de-dados-de-11-milhoes-de-portugueses-e-mesmo-real/20261214/6b203d160cf29f111c0f6d47"
+     "link": "https://cnnportugal.iol.pt/casos-de-gripe/aumento-da-gripe/casos-de-gripe-estao-a-aumentar-na-europa-como-proteger-a-familia-neste-natal/20261215/6b20ff510cf294b9345ede1f"
+    },
+    {
+     "titulo": "Gigante energética australiana vítima de ataque informático",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/origin-australia/ataque-informatico/gigante-energetica-australiana-vitima-de-ataque-informatico/20261215/6b20fd6a0cf2c0fc744b9c4c"
+    },
+    {
+     "titulo": "CEO da Anthropic não tem \"compaixão pela humanidade\". \"Devia ser substituído imediatamente\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/ceo-da-anthropic-nao-tem-compaixao-pela-humanidade-devia-ser-substituido-imediatamente/6b20f5f70cf22114c912b14d"
+    },
+    {
+     "titulo": "\"Mesmo líderes que sempre tentaram ter proximidade a Trump, neste momento, afastam-se\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/mesmo-lideres-que-sempre-tentaram-ter-proximidade-a-trump-neste-momento-afastam-se/6b20ec620cf22114c912b14a"
+    },
+    {
+     "titulo": "Colisão entre dois aviões no aeroporto Internacional John F. Kennedy, em Nova Iorque, faz três feridos",
+     "motivo": "outro país: nova iorque",
+     "link": "https://cnnportugal.iol.pt/colisao-avioes/aeroporto-jfk/colisao-entre-dois-avioes-no-aeroporto-internacional-john-f-kennedy-em-nova-iorque-faz-tres-feridos/20261215/6b20ef080cf294b9345ede0c"
     }
    ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
