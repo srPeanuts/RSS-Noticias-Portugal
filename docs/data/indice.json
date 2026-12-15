@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T10:01+00:00",
+ "atualizado": "2026-12-15T11:01+00:00",
  "hoje": "2026-12-15",
  "dias": [
   "2026-11-15",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 15,
+  "https://www.dn.pt/feed": 22,
   "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -137,23 +137,23 @@
    "aceites": 13,
    "mais_recente": "2026-12-15T07:11+00:00",
    "motivos": {
-    "endereço": 1
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
      "titulo": "Estádio de Alvalade fora do Mundial? Governo reconhece pressões e diz que está a acompanhar de perto",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.rtp.pt/noticias/desporto/estadio-de-alvalade-fora-do-mundial-governo-reconhece-pressoes-e-diz-que-esta-a-acompanhar-de-perto_v1785421"
+     "motivo": "secção do jornal: desporto",
+     "link": "https://www.rtp.pt/noticias/politica-com-assinatura/estadio-de-alvalade-fora-do-mundial-governo-reconhece-pressoes-e-diz-que-esta-a-acompanhar-de-perto_v1785421"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 3,
+   "antigas": 4,
    "sem_categoria": 19,
-   "aceites": 28,
-   "mais_recente": "2026-12-15T09:38+00:00",
+   "aceites": 27,
+   "mais_recente": "2026-12-15T10:27+00:00",
    "motivos": {
     "outro país": 19
    },
@@ -188,10 +188,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 12,
+   "antigas": 9,
    "sem_categoria": 0,
-   "aceites": 38,
-   "mais_recente": "2026-12-15T09:37+00:00"
+   "aceites": 41,
+   "mais_recente": "2026-12-15T10:50+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -205,15 +205,20 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 13,
-   "mais_recente": "2026-12-15T09:48+00:00",
+   "sem_categoria": 5,
+   "aceites": 15,
+   "mais_recente": "2026-12-15T10:45+00:00",
    "motivos": {
+    "outro país": 2,
     "secção do jornal": 2,
-    "outro país": 4,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Confiança dos investidores na Alemanha cai mais do que o esperado. Euribor a três meses em novo máximo",
+     "motivo": "outro país: alemanha",
+     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-no-vermelho-com-investidores-de-olho-em-subidas-dos-juros"
+    },
     {
      "titulo": "Aviões colidem na pista do Aeroporto John F. Kennedy em Nova Iorque",
      "motivo": "secção do jornal: tv",
@@ -233,11 +238,6 @@
      "titulo": "Cartoon SA 15-12-2026",
      "motivo": "endereço: /cartoon",
      "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-15-12-2026"
-    },
-    {
-     "titulo": "Xi diz a Macron que China e UE devem fazer \"escolha certa\" sobre relações",
-     "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/xi-diz-a-macron-que-china-e-ue-devem-fazer-escolha-certa-sobre-relacoes"
     }
    ]
   },
@@ -245,39 +245,49 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-15T09:54+00:00",
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-12-15T10:44+00:00",
    "motivos": {
-    "outro país": 1,
-    "secção do jornal": 1
+    "outro país": 1
    },
    "exemplos_fora": [
     {
      "titulo": "Pressão orçamental e economia fraca afastam Brasil do grau de investimento, dizem agências",
      "motivo": "outro país: brasil",
      "link": "https://jornaleconomico.sapo.pt/noticias/pressao-orcamental-e-economia-fraca-afastam-brasil-do-grau-de-investimento-dizem-agencias/"
-    },
-    {
-     "titulo": "Brasil converge com China na oposição à agenda comercial dos EUA no G20",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/brasil-converge-com-china-na-oposicao-a-agenda-comercial-dos-eua-no-g20/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 15,
+   "recebidas": 22,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 8,
-   "mais_recente": "2026-12-15T09:31+00:00",
+   "sem_categoria": 10,
+   "aceites": 12,
+   "mais_recente": "2026-12-15T10:40+00:00",
    "motivos": {
-    "secção do jornal": 4,
-    "sem palavras de nenhuma categoria": 2,
-    "outro país": 1
+    "outro país": 2,
+    "endereço": 1,
+    "secção do jornal": 5,
+    "sem palavras de nenhuma categoria": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "EUA e Índia assinam acordo comercial e querem duplicar trocas até 2030",
+     "motivo": "outro país: eua",
+     "link": "https://www.dn.pt/internacional/eua-e-ndia-assinam-acordo-comercial-e-querem-duplicar-trocas-at-2030"
+    },
+    {
+     "titulo": "Delegados escreveram no relatório que ouviram Villas-Boas a insultar jogadores do Estrela da Amadora",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/delegados-escreveram-no-relatrio-que-ouviram-villas-boas-a-insultar-jogadores-do-estrela-da-amadora"
+    },
+    {
+     "titulo": "Venezuela começa a libertar presos políticos após \"maior indulto da história\", que abrange mais de mil pessoas",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/venezuela-comea-a-libertar-presos-polticos-aps-maior-indulto-da-histria-que-abrange-mais-de-mil-pessoas"
+    },
     {
      "titulo": "Centro europeu avisa que casos de gripe estão a aumentar e alerta para a adoção de medidas preventivas",
      "motivo": "secção do jornal: internacional",
@@ -287,43 +297,33 @@
      "titulo": "Revista de imprensa. Luís Neves declara dois novos imóveis e faltam educadores de infância",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://www.dn.pt/media-geral/revista-de-imprensa-lus-neves-declara-dois-novos-imveis-e-faltam-educadores-de-infncia"
-    },
-    {
-     "titulo": "Dois aviões colidem na pista do aeroporto internacional JFK, em Nova Iorque",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/dois-avies-colidem-na-pista-do-aeroporto-internacional-jfk-em-nova-iorque"
-    },
-    {
-     "titulo": "Milhares de desalojados enfrentam frio intenso após sismo na China",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/milhares-de-desalojados-enfrentam-frio-intenso-aps-sismo-na-china"
-    },
-    {
-     "titulo": "Rússia e Ucrânia preparam troca de mais de 3.400 prisioneiros",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/rssia-e-ucrnia-preparam-troca-de-mais-de-3400-prisioneiros"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 456,
+   "antigas": 457,
    "sem_categoria": 0,
-   "aceites": 34,
+   "aceites": 33,
    "mais_recente": "2026-12-15T08:23+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 411,
-   "sem_categoria": 18,
-   "aceites": 61,
-   "mais_recente": "2026-12-15T09:48+00:00",
+   "antigas": 405,
+   "sem_categoria": 19,
+   "aceites": 66,
+   "mais_recente": "2026-12-15T10:46+00:00",
    "motivos": {
-    "outro país": 18
+    "outro país": 19
    },
    "exemplos_fora": [
+    {
+     "titulo": "Bolsas europeias em baixa a seguir tendência de Nova Iorque e Ásia",
+     "motivo": "outro país: asia",
+     "link": "https://www.noticiasaominuto.com/economia/3099768/bolsas-europeias-em-baixa-a-seguir-tendencia-de-nova-iorque-e-asia#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Inflação em Espanha nos 4% em novembro",
      "motivo": "outro país: espanha",
@@ -343,11 +343,6 @@
      "titulo": "Moçambique captou 2.458 milhões em investimento estrangeiro em nove meses",
      "motivo": "outro país: mocambique",
      "link": "https://www.noticiasaominuto.com/economia/3099670/mocambique-captou-2458-me-em-investimento-estrangeiro-em-nove-meses#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "EUA e Índia fecham acordo para duplicar trocas comerciais até 2030",
-     "motivo": "outro país: eua",
-     "link": "https://www.noticiasaominuto.com/economia/3099654/eua-e-india-fecham-acordo-para-duplicar-trocas-comerciais-ate-2030#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -355,39 +350,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 37,
-   "aceites": 13,
-   "mais_recente": "2026-12-15T09:40+00:00",
+   "sem_categoria": 34,
+   "aceites": 16,
+   "mais_recente": "2026-12-15T10:52+00:00",
    "motivos": {
-    "outro país": 25,
-    "sem palavras de nenhuma categoria": 11,
-    "título": 1
+    "sem palavras de nenhuma categoria": 9,
+    "outro país": 25
    },
    "exemplos_fora": [
     {
-     "titulo": "Europa prepara-se para a ameaça dos mísseis russos: Alemanha quer instalar radares na fronteira da NATO",
-     "motivo": "outro país: alemanha",
-     "link": "https://cnnportugal.iol.pt/radares-antimisseis/russia/europa-prepara-se-para-a-ameaca-dos-misseis-russos-alemanha-quer-instalar-radares-na-fronteira-da-nato/20261215/6b1be9ac0cf22114c912ac5a"
-    },
-    {
-     "titulo": "\"As lideranças que confrontaram Putin estão em fim de ciclo\"",
-     "motivo": "outro país: putin",
-     "link": "https://cnnportugal.iol.pt/videos/as-liderancas-que-confrontaram-putin-estao-em-fim-de-ciclo/6b2107180cf294b9345ede7d"
-    },
-    {
-     "titulo": "\"Há dois anos\" que cimeiras como a do G20 \"são um tipo de dança à volta de Trump\"",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/ha-dois-anos-que-cimeiras-como-a-do-g20-sao-um-tipo-de-danca-a-volta-de-trump/6b20fd860cf2c0fc744b9c4d"
-    },
-    {
-     "titulo": "\"A Europa tem sido subestimada pela Rússia\"",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/a-europa-tem-sido-subestimada-pela-russia/6b2108090cf2c0fc744b9c92"
-    },
-    {
-     "titulo": "Familiares, funcionários, fundações e jornalistas na generosa lista: revelado o surpreendente testamento de Warren Buffett",
+     "titulo": "Os nomes de bebé mais escolhidos em Portugal em 2026. Há mudanças entre os favoritos",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/testamento-de-warren-buffett/fortuna-de-warren-buffett/familiares-funcionarios-fundacoes-e-jornalistas-na-generosa-lista-revelado-o-surpreendente-testamento-de-warren-buffett/20261215/6b2106bb0cf2c0fc744b9c90"
+     "link": "https://cnnportugal.iol.pt/nomes-de-bebe/registos-irn/os-nomes-de-bebe-mais-escolhidos-em-portugal-em-2026-ha-mudancas-entre-os-favoritos/20261215/6b21160d0cf294b9345ede9c"
+    },
+    {
+     "titulo": "\"A Europa foi ontem avisada que não tem muito tempo para remendar as relações com Pequim\"",
+     "motivo": "outro país: pequim",
+     "link": "https://cnnportugal.iol.pt/videos/a-europa-foi-ontem-avisada-que-nao-tem-muito-tempo-para-remendar-as-relacoes-com-pequim/6b2114ee0cf294b9345ede98"
+    },
+    {
+     "titulo": "No palco dos líderes mundiais falou-se numa \"catástrofe\" nos próximos meses: este foi o aviso feito por causa da IA",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/no-palco-dos-lideres-mundiais-falou-se-numa-catastrofe-nos-proximos-meses-este-foi-o-aviso-feito-por-causa-da-ia/6b2116ad0cf29f111c0f6e19"
+    },
+    {
+     "titulo": "\"Acabámos de ouvir Putin a falar sobre paz, mas o golpe mais duro para a paz resultou da escolha da Rússia\"",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/videos/acabamos-de-ouvir-putin-a-falar-sobre-paz-mas-o-golpe-mais-duro-para-a-paz-resultou-da-escolha-da-russia/6b2110020cf2c0fc744b9c9e"
+    },
+    {
+     "titulo": "Anos depois, a UE falou diretamente com Putin. Este foi o pedido feito",
+     "motivo": "outro país: putin",
+     "link": "https://cnnportugal.iol.pt/videos/anos-depois-a-ue-falou-diretamente-com-putin-este-foi-o-pedido-feito/6b2111ad0cf294b9345ede91"
     }
    ]
   }
