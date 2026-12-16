@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T09:01+00:00",
+ "atualizado": "2026-12-16T10:01+00:00",
  "hoje": "2026-12-16",
  "dias": [
   "2026-11-16",
@@ -43,9 +43,9 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 8,
-  "https://www.noticiasaominuto.com/rss/politica": 700,
-  "https://www.noticiasaominuto.com/rss/economia": 700,
+  "https://www.dn.pt/feed": 13,
+  "https://www.noticiasaominuto.com/rss/politica": 490,
+  "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
  "diagnostico": {
@@ -53,14 +53,19 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-16T08:03+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-16T09:45+00:00",
    "motivos": {
-    "outro país": 1,
-    "secção do jornal": 1
+    "secção do jornal": 2,
+    "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Como é que te lembraste disso? RAP fala, fala, fala do sketch que um produtor considerou lixo",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/16/culturaipsilon/podcast/lembraste-rap-fala-fala-fala-sketch-produtor-considerou-lixo-2198336"
+    },
     {
      "titulo": "Pelo menos 18 mortos após explosão em mina de carvão na Índia, a mais mortal dos últimos 20 anos",
      "motivo": "outro país: india",
@@ -79,13 +84,18 @@
    "antigas": 0,
    "sem_categoria": 16,
    "aceites": 34,
-   "mais_recente": "2026-12-16T08:00+00:00",
+   "mais_recente": "2026-12-16T09:11+00:00",
    "motivos": {
     "secção do jornal": 10,
     "sem palavras de nenhuma categoria": 4,
     "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Jensen Huang admite novas relações extraconjugais com mulheres estrangeiras",
+     "motivo": "secção do jornal: estados unidos",
+     "link": "https://expresso.pt/eua/2026-12-16-jensen-huang-admite-novas-relacoes-extraconjugais-com-mulheres-estrangeiras-9302c09a"
+    },
     {
      "titulo": "Palavras Cruzadas nº 1623",
      "motivo": "secção do jornal: palavras cruzadas",
@@ -105,25 +115,26 @@
      "titulo": "Manuel Moura dos Santos: “Gosto de comida portuguesa! Sou pouco dado a modernices. Embora reconheça que fui infetado pela moda do sushi”",
      "motivo": "secção do jornal: boa cama boa mesa",
      "link": "https://expresso.pt/podcasts/boa-cama-boa-mesa-sem-cerimonia/2026-12-16-manuel-moura-dos-santos-gosto-de-comida-portuguesa-sou-pouco-dado-a-modernices.-embora-reconheca-que-fui-infetado-pela-moda-do-sushi-a7b742ec"
-    },
-    {
-     "titulo": "Jantar privado entre Trump e Xi produziu resultados “pouco substantivos”",
-     "motivo": "secção do jornal: estados unidos",
-     "link": "https://expresso.pt/eua/2026-12-16-jantar-privado-entre-trump-e-xi-produziu-resultados-pouco-substantivos-03c60779"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 33,
-   "sem_categoria": 1,
+   "antigas": 32,
+   "sem_categoria": 2,
    "aceites": 16,
-   "mais_recente": "2026-12-16T08:52+00:00",
+   "mais_recente": "2026-12-16T09:29+00:00",
    "motivos": {
+    "outro país": 1,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Cimeira do G20. Guerra na Ucrânia afasta Washington dos aliados",
+     "motivo": "outro país: washington",
+     "link": "https://www.rtp.pt/noticias/guerra-na-ucrania/cimeira-do-g20-guerra-na-ucrania-afasta-washington-dos-aliados_n1785801"
+    },
     {
      "titulo": "Estádio de Alvalade fora do Mundial? Governo reconhece pressões e diz que está a acompanhar de perto",
      "motivo": "endereço: /desporto/",
@@ -135,13 +146,18 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 23,
-   "aceites": 27,
-   "mais_recente": "2026-12-16T08:22+00:00",
+   "sem_categoria": 22,
+   "aceites": 28,
+   "mais_recente": "2026-12-16T09:56+00:00",
    "motivos": {
-    "outro país": 23
+    "outro país": 22
    },
    "exemplos_fora": [
+    {
+     "titulo": "Presidente de Timor-Leste promulga Orçamento do Estado para 2027",
+     "motivo": "outro país: timor",
+     "link": "https://www.rtp.pt/noticias/economia/presidente-de-timor-leste-promulga-orcamento-do-estado-para-2027_n1785813"
+    },
     {
      "titulo": "Produção de ouro em Moçambique recuou 17% até setembro",
      "motivo": "outro país: mocambique",
@@ -161,11 +177,6 @@
      "titulo": "Centrais a gás para centros de dados nos EUA poderão poluir mais do que a Alemanha",
      "motivo": "outro país: eua",
      "link": "https://www.rtp.pt/noticias/economia/centrais-a-gas-para-centros-de-dados-nos-eua-poderao-poluir-mais-do-que-a-alemanha_n1785770"
-    },
-    {
-     "titulo": "Eletricidade e gás natural mais caros em 2027. Médio Oriente pesa na decisão da ERSE",
-     "motivo": "outro país: medio oriente",
-     "link": "https://www.rtp.pt/noticias/economia/eletricidade-e-gas-natural-mais-caros-em-2027-medio-oriente-pesa-na-decisao-da-erse_n1785775"
     }
    ]
   },
@@ -189,19 +200,18 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 14,
-   "mais_recente": "2026-12-16T08:30+00:00",
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-16T09:48+00:00",
    "motivos": {
-    "outro país": 4,
-    "endereço": 1,
-    "secção do jornal": 1
+    "outro país": 2,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Ouro recua com inflação persistente nos EUA. Petróleo estável",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-sem-tendencia-definida-com-politica-monetaria-e-tecnologicas-a-centrar-atencoes"
+     "titulo": "Fome de escala leva indústria agroalimentar a Espanha. \"É inevitável evoluir da relação comercial\"",
+     "motivo": "outro país: espanha",
+     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/fome-de-escala-leva-industria-agroalimentar-a-espanha-e-inevitavel-evoluir-da-relacao-comercial"
     },
     {
      "titulo": "Cartoon SA 16-12-2026",
@@ -212,16 +222,6 @@
      "titulo": "China e EUA acordam cooperação no setor dos semicondutores",
      "motivo": "outro país: eua",
      "link": "https://www.jornaldenegocios.pt/economia/detalhe/china-e-eua-acordam-cooperacao-no-setor-dos-semicondutores"
-    },
-    {
-     "titulo": "UE e Índia assinam acordo histórico e 4 outras coisas que precisa de saber para começar o dia",
-     "motivo": "outro país: india",
-     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/ue-e-india-assinam-acordo-historico-e-4-outras-coisas-que-precisa-de-saber-para-comecar-o-dia"
-    },
-    {
-     "titulo": "Trump diz que Zelensky deve ir a eleições. Líder ucraniano admite abandonar cargo",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/trump-diz-que-zelensky-deve-ir-a-eleicoes-lider-ucraniano-admite-abandonar-cargo"
     }
    ]
   },
@@ -229,38 +229,63 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-16T08:51+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-16T09:48+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 1
+    "outro país": 1,
+    "secção do jornal": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Ciberataques podem bloquear acesso a contas bancárias, alerta PM britânico",
+     "motivo": "outro país: britanico",
+     "link": "https://jornaleconomico.sapo.pt/noticias/ciberataques-podem-bloquear-acesso-a-contas-bancarias-alerta-pm-britanico/"
+    },
+    {
+     "titulo": "Jensen Huang admite outras relações com mulheres estrangeiras",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/jensen-huang-admite-outras-relacoes-com-mulheres-estrangeiras/"
+    },
+    {
+     "titulo": "Elon Musk celebra aprovação do sistema de condução assistida da Tesla na UE",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/elon-musk-celebra-aprovacao-do-sistema-de-conducao-assistida-da-tesla-na-ue/"
+    },
     {
      "titulo": "Lula nega ter ignorado Trump e critica norte-americano por não reconhecer a sua vitória eleitoral",
      "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/lula-nega-ter-ignorado-trump-e-critica-norte-americano-por-nao-reconhecer-a-sua-vitoria-eleitoral/"
-    },
-    {
-     "titulo": "China e EUA acordam cooperação no setor dos semicondutores",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/china-e-eua-acordam-cooperacao-no-setor-dos-semicondutores/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 8,
+   "recebidas": 13,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 5,
-   "mais_recente": "2026-12-16T08:40+00:00",
+   "sem_categoria": 6,
+   "aceites": 7,
+   "mais_recente": "2026-12-16T09:13+00:00",
    "motivos": {
-    "secção do jornal": 2,
+    "secção do jornal": 5,
     "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Cuba anuncia indulto a mais de 700 presos após acordo com o Vaticano",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/cuba-anuncia-indulto-a-mais-de-700-presos-aps-acordo-com-o-vaticano"
+    },
+    {
+     "titulo": "Eisenkot condena ataques \"graves e racistas\" contra árabes em Jerusalém",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/eisenkot-condena-ataques-graves-e-racistas-contra-rabes-em-jerusalm"
+    },
+    {
+     "titulo": "Explosão em mina de carvão na Índia faz pelo menos 18 mortos",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/exploso-em-mina-de-carvo-na-ndia-faz-pelo-menos-18-mortos"
+    },
     {
      "titulo": "Zelensky disponível para deixar a presidência e não procurar a reeleição se a Rússia acabar com a guerra",
      "motivo": "secção do jornal: internacional",
@@ -270,33 +295,33 @@
      "titulo": "Lula acusa Trump de \"erro político\" por recusar reconhecer vitória eleitoral e dar refúgio a opositores",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/lula-acusa-trump-de-erro-poltico-por-recusar-reconhecer-vitria-eleitoral-e-dar-refgio-a-opositores"
-    },
-    {
-     "titulo": "China e EUA acordam cooperação no setor dos semicondutores",
-     "motivo": "outro país: eua",
-     "link": "https://www.dn.pt/internacional/china-e-eua-acordam-cooperao-no-setor-dos-semicondutores"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 700,
-   "antigas": 651,
+   "recebidas": 490,
+   "antigas": 440,
    "sem_categoria": 0,
-   "aceites": 49,
-   "mais_recente": "2026-12-16T08:55+00:00"
+   "aceites": 50,
+   "mais_recente": "2026-12-16T09:47+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 700,
-   "antigas": 585,
-   "sem_categoria": 22,
-   "aceites": 93,
-   "mais_recente": "2026-12-16T08:39+00:00",
+   "recebidas": 490,
+   "antigas": 370,
+   "sem_categoria": 23,
+   "aceites": 97,
+   "mais_recente": "2026-12-16T09:49+00:00",
    "motivos": {
-    "outro país": 22
+    "outro país": 23
    },
    "exemplos_fora": [
+    {
+     "titulo": "Bolsa de Tóquio fecha com Nikkei a perder 0,28%",
+     "motivo": "outro país: toquio",
+     "link": "https://www.noticiasaominuto.com/economia/3100359/bolsa-de-toquio-fecha-com-nikkei-a-perder-0-28#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Produção de ouro em Moçambique recuou 17% até setembro",
      "motivo": "outro país: mocambique",
@@ -316,11 +341,6 @@
      "titulo": "China e EUA acordam cooperação no setor dos semicondutores",
      "motivo": "outro país: eua",
      "link": "https://www.noticiasaominuto.com/mundo/3100329/china-e-eua-acordam-cooperacao-no-setor-dos-semicondutores#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Desemprego urbano na China mantém-se estável em novembro",
-     "motivo": "outro país: china",
-     "link": "https://www.noticiasaominuto.com/economia/3100317/desemprego-urbano-na-china-mantem-se-estavel-em-novembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -328,12 +348,12 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 35,
-   "aceites": 15,
-   "mais_recente": "2026-12-16T08:53+00:00",
+   "sem_categoria": 33,
+   "aceites": 17,
+   "mais_recente": "2026-12-16T09:10+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 17,
-    "outro país": 18
+    "sem palavras de nenhuma categoria": 16,
+    "outro país": 17
    },
    "exemplos_fora": [
     {
