@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T10:01+00:00",
+ "atualizado": "2026-12-16T11:01+00:00",
  "hoje": "2026-12-16",
  "dias": [
   "2026-11-16",
@@ -43,9 +43,9 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 13,
-  "https://www.noticiasaominuto.com/rss/politica": 490,
-  "https://www.noticiasaominuto.com/rss/economia": 490,
+  "https://www.dn.pt/feed": 11,
+  "https://www.noticiasaominuto.com/rss/politica": 700,
+  "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
  "diagnostico": {
@@ -121,10 +121,10 @@
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 32,
+   "antigas": 31,
    "sem_categoria": 2,
-   "aceites": 16,
-   "mais_recente": "2026-12-16T09:29+00:00",
+   "aceites": 17,
+   "mais_recente": "2026-12-16T10:45+00:00",
    "motivos": {
     "outro país": 1,
     "endereço": 1
@@ -186,7 +186,7 @@
    "antigas": 0,
    "sem_categoria": 0,
    "aceites": 50,
-   "mais_recente": "2026-12-16T08:14+00:00"
+   "mais_recente": "2026-12-16T10:52+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -200,11 +200,11 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-16T09:48+00:00",
+   "sem_categoria": 2,
+   "aceites": 18,
+   "mais_recente": "2026-12-16T10:34+00:00",
    "motivos": {
-    "outro país": 2,
+    "outro país": 1,
     "endereço": 1
    },
    "exemplos_fora": [
@@ -217,11 +217,6 @@
      "titulo": "Cartoon SA 16-12-2026",
      "motivo": "endereço: /cartoon",
      "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-16-12-2026"
-    },
-    {
-     "titulo": "China e EUA acordam cooperação no setor dos semicondutores",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/china-e-eua-acordam-cooperacao-no-setor-dos-semicondutores"
     }
    ]
   },
@@ -229,58 +224,42 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-16T09:48+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-16T11:00+00:00",
    "motivos": {
-    "outro país": 1,
     "secção do jornal": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Ciberataques podem bloquear acesso a contas bancárias, alerta PM britânico",
-     "motivo": "outro país: britanico",
-     "link": "https://jornaleconomico.sapo.pt/noticias/ciberataques-podem-bloquear-acesso-a-contas-bancarias-alerta-pm-britanico/"
+     "titulo": "Cerco aperta-se em torno de Jensen Huang, CEO da Nvidia",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/cerco-aperta-se-em-torno-de-jensen-huang-ceo-da-nvidia/"
     },
     {
-     "titulo": "Jensen Huang admite outras relações com mulheres estrangeiras",
+     "titulo": "Donald Trump e Xi Jinping tentam abordagem conjunta ao desenvolvimento da IA",
      "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/jensen-huang-admite-outras-relacoes-com-mulheres-estrangeiras/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/donald-trump-e-xi-jinping-tentam-abordagem-conjunta-ao-desenvolvimento-da-ia/"
     },
     {
-     "titulo": "Elon Musk celebra aprovação do sistema de condução assistida da Tesla na UE",
+     "titulo": "Novo governo de Israel à procura de reconhecimento internacional",
      "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/elon-musk-celebra-aprovacao-do-sistema-de-conducao-assistida-da-tesla-na-ue/"
-    },
-    {
-     "titulo": "Lula nega ter ignorado Trump e critica norte-americano por não reconhecer a sua vitória eleitoral",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/lula-nega-ter-ignorado-trump-e-critica-norte-americano-por-nao-reconhecer-a-sua-vitoria-eleitoral/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/novo-governo-de-israel-a-procura-de-reconhecimento-internacional/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 13,
+   "recebidas": 11,
    "antigas": 0,
-   "sem_categoria": 6,
+   "sem_categoria": 4,
    "aceites": 7,
-   "mais_recente": "2026-12-16T09:13+00:00",
+   "mais_recente": "2026-12-16T09:04+00:00",
    "motivos": {
-    "secção do jornal": 5,
+    "secção do jornal": 3,
     "outro país": 1
    },
    "exemplos_fora": [
-    {
-     "titulo": "Cuba anuncia indulto a mais de 700 presos após acordo com o Vaticano",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/cuba-anuncia-indulto-a-mais-de-700-presos-aps-acordo-com-o-vaticano"
-    },
-    {
-     "titulo": "Eisenkot condena ataques \"graves e racistas\" contra árabes em Jerusalém",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/eisenkot-condena-ataques-graves-e-racistas-contra-rabes-em-jerusalm"
-    },
     {
      "titulo": "Explosão em mina de carvão na Índia faz pelo menos 18 mortos",
      "motivo": "secção do jornal: internacional",
@@ -295,28 +274,43 @@
      "titulo": "Lula acusa Trump de \"erro político\" por recusar reconhecer vitória eleitoral e dar refúgio a opositores",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/lula-acusa-trump-de-erro-poltico-por-recusar-reconhecer-vitria-eleitoral-e-dar-refgio-a-opositores"
+    },
+    {
+     "titulo": "China e EUA acordam cooperação no setor dos semicondutores",
+     "motivo": "outro país: eua",
+     "link": "https://www.dn.pt/internacional/china-e-eua-acordam-cooperao-no-setor-dos-semicondutores"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 440,
+   "recebidas": 700,
+   "antigas": 649,
    "sem_categoria": 0,
-   "aceites": 50,
-   "mais_recente": "2026-12-16T09:47+00:00"
+   "aceites": 51,
+   "mais_recente": "2026-12-16T10:20+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 370,
-   "sem_categoria": 23,
+   "recebidas": 700,
+   "antigas": 578,
+   "sem_categoria": 25,
    "aceites": 97,
-   "mais_recente": "2026-12-16T09:49+00:00",
+   "mais_recente": "2026-12-16T10:45+00:00",
    "motivos": {
-    "outro país": 23
+    "outro país": 25
    },
    "exemplos_fora": [
+    {
+     "titulo": "Moçambique lança 37,3 milhões de euros para campanha agrícola",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3100451/mocambique-lanca-37-3-milhoes-de-euros-para-campanha-agricola#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Bolsas europeias em baixa a seguir tendência de Nova Iorque",
+     "motivo": "outro país: nova iorque",
+     "link": "https://www.noticiasaominuto.com/economia/3100420/bolsas-europeias-em-baixa-a-seguir-tendencia-de-nova-iorque-e-pendentes-do-bce#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Bolsa de Tóquio fecha com Nikkei a perder 0,28%",
      "motivo": "outro país: toquio",
@@ -331,16 +325,6 @@
      "titulo": "Estado moçambicano já recebeu quase 285 milhões com exploração de gás",
      "motivo": "outro país: mocambicano",
      "link": "https://www.noticiasaominuto.com/economia/3100340/estado-mocambicano-ja-recebeu-quase-285-me-com-exploracao-de-gas-desde-2022#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Aconselhamento personalizado sobe 66% dos lucros agrícolas em Moçambique",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3100339/aconselhamento-personalizado-aumenta-66-dos-lucros-agricolas-em-mocambique-estudo#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "China e EUA acordam cooperação no setor dos semicondutores",
-     "motivo": "outro país: eua",
-     "link": "https://www.noticiasaominuto.com/mundo/3100329/china-e-eua-acordam-cooperacao-no-setor-dos-semicondutores#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -350,36 +334,37 @@
    "antigas": 0,
    "sem_categoria": 33,
    "aceites": 17,
-   "mais_recente": "2026-12-16T09:10+00:00",
+   "mais_recente": "2026-12-16T10:45+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 16,
-    "outro país": 17
+    "outro país": 17,
+    "sem palavras de nenhuma categoria": 15,
+    "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Pescadores portugueses vão poder capturar mais 8.400 toneladas em 2027",
+     "titulo": "Anthropic, OpenAI e Meta: gigantes da IA desmantelam esquema russo de recrutamento enganoso de estrangeiros",
+     "motivo": "outro país: russo",
+     "link": "https://cnnportugal.iol.pt/guerra-na-ucrania/russia/anthropic-openai-e-meta-gigantes-da-ia-desmantelam-esquema-russo-de-recrutamento-enganoso-de-estrangeiros/20261216/6b226bc10cf22114c912b458"
+    },
+    {
+     "titulo": "Ciberataques podem impedir levantamentos de dinheiro e compras. Europa está em alerta",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/pescadores/acordo-ue-pescas/pescadores-portugueses-vao-poder-capturar-mais-8-400-toneladas-em-2027/20261216/6b2251a00cf22114c912b40f"
+     "link": "https://cnnportugal.iol.pt/videos/ciberataques-podem-impedir-levantamentos-de-dinheiro-e-compras-europa-esta-em-alerta/6b225e450cf294b9345ee123"
     },
     {
-     "titulo": "Jensen Huang admite ter mantido relações com mais mulheres estrangeiras",
+     "titulo": "Reino Unido alerta para risco de ciberataque que pode deixar população sem acesso às contas bancárias",
+     "motivo": "outro país: reino unido",
+     "link": "https://cnnportugal.iol.pt/videos/reino-unido-alerta-para-risco-de-ciberataque-que-pode-deixar-populacao-sem-acesso-as-contas-bancarias/6b225f660cf294b9345ee127"
+    },
+    {
+     "titulo": "Um \"comboio de sílabas com grande potencial para o descarrilamento\" foi a palavra mais procurada do ano no Dicionário Priberam",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/jensen-huang/nvidia/jensen-huang-admite-ter-mantido-relacoes-com-mais-mulheres-estrangeiras/20261216/6b2250d70cf22114c912b40c"
+     "link": "https://cnnportugal.iol.pt/dicionario-priberam/palavra-mais-procurada/um-comboio-de-silabas-com-grande-potencial-para-o-descarrilamento-foi-a-palavra-mais-procurada-do-ano-no-dicionario-priberam/20261216/6b2266b60cf2c0fc744b9f00"
     },
     {
-     "titulo": "Uma \"catástrofe\" provocada pela IA \"em seis meses\"? Especialistas contestam prazo, mas há riscos reais",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/inteligencia-artificial/ia/uma-catastrofe-provocada-pela-ia-em-seis-meses-especialistas-contestam-prazo-mas-ha-riscos-reais/20261216/6b2169740cf2c0fc744b9dbe"
-    },
-    {
-     "titulo": "É o \"maior perdão\" da história e as imagens dizem tudo. O que sabemos do que se passa na Venezuela",
-     "motivo": "outro país: venezuela",
-     "link": "https://cnnportugal.iol.pt/venezuela/delcy-rodriguez/e-o-maior-perdao-da-historia-e-as-imagens-dizem-tudo-o-que-sabemos-do-que-se-passa-na-venezuela/20261216/6b223d2c0cf294b9345ee0ba"
-    },
-    {
-     "titulo": "Explosão numa mina de carvão na Índia provocou pelo menos 18 mortos",
-     "motivo": "outro país: india",
-     "link": "https://cnnportugal.iol.pt/explosao-mineira/mina-de-carvao/explosao-numa-mina-de-carvao-na-india-provocou-pelo-menos-18-mortos/20261216/6b22394b0cf294b9345ee0b6"
+     "titulo": "Lady Gaga, Taylor Swift e Charli XCX avançam na pré-seleção para a categoria de Melhor Canção dos Óscares",
+     "motivo": "título: taylor swift",
+     "link": "https://cnnportugal.iol.pt/melhor-cancao-original/oscares/lady-gaga-taylor-swift-e-charli-xcx-avancam-na-pre-selecao-para-a-categoria-de-melhor-cancao-dos-oscares/20261216/6b22656b0cf2c0fc744b9efc"
     }
    ]
   }
