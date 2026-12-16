@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T18:01+00:00",
+ "atualizado": "2026-12-16T22:01+00:00",
  "hoje": "2026-12-16",
  "dias": [
   "2026-11-16",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 31,
+  "https://www.dn.pt/feed": 14,
   "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,22 +53,40 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-16T17:45+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-16T21:30+00:00",
    "motivos": {
-    "endereço": 2
+    "outro país": 2,
+    "sem palavras de nenhuma categoria": 1,
+    "endereço": 1,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Capital estrangeiro já controla 13 clubes da Serie A após compra do Cagliari",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/16/desporto/noticia/capital-estrangeiro-ja-controla-13-clubes-serie-apos-compra-cagliari-2198563"
+     "titulo": "EUA reforçam base de Guantánamo e procuram uma “Delcy” em Cuba",
+     "motivo": "outro país: eua",
+     "link": "https://www.publico.pt/2026/12/16/mundo/noticia/eua-reforcam-base-guantanamo-procuram-delcy-cuba-2198564"
     },
     {
-     "titulo": "André Villas-Boas suspenso por 30 dias",
+     "titulo": "Para as festas, sem pressas, a todo o vapor",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/16/newsletter/relaxar"
+    },
+    {
+     "titulo": "Guterres denuncia espiral de impunidade ao fechar uma “década turbulenta” na ONU",
+     "motivo": "outro país: onu",
+     "link": "https://www.publico.pt/2026/12/16/mundo/noticia/guterres-denuncia-espiral-impunidade-fechar-decada-turbulenta-onu-2198592"
+    },
+    {
+     "titulo": "I Liga com maior taxa média de espectadores de sempre até à 14.ª jornada",
      "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/16/desporto/noticia/andre-villasboas-suspenso-30-dias-2198551"
+     "link": "https://www.publico.pt/2026/12/16/desporto/noticia/i-liga-maior-taxa-media-espectadores-ate-14-jornada-2198589"
+    },
+    {
+     "titulo": "RTP, SIC e TVI propõem desligar a TDT por fases entre 2028 e 2031",
+     "motivo": "secção do jornal: televisao",
+     "link": "https://www.publico.pt/2026/12/16/economia/noticia/rtp-sic-tvi-propoem-desligar-tdt-fases-2028-2031-2198588"
     }
    ]
   },
@@ -76,38 +94,38 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 13,
-   "aceites": 37,
-   "mais_recente": "2026-12-16T17:43+00:00",
+   "sem_categoria": 14,
+   "aceites": 36,
+   "mais_recente": "2026-12-16T21:53+00:00",
    "motivos": {
     "secção do jornal": 8,
-    "sem palavras de nenhuma categoria": 5
+    "sem palavras de nenhuma categoria": 6
    },
    "exemplos_fora": [
     {
-     "titulo": "Inimigo Público: CEO da Anthropic considerado Pessoa do Ano pela revista TIME por ser a única pessoa que a IA vai deixar viva",
-     "motivo": "secção do jornal: inimigo publico",
-     "link": "https://expresso.pt/inimigo-publico/2026-12-16-inimigo-publico-ceo-da-anthropic-considerado-pessoa-do-ano-pela-revista-time-por-ser-a-unica-pessoa-que-a-ia-vai-deixar-viva-7e6473ce"
-    },
-    {
-     "titulo": "Série \"Harry Potter” estreia-se em Londres, J.K. Rowling não vai e os fãs não são bem-vindos",
-     "motivo": "secção do jornal: televisao",
-     "link": "https://expresso.pt/cultura/sugestoes_culturais_televisao/2026-12-16-serie-harry-potter-estreia-se-em-londres-j.k.-rowling-nao-vai-e-os-fas-nao-sao-bem-vindos-534e788e"
-    },
-    {
-     "titulo": "Kanye West ajoelha-se perante robot de IA com três metros feito à imagem de Bianca Censori, a sua mulher",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/noticias/2026-12-16-kanye-west-ajoelha-se-perante-robot-de-ia-com-tres-metros-feito-a-imagem-de-bianca-censori-a-sua-mulher-650fa2a7"
-    },
-    {
-     "titulo": "Número de jornalistas presos subiu para 341 em 2026",
+     "titulo": "E à 11.ª votação… o impasse mantém-se: Guterres sem sucessor na ONU, a duas semanas do fim do mandato",
      "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-16-numero-de-jornalistas-presos-subiu-para-341-em-2026-2e3bdefe"
+     "link": "https://expresso.pt/internacional/2026-12-16-e-a-11.-votacao-o-impasse-mantem-se-guterres-sem-sucessor-na-onu-a-duas-semanas-do-fim-do-mandato-7cd08298"
     },
     {
-     "titulo": "Todos os concertos marcados para 2026 e 2027 em Portugal",
+     "titulo": "A meio caminho entre o todo-o-terreno e o conforto de um SUV familar: eis o novo Jeep Compass híbrido",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/agenda/2026-12-16-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea"
+     "link": "https://expresso.pt/automoveis/2026-12-16-a-meio-caminho-entre-o-todo-o-terreno-e-o-conforto-de-um-suv-familar-eis-o-novo-jeep-compass-hibrido-1f9462c8"
+    },
+    {
+     "titulo": "Governo aprova nova estratégia de cibersegurança e alerta para riscos de \"enorme escala\"",
+     "motivo": "secção do jornal: tecnologia",
+     "link": "https://expresso.pt/sociedade/tecnologia/2026-12-16-governo-aprova-nova-estrategia-de-ciberseguranca-e-alerta-para-riscos-de-enorme-escala-bd1b87ce"
+    },
+    {
+     "titulo": "No adeus à ONU, Guterres lamenta \"década turbulenta\" e deixa alerta para os próximos 10 anos",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-16-no-adeus-a-onu-guterres-lamenta-decada-turbulenta-e-deixa-alerta-para-os-proximos-10-anos-c94c4b16"
+    },
+    {
+     "titulo": "Uma dança no ar: aves atravessam o céu de Roma em 'voo sincronizado'",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/curtas/2026-12-16-video-uma-danca-no-ar-aves-atravessam-o-ceu-de-roma-em-voo-sincronizado-f6686746"
     }
    ]
   },
@@ -115,14 +133,20 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 23,
-   "sem_categoria": 3,
-   "aceites": 24,
-   "mais_recente": "2026-12-16T17:49+00:00",
+   "sem_categoria": 4,
+   "aceites": 23,
+   "mais_recente": "2026-12-16T21:09+00:00",
    "motivos": {
+    "outro país": 1,
     "secção do jornal": 2,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "O Essencial. Governo anuncia bónus no abono de família e Guterres despede-se da ONU",
+     "motivo": "outro país: onu",
+     "link": "https://www.rtp.pt/noticias/politica/o-essencial-governo-anuncia-bonus-no-abono-de-familia-e-guterres-despede-se-da-onu_n1785969"
+    },
     {
      "titulo": "Eisenkot com mão pesada. Líder israelita promete reprimir violência \"racista\"",
      "motivo": "secção do jornal: mundo",
@@ -144,13 +168,18 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 13,
-   "aceites": 37,
-   "mais_recente": "2026-12-16T17:49+00:00",
+   "sem_categoria": 12,
+   "aceites": 38,
+   "mais_recente": "2026-12-16T21:26+00:00",
    "motivos": {
-    "outro país": 13
+    "outro país": 12
    },
    "exemplos_fora": [
+    {
+     "titulo": "UE e Índia assinam \"maior acordo comercial de todos\" que reduz maioria das tarifas",
+     "motivo": "outro país: india",
+     "link": "https://www.rtp.pt/noticias/economia/ue-e-india-assinam-maior-acordo-comercial-de-todos-que-reduz-maioria-das-tarifas_n1785932"
+    },
     {
      "titulo": "Presidente de Timor-Leste promulga Orçamento do Estado para 2027",
      "motivo": "outro país: timor",
@@ -170,11 +199,6 @@
      "titulo": "Estado moçambicano já recebeu quase 285 ME com exploração de gás desde 2022",
      "motivo": "outro país: mocambicano",
      "link": "https://www.rtp.pt/noticias/economia/estado-mocambicano-ja-recebeu-quase-285-me-com-exploracao-de-gas-desde-2022_n1785772"
-    },
-    {
-     "titulo": "Centrais a gás para centros de dados nos EUA poderão poluir mais do que a Alemanha",
-     "motivo": "outro país: eua",
-     "link": "https://www.rtp.pt/noticias/economia/centrais-a-gas-para-centros-de-dados-nos-eua-poderao-poluir-mais-do-que-a-alemanha_n1785770"
     }
    ]
   },
@@ -184,31 +208,36 @@
    "antigas": 0,
    "sem_categoria": 0,
    "aceites": 50,
-   "mais_recente": "2026-12-16T17:44+00:00"
+   "mais_recente": "2026-12-16T21:09+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 37,
+   "antigas": 33,
    "sem_categoria": 0,
-   "aceites": 13,
-   "mais_recente": "2026-12-16T17:36+00:00"
+   "aceites": 17,
+   "mais_recente": "2026-12-16T21:15+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 19,
-   "mais_recente": "2026-12-16T17:48+00:00",
+   "sem_categoria": 2,
+   "aceites": 18,
+   "mais_recente": "2026-12-16T21:18+00:00",
    "motivos": {
-    "outro país": 1
+    "outro país": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Grupo Volkswagen investe 3.600 milhões em fábrica da Audi nos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/grupo-volkswagen-investe-3-600-milhoes-em-fabrica-da-audi-nos-eua"
+     "titulo": "UE e Índia assinam \"maior acordo comercial de todos\" para redução de tarifas",
+     "motivo": "outro país: india",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/ue-e-india-assinam-maior-acordo-comercial-de-todos-para-reducao-de-tarifas"
+    },
+    {
+     "titulo": "Zeinal Bava nega que estratégia da PT no Brasil tenha visado beneficiar BES",
+     "motivo": "outro país: brasil",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/zeinal-bava-nega-que-estrategia-da-pt-no-brasil-tenha-visado-beneficiar-bes"
     }
    ]
   },
@@ -218,78 +247,81 @@
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 9,
-   "mais_recente": "2026-12-16T18:00+00:00",
+   "mais_recente": "2026-12-16T21:52+00:00",
    "motivos": {
-    "título": 1
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "A centralização soviética do futebol português",
-     "motivo": "título: futebol",
-     "link": "https://jornaleconomico.sapo.pt/noticias/a-centralizacao-sovietica-do-futebol-portugues/"
+     "titulo": "Guterres espera resolução rápida do impasse sobre sucessor ou escolha de interino",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/guterres-espera-resolucao-rapida-do-impasse-sobre-sucessor-ou-escolha-de-interino/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 31,
+   "recebidas": 14,
    "antigas": 0,
-   "sem_categoria": 12,
-   "aceites": 19,
-   "mais_recente": "2026-12-16T17:29+00:00",
+   "sem_categoria": 4,
+   "aceites": 10,
+   "mais_recente": "2026-12-16T21:25+00:00",
    "motivos": {
-    "endereço": 5,
-    "sem palavras de nenhuma categoria": 1,
-    "secção do jornal": 5,
-    "outro país": 1
+    "secção do jornal": 3,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "FIFA rejeita aumentar seleções no Mundial2030, mas aprova mudanças no formato de apuramento",
+     "titulo": "Montenegro lamenta ausência de Zelensky no G20 e saúda posição dos europeus",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/montenegro-lamenta-ausncia-de-zelensky-no-g20-e-sada-posio-dos-europeus"
+    },
+    {
+     "titulo": "Bis na Intercontinental faz PSG bater registo do Barça",
+     "motivo": "secção do jornal: desporto",
+     "link": "https://www.dn.pt/11x11/bis-na-intercontinental-faz-psg-bater-registo-do-bara"
+    },
+    {
+     "titulo": "As \"stranger things\" de Farioli e o confronto com Luís Tralhão, o treinador detentor da Taça de Portugal",
      "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/fifa-rejeita-aumentar-selees-no-mundial2030-mas-aprova-mudanas-no-formato-de-apuramento"
+     "link": "https://www.dn.pt/desporto/as-stranger-things-de-farioli-e-o-confronto-com-lus-tralho-o-treinador-detentor-da-taa-de-portugal"
     },
     {
-     "titulo": "FCiências.ID",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.dn.pt/classificados/recrutamento/fcinciasid-10"
-    },
-    {
-     "titulo": "Guterres: \"Quando os poderosos ignoram o direito internacional, dão permissão a outros para fazer o mesmo\"",
+     "titulo": "Macron anuncia ao lado de Zelensky que míssil intercetor 'Freyja' terá o primeiro teste no início de 2027",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/guterres-quando-os-poderosos-ignoram-o-direito-internacional-do-permisso-a-outros-para-fazer-o-mesmo"
-    },
-    {
-     "titulo": "Israel \"lamenta ataque não intencional\" que matou dois capacetes azuis da ONU na Síria",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/israel-lamenta-ataque-no-intencional-que-matou-dois-capacetes-azuis-da-onu-na-sria"
-    },
-    {
-     "titulo": "Filipinas: Sara Duterte enfrenta decisão sobre 'impeachment' que põe em causa corrida às presidenciais de 2028",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/filipinas-sara-duterte-enfrenta-deciso-sobre-impeachment-que-pe-em-causa-corrida-s-presidenciais-de-2028"
+     "link": "https://www.dn.pt/internacional/macron-anuncia-ao-lado-de-zelensky-que-mssil-intercetor-freyja-ter-o-primeiro-teste-no-incio-de-2027"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 440,
+   "antigas": 442,
    "sem_categoria": 0,
-   "aceites": 50,
-   "mais_recente": "2026-12-16T17:11+00:00"
+   "aceites": 48,
+   "mais_recente": "2026-12-16T20:33+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 353,
+   "antigas": 349,
    "sem_categoria": 26,
-   "aceites": 111,
-   "mais_recente": "2026-12-16T17:56+00:00",
+   "aceites": 115,
+   "mais_recente": "2026-12-16T21:05+00:00",
    "motivos": {
     "outro país": 26
    },
    "exemplos_fora": [
+    {
+     "titulo": "Azul faz acordo com Air France e KLM para ampliar ligações Brasil-Europa",
+     "motivo": "outro país: brasil",
+     "link": "https://www.noticiasaominuto.com/economia/3100843/azul-faz-acordo-com-air-france-e-klm-para-ampliar-ligacoes-entre-brasil-e-europa#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "FMI conclui missão em Moçambique e confirma prosseguimento de negociações",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3100865/fmi-conclui-missao-em-mocambique-e-confirma-prosseguimento-de-negociacoes#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "UE e Índia assinam \"maior acordo comercial de todos\". O que muda?",
      "motivo": "outro país: india",
@@ -304,16 +336,6 @@
      "titulo": "Bolsa de Nova Iorque negoceia mista no início da sessão",
      "motivo": "outro país: nova iorque",
      "link": "https://www.noticiasaominuto.com/economia/3100668/bolsa-de-nova-iorque-negoceia-mista-no-inicio-da-sessao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Moçambique prevê criar 150 mil empregos formais e 250 mil até 2030",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3100615/mocambique-preve-criar-150-mil-empregos-formais-e-250-mil-ate-2030#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Moçambique lança 37,3 milhões de euros para campanha agrícola",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3100451/mocambique-lanca-37-3-milhoes-de-euros-para-campanha-agricola#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -321,38 +343,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 34,
-   "aceites": 16,
-   "mais_recente": "2026-12-16T17:30+00:00",
+   "sem_categoria": 32,
+   "aceites": 18,
+   "mais_recente": "2026-12-16T21:46+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 19,
-    "outro país": 15
+    "sem palavras de nenhuma categoria": 15,
+    "título": 1,
+    "outro país": 16
    },
    "exemplos_fora": [
     {
-     "titulo": "TVI, SIC e RTP propõem fim definitivo da TDT para 2031",
+     "titulo": "Homem agride companheira com barra de ferro e parte-lhe uma perna",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/tdt-2031/tvi-sic-rtp/cnn-portugal-tvi-sic-e-rtp-propoem-fim-definitivo-da-tdt-para-2031/20261216/6b22c7d60cf294b9345ee25d"
+     "link": "https://cnnportugal.iol.pt/geral/20261216/homem-agride-companheira-com-barra-de-ferro-e-parte-lhe-uma-perna"
     },
     {
-     "titulo": "Tensões entre EUA e Cuba estão a agravar-se. Centenas de militares norte-americanos devem ser enviados para Guantánamo",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/estados-unidos/estados-unidos-cuba/tensoes-entre-eua-e-cuba-estao-a-agravar-se-centenas-de-militares-norte-americanos-devem-ser-enviados-para-guantanamo/20261216/6b22aa3c0cf22114c912b528"
+     "titulo": "Taça de Portugal: Sporting, 2 - Atlético, 1 (a decorrer)",
+     "motivo": "título: sporting",
+     "link": "https://cnnportugal.iol.pt/taca-de-portugal/resultados-taca-de-portugal/taca-de-portugal-sporting-atletico-20-45/20261216/6b22f762d34e08e17ee2e006"
     },
     {
-     "titulo": "Farioli e a renovação de Zaidu: \"Estou muito feliz, porque sentimos que era o correto a fazer\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/farioli-e-a-renovacao-de-zaidu-estou-muito-feliz-porque-sentimos-que-era-o-correto-a-fazer/6b22acca0cf29f111c0f715e"
+     "titulo": "Justiça francesa rejeita recursos de Marine Le Pen contra condenação por desvio de fundos",
+     "motivo": "outro país: francesa",
+     "link": "https://cnnportugal.iol.pt/marine-le-pen/recurso-marine-le-pen/justica-francesa-prepara-decisao-sobre-recurso-de-marine-le-pen-antes-das-eleicoes-presidenciais/20261216/6b22f9670cf29f111c0f71c5"
     },
     {
-     "titulo": "Farioli antevê o jogo: \"Temos de estar atentos, porque já passamos um susto contra o Paredes\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/farioli-anteve-o-jogo-temos-de-estar-atentos-porque-ja-passamos-um-susto-contra-o-paredes/6b22acdc0cf294b9345ee22f"
+     "titulo": "Zelensky está disposto a negociar a paz com Putin, mas rejeita reunião em Moscovo ou Minsk",
+     "motivo": "outro país: putin",
+     "link": "https://cnnportugal.iol.pt/ucrania/russia/zelensky-esta-disposto-a-negociar-a-paz-com-putin-mas-rejeita-reuniao-em-moscovo-ou-minsk/20261216/6b22e9320cf29f111c0f71b6"
     },
     {
-     "titulo": "\"Críticas à arbitragem? Já vi uma temporada de Stranger Things... não queria ver a segunda\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/criticas-a-arbitragem-ja-vi-uma-temporada-de-stranger-things-nao-queria-ver-a-segunda/6b22ac100cf294b9345ee228"
+     "titulo": "Sistema antimíssil euro-ucraniano vai ser testado no início de 2027",
+     "motivo": "outro país: ucraniano",
+     "link": "https://cnnportugal.iol.pt/ucrania/franca/sistema-antimissil-euro-ucraniano-vai-ser-testado-no-inicio-de-2027/20261216/6b22ea110cf2c0fc744ba068"
     }
    ]
   }
