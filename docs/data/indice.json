@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T10:01+00:00",
+ "atualizado": "2026-12-17T11:01+00:00",
  "hoje": "2026-12-17",
  "dias": [
   "2026-11-17",
@@ -55,26 +55,26 @@
    "antigas": 0,
    "sem_categoria": 3,
    "aceites": 7,
-   "mais_recente": "2026-12-17T08:04+00:00",
+   "mais_recente": "2026-12-17T10:09+00:00",
    "motivos": {
-    "secção do jornal": 2,
+    "outro país": 2,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "“Cimeira do G20 mostrou o horror em que está a ordem — ou a desordem — internacional”",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/17/mundo/noticia/cimeira-g20-mostrou-horror-ordem-desordem-internacional-2198553"
+     "titulo": "Senado dos EUA aprova proibição de importação e venda de veículos chineses até 2042",
+     "motivo": "outro país: eua",
+     "link": "https://www.publico.pt/2026/12/17/economia/noticia/senado-eua-aprova-proibicao-importacao-venda-veiculos-chineses-ate-2042-2198620"
     },
     {
-     "titulo": "Ferramenta gratuita criada por brasileiro ajuda a encontrar antepassados portugueses",
+     "titulo": "Morte de cineasta brasileiro aos 30 anos coloca mpox no centro das atenções",
+     "motivo": "outro país: brasileiro",
+     "link": "https://www.publico.pt/2026/12/17/publico-brasil/noticia/morte-cineasta-brasileiro-30-anos-coloca-mpox-centro-atencoes-2198600"
+    },
+    {
+     "titulo": "Caso inédito no Supremo: cadela de casal divorciado fica sem regime de visitas",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/17/publico-brasil/noticia/ferramenta-gratuita-criada-brasileiro-ajuda-encontrar-antepassados-portugueses-2198569"
-    },
-    {
-     "titulo": "Hora da Verdade com Ana Mendes Godinho",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/17/video/hora-verdade-ana-mendes-godinho-20261216-145200"
+     "link": "https://www.publico.pt/2026/12/17/sociedade/noticia/caso-inedito-supremo-cadela-casal-divorciado-fica-regime-visitas-2198612"
     }
    ]
   },
@@ -121,15 +121,20 @@
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 23,
-   "sem_categoria": 4,
+   "antigas": 22,
+   "sem_categoria": 5,
    "aceites": 23,
-   "mais_recente": "2026-12-17T08:41+00:00",
+   "mais_recente": "2026-12-17T10:08+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "outro país": 2
+    "secção do jornal": 4,
+    "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Sai Guterres e lugar de secretário-geral da ONU deve passar para nome interino",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.rtp.pt/noticias/mundo/sai-guterres-e-lugar-de-secretario-geral-da-onu-deve-passar-para-nome-interino_n1786065"
+    },
     {
      "titulo": "Zelensky em Bruxelas reúne com líderes europeus",
      "motivo": "secção do jornal: mundo",
@@ -142,8 +147,8 @@
     },
     {
      "titulo": "Eisenkot com mão pesada. Líder israelita promete reprimir violência \"racista\"",
-     "motivo": "outro país: israelita",
-     "link": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/eisenkot-com-mao-pesada-lider-israelita-promete-reprimir-violencia-racista_n1785820"
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.rtp.pt/noticias/mundo/eisenkot-com-mao-pesada-lider-israelita-promete-reprimir-violencia-racista_n1785820"
     },
     {
      "titulo": "Cimeira do G20. Guerra na Ucrânia afasta Washington dos aliados",
@@ -158,7 +163,7 @@
    "antigas": 0,
    "sem_categoria": 18,
    "aceites": 32,
-   "mais_recente": "2026-12-17T09:32+00:00",
+   "mais_recente": "2026-12-17T10:48+00:00",
    "motivos": {
     "outro país": 18
    },
@@ -196,7 +201,7 @@
    "antigas": 0,
    "sem_categoria": 0,
    "aceites": 50,
-   "mais_recente": "2026-12-17T09:53+00:00"
+   "mais_recente": "2026-12-17T10:54+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -212,12 +217,22 @@
    "antigas": 0,
    "sem_categoria": 7,
    "aceites": 13,
-   "mais_recente": "2026-12-17T09:30+00:00",
+   "mais_recente": "2026-12-17T10:52+00:00",
    "motivos": {
     "outro país": 6,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "PM britânico apresenta plano a 10 anos para devolver esperança ao Reino Unido",
+     "motivo": "outro país: reino unido",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/pm-britanico-apresenta-plano-a-10-anos-para-devolver-esperanca-ao-reino-unido"
+    },
+    {
+     "titulo": "Rede Expressos e Alsa juntam-se para lançar operação em França",
+     "motivo": "outro país: franca",
+     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/rede-expressos-e-alsa-juntam-se-para-lancar-operacao-em-franca"
+    },
     {
      "titulo": "UE reforça “arsenal” comercial para travar dependência da China",
      "motivo": "outro país: china",
@@ -232,16 +247,6 @@
      "titulo": "Cartoon SA 17-12-2026",
      "motivo": "endereço: /cartoon",
      "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-17-12-2026"
-    },
-    {
-     "titulo": "Conflito no Médio Oriente impulsiona consumo de carvão pelo sexto ano consecutivo",
-     "motivo": "outro país: medio oriente",
-     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/conflito-no-medio-oriente-impulsiona-consumo-de-carvao-pelo-sexto-ano-consecutivo"
-    },
-    {
-     "titulo": "Senado dos EUA proíbe veículos ligados à China, Rússia, Irão e Coreia do Norte",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/senado-dos-eua-proibe-veiculos-ligados-a-china-russia-irao-e-coreia-do-norte"
     }
    ]
   },
@@ -251,20 +256,21 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 8,
-   "mais_recente": "2026-12-17T09:57+00:00",
+   "mais_recente": "2026-12-17T11:00+00:00",
    "motivos": {
-    "secção do jornal": 2
+    "outro país": 1,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Trump veta lei que obrigava a divulgação de mais documentos sobre o caso Epstein",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/trump-veta-lei-que-obrigava-a-divulgacao-de-mais-documentos-sobre-o-caso-epstein/"
+     "titulo": "Reino Unido: primeiro-ministro apresenta plano a 10 anos para devolver esperança aos britânicos",
+     "motivo": "outro país: reino unido",
+     "link": "https://jornaleconomico.sapo.pt/noticias/reino-unido-primeiro-ministro-apresenta-plano-a-10-anos-para-devolver-esperanca-aos-britanicos/"
     },
     {
-     "titulo": "ONU arrisca ter de nomear secretário-geral interino",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/onu-arrisca-ter-de-nomear-secretario-geral-interino/"
+     "titulo": "Ucrânia e Moldávia avançam na adesão à União Europeia",
+     "motivo": "secção do jornal: europa",
+     "link": "https://jornaleconomico.sapo.pt/noticias/ucrania-e-moldavia-avancam-na-adesao-a-uniao-europeia/"
     }
    ]
   },
@@ -321,7 +327,7 @@
    "antigas": 355,
    "sem_categoria": 23,
    "aceites": 112,
-   "mais_recente": "2026-12-17T09:53+00:00",
+   "mais_recente": "2026-12-17T10:56+00:00",
    "motivos": {
     "outro país": 23
    },
@@ -357,38 +363,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 40,
-   "aceites": 10,
-   "mais_recente": "2026-12-17T09:48+00:00",
+   "sem_categoria": 37,
+   "aceites": 13,
+   "mais_recente": "2026-12-17T10:48+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 20,
-    "outro país": 20
+    "outro país": 23,
+    "sem palavras de nenhuma categoria": 14
    },
    "exemplos_fora": [
     {
-     "titulo": "O outro lado das canetas para emagrecer: cada vez mais mulheres procuram cirurgia mamária",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/o-outro-lado-das-canetas-para-emagrecer-cada-vez-mais-mulheres-procuram-cirurgia-mamaria/6b23a2fe0cf22114c912b5f8"
-    },
-    {
-     "titulo": "Precisava de andar de comboio no Regional, Intercidades ou Alfa amanhã? O melhor é esquecer",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/greve-cp/comboios/precisava-de-andar-de-comboio-no-regional-intercidades-ou-alfa-amanha-o-melhor-e-esquecer/20261217/6b23acb80cf294b9345ee313"
-    },
-    {
-     "titulo": "Precisavam de uma cirurgia que não podia ser feita em Gaza. Gémeos siameses morrem dois dias após nascerem",
-     "motivo": "outro país: gaza",
-     "link": "https://cnnportugal.iol.pt/gemeos-siameses/gaza/precisavam-de-uma-cirurgia-que-nao-podia-ser-feita-em-gaza-gemeos-siameses-morrem-dois-dias-apos-nascerem/20261217/6b23a7630cf22114c912b601"
-    },
-    {
-     "titulo": "Natal mais caro: famílias cortam nas prendas dos adultos e tentam preservar as das crianças",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/natal-mais-caro-familias-cortam-nas-prendas-dos-adultos-e-tentam-preservar-as-das-criancas/6b239e920cf294b9345ee2ef"
-    },
-    {
-     "titulo": "\"A Ucrânia, quando entra em guerra, não se transforma magicamente numa democracia do standard europeu\"",
+     "titulo": "Ucrânia dá novo passo rumo à UE: 27 acordam abrir últimos capítulos negociais",
      "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/a-ucrania-quando-entra-em-guerra-nao-se-transforma-magicamente-numa-democracia-do-standard-europeu/6b23a01d0cf2c0fc744ba0a5"
+     "link": "https://cnnportugal.iol.pt/videos/ucrania-da-novo-passo-rumo-a-ue-27-acordam-abrir-ultimos-capitulos-negociais/6b23ad2e0cf22114c912b619"
+    },
+    {
+     "titulo": "Pressionar a Ucrânia em vez da Rússia é \"um erro estratégico de dimensões apocalípticas\"",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/videos/pressionar-a-ucrania-em-vez-da-russia-e-um-erro-estrategico-de-dimensoes-apocalipticas/6b23b2630cf2c0fc744ba0c8"
+    },
+    {
+     "titulo": "Eleições na Ucrânia em plena guerra? \"Esta ideia não caiu bem na população ucraniana\"",
+     "motivo": "outro país: ucrania",
+     "link": "https://cnnportugal.iol.pt/videos/eleicoes-na-ucrania-em-plena-guerra-esta-ideia-nao-caiu-bem-na-populacao-ucraniana/6b23b2310cf294b9345ee320"
+    },
+    {
+     "titulo": "\"A Rússia não pode estar confortável\": as dificuldades económicas que contrariam o discurso de Lavrov",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/videos/a-russia-nao-pode-estar-confortavel-as-dificuldades-economicas-que-contrariam-o-discurso-de-lavrov/6b23b2390cf2c0fc744ba0c6"
+    },
+    {
+     "titulo": "Vai viajar de avião neste Natal? Novo sistema de controlo de fronteiras poderá provocar esperas superiores a três horas nos aeroportos europ",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/ees-schengen/tempos-de-espera/vai-viajar-de-aviao-neste-natal-novo-sistema-de-controlo-de-fronteiras-podera-provocar-esperas-superiores-a-tres-horas-nos-aeroportos-europeus/20261217/6b23b5340cf29f111c0f7239"
     }
    ]
   }
