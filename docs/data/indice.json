@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T11:01+00:00",
+ "atualizado": "2026-12-17T12:02+00:00",
  "hoje": "2026-12-17",
  "dias": [
   "2026-11-17",
@@ -43,9 +43,9 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 14,
-  "https://www.noticiasaominuto.com/rss/politica": 490,
-  "https://www.noticiasaominuto.com/rss/economia": 490,
+  "https://www.dn.pt/feed": 27,
+  "https://www.noticiasaominuto.com/rss/politica": 700,
+  "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
  "diagnostico": {
@@ -53,44 +53,34 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-17T10:09+00:00",
-   "motivos": {
-    "outro país": 2,
-    "sem palavras de nenhuma categoria": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Senado dos EUA aprova proibição de importação e venda de veículos chineses até 2042",
-     "motivo": "outro país: eua",
-     "link": "https://www.publico.pt/2026/12/17/economia/noticia/senado-eua-aprova-proibicao-importacao-venda-veiculos-chineses-ate-2042-2198620"
-    },
-    {
-     "titulo": "Morte de cineasta brasileiro aos 30 anos coloca mpox no centro das atenções",
-     "motivo": "outro país: brasileiro",
-     "link": "https://www.publico.pt/2026/12/17/publico-brasil/noticia/morte-cineasta-brasileiro-30-anos-coloca-mpox-centro-atencoes-2198600"
-    },
-    {
-     "titulo": "Caso inédito no Supremo: cadela de casal divorciado fica sem regime de visitas",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/17/sociedade/noticia/caso-inedito-supremo-cadela-casal-divorciado-fica-regime-visitas-2198612"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 10,
+   "mais_recente": "2026-12-17T11:31+00:00"
   },
   "https://feeds.feedburner.com/expresso-geral": {
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 17,
-   "aceites": 33,
-   "mais_recente": "2026-12-17T09:05+00:00",
+   "sem_categoria": 19,
+   "aceites": 31,
+   "mais_recente": "2026-12-17T11:00+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 6,
+    "título": 1,
+    "sem palavras de nenhuma categoria": 7,
     "secção do jornal": 10,
     "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Roquette, o dono dos vinhos Esporão e antigo presidente do Sporting, apela ao combate à “idolatria do cifrão”",
+     "motivo": "título: sporting",
+     "link": "https://expresso.pt/semanario/economia/o-ceo-e-o-limite/2026-12-17-roquette-o-dono-dos-vinhos-esporao-e-antigo-presidente-do-sporting-apela-ao-combate-a-idolatria-do-cifrao-5fb68724"
+    },
+    {
+     "titulo": "Todos os concertos marcados para 2026 e 2027 em Portugal",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/agenda/2026-12-17-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea"
+    },
     {
      "titulo": "Fábio Cristofolini: “A faca mais valiosa que vi foi de um cliente português, comprada a um cuteleiro japonês. Está avaliada em 6.000€”",
      "motivo": "sem palavras de nenhuma categoria",
@@ -105,16 +95,6 @@
      "titulo": "Trump veta lei que obrigava a divulgação de mais documentos sobre o caso Epstein",
      "motivo": "secção do jornal: estados unidos",
      "link": "https://expresso.pt/eua/2026-12-17-trump-veta-lei-que-obrigava-a-divulgacao-de-mais-documentos-sobre-o-caso-epstein-920649ed-2"
-    },
-    {
-     "titulo": "Palavras Cruzadas nº 1624",
-     "motivo": "secção do jornal: palavras cruzadas",
-     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-17-palavras-cruzadas-n-1624-a4700922"
-    },
-    {
-     "titulo": "Madalena Bindzi: “Às vezes perguntam-me: 'Quando é que descobriste que eras negra?' Para mim, foi sempre: 'Mas o que é que isso significa?'”",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://expresso.pt/podcasts/o-tal-podcast/2026-12-17-madalena-bindzi-as-vezes-perguntam-me-quando-e-que-descobriste-que-eras-negra--para-mim-foi-sempre-mas-o-que-e-que-isso-significa--6651e725"
     }
    ]
   },
@@ -122,11 +102,11 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 22,
-   "sem_categoria": 5,
-   "aceites": 23,
-   "mais_recente": "2026-12-17T10:08+00:00",
+   "sem_categoria": 4,
+   "aceites": 24,
+   "mais_recente": "2026-12-17T11:46+00:00",
    "motivos": {
-    "secção do jornal": 4,
+    "secção do jornal": 3,
     "outro país": 1
    },
    "exemplos_fora": [
@@ -136,11 +116,6 @@
      "link": "https://www.rtp.pt/noticias/mundo/sai-guterres-e-lugar-de-secretario-geral-da-onu-deve-passar-para-nome-interino_n1786065"
     },
     {
-     "titulo": "Zelensky em Bruxelas reúne com líderes europeus",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/zelensky-em-bruxelas-reune-com-lideres-europeus_n1786062"
-    },
-    {
      "titulo": "O Essencial. Governo anuncia bónus no abono de família e Guterres despede-se da ONU",
      "motivo": "outro país: onu",
      "link": "https://www.rtp.pt/noticias/o-essencial/o-essencial-governo-anuncia-bonus-no-abono-de-familia-e-guterres-despede-se-da-onu_n1785969"
@@ -148,7 +123,7 @@
     {
      "titulo": "Eisenkot com mão pesada. Líder israelita promete reprimir violência \"racista\"",
      "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/eisenkot-com-mao-pesada-lider-israelita-promete-reprimir-violencia-racista_n1785820"
+     "link": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/eisenkot-com-mao-pesada-lider-israelita-promete-reprimir-violencia-racista_n1785820"
     },
     {
      "titulo": "Cimeira do G20. Guerra na Ucrânia afasta Washington dos aliados",
@@ -163,7 +138,7 @@
    "antigas": 0,
    "sem_categoria": 18,
    "aceites": 32,
-   "mais_recente": "2026-12-17T10:48+00:00",
+   "mais_recente": "2026-12-17T11:39+00:00",
    "motivos": {
     "outro país": 18
    },
@@ -201,7 +176,7 @@
    "antigas": 0,
    "sem_categoria": 0,
    "aceites": 50,
-   "mais_recente": "2026-12-17T10:54+00:00"
+   "mais_recente": "2026-12-17T11:20+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -217,36 +192,36 @@
    "antigas": 0,
    "sem_categoria": 7,
    "aceites": 13,
-   "mais_recente": "2026-12-17T10:52+00:00",
+   "mais_recente": "2026-12-17T11:45+00:00",
    "motivos": {
-    "outro país": 6,
-    "endereço": 1
+    "secção do jornal": 1,
+    "outro país": 6
    },
    "exemplos_fora": [
+    {
+     "titulo": "Veja o programa Negócios desta quinta-feira, 17 de dezembro, no canal NOW",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/veja-o-programa-negocios-desta-quinta-feira-17-de-dezembro-no-canal-now"
+    },
+    {
+     "titulo": "Salvador Caetano vai também vender carros da chinesa Zeekr na Chéquia e na Eslováquia",
+     "motivo": "outro país: chinesa",
+     "link": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/salvador-caetano-vai-tambem-vender-carros-da-chinesa-zeekr-na-chequia-e-na-eslovaquia"
+    },
+    {
+     "titulo": "Investidores chineses aproveitaram \"stress\" para comprar dívida francesa",
+     "motivo": "outro país: chineses",
+     "link": "https://www.jornaldenegocios.pt/mercados/obrigacoes/detalhe/investidores-chineses-aproveitaram-stress-para-comprar-divida-francesa"
+    },
+    {
+     "titulo": "Mil milhões por dia. O que explica o “insustentável” défice comercial da UE com a China",
+     "motivo": "outro país: china",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/mil-milhoes-por-dia-o-que-explica-o-insustentavel-defice-comercial-da-ue-com-a-china"
+    },
     {
      "titulo": "PM britânico apresenta plano a 10 anos para devolver esperança ao Reino Unido",
      "motivo": "outro país: reino unido",
      "link": "https://www.jornaldenegocios.pt/economia/detalhe/pm-britanico-apresenta-plano-a-10-anos-para-devolver-esperanca-ao-reino-unido"
-    },
-    {
-     "titulo": "Rede Expressos e Alsa juntam-se para lançar operação em França",
-     "motivo": "outro país: franca",
-     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/rede-expressos-e-alsa-juntam-se-para-lancar-operacao-em-franca"
-    },
-    {
-     "titulo": "UE reforça “arsenal” comercial para travar dependência da China",
-     "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/ue-reforca-arsenal-comercial-para-travar-dependencia-da-china"
-    },
-    {
-     "titulo": "Trump veta lei que obrigava a divulgação de mais documentos sobre o caso Epstein",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-veta-lei-que-obrigava-a-divulgacao-de-mais-documentos-sobre-o-caso-epstein"
-    },
-    {
-     "titulo": "Cartoon SA 17-12-2026",
-     "motivo": "endereço: /cartoon",
-     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-17-12-2026"
     }
    ]
   },
@@ -254,80 +229,65 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-17T11:00+00:00",
-   "motivos": {
-    "outro país": 1,
-    "secção do jornal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Reino Unido: primeiro-ministro apresenta plano a 10 anos para devolver esperança aos britânicos",
-     "motivo": "outro país: reino unido",
-     "link": "https://jornaleconomico.sapo.pt/noticias/reino-unido-primeiro-ministro-apresenta-plano-a-10-anos-para-devolver-esperanca-aos-britanicos/"
-    },
-    {
-     "titulo": "Ucrânia e Moldávia avançam na adesão à União Europeia",
-     "motivo": "secção do jornal: europa",
-     "link": "https://jornaleconomico.sapo.pt/noticias/ucrania-e-moldavia-avancam-na-adesao-a-uniao-europeia/"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 10,
+   "mais_recente": "2026-12-17T12:01+00:00"
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 14,
+   "recebidas": 27,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 8,
-   "mais_recente": "2026-12-17T09:51+00:00",
+   "sem_categoria": 12,
+   "aceites": 15,
+   "mais_recente": "2026-12-17T11:43+00:00",
    "motivos": {
-    "secção do jornal": 4,
-    "outro país": 2
+    "secção do jornal": 8,
+    "sem palavras de nenhuma categoria": 1,
+    "outro país": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Perseguição policial na Califórnia permite descobrir roubo de chips da Nvidia avaliados em 187 milhões de euros",
+     "titulo": "Ataques contra Zaporíjia e Kharkiv resultaram em pelo menos oito mortos, dizem autoridades locais",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/perseguio-policial-na-califrnia-permite-descobrir-roubo-de-chips-da-nvidia-avaliados-em-187-milhes-de-euros"
+     "link": "https://www.dn.pt/internacional/ataques-contra-zaporjia-e-kharkiv-resultaram-em-pelo-menos-oito-mortos-dizem-autoridades-locais"
     },
     {
-     "titulo": "Polícia de Londres reforça segurança após ameaças de \"violência grave\" contra mesquitas",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/polcia-de-londres-refora-segurana-aps-ameaas-de-violncia-grave-contra-mesquitas"
+     "titulo": "Portugal está entre os destinos europeus que mais atraem pessoas sem diploma universitário",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://dnbrasil.dn.pt/portugal-est-entre-os-destinos-europeus-que-mais-atraem-pessoas-sem-diploma-universitrio"
     },
     {
-     "titulo": "Guterres pede cessar-fogo imediato no Sudão após ataque de 'drones' com 160 mortes",
+     "titulo": "Andy Burnham quer reverter legado de Thatcher com controlo público dos transportes e empresas de água",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/guterres-pede-cessar-fogo-imediato-no-sudo-aps-ataque-de-drones-com-160-mortes"
+     "link": "https://www.dn.pt/internacional/andy-burnham-quer-reverter-legado-de-thatcher-com-controlo-pblico-dos-transportes-e-empresas-de-gua"
     },
     {
-     "titulo": "Uma \"perda de tempo\". Trump veta lei que obrigava a divulgação de mais documentos sobre o caso Epstein",
+     "titulo": "Procuradoria Europeia na sede da Vox por alegada fraude com orçamento da UE",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/uma-perda-de-tempo-trump-veta-lei-que-obrigava-a-divulgao-de-mais-documentos-sobre-o-caso-epstein"
+     "link": "https://www.dn.pt/internacional/procuradoria-europeia-na-sede-da-vox-por-alegada-fraude-com-oramento-da-ue"
     },
     {
-     "titulo": "Senado dos EUA aprova proibição de veículos chineses durante 15 anos",
-     "motivo": "outro país: eua",
-     "link": "https://www.dn.pt/internacional/senado-dos-eua-aprova-proibio-de-veculos-chineses-durante-15-anos"
+     "titulo": "Rede Expressos e Alsa juntam-se para lançar operação em França",
+     "motivo": "outro país: franca",
+     "link": "http://dinheirovivo.dn.pt/empresas/rede-expressos-e-alsa-juntam-se-para-lanar-operao-em-frana"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 441,
+   "recebidas": 700,
+   "antigas": 650,
    "sem_categoria": 0,
-   "aceites": 49,
-   "mais_recente": "2026-12-17T09:58+00:00"
+   "aceites": 50,
+   "mais_recente": "2026-12-17T10:38+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 355,
+   "recebidas": 700,
+   "antigas": 565,
    "sem_categoria": 23,
    "aceites": 112,
-   "mais_recente": "2026-12-17T10:56+00:00",
+   "mais_recente": "2026-12-17T11:39+00:00",
    "motivos": {
     "outro país": 23
    },
@@ -365,36 +325,36 @@
    "antigas": 0,
    "sem_categoria": 37,
    "aceites": 13,
-   "mais_recente": "2026-12-17T10:48+00:00",
+   "mais_recente": "2026-12-17T11:44+00:00",
    "motivos": {
-    "outro país": 23,
-    "sem palavras de nenhuma categoria": 14
+    "outro país": 25,
+    "sem palavras de nenhuma categoria": 12
    },
    "exemplos_fora": [
+    {
+     "titulo": "Defesa de Bolsonaro pede ao Supremo Tribunal a redução da pena por tentativa de golpe de Estado",
+     "motivo": "outro país: bolsonaro",
+     "link": "https://cnnportugal.iol.pt/jair-bolsonaro/supremo-tribunal-federal/defesa-de-bolsonaro-pede-ao-supremo-tribunal-a-reducao-da-pena-por-tentativa-de-golpe-de-estado/20261217/6b23cb100cf294b9345ee368"
+    },
+    {
+     "titulo": "Scroll infinito e vídeos que não acabam: UE multa TikTok em 1.910 milhões por tornar a aplicação viciante",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/comissao-europeia/tiktok/scroll-infinito-e-videos-que-nao-acabam-ue-multa-tiktok-em-1-910-milhoes-por-tornar-a-aplicacao-viciante/20261217/6b23c8670cf22114c912b650"
+    },
+    {
+     "titulo": "Ameaças de violência colocam Londres em alerta: polícia reforça segurança junto de mesquitas e escolas religiosas",
+     "motivo": "outro país: londres",
+     "link": "https://cnnportugal.iol.pt/videos/ameacas-de-violencia-colocam-londres-em-alerta-policia-reforca-seguranca-junto-de-mesquitas-e-escolas-religiosas/6b23bf130cf2c0fc744ba0fb"
+    },
+    {
+     "titulo": "\"A limpeza dos muçulmanos está a caminho\". Centenas de mesquitas no Reino Unido recebem ameaças de ataques com explosivos",
+     "motivo": "outro país: reino unido",
+     "link": "https://cnnportugal.iol.pt/ameacas-a-mesquitas/reino-unido/a-limpeza-dos-muculmanos-esta-a-caminho-centenas-de-mesquitas-no-reino-unido-recebem-ameacas-de-ataques-com-explosivos/20261217/6b23c0400cf294b9345ee34b"
+    },
     {
      "titulo": "Ucrânia dá novo passo rumo à UE: 27 acordam abrir últimos capítulos negociais",
      "motivo": "outro país: ucrania",
      "link": "https://cnnportugal.iol.pt/videos/ucrania-da-novo-passo-rumo-a-ue-27-acordam-abrir-ultimos-capitulos-negociais/6b23ad2e0cf22114c912b619"
-    },
-    {
-     "titulo": "Pressionar a Ucrânia em vez da Rússia é \"um erro estratégico de dimensões apocalípticas\"",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/pressionar-a-ucrania-em-vez-da-russia-e-um-erro-estrategico-de-dimensoes-apocalipticas/6b23b2630cf2c0fc744ba0c8"
-    },
-    {
-     "titulo": "Eleições na Ucrânia em plena guerra? \"Esta ideia não caiu bem na população ucraniana\"",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/eleicoes-na-ucrania-em-plena-guerra-esta-ideia-nao-caiu-bem-na-populacao-ucraniana/6b23b2310cf294b9345ee320"
-    },
-    {
-     "titulo": "\"A Rússia não pode estar confortável\": as dificuldades económicas que contrariam o discurso de Lavrov",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/a-russia-nao-pode-estar-confortavel-as-dificuldades-economicas-que-contrariam-o-discurso-de-lavrov/6b23b2390cf2c0fc744ba0c6"
-    },
-    {
-     "titulo": "Vai viajar de avião neste Natal? Novo sistema de controlo de fronteiras poderá provocar esperas superiores a três horas nos aeroportos europ",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/ees-schengen/tempos-de-espera/vai-viajar-de-aviao-neste-natal-novo-sistema-de-controlo-de-fronteiras-podera-provocar-esperas-superiores-a-tres-horas-nos-aeroportos-europeus/20261217/6b23b5340cf29f111c0f7239"
     }
    ]
   }
