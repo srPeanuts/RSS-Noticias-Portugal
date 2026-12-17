@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T18:01+00:00",
+ "atualizado": "2026-12-17T22:01+00:00",
  "hoje": "2026-12-17",
  "dias": [
   "2026-11-17",
@@ -43,8 +43,8 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 19,
-  "https://www.noticiasaominuto.com/rss/politica": 490,
+  "https://www.dn.pt/feed": 14,
+  "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
@@ -53,34 +53,28 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-17T16:34+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-17T20:52+00:00",
    "motivos": {
-    "endereço": 1,
-    "secção do jornal": 2,
-    "sem palavras de nenhuma categoria": 1
+    "sem palavras de nenhuma categoria": 1,
+    "secção do jornal": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Supertubos de Peniche recebe a 11.ª etapa do circuito mundial de surf em 2027",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/17/desporto/noticia/supertubos-peniche-recebe-11-etapa-circuito-mundial-surf-2027-2198678"
-    },
-    {
-     "titulo": "Como proteger a reforma dos jovens? “Garantir bons empregos”, diz Ana Mendes Godinho",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/17/video/como-proteger-reforma-jovens-garantir-bons-empregos-ana-mendes-godinho-20261217-161309"
-    },
-    {
-     "titulo": "Drones russos destroem museu e embarcações históricas na Ucrânia",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.publico.pt/2026/12/17/culturaipsilon/noticia/drones-russos-destroem-museu-embarcacoes-historicas-ucrania-2198684"
-    },
-    {
-     "titulo": "Morreu a antiga jornalista Judite Sousa. Tinha 66 anos",
+     "titulo": "Tomar o pequeno-almoço num hotel de luxo sem pernoitar? É no Morning Club",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/17/impar/noticia/morreu-antiga-jornalista-judite-sousa-66-anos-2198671"
+     "link": "https://www.publico.pt/2026/12/17/fugas/noticia/tomar-pequenoalmoco-hotel-luxo-pernoitar-morning-club-2198527"
+    },
+    {
+     "titulo": "O sketch do \"falam, falam, falam\" dos Gato Fedorento. RAP, como te lembraste disso?",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/12/17/video/sketch-falam-falam-falam-gato-fedorento-rap-lembraste-20261217-185350"
+    },
+    {
+     "titulo": "Ventura é o pastor do rebanho Chega e a tacada de Montenegro à oposição",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/17/politica/podcast/ventura-pastor-rebanho-chega-tacada-montenegro-oposicao-2198681"
     }
    ]
   },
@@ -88,50 +82,50 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 15,
-   "aceites": 35,
-   "mais_recente": "2026-12-17T17:13+00:00",
+   "sem_categoria": 14,
+   "aceites": 36,
+   "mais_recente": "2026-12-17T20:03+00:00",
    "motivos": {
     "outro país": 3,
-    "sem palavras de nenhuma categoria": 8,
-    "secção do jornal": 2,
-    "título": 2
+    "secção do jornal": 4,
+    "sem palavras de nenhuma categoria": 6,
+    "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Filme biográfico sobre Volodymyr Zelensky será protagonizado por ator da Marvel",
-     "motivo": "outro país: zelensky",
-     "link": "https://expresso.pt/cultura/cartaz_cinema/2026-12-17-filme-biografico-sobre-volodymyr-zelensky-sera-protagonizado-por-ator-da-marvel-3e672cf1"
+     "titulo": "Concurso polémico em Espanha: três mulheres passaram 53 horas de pé para ganhar um carro",
+     "motivo": "outro país: espanha",
+     "link": "https://expresso.pt/espanha/2026-12-17-concurso-polemico-em-espanha-tres-mulheres-passaram-53-horas-de-pe-para-ganhar-um-carro-34c884eb"
     },
     {
-     "titulo": "Grande réveillon com Shakira no Brasil em risco: o que está a fazer tremer o acordo",
-     "motivo": "outro país: brasil",
-     "link": "https://expresso.pt/blitz/noticias/2026-12-17-grande-reveillon-com-shakira-no-brasil-em-risco-o-que-esta-a-fazer-tremer-o-acordo-2e43dbb5"
+     "titulo": "Muito antes de António José Seguro, Abdullah II quis avaliar por si próprio a qualidade dos serviços públicos da Jordânia — usando disfarces",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/2026-12-17-muito-antes-de-antonio-jose-seguro-abdullah-ii-quis-avaliar-por-si-proprio-a-qualidade-dos-servicos-publicos-da-jordania--usando-disfarces-5810ba3e"
     },
     {
-     "titulo": "Judite Sousa (1960-2026): “O meu filho sempre me deu motivos de orgulho”",
+     "titulo": "Trump isolado: Congresso anula veto do Presidente para que sejam divulgados mais ficheiros Epstein",
+     "motivo": "secção do jornal: estados unidos",
+     "link": "https://expresso.pt/eua/2026-12-17-trump-isolado-congresso-anula-veto-do-presidente-para-que-sejam-divulgados-mais-ficheiros-epstein-51e9543d"
+    },
+    {
+     "titulo": "Inimigo Público. Chega desmente deputado farto de insultos que se demitiu: “Esse !&/(#! é um #”$#&!2 do »/=”#!3”",
+     "motivo": "secção do jornal: inimigo publico",
+     "link": "https://expresso.pt/inimigo-publico/2026-12-17-inimigo-publico.-chega-desmente-deputado-farto-de-insultos-que-se-demitiu-esse----e-um-2-do---3-daf72c9a"
+    },
+    {
+     "titulo": "Judite Sousa, a lutadora solitária",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/alta-definicao/2026-12-17-judite-sousa--1960-2026--o-meu-filho-sempre-me-deu-motivos-de-orgulho-0135ab26"
-    },
-    {
-     "titulo": "Era uma vez... O Carrinho verde",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/expressinho/2026-12-17-era-uma-vez.-o-carrinho-verde-ebee6e4f"
-    },
-    {
-     "titulo": "Como se garante que todas as vozes são ouvidas e que as políticas públicas respondem a quem mais precisa? Veja o “Fazer a Democracia Nossa”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/fazer-a-democracia-nossa/2026-12-17-video-como-se-garante-que-todas-as-vozes-sao-ouvidas-e-que-as-politicas-publicas-respondem-a-quem-mais-precisa--veja-o-fazer-a-democracia-nossa-233499d8"
+     "link": "https://expresso.pt/semanario/primeiro/obituario/2026-12-17-judite-sousa-a-lutadora-solitaria-a07915ae"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 19,
+   "antigas": 18,
    "sem_categoria": 4,
-   "aceites": 27,
-   "mais_recente": "2026-12-17T17:26+00:00",
+   "aceites": 28,
+   "mais_recente": "2026-12-17T21:52+00:00",
    "motivos": {
     "secção do jornal": 2,
     "outro país": 2
@@ -165,11 +159,16 @@
    "antigas": 0,
    "sem_categoria": 18,
    "aceites": 32,
-   "mais_recente": "2026-12-17T13:40+00:00",
+   "mais_recente": "2026-12-17T21:53+00:00",
    "motivos": {
     "outro país": 18
    },
    "exemplos_fora": [
+    {
+     "titulo": "Greenvolt celebra acordo para alienar projeto eólico na Roménia por 402 milhões de euros",
+     "motivo": "outro país: romenia",
+     "link": "https://www.rtp.pt/noticias/economia/greenvolt-celebra-acordo-para-alienar-projeto-eolico-na-romenia-por-402-milhoes-de-euros_n1786241"
+    },
     {
      "titulo": "Receitas do Estado moçambicano com o jogo aumentam 3,4% até setembro",
      "motivo": "outro país: mocambicano",
@@ -189,11 +188,6 @@
      "titulo": "Senado dos EUA aprova proibição de veículos chineses durante 15 anos",
      "motivo": "outro país: eua",
      "link": "https://www.rtp.pt/noticias/economia/senado-dos-eua-aprova-proibicao-de-veiculos-chineses-durante-15-anos_n1786030"
-    },
-    {
-     "titulo": "Secretário do Comércio dos EUA ouvido no Congresso sobre escândalo da Nvidia",
-     "motivo": "outro país: eua",
-     "link": "https://www.rtp.pt/noticias/economia/secretario-do-comercio-dos-eua-ouvido-no-congresso-sobre-escandalo-da-nvidia_n1786027"
     }
    ]
   },
@@ -203,27 +197,37 @@
    "antigas": 0,
    "sem_categoria": 0,
    "aceites": 50,
-   "mais_recente": "2026-12-17T17:48+00:00"
+   "mais_recente": "2026-12-17T21:58+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 36,
+   "antigas": 37,
    "sem_categoria": 0,
-   "aceites": 14,
-   "mais_recente": "2026-12-17T08:52+00:00"
+   "aceites": 13,
+   "mais_recente": "2026-12-17T20:15+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 15,
-   "mais_recente": "2026-12-17T17:57+00:00",
+   "sem_categoria": 4,
+   "aceites": 16,
+   "mais_recente": "2026-12-17T21:45+00:00",
    "motivos": {
-    "outro país": 5
+    "outro país": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Congresso dos EUA anula veto de Trump a lei sobre caso Epstein",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/congresso-dos-eua-anula-veto-de-trump-a-lei-sobre-caso-epstein"
+    },
+    {
+     "titulo": "Greenvolt acorda venda de parque eólico na Roménia por 402 milhões",
+     "motivo": "outro país: romenia",
+     "link": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/greenvolt-acorda-venda-de-parque-eolico-na-romenia-por-402-milhoes"
+    },
     {
      "titulo": "Alemanha prepara emissão de dívida recorde de 596.000 milhões em 2027",
      "motivo": "outro país: alemanha",
@@ -233,21 +237,6 @@
      "titulo": "Chinesa Superhisen torna-se acionista maioritária da dona dos \"Nenucos\" e das \"Barriguitas\"",
      "motivo": "outro país: chinesa",
      "link": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/chinesa-superhisen-torna-se-acionista-maioritaria-da-dona-dos-nenucos-e-das-barriguitas"
-    },
-    {
-     "titulo": "Wall Street em alta impulsionada pelo apetite por IA. Petróleo sobe com incerteza no Médio Oriente",
-     "motivo": "outro país: medio oriente",
-     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-impulso-do-setor-tecnologico"
-    },
-    {
-     "titulo": "Secretário do Comércio dos EUA espera que Alice Huang seja acusada \"muito em breve\"",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/secretario-do-comercio-dos-eua-espera-que-alice-huang-seja-acusada-muito-em-breve"
-    },
-    {
-     "titulo": "Iraque afasta diretor da petrolífera estatal após escândalo de contrabando",
-     "motivo": "outro país: iraque",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/iraque-afasta-diretor-da-petrolifera-estatal-apos-escandalo-de-contrabando"
     }
    ]
   },
@@ -257,56 +246,67 @@
    "antigas": 0,
    "sem_categoria": 0,
    "aceites": 10,
-   "mais_recente": "2026-12-17T17:45+00:00"
+   "mais_recente": "2026-12-17T22:00+00:00"
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 19,
+   "recebidas": 14,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 16,
-   "mais_recente": "2026-12-17T16:45+00:00",
+   "sem_categoria": 4,
+   "aceites": 10,
+   "mais_recente": "2026-12-17T21:25+00:00",
    "motivos": {
     "secção do jornal": 2,
-    "secção Mundo, sem ligação a Portugal": 1
+    "sem palavras de nenhuma categoria": 1,
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Agência Espacial Europeia quer enviar europeus para a órbita em foguetões próprios",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/agncia-espacial-europeia-quer-enviar-europeus-para-a-rbita-em-foguetes-prprios"
-    },
-    {
-     "titulo": "Homem mascarado causa pânico no treino do Bayern Munique",
+     "titulo": "FC Porto vence em Leiria e está nos quartos de final da Taça de Portugal",
      "motivo": "secção do jornal: desporto",
-     "link": "https://www.dn.pt/11x11/homem-mascarado-causa-pnico-no-treino-do-bayern-munique"
+     "link": "https://www.dn.pt/11x11/fc-porto-vence-em-leiria-e-est-nos-quartos-de-final-da-taa-de-portugal"
     },
     {
-     "titulo": "Aviação europeia alerta para atrasos de até três horas devido ao sistema de controlo fronteiriço",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://www.dn.pt/internacional/aviao-europeia-alerta-para-atrasos-de-at-trs-horas-devido-ao-sistema-de-controlo-fronteirio"
+     "titulo": "Pergunte ao Advogado. Quem pode pedir residência em Portugal pelo artigo 123.º da Lei de Estrangeiros?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://dnbrasil.dn.pt/pergunte-ao-advogado/pergunte-ao-advogado-quem-pode-pedir-residncia-em-portugal-pelo-artigo-123-da-lei-de-estrangeiros"
+    },
+    {
+     "titulo": "Quarenta aeronaves da Força Aérea norte-americana estacionadas na Base das Lajes",
+     "motivo": "outro país: americana",
+     "link": "https://www.dn.pt/sociedade/quarenta-aeronaves-da-fora-area-norte-americana-estacionadas-na-base-das-lajes"
+    },
+    {
+     "titulo": "Concurso para ganhar um carro acusado de \"atentado à dignidade humana\" em Espanha",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/concurso-para-ganhar-um-carro-acusado-de-atentado-dignidade-humana-em-espanha"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 442,
+   "recebidas": 700,
+   "antigas": 652,
    "sem_categoria": 0,
    "aceites": 48,
-   "mais_recente": "2026-12-17T17:59+00:00"
+   "mais_recente": "2026-12-17T20:54+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 559,
-   "sem_categoria": 24,
+   "antigas": 558,
+   "sem_categoria": 25,
    "aceites": 117,
-   "mais_recente": "2026-12-17T17:12+00:00",
+   "mais_recente": "2026-12-17T21:37+00:00",
    "motivos": {
-    "outro país": 24
+    "outro país": 25
    },
    "exemplos_fora": [
+    {
+     "titulo": "Greenvolt celebra acordo para alienar projeto eólico na Roménia",
+     "motivo": "outro país: romenia",
+     "link": "https://www.noticiasaominuto.com/economia/3101562/greenvolt-celebra-acordo-para-alienar-projeto-eolico-na-romenia-por-402-me#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Crédito para Cabo Verde. Primeiros financiamentos previstos até março",
      "motivo": "outro país: cabo verde",
@@ -326,11 +326,6 @@
      "titulo": "Rede Expressos e Alsa juntam-se para lançar operação em França",
      "motivo": "outro país: franca",
      "link": "https://www.noticiasaominuto.com/economia/3101121/rede-expressos-e-alsa-juntam-se-para-lancar-operacao-em-franca#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Bolsas europeias em alta a seguir Nova Iorque e a Ásia e à espera do BCE",
-     "motivo": "outro país: asia",
-     "link": "https://www.noticiasaominuto.com/economia/3101124/bolsas-europeias-em-alta-a-seguir-nova-iorque-e-a-asia-e-a-espera-do-bce#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -338,38 +333,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 19,
-   "aceites": 31,
-   "mais_recente": "2026-12-17T17:33+00:00",
+   "sem_categoria": 28,
+   "aceites": 22,
+   "mais_recente": "2026-12-17T21:32+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 15,
-    "outro país": 4
+    "outro país": 8,
+    "sem palavras de nenhuma categoria": 16,
+    "título": 4
    },
    "exemplos_fora": [
     {
-     "titulo": "Judite Sousa fez quatro entrevistas aos grandes banqueiros em 2011: \"Foram muito relevantes para a perceção da opinião publica sobre a situa",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/judite-sousa-fez-quatro-entrevistas-aos-grandes-banqueiros-em-2011-foram-muito-relevantes-para-a-percecao-da-opiniao-publica-sobre-a-situacao-em-que-o-estado-estava/6b24089a0cf22114c912b6e1"
+     "titulo": "Itália aprova lei que proíbe as redes sociais aos menores de 13 anos",
+     "motivo": "outro país: italia",
+     "link": "https://cnnportugal.iol.pt/italia/redes-sociais/italia-aprova-lei-que-proibe-as-redes-sociais-aos-menores-de-13-anos/20261217/6b2445450cf29f111c0f73a7"
     },
     {
-     "titulo": "Judite Sousa \"sempre foi uma inspiração\" para João Fernando Ramos",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/judite-sousa-sempre-foi-uma-inspiracao-para-joao-fernando-ramos/6b240b2b0cf22114c912b6e6"
+     "titulo": "Trump diz que não tem \"nada a esconder\" depois de o Congresso anular o seu veto sobre Epstein",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/donald-trump/trump/trump-diz-que-nao-tem-nada-a-esconder-depois-de-o-congresso-anular-o-seu-veto-sobre-epstein/20261217/6b2444cb0cf22114c912b781"
     },
     {
-     "titulo": "\"Ficarei sempre com pena de não lhe ter dado um abraço\": Carlos Magno recorda última interação com Judite Sousa",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/ficarei-sempre-com-pena-de-nao-lhe-ter-dado-um-abraco-carlos-magno-recorda-ultima-interacao-com-judite-sousa/6b2412280cf2c0fc744ba1b6"
+     "titulo": "Guterres despede-se do Conselho de Segurança reconhecendo \"fracassos\" da ONU",
+     "motivo": "outro país: onu",
+     "link": "https://cnnportugal.iol.pt/nacoes-unidas/guterres/guterres-despede-se-do-conselho-de-seguranca-reconhecendo-fracassos-da-onu/20261217/6b2448d40cf29f111c0f73ab"
     },
     {
-     "titulo": "Judite Sousa \"conheceu quase o mundo inteiro\" e tinha uma \"paixão\" pelas viagens",
+     "titulo": "Homem morre depois de o próprio carro lhe cair em cima enquanto fazia uma reparação",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/judite-sousa-conheceu-quase-o-mundo-inteiro-e-tinha-uma-paixao-pelas-viagens/6b2412190cf2c0fc744ba1b5"
+     "link": "https://cnnportugal.iol.pt/acidente/morto/homem-morre-depois-de-o-proprio-carro-lhe-cair-em-cima-enquanto-fazia-uma-reparacao/20261217/6b244ff40cf22114c912b78c"
     },
     {
-     "titulo": "\"Ela lançava os holofotes sobre conflitos que estão, infelizmente, esquecidos\": Pedro Abrunhosa lembra Judite Sousa",
+     "titulo": "Judite Sousa, 1960-2026. A rapariga da primeira fila que passou a vida a fazer perguntas",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/ela-lancava-os-holofotes-sobre-conflitos-que-estao-infelizmente-esquecidos-pedro-abrunhosa-lembra-judite-sousa/6b2417b50cf22114c912b707"
+     "link": "https://cnnportugal.iol.pt/judite-sousa/jornalista/judite-sousa-1960-2026-a-rapariga-da-primeira-fila-que-passou-a-vida-a-fazer-perguntas/20261217/6b24334e0cf29f111c0f735e"
     }
    ]
   }
