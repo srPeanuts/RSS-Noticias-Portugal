@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T12:02+00:00",
+ "atualizado": "2026-12-17T15:01+00:00",
  "hoje": "2026-12-17",
  "dias": [
   "2026-11-17",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 27,
+  "https://www.dn.pt/feed": 23,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,24 +53,55 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 10,
-   "mais_recente": "2026-12-17T11:31+00:00"
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-17T13:21+00:00",
+   "motivos": {
+    "secção do jornal": 1,
+    "sem palavras de nenhuma categoria": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Projeto luso-brasileiro Frevo ganha mais um estrela Michelin em Nova York",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.publico.pt/2026/12/17/publico-brasil/noticia/projeto-lusobrasileiro-frevo-ganha-estrela-michelin-nova-york-2198492"
+    },
+    {
+     "titulo": "Físico Vítor Cardoso é o vencedor do Prémio Pessoa 2026",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/17/ciencia/noticia/fisico-vitor-cardoso-vencedor-premio-pessoa-2026-2198552"
+    }
+   ]
   },
   "https://feeds.feedburner.com/expresso-geral": {
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 19,
-   "aceites": 31,
-   "mais_recente": "2026-12-17T11:00+00:00",
+   "sem_categoria": 13,
+   "aceites": 37,
+   "mais_recente": "2026-12-17T13:16+00:00",
    "motivos": {
-    "título": 1,
-    "sem palavras de nenhuma categoria": 7,
-    "secção do jornal": 10,
-    "outro país": 1
+    "título": 2,
+    "sem palavras de nenhuma categoria": 6,
+    "outro país": 1,
+    "secção do jornal": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Damon Albarn, Taylor Swift e Lady Gaga entre os pré-nomeados aos Óscares",
+     "motivo": "título: taylor swift",
+     "link": "https://expresso.pt/blitz/noticias/2026-12-17-damon-albarn-taylor-swift-e-lady-gaga-entre-os-pre-nomeados-aos-oscares-6d7207a3"
+    },
+    {
+     "titulo": "Milhanas: “Nunca estive neste sítio de ter ambições e sonhos para daqui a cem anos. Para mim, o fim, quanto mais próximo estivesse, melhor”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/o-principio-da-inquietacao/2026-12-17-milhanas-nunca-estive-neste-sitio-de-ter-ambicoes-e-sonhos-para-daqui-a-cem-anos.-para-mim-o-fim-quanto-mais-proximo-estivesse-melhor-2bbf0bbb"
+    },
+    {
+     "titulo": "Le Pen sofre revés e arrisca condenação definitiva antes das presidenciais",
+     "motivo": "outro país: le pen",
+     "link": "https://expresso.pt/franca/2026-12-17-le-pen-sofre-reves-e-arrisca-condenacao-definitiva-antes-das-presidenciais-2ec7a5ab"
+    },
     {
      "titulo": "Roquette, o dono dos vinhos Esporão e antigo presidente do Sporting, apela ao combate à “idolatria do cifrão”",
      "motivo": "título: sporting",
@@ -80,34 +111,19 @@
      "titulo": "Todos os concertos marcados para 2026 e 2027 em Portugal",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/blitz/agenda/2026-12-17-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea"
-    },
-    {
-     "titulo": "Fábio Cristofolini: “A faca mais valiosa que vi foi de um cliente português, comprada a um cuteleiro japonês. Está avaliada em 6.000€”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/o-homem-que-comia-tudo/2026-12-17-fabio-cristofolini-a-faca-mais-valiosa-que-vi-foi-de-um-cliente-portugues-comprada-a-um-cuteleiro-japones.-esta-avaliada-em-6.000-02bd285e"
-    },
-    {
-     "titulo": "“Essencial é a minha felicidade não depender de estar ou não numa relação. Essa terá sido a minha maior conquista na idade adulta”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/irresistivel/2026-12-17-essencial-e-a-minha-felicidade-nao-depender-de-estar-ou-nao-numa-relacao.-essa-tera-sido-a-minha-maior-conquista-na-idade-adulta-b8d6bf85"
-    },
-    {
-     "titulo": "Trump veta lei que obrigava a divulgação de mais documentos sobre o caso Epstein",
-     "motivo": "secção do jornal: estados unidos",
-     "link": "https://expresso.pt/eua/2026-12-17-trump-veta-lei-que-obrigava-a-divulgacao-de-mais-documentos-sobre-o-caso-epstein-920649ed-2"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 22,
+   "antigas": 20,
    "sem_categoria": 4,
-   "aceites": 24,
-   "mais_recente": "2026-12-17T11:46+00:00",
+   "aceites": 26,
+   "mais_recente": "2026-12-17T13:44+00:00",
    "motivos": {
-    "secção do jornal": 3,
-    "outro país": 1
+    "secção do jornal": 2,
+    "outro país": 2
    },
    "exemplos_fora": [
     {
@@ -122,7 +138,7 @@
     },
     {
      "titulo": "Eisenkot com mão pesada. Líder israelita promete reprimir violência \"racista\"",
-     "motivo": "secção do jornal: mundo",
+     "motivo": "outro país: israelita",
      "link": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/eisenkot-com-mao-pesada-lider-israelita-promete-reprimir-violencia-racista_n1785820"
     },
     {
@@ -138,7 +154,7 @@
    "antigas": 0,
    "sem_categoria": 18,
    "aceites": 32,
-   "mais_recente": "2026-12-17T11:39+00:00",
+   "mais_recente": "2026-12-17T13:40+00:00",
    "motivos": {
     "outro país": 18
    },
@@ -176,52 +192,47 @@
    "antigas": 0,
    "sem_categoria": 0,
    "aceites": 50,
-   "mais_recente": "2026-12-17T11:20+00:00"
+   "mais_recente": "2026-12-17T14:51+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 33,
+   "antigas": 36,
    "sem_categoria": 0,
-   "aceites": 17,
+   "aceites": 14,
    "mais_recente": "2026-12-17T08:52+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 13,
-   "mais_recente": "2026-12-17T11:45+00:00",
+   "sem_categoria": 4,
+   "aceites": 16,
+   "mais_recente": "2026-12-17T14:50+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 6
+    "outro país": 2,
+    "secção do jornal": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Veja o programa Negócios desta quinta-feira, 17 de dezembro, no canal NOW",
+     "titulo": "Iraque afasta diretor da petrolífera estatal após escândalo de contrabando",
+     "motivo": "outro país: iraque",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/iraque-afasta-diretor-da-petrolifera-estatal-apos-escandalo-de-contrabando"
+    },
+    {
+     "titulo": "\"É embaraçoso\". Congressista democrata pede a Trump que deixe de adormecer na cimeira do G20",
      "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/veja-o-programa-negocios-desta-quinta-feira-17-de-dezembro-no-canal-now"
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/e-embaracoso-congressista-democrata-pede-a-trump-que-deixe-de-adormecer-na-cimeira-do-g20"
     },
     {
-     "titulo": "Salvador Caetano vai também vender carros da chinesa Zeekr na Chéquia e na Eslováquia",
-     "motivo": "outro país: chinesa",
-     "link": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/salvador-caetano-vai-tambem-vender-carros-da-chinesa-zeekr-na-chequia-e-na-eslovaquia"
+     "titulo": "\"A Gronelândia agora é nossa\": Trump reivindica território no final da cimeira do G20",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/a-gronelandia-agora-e-nossa-trump-reivindica-territorio-no-final-da-cimeira-do-g20"
     },
     {
-     "titulo": "Investidores chineses aproveitaram \"stress\" para comprar dívida francesa",
-     "motivo": "outro país: chineses",
-     "link": "https://www.jornaldenegocios.pt/mercados/obrigacoes/detalhe/investidores-chineses-aproveitaram-stress-para-comprar-divida-francesa"
-    },
-    {
-     "titulo": "Mil milhões por dia. O que explica o “insustentável” défice comercial da UE com a China",
+     "titulo": "Olof Gill: “Risco de escalada nas tensões comerciais com a China é reduzido”",
      "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/mil-milhoes-por-dia-o-que-explica-o-insustentavel-defice-comercial-da-ue-com-a-china"
-    },
-    {
-     "titulo": "PM britânico apresenta plano a 10 anos para devolver esperança ao Reino Unido",
-     "motivo": "outro país: reino unido",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/pm-britanico-apresenta-plano-a-10-anos-para-devolver-esperanca-ao-reino-unido"
+     "link": "https://www.jornaldenegocios.pt/economia/europa/uniao-europeia/detalhe/olof-gill-risco-de-escalada-nas-tensoes-comerciais-com-a-china-e-reduzido"
     }
    ]
   },
@@ -229,23 +240,38 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 10,
-   "mais_recente": "2026-12-17T12:01+00:00"
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-12-17T14:51+00:00",
+   "motivos": {
+    "secção do jornal": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Alemanha prepara emissão de dívida recorde de 596.000 milhões em 2027",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/alemanha-prepara-emissao-de-divida-recorde-de-596-000-milhoes-em-2027/"
+    }
+   ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 27,
+   "recebidas": 23,
    "antigas": 0,
-   "sem_categoria": 12,
-   "aceites": 15,
-   "mais_recente": "2026-12-17T11:43+00:00",
+   "sem_categoria": 5,
+   "aceites": 18,
+   "mais_recente": "2026-12-17T14:35+00:00",
    "motivos": {
-    "secção do jornal": 8,
-    "sem palavras de nenhuma categoria": 1,
-    "outro país": 3
+    "outro país": 1,
+    "secção do jornal": 3,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "França a precisar de capital expõe-se a bancos e fundos soberanos chineses",
+     "motivo": "outro país: chineses",
+     "link": "http://dinheirovivo.dn.pt/economia/frana-a-precisar-de-capital-expe-se-a-bancos-e-fundos-soberanos-chineses"
+    },
     {
      "titulo": "Ataques contra Zaporíjia e Kharkiv resultaram em pelo menos oito mortos, dizem autoridades locais",
      "motivo": "secção do jornal: internacional",
@@ -262,36 +288,41 @@
      "link": "https://www.dn.pt/internacional/andy-burnham-quer-reverter-legado-de-thatcher-com-controlo-pblico-dos-transportes-e-empresas-de-gua"
     },
     {
-     "titulo": "Procuradoria Europeia na sede da Vox por alegada fraude com orçamento da UE",
+     "titulo": "Procuradoria Europeia na sede do Vox por alegada fraude com orçamento da UE",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/procuradoria-europeia-na-sede-da-vox-por-alegada-fraude-com-oramento-da-ue"
-    },
-    {
-     "titulo": "Rede Expressos e Alsa juntam-se para lançar operação em França",
-     "motivo": "outro país: franca",
-     "link": "http://dinheirovivo.dn.pt/empresas/rede-expressos-e-alsa-juntam-se-para-lanar-operao-em-frana"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 650,
+   "antigas": 652,
    "sem_categoria": 0,
-   "aceites": 50,
-   "mais_recente": "2026-12-17T10:38+00:00"
+   "aceites": 48,
+   "mais_recente": "2026-12-17T14:16+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 565,
-   "sem_categoria": 23,
-   "aceites": 112,
-   "mais_recente": "2026-12-17T11:39+00:00",
+   "antigas": 560,
+   "sem_categoria": 24,
+   "aceites": 116,
+   "mais_recente": "2026-12-17T14:39+00:00",
    "motivos": {
-    "outro país": 23
+    "outro país": 24
    },
    "exemplos_fora": [
+    {
+     "titulo": "Alemanha prepara emissão de dívida recorde de 596.000 milhões em 2027",
+     "motivo": "outro país: alemanha",
+     "link": "https://www.noticiasaominuto.com/economia/3101359/alemanha-prepara-emissao-de-divida-recorde-de-596000-milhoes-em-2027#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Confiança empresarial na Alemanha sobe ligeiramente em dezembro",
+     "motivo": "outro país: alemanha",
+     "link": "https://www.noticiasaominuto.com/economia/3101204/confianca-empresarial-na-alemanha-sobe-ligeiramente-em-dezembro-ifo#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Rede Expressos e Alsa juntam-se para lançar operação em França",
      "motivo": "outro país: franca",
@@ -306,16 +337,6 @@
      "titulo": "Bolsa de Tóquio fecha com Nikkei a ganhar 2,99%",
      "motivo": "outro país: toquio",
      "link": "https://www.noticiasaominuto.com/economia/3101068/bolsa-de-toquio-fecha-com-nikkei-a-ganhar-2-99#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Conflito no Médio Oriente levou consumo mundial de carvão a novo recorde",
-     "motivo": "outro país: medio oriente",
-     "link": "https://www.noticiasaominuto.com/economia/3101049/conflito-no-medio-oriente-levou-consumo-mundial-de-carvao-a-novo-recorde#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Receitas do Estado moçambicano com o jogo aumentam 3,4% até setembro",
-     "motivo": "outro país: mocambicano",
-     "link": "https://www.noticiasaominuto.com/economia/3101041/mocambique-receitas-do-jogo-recuperam-e-sobem-3-4-apesar-da-regulamentacao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -323,38 +344,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 37,
-   "aceites": 13,
-   "mais_recente": "2026-12-17T11:44+00:00",
+   "sem_categoria": 28,
+   "aceites": 22,
+   "mais_recente": "2026-12-17T14:48+00:00",
    "motivos": {
-    "outro país": 25,
-    "sem palavras de nenhuma categoria": 12
+    "sem palavras de nenhuma categoria": 10,
+    "outro país": 18
    },
    "exemplos_fora": [
     {
-     "titulo": "Defesa de Bolsonaro pede ao Supremo Tribunal a redução da pena por tentativa de golpe de Estado",
-     "motivo": "outro país: bolsonaro",
-     "link": "https://cnnportugal.iol.pt/jair-bolsonaro/supremo-tribunal-federal/defesa-de-bolsonaro-pede-ao-supremo-tribunal-a-reducao-da-pena-por-tentativa-de-golpe-de-estado/20261217/6b23cb100cf294b9345ee368"
-    },
-    {
-     "titulo": "Scroll infinito e vídeos que não acabam: UE multa TikTok em 1.910 milhões por tornar a aplicação viciante",
+     "titulo": "Morreu Judite Sousa",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/comissao-europeia/tiktok/scroll-infinito-e-videos-que-nao-acabam-ue-multa-tiktok-em-1-910-milhoes-por-tornar-a-aplicacao-viciante/20261217/6b23c8670cf22114c912b650"
+     "link": "https://cnnportugal.iol.pt/judite-sousa/morte/morreu-judite-sousa/20261217/6b23f63bd34e08e17ee2e09b"
     },
     {
-     "titulo": "Ameaças de violência colocam Londres em alerta: polícia reforça segurança junto de mesquitas e escolas religiosas",
-     "motivo": "outro país: londres",
-     "link": "https://cnnportugal.iol.pt/videos/ameacas-de-violencia-colocam-londres-em-alerta-policia-reforca-seguranca-junto-de-mesquitas-e-escolas-religiosas/6b23bf130cf2c0fc744ba0fb"
+     "titulo": "Poder de compra em Portugal caiu para 82,2% da média europeia em 2025",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/poder-de-compra/paridades-de-poder-de-compra/poder-de-compra-em-portugal-caiu-para-82-2-da-media-europeia-em-2025/20261217/6b23daa40cf2c0fc744ba12c"
     },
     {
-     "titulo": "\"A limpeza dos muçulmanos está a caminho\". Centenas de mesquitas no Reino Unido recebem ameaças de ataques com explosivos",
-     "motivo": "outro país: reino unido",
-     "link": "https://cnnportugal.iol.pt/ameacas-a-mesquitas/reino-unido/a-limpeza-dos-muculmanos-esta-a-caminho-centenas-de-mesquitas-no-reino-unido-recebem-ameacas-de-ataques-com-explosivos/20261217/6b23c0400cf294b9345ee34b"
+     "titulo": "Macron critica Jean-Marie Le Pen no funeral de Estado de Ginette Kolinka, símbolo do Holocausto",
+     "motivo": "outro país: macron",
+     "link": "https://cnnportugal.iol.pt/emmanuel-macron/jean-marie-le-pen/macron-critica-jean-marie-le-pen-no-funeral-de-estado-de-ginette-kolinka-simbolo-do-holocausto/20261217/6b23d9010cf29f111c0f7288"
     },
     {
-     "titulo": "Ucrânia dá novo passo rumo à UE: 27 acordam abrir últimos capítulos negociais",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/ucrania-da-novo-passo-rumo-a-ue-27-acordam-abrir-ultimos-capitulos-negociais/6b23ad2e0cf22114c912b619"
+     "titulo": "Documentos de Epstein ainda por desclassificar incluem relatórios sobre Trump, revela o NYT",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/donald-trump/jeffrey-epstein/documentos-de-epstein-ainda-por-desclassificar-incluem-relatorios-sobre-trump-revela-o-nyt/20261217/6b23d81c0cf22114c912b66f"
+    },
+    {
+     "titulo": "Rússia e Ucrânia fazem troca de prisioneiros para \"mimar o ego de Donald Trump\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/russia-e-ucrania-fazem-troca-de-prisioneiros-para-mimar-o-ego-de-donald-trump/6b23ccb30cf2c0fc744ba10f"
     }
    ]
   }
