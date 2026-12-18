@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T09:01+00:00",
+ "atualizado": "2026-12-18T10:01+00:00",
  "hoje": "2026-12-18",
  "dias": [
   "2026-11-18",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 8,
+  "https://www.dn.pt/feed": 15,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -122,12 +122,12 @@
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 19,
-   "sem_categoria": 4,
+   "antigas": 20,
+   "sem_categoria": 3,
    "aceites": 27,
    "mais_recente": "2026-12-18T08:12+00:00",
    "motivos": {
-    "secção do jornal": 3,
+    "secção do jornal": 2,
     "outro país": 1
    },
    "exemplos_fora": [
@@ -144,12 +144,7 @@
     {
      "titulo": "Eisenkot com mão pesada. Líder israelita promete reprimir violência \"racista\"",
      "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/eisenkot-com-mao-pesada-lider-israelita-promete-reprimir-violencia-racista_n1785820"
-    },
-    {
-     "titulo": "Cimeira do G20. Guerra na Ucrânia afasta Washington dos aliados",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/cimeira-do-g20-guerra-na-ucrania-afasta-washington-dos-aliados_n1785801"
+     "link": "https://www.rtp.pt/noticias/mundo/eisenkot-com-mao-pesada-lider-israelita-promete-reprimir-violencia-racista_n1785820"
     }
    ]
   },
@@ -172,7 +167,7 @@
     {
      "titulo": "Zelensky acusa Rússia de bloquear exportações de alimentos pelo mar Negro",
      "motivo": "outro país: russia",
-     "link": "https://www.rtp.pt/noticias/guerra-na-ucrania/zelensky-acusa-russia-de-bloquear-exportacoes-de-alimentos-pelo-mar-negro_n1786327"
+     "link": "https://www.rtp.pt/noticias/economia/zelensky-acusa-russia-de-bloquear-exportacoes-de-alimentos-pelo-mar-negro_n1786327"
     },
     {
      "titulo": "China elabora 100 normas para uniformizar indústria de robôs humanoides até 2028",
@@ -197,33 +192,33 @@
    "antigas": 0,
    "sem_categoria": 0,
    "aceites": 50,
-   "mais_recente": "2026-12-18T08:38+00:00"
+   "mais_recente": "2026-12-18T09:57+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 39,
+   "antigas": 38,
    "sem_categoria": 0,
-   "aceites": 11,
-   "mais_recente": "2026-12-17T20:15+00:00"
+   "aceites": 12,
+   "mais_recente": "2026-12-18T09:46+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 13,
-   "mais_recente": "2026-12-18T08:33+00:00",
+   "sem_categoria": 6,
+   "aceites": 14,
+   "mais_recente": "2026-12-18T09:57+00:00",
    "motivos": {
-    "outro país": 5,
+    "outro país": 4,
     "endereço": 1,
     "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Bolsas do Japão em alta em dia de subida dos juros. Petróleo negoceia nos 89 dólares por barril",
-     "motivo": "outro país: japao",
-     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-do-japao-avancam-com-subida-dos-juros-recuperacao-das-tecnologicas-perde-gas"
+     "titulo": "Economia do Irão encolhe 10,8% em seis meses de plena guerra com EUA",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/economia-do-irao-encolhe-10-8-em-seis-meses-de-plena-guerra-com-eua"
     },
     {
      "titulo": "Cartoon SA 18-12-2026",
@@ -251,90 +246,75 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 4,
-   "mais_recente": "2026-12-18T08:59+00:00",
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-12-18T10:00+00:00",
    "motivos": {
-    "outro país": 6
+    "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Brasil saúda decisão da OMC de investigar tarifas adicionais impostas pelos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/brasil-sauda-decisao-da-omc-de-investigar-tarifas-adicionais-impostas-pelos-eua/"
-    },
-    {
-     "titulo": "Senado da Argentina aprova orçamento para 2027 proposto por Javier Milei",
-     "motivo": "outro país: argentina",
-     "link": "https://jornaleconomico.sapo.pt/noticias/senado-da-argentina-aprova-orcamento-para-2027-proposto-por-javier-milei/"
-    },
-    {
-     "titulo": "China elabora 100 normas para uniformizar indústria de robôs humanoides até 2028",
-     "motivo": "outro país: china",
-     "link": "https://jornaleconomico.sapo.pt/noticias/china-elabora-100-normas-para-uniformizar-industria-de-robos-humanoides-ate-2028/"
-    },
-    {
-     "titulo": "Zelensky acusa Rússia de bloquear exportações de alimentos pelo mar Negro",
-     "motivo": "outro país: russia",
-     "link": "https://jornaleconomico.sapo.pt/noticias/1473958/"
-    },
-    {
-     "titulo": "Banco do Japão sobe taxa de juro para valor mais alto em 31 anos",
-     "motivo": "outro país: japao",
-     "link": "https://jornaleconomico.sapo.pt/noticias/banco-do-japao-sobe-taxa-de-juro-para-valor-mais-alto-em-31-anos/"
+     "titulo": "Francisco Lampreia: “Direitos televisivos do futebol? Dificilmente vamos atingir 200 milhões”",
+     "motivo": "título: futebol",
+     "link": "https://jornaleconomico.sapo.pt/noticias/francisco-lampreia-direitos-televisivos-do-futebol-dificilmente-vamos-atingir-200-milhoes/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 8,
+   "recebidas": 15,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 4,
-   "mais_recente": "2026-12-18T08:34+00:00",
+   "sem_categoria": 7,
+   "aceites": 8,
+   "mais_recente": "2026-12-18T09:39+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 2,
+    "secção do jornal": 5,
+    "outro país": 1,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
+     "titulo": "Irão nega negociações sérias com EUA e ameaça endurecer condições",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/iro-nega-negociaes-srias-com-eua-e-ameaa-endurecer-condies"
+    },
+    {
+     "titulo": "Rússia acusa forças ucranianas de novo ataque contra ponte da Crimeia e Zelensky denuncia bloqueio russo às exportações no mar Negro",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/rssia-acusa-foras-ucranianas-de-novo-ataque-contra-ponte-da-crimeia"
+    },
+    {
+     "titulo": "China elabora 100 normas para uniformizar indústria de robôs humanoides até 2028",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/china-elabora-100-normas-para-uniformizar-indstria-de-robs-humanoides-at-2028"
+    },
+    {
+     "titulo": "Deslizamento de terras no Peru provoca pelo menos 19 mortos e 13 desaparecidos",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/deslizamento-de-terras-no-peru-provoca-pelo-menos-19-mortos-e-13-desaparecidos"
+    },
+    {
      "titulo": "Veto de Trump a lei sobre Epstein causa repulsa bipartidária",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/veto-de-trump-a-lei-sobre-epstein-causa-repulsa-bipartidria"
-    },
-    {
-     "titulo": "Orçamentos de Alemanha e França também vão fazer subir as taxas de juro",
-     "motivo": "outro país: franca",
-     "link": "https://www.dn.pt/economia/oramentos-de-alemanha-e-frana-tambm-vo-fazer-subir-as-taxas-de-juro"
-    },
-    {
-     "titulo": "Um terço das famílias brasileiras em Portugal vive com menos de 950 euros mensais",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://dnbrasil.dn.pt/um-tero-das-famlias-brasileiras-em-portugal-vive-com-menos-de-950-euros-mensais"
-    },
-    {
-     "titulo": "França: duelo à direita?",
-     "motivo": "outro país: franca",
-     "link": "https://www.dn.pt/opiniao-dn/frana-duelo-direita"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 651,
+   "antigas": 652,
    "sem_categoria": 0,
-   "aceites": 49,
+   "aceites": 48,
    "mais_recente": "2026-12-17T23:58+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 562,
+   "antigas": 564,
    "sem_categoria": 20,
-   "aceites": 118,
-   "mais_recente": "2026-12-18T08:45+00:00",
+   "aceites": 116,
+   "mais_recente": "2026-12-18T09:50+00:00",
    "motivos": {
     "outro país": 20
    },
@@ -370,39 +350,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 28,
-   "aceites": 22,
-   "mais_recente": "2026-12-18T08:53+00:00",
+   "sem_categoria": 27,
+   "aceites": 23,
+   "mais_recente": "2026-12-18T09:52+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 19,
-    "outro país": 3,
+    "outro país": 5,
+    "sem palavras de nenhuma categoria": 16,
     "título": 6
    },
    "exemplos_fora": [
     {
-     "titulo": "O nome da casa errada",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/legoland/volkskrant/jorge-silva-carvalho-o-nome-da-casa-errada/20261218/6b24eb820cf2c0fc744ba26c"
+     "titulo": "A autoridade de Trump no Partido Republicano desmorona-se à medida que os escândalos assolam a sua presidência",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/donald-trump/partido-republicano/a-autoridade-de-trump-no-partido-republicano-desmorona-se-a-medida-que-os-escandalos-assolam-a-sua-presidencia/20261218/6b24fa51d34e442fdd39f7a7"
     },
     {
-     "titulo": "\"A gripe chegou\". Em cada dez pessoas com mais de 65 anos, quatro não estão vacinadas contra a gripe e sete contra a covid",
+     "titulo": "Três em cada dez portugueses preveem gastar menos este Natal",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/gripe/vacina-da-gripe/a-gripe-chegou-em-cada-dez-pessoas-com-mais-de-65-anos-quatro-nao-estao-vacinadas-contra-a-gripe-e-sete-contra-a-covid/20261218/6b2473220cf2c0fc744ba253"
+     "link": "https://cnnportugal.iol.pt/videos/tres-em-cada-dez-portugueses-preveem-gastar-menos-este-natal/6b24ed930cf22114c912b7d6"
     },
     {
-     "titulo": "Falha no programa de proteção de testemunhas poderá ter comprometido segurança de Rui Pinto: número de telefone secreto do hacker exposto",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/rui-pinto/football-leaks/falha-no-programa-de-protecao-de-testemunhas-podera-ter-comprometido-seguranca-de-rui-pinto-numero-de-telefone-secreto-do-hacker-foi-exposto/20261218/6b24df940cf2c0fc744ba266"
+     "titulo": "\"Força ucranianos, aguentem mais um inverno\": como a resistência da população pode interferir no rumo da guerra",
+     "motivo": "outro país: ucranianos",
+     "link": "https://cnnportugal.iol.pt/videos/forca-ucranianos-aguentem-mais-um-inverno-como-a-resistencia-da-populacao-pode-interferir-no-rumo-da-guerra/6b24f1a90cf2c0fc744ba26f"
     },
     {
-     "titulo": "\"É uma citação inexata\": EUA contestam versão chinesa das declarações de Trump sobre Taiwan após jantar com Xi Jinping",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/trump/xi-jinping/e-uma-citacao-inexata-eua-contestam-versao-chinesa-das-declaracoes-de-trump-sobre-taiwan-apos-jantar-com-xi-jinping/20261218/6b24d4df0cf294b9345ee4cf"
+     "titulo": "\"Uma mentira repetida várias vezes pode tornar-se numa verdade\" e é isso que Putin está a tentar fazer",
+     "motivo": "outro país: putin",
+     "link": "https://cnnportugal.iol.pt/videos/uma-mentira-repetida-varias-vezes-pode-tornar-se-numa-verdade-e-e-isso-que-putin-esta-a-tentar-fazer/6b24e4950cf22114c912b7d4"
     },
     {
-     "titulo": "\"A Judite tinha um instinto jornalístico que era qualquer coisa muito diferenciadora\"",
+     "titulo": "António Guterres vai ser homenageado em Portugal após dez anos à frente da ONU",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/a-judite-tinha-um-instinto-jornalistico-que-era-qualquer-coisa-muito-diferenciadora/6b246bd90cf22114c912b7b4"
+     "link": "https://cnnportugal.iol.pt/antonio-guterres/secretario-geral-onu/antonio-guterres-vai-ser-homenageado-em-portugal-apos-dez-anos-a-frente-da-onu/20261218/6b24fdd90cf2c0fc744ba294"
     }
    ]
   }
