@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T10:01+00:00",
+ "atualizado": "2026-12-18T11:01+00:00",
  "hoje": "2026-12-18",
  "dias": [
   "2026-11-18",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 15,
+  "https://www.dn.pt/feed": 22,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -55,12 +55,18 @@
    "antigas": 0,
    "sem_categoria": 3,
    "aceites": 7,
-   "mais_recente": "2026-12-18T08:23+00:00",
+   "mais_recente": "2026-12-18T10:10+00:00",
    "motivos": {
+    "outro país": 1,
     "endereço": 1,
-    "sem palavras de nenhuma categoria": 2
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "EUA aprovam proibição de importação de carros chineses até 2042",
+     "motivo": "outro país: eua",
+     "link": "https://www.publico.pt/2026/12/18/mundo/noticia/eua-aprovam-proibicao-importacao-carros-chineses-ate-2042-2198759"
+    },
     {
      "titulo": "Na defesa do jogador profissional",
      "motivo": "endereço: /desporto/",
@@ -70,11 +76,6 @@
      "titulo": "Despertador: Número de telefone secreto de Rui Pinto exposto pela comissão que o devia proteger",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://www.publico.pt/2026/12/18/newsletter/despertador"
-    },
-    {
-     "titulo": "Número de migrantes cresce na Europa, onde políticas restritivas encontram eco",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/18/mundo/noticia/numero-migrantes-cresce-europa-onde-politicas-restritivas-encontram-eco-2198720"
     }
    ]
   },
@@ -82,16 +83,21 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 15,
-   "aceites": 35,
-   "mais_recente": "2026-12-18T09:00+00:00",
+   "sem_categoria": 16,
+   "aceites": 34,
+   "mais_recente": "2026-12-18T09:45+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 9,
+    "sem palavras de nenhuma categoria": 10,
     "secção do jornal": 3,
     "outro país": 2,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Jovem de 19 anos cria academia gratuita de IA para ajudar a estudar",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/expressinho/2026-12-18-jovem-de-19-anos-cria-academia-gratuita-de-ia-para-ajudar-a-estudar-f895a467"
+    },
     {
      "titulo": "A lista da BLITZ: os 50 melhores álbuns portugueses de 2026",
      "motivo": "sem palavras de nenhuma categoria",
@@ -111,20 +117,15 @@
      "titulo": "Zelensky acusa Rússia de bloquear exportações de alimentos pelo mar Negro",
      "motivo": "secção do jornal: ucrania",
      "link": "https://expresso.pt/guerra-ucrania/2026-12-18-zelensky-acusa-russia-de-bloquear-exportacoes-de-alimentos-pelo-mar-negro-3044f43c"
-    },
-    {
-     "titulo": "Mariza: “O Herman chega e diz: ‘Então a bebé como se chama?’ Como escondes alguém com esta altura e cabelo que parece um fósforo iluminado?”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/podcast/posto-emissor/2026-12-18-mariza-o-herman-chega-e-diz-entao-a-bebe-como-se-chama--como-escondes-alguem-com-esta-altura-e-cabelo-que-parece-um-fosforo-iluminado--7e815fda"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 20,
+   "antigas": 21,
    "sem_categoria": 3,
-   "aceites": 27,
+   "aceites": 26,
    "mais_recente": "2026-12-18T08:12+00:00",
    "motivos": {
     "secção do jornal": 2,
@@ -139,7 +140,7 @@
     {
      "titulo": "O Essencial. Governo anuncia bónus no abono de família e Guterres despede-se da ONU",
      "motivo": "outro país: onu",
-     "link": "https://www.rtp.pt/noticias/o-essencial/o-essencial-governo-anuncia-bonus-no-abono-de-familia-e-guterres-despede-se-da-onu_n1785969"
+     "link": "https://www.rtp.pt/noticias/politica/o-essencial-governo-anuncia-bonus-no-abono-de-familia-e-guterres-despede-se-da-onu_n1785969"
     },
     {
      "titulo": "Eisenkot com mão pesada. Líder israelita promete reprimir violência \"racista\"",
@@ -154,7 +155,7 @@
    "antigas": 0,
    "sem_categoria": 19,
    "aceites": 31,
-   "mais_recente": "2026-12-18T08:25+00:00",
+   "mais_recente": "2026-12-18T10:11+00:00",
    "motivos": {
     "outro país": 19
    },
@@ -167,7 +168,7 @@
     {
      "titulo": "Zelensky acusa Rússia de bloquear exportações de alimentos pelo mar Negro",
      "motivo": "outro país: russia",
-     "link": "https://www.rtp.pt/noticias/economia/zelensky-acusa-russia-de-bloquear-exportacoes-de-alimentos-pelo-mar-negro_n1786327"
+     "link": "https://www.rtp.pt/noticias/guerra-na-ucrania/zelensky-acusa-russia-de-bloquear-exportacoes-de-alimentos-pelo-mar-negro_n1786327"
     },
     {
      "titulo": "China elabora 100 normas para uniformizar indústria de robôs humanoides até 2028",
@@ -190,9 +191,19 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 50,
-   "mais_recente": "2026-12-18T09:57+00:00"
+   "sem_categoria": 1,
+   "aceites": 49,
+   "mais_recente": "2026-12-18T10:47+00:00",
+   "motivos": {
+    "outro país": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Suspeitos de assalto ao Novo Banco serão membros da rede criminosa brasileira PCC",
+     "motivo": "outro país: brasileira",
+     "link": "https://www.rtp.pt/noticias/pais/suspeitos-de-assalto-ao-novo-banco-serao-membros-da-rede-criminosa-brasileira-pcc_n1786390"
+    }
+   ]
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -202,77 +213,47 @@
    "aceites": 12,
    "mais_recente": "2026-12-18T09:46+00:00"
   },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 14,
-   "mais_recente": "2026-12-18T09:57+00:00",
-   "motivos": {
-    "outro país": 4,
-    "endereço": 1,
-    "título": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Economia do Irão encolhe 10,8% em seis meses de plena guerra com EUA",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/economia-do-irao-encolhe-10-8-em-seis-meses-de-plena-guerra-com-eua"
-    },
-    {
-     "titulo": "Cartoon SA 18-12-2026",
-     "motivo": "endereço: /cartoon",
-     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-18-12-2026"
-    },
-    {
-     "titulo": "Líder da claque No Name Boys detido pela PSP. É suspeito de homicídio de adepto do Sporting",
-     "motivo": "título: sporting",
-     "link": "https://www.jornaldenegocios.pt/economia/justica/detalhe/lider-da-claque-no-name-boys-detido-pela-psp-e-suspeito-de-homicidio-de-adepto-do-sporting"
-    },
-    {
-     "titulo": "Gigante Foxconn investiga alegado roubo de chips da Nvidia em Taiwan",
-     "motivo": "outro país: taiwan",
-     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/gigante-foxconn-investiga-alegado-roubo-de-chips-da-nvidia-em-taiwan"
-    },
-    {
-     "titulo": "Banco do Japão volta a subir juros. É o valor mais alto em 31 anos",
-     "motivo": "outro país: japao",
-     "link": "https://www.jornaldenegocios.pt/mercados/taxas-de-juro/detalhe/banco-do-japao-volta-a-subir-juros-e-o-valor-mais-alto-em-31-anos"
-    }
-   ]
-  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 9,
-   "mais_recente": "2026-12-18T10:00+00:00",
+   "mais_recente": "2026-12-18T10:57+00:00",
    "motivos": {
-    "título": 1
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Francisco Lampreia: “Direitos televisivos do futebol? Dificilmente vamos atingir 200 milhões”",
-     "motivo": "título: futebol",
-     "link": "https://jornaleconomico.sapo.pt/noticias/francisco-lampreia-direitos-televisivos-do-futebol-dificilmente-vamos-atingir-200-milhoes/"
+     "titulo": "Reino Unido cria imposto para pagar a BBC",
+     "motivo": "outro país: reino unido",
+     "link": "https://jornaleconomico.sapo.pt/noticias/reino-unido-cria-imposto-para-pagar-a-bbc/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 15,
+   "recebidas": 22,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 8,
-   "mais_recente": "2026-12-18T09:39+00:00",
+   "sem_categoria": 9,
+   "aceites": 13,
+   "mais_recente": "2026-12-18T10:51+00:00",
    "motivos": {
-    "secção do jornal": 5,
-    "outro país": 1,
-    "sem palavras de nenhuma categoria": 1
+    "sem palavras de nenhuma categoria": 2,
+    "secção do jornal": 6,
+    "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Conhecidas as regras: desempregados e sem rendimentos estáveis por um ano ficam sem acesso à nacionalidade portuguesa",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://dnbrasil.dn.pt/conhecidas-as-regras-desempregados-e-sem-rendimentos-estveis-por-um-ano-ficam-sem-acesso-nacionalidade-portuguesa"
+    },
+    {
+     "titulo": "Independentista Puigdemont renuncia a lugar de deputado na Catalunha. \"Preciso de mais tempo nas ruas do que no parlamento\"",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/independentista-puigdemont-renuncia-a-lugar-de-deputado-na-catalunha-preciso-de-mais-tempo-nas-ruas-do-que-no-parlamento"
+    },
     {
      "titulo": "Irão nega negociações sérias com EUA e ameaça endurecer condições",
      "motivo": "secção do jornal: internacional",
@@ -287,36 +268,26 @@
      "titulo": "China elabora 100 normas para uniformizar indústria de robôs humanoides até 2028",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/china-elabora-100-normas-para-uniformizar-indstria-de-robs-humanoides-at-2028"
-    },
-    {
-     "titulo": "Deslizamento de terras no Peru provoca pelo menos 19 mortos e 13 desaparecidos",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/deslizamento-de-terras-no-peru-provoca-pelo-menos-19-mortos-e-13-desaparecidos"
-    },
-    {
-     "titulo": "Veto de Trump a lei sobre Epstein causa repulsa bipartidária",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/veto-de-trump-a-lei-sobre-epstein-causa-repulsa-bipartidria"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 652,
+   "antigas": 653,
    "sem_categoria": 0,
-   "aceites": 48,
+   "aceites": 47,
    "mais_recente": "2026-12-17T23:58+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 564,
-   "sem_categoria": 20,
-   "aceites": 116,
-   "mais_recente": "2026-12-18T09:50+00:00",
+   "antigas": 568,
+   "sem_categoria": 18,
+   "aceites": 114,
+   "mais_recente": "2026-12-18T10:26+00:00",
    "motivos": {
-    "outro país": 20
+    "outro país": 18
    },
    "exemplos_fora": [
     {
@@ -352,39 +323,43 @@
    "antigas": 0,
    "sem_categoria": 27,
    "aceites": 23,
-   "mais_recente": "2026-12-18T09:52+00:00",
+   "mais_recente": "2026-12-18T10:47+00:00",
    "motivos": {
-    "outro país": 5,
-    "sem palavras de nenhuma categoria": 16,
-    "título": 6
+    "outro país": 7,
+    "sem palavras de nenhuma categoria": 19,
+    "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "A autoridade de Trump no Partido Republicano desmorona-se à medida que os escândalos assolam a sua presidência",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/donald-trump/partido-republicano/a-autoridade-de-trump-no-partido-republicano-desmorona-se-a-medida-que-os-escandalos-assolam-a-sua-presidencia/20261218/6b24fa51d34e442fdd39f7a7"
+     "titulo": "Narrativa russa tem vários elementos que não correspondem à realidade: \"Putin, ou está mal informado, ou quer cavalgar nesta retórica\"",
+     "motivo": "outro país: russa",
+     "link": "https://cnnportugal.iol.pt/videos/narrativa-russa-tem-varios-elementos-que-nao-correspondem-a-realidade-putin-ou-esta-mal-informado-ou-quer-cavalgar-nesta-retorica/6b250a140cf22114c912b836"
     },
     {
-     "titulo": "Três em cada dez portugueses preveem gastar menos este Natal",
+     "titulo": "\"Nunca ninguém conseguiu a sua situação material sem lutar\": é por isso que há tantas greves agendadas para o final do ano",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/tres-em-cada-dez-portugueses-preveem-gastar-menos-este-natal/6b24ed930cf22114c912b7d6"
+     "link": "https://cnnportugal.iol.pt/videos/nunca-ninguem-conseguiu-a-sua-situacao-material-sem-lutar-e-por-isso-que-ha-tantas-greves-agendadas-para-o-final-do-ano/6b25021f0cf2c0fc744ba2a3"
     },
     {
-     "titulo": "\"Força ucranianos, aguentem mais um inverno\": como a resistência da população pode interferir no rumo da guerra",
-     "motivo": "outro país: ucranianos",
-     "link": "https://cnnportugal.iol.pt/videos/forca-ucranianos-aguentem-mais-um-inverno-como-a-resistencia-da-populacao-pode-interferir-no-rumo-da-guerra/6b24f1a90cf2c0fc744ba26f"
-    },
-    {
-     "titulo": "\"Uma mentira repetida várias vezes pode tornar-se numa verdade\" e é isso que Putin está a tentar fazer",
-     "motivo": "outro país: putin",
-     "link": "https://cnnportugal.iol.pt/videos/uma-mentira-repetida-varias-vezes-pode-tornar-se-numa-verdade-e-e-isso-que-putin-esta-a-tentar-fazer/6b24e4950cf22114c912b7d4"
-    },
-    {
-     "titulo": "António Guterres vai ser homenageado em Portugal após dez anos à frente da ONU",
+     "titulo": "Greves nos aeroportos já levaram ao cancelamento de 52% dos voos",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/antonio-guterres/secretario-geral-onu/antonio-guterres-vai-ser-homenageado-em-portugal-apos-dez-anos-a-frente-da-onu/20261218/6b24fdd90cf2c0fc744ba294"
+     "link": "https://cnnportugal.iol.pt/videos/greves-nos-aeroportos-ja-levaram-ao-cancelamento-de-52-dos-voos/6b24ff5d0cf29f111c0f7408"
+    },
+    {
+     "titulo": "Portugal e Espanha unem esforços perante os riscos da computação quântica para o setor financeiro",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/qreadyfinance/bancos-centrais/portugal-e-espanha-unem-esforcos-perante-os-riscos-da-computacao-quantica-para-o-setor-financeiro/20261218/6b250afa0cf22114c912b837"
+    },
+    {
+     "titulo": "Não faça como a avestruz",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/ciberseguranca-em-portugal/ataques-ciberneticos/jorge-monteiro-nao-faca-como-a-avestruz/20261218/6b25074e0cf294b9345ee536"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
