@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T15:01+00:00",
+ "atualizado": "2026-12-18T18:01+00:00",
  "hoje": "2026-12-18",
  "dias": [
   "2026-11-18",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 26,
+  "https://www.dn.pt/feed": 15,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -55,27 +55,26 @@
    "antigas": 0,
    "sem_categoria": 3,
    "aceites": 7,
-   "mais_recente": "2026-12-18T13:42+00:00",
+   "mais_recente": "2026-12-18T17:20+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 1,
-    "sem palavras de nenhuma categoria": 1
+    "endereço": 2,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Brasileiríssima, a farofa “se veste” de festa no Natal",
+     "titulo": "Marselha disputará os jogos em casa à porta fechada até final da Liga Europa",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/18/desporto/noticia/marselha-disputara-jogos-casa-porta-fechada-ate-final-liga-europa-2198842"
+    },
+    {
+     "titulo": "Benfica defronta Man. City no play-off de acesso aos “quartos” da Champions feminina",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/18/desporto/noticia/benfica-defronta-man-city-playoff-acesso-quartos-champions-feminina-2198836"
+    },
+    {
+     "titulo": "Do palito à batata, cinco livros de gastronomia para oferecer este Natal",
      "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.publico.pt/2026/12/18/publico-brasil/noticia/brasileirissima-farofa-veste-festa-natal-2198774"
-    },
-    {
-     "titulo": "Macron condena “assassinos da memória” durante homenagem a sobrevivente do Holocausto",
-     "motivo": "outro país: macron",
-     "link": "https://www.publico.pt/2026/12/18/mundo/noticia/macron-condena-assassinos-memoria-durante-homenagem-sobrevivente-holocausto-2198797"
-    },
-    {
-     "titulo": "👿 Queridos, encolhemos o papão",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/18/newsletter/proximo_episodio"
+     "link": "https://www.publico.pt/2026/12/18/fugas/noticia/palito-batata-cinco-livros-gastronomia-oferecer-natal-2198230"
     }
    ]
   },
@@ -83,16 +82,20 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 16,
-   "aceites": 34,
-   "mais_recente": "2026-12-18T14:38+00:00",
+   "sem_categoria": 15,
+   "aceites": 35,
+   "mais_recente": "2026-12-18T16:50+00:00",
    "motivos": {
-    "secção do jornal": 4,
-    "sem palavras de nenhuma categoria": 9,
-    "outro país": 2,
-    "endereço": 1
+    "secção do jornal": 5,
+    "sem palavras de nenhuma categoria": 8,
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Inimigo Público. PSD acusa: temporal Diane é plano da oposição para impedir Montenegro de jogar golfe no fim de semana",
+     "motivo": "secção do jornal: inimigo publico",
+     "link": "https://expresso.pt/inimigo-publico/2026-12-18-inimigo-publico.-psd-acusa-temporal-diane-e-plano-da-oposicao-para-impedir-montenegro-de-jogar-golfe-no-fim-de-semana-79b7942b"
+    },
     {
      "titulo": "Rússia acusa Ucrânia de novo ataque contra ponte da Crimeia",
      "motivo": "secção do jornal: ucrania",
@@ -112,20 +115,15 @@
      "titulo": "Dua Lipa vai processar a Samsung: a sua imagem foi usada sem permissão em caixas de televisores nos EUA",
      "motivo": "outro país: eua",
      "link": "https://expresso.pt/blitz/noticias/2026-12-18-dua-lipa-vai-processar-a-samsung-a-sua-imagem-foi-usada-sem-permissao-em-caixas-de-televisores-nos-eua-bbc216ec"
-    },
-    {
-     "titulo": "Jovem de 19 anos cria academia gratuita de IA que ajuda a estudar",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/expressinho/2026-12-18-jovem-de-19-anos-cria-academia-gratuita-de-ia-que-ajuda-a-estudar-f895a467"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 25,
+   "antigas": 29,
    "sem_categoria": 2,
-   "aceites": 23,
+   "aceites": 19,
    "mais_recente": "2026-12-18T13:51+00:00",
    "motivos": {
     "secção do jornal": 1,
@@ -140,7 +138,7 @@
     {
      "titulo": "O Essencial. Governo anuncia bónus no abono de família e Guterres despede-se da ONU",
      "motivo": "outro país: onu",
-     "link": "https://www.rtp.pt/noticias/o-essencial/o-essencial-governo-anuncia-bonus-no-abono-de-familia-e-guterres-despede-se-da-onu_n1785969"
+     "link": "https://www.rtp.pt/noticias/politica/o-essencial-governo-anuncia-bonus-no-abono-de-familia-e-guterres-despede-se-da-onu_n1785969"
     }
    ]
   },
@@ -148,11 +146,11 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 19,
-   "aceites": 31,
-   "mais_recente": "2026-12-18T13:00+00:00",
+   "sem_categoria": 18,
+   "aceites": 32,
+   "mais_recente": "2026-12-18T17:50+00:00",
    "motivos": {
-    "outro país": 19
+    "outro país": 18
    },
    "exemplos_fora": [
     {
@@ -188,7 +186,7 @@
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 49,
-   "mais_recente": "2026-12-18T14:52+00:00",
+   "mais_recente": "2026-12-18T17:23+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -203,37 +201,32 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 37,
+   "antigas": 38,
    "sem_categoria": 0,
-   "aceites": 13,
-   "mais_recente": "2026-12-18T14:42+00:00"
+   "aceites": 12,
+   "mais_recente": "2026-12-18T17:04+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-18T14:56+00:00",
+   "sem_categoria": 2,
+   "aceites": 18,
+   "mais_recente": "2026-12-18T17:54+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "outro país": 1
+    "outro país": 1,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Petróleo volta a negociar acima dos 90 dólares por barril com tensões no Médio Oriente",
+     "motivo": "outro país: medio oriente",
+     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-do-japao-avancam-com-subida-dos-juros-recuperacao-das-tecnologicas-perde-gas"
+    },
     {
      "titulo": "Congresso dos EUA anula veto de Trump e aprova lei para divulgar mais ficheiros do caso Epstein",
      "motivo": "secção do jornal: tv",
      "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/congresso-dos-eua-anula-veto-de-trump-e-aprova-lei-para-divulgar-mais-ficheiros-do-caso-epstein"
-    },
-    {
-     "titulo": "Imagens mostram destruição causada por deslizamento de terras no Peru",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/imagens-mostram-destruicao-causada-por-deslizamento-de-terras-no-peru"
-    },
-    {
-     "titulo": "Economia do Irão encolhe 10,8% em seis meses de plena guerra com EUA",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/economia-do-irao-encolhe-10-8-em-seis-meses-de-plena-guerra-com-eua"
     }
    ]
   },
@@ -241,69 +234,41 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-18T14:59+00:00",
-   "motivos": {
-    "secção do jornal": 1,
-    "outro país": 2
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "“A Arte da Guerra”: “Angola é, das antigas colónias, aquele que tem maior potencial económico”",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-angola-e-das-antigas-colonias-aquele-que-tem-maior-potencial-economico/"
-    },
-    {
-     "titulo": "EDP ganha parceiro americano no solar em Espanha",
-     "motivo": "outro país: americano",
-     "link": "https://jornaleconomico.sapo.pt/noticias/edp-ganha-parceiro-americano-no-solar-em-espanha/"
-    },
-    {
-     "titulo": "Nadara compra quatro parques eólicos em Espanha à Nuveen Infrastructure",
-     "motivo": "outro país: espanha",
-     "link": "https://jornaleconomico.sapo.pt/noticias/iberwind/"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 10,
+   "mais_recente": "2026-12-18T18:00+00:00"
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 26,
+   "recebidas": 15,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 19,
-   "mais_recente": "2026-12-18T14:32+00:00",
+   "sem_categoria": 4,
+   "aceites": 11,
+   "mais_recente": "2026-12-18T17:24+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "endereço": 2,
-    "outro país": 2,
-    "sem palavras de nenhuma categoria": 2
+    "secção do jornal": 3,
+    "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Eisenkot avisa que Israel não deixará Gaza num “futuro próximo”",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/eisenkot-avisa-que-israel-no-deixar-gaza-num-futuro-prximo"
+    },
+    {
+     "titulo": "FC Porto vai abrir o treino aos adeptos no dia 1 de janeiro",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/fc-porto-vai-abrir-o-treino-aos-adeptos-no-dia-1-de-janeiro"
+    },
+    {
+     "titulo": "Netanyahu vai liderar protestos de sábado contra o novo Governo de Israel",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/netanyahu-vai-liderar-protestos-de-sbado-contra-o-novo-governo-de-israel"
+    },
     {
      "titulo": "Sismo de 7,2 de magnitude registado no Japão",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/sismo-de-72-de-magnitude-registado-no-japo"
-    },
-    {
-     "titulo": "António Gaspar deixa Seleção com críticas à Federação: \"Os cargos são temporários. Os valores não\"",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/antnio-gaspar-deixa-seleo-com-crticas-federao-os-cargos-so-temporrios-os-valores-no"
-    },
-    {
-     "titulo": "Benfica defronta Manchester City no play-off da Liga dos Campeões feminina",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/benfica-defronta-manchester-city-no-play-off-da-liga-dos-campees-feminina"
-    },
-    {
-     "titulo": "Brasileiros lideram destacados autorizações de residência em 2025",
-     "motivo": "outro país: brasileiros",
-     "link": "https://www.dn.pt/sociedade/brasileiros-lideram-destacados-autorizaes-de-residncia-em-2025"
-    },
-    {
-     "titulo": "Caças dos EUA que aterraram nas Lajes estiveram na base dias antes do início da guerra no Irão",
-     "motivo": "outro país: eua",
-     "link": "https://www.dn.pt/pol%C3%ADtica/caas-dos-eua-que-aterraram-nas-lajes-estiveram-na-base-dias-antes-do-incio-da-guerra-no-iro"
     }
    ]
   },
@@ -311,13 +276,18 @@
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
    "antigas": 652,
-   "sem_categoria": 1,
-   "aceites": 47,
-   "mais_recente": "2026-12-18T14:30+00:00",
+   "sem_categoria": 2,
+   "aceites": 46,
+   "mais_recente": "2026-12-18T17:12+00:00",
    "motivos": {
-    "outro país": 1
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Partidos chumbam seis recomendações ao Governo sobre Estado da Palestina",
+     "motivo": "outro país: palestina",
+     "link": "https://www.noticiasaominuto.com/mundo/3102049/partidos-chumbam-seis-recomendacoes-ao-governo-sobre-estado-da-palestina#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Das sanções a Israel ao desarmamento do Hamas: O debate no Parlamento",
      "motivo": "outro país: israel",
@@ -328,12 +298,12 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 573,
-   "sem_categoria": 18,
-   "aceites": 109,
-   "mais_recente": "2026-12-18T14:48+00:00",
+   "antigas": 582,
+   "sem_categoria": 15,
+   "aceites": 103,
+   "mais_recente": "2026-12-18T17:55+00:00",
    "motivos": {
-    "outro país": 18
+    "outro país": 15
    },
    "exemplos_fora": [
     {
@@ -367,38 +337,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 25,
-   "aceites": 25,
-   "mais_recente": "2026-12-18T14:19+00:00",
+   "sem_categoria": 22,
+   "aceites": 28,
+   "mais_recente": "2026-12-18T17:51+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 13,
-    "outro país": 12
+    "outro país": 13,
+    "sem palavras de nenhuma categoria": 9
    },
    "exemplos_fora": [
     {
-     "titulo": "Encerramento do eGames LAB",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/encerramento-do-egames-lab/6b252bc90cf2c0fc744ba343"
-    },
-    {
-     "titulo": "Brasileiros lideram autorizações de residência em Portugal",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/autorizacoes-de-residencia/imigracao/brasileiros-lideram-autorizacoes-de-residencia-em-portugal/20261218/6b25370f0cf22114c912b8d6"
-    },
-    {
-     "titulo": "Das sanções a Israel ao desarmamento do Hamas: reconhecimento do Estado da Palestina divide partidos",
-     "motivo": "outro país: israel",
-     "link": "https://cnnportugal.iol.pt/reconhecimento-do-estado-da-palestina/assembleia-da-republica/das-sancoes-a-israel-ao-desarmamento-do-hamas-reconhecimento-do-estado-da-palestina-divide-partidos/20261218/6b252f1c0cf2c0fc744ba384"
-    },
-    {
-     "titulo": "\"Situação militar está em ebulição sistemática\": Agostinho Costa alerta que já há \"confrontação direta\" entre a Rússia e a Europa",
+     "titulo": "Operação Legoland: como a Europa deixou de apenas defender e passou a atacar a Rússia",
      "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/situacao-militar-esta-em-ebulicao-sistematica-agostinho-costa-alerta-que-ja-ha-confrontacao-direta-entre-a-russia-e-a-europa/6b25223c0cf2c0fc744ba330"
+     "link": "https://cnnportugal.iol.pt/guerra/ucrania/operacao-legoland-como-a-europa-deixou-de-apenas-defender-e-passou-a-atacar-a-russia/20261218/6b2567bbd34e08e17ee2e1c5"
     },
     {
-     "titulo": "\"Sentia-lhe os olhos vazios em todas as vezes que nos cruzávamos, mesmo quando o dia era de festa\": Cristina Ferreira recorda Judite Sousa",
+     "titulo": "\"Se Moscovo não cumprir o cessar-fogo, Zelensky tem razões para acreditar que Putin não está de boa-fé e que Trump é seu cúmplice\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/se-moscovo-nao-cumprir-o-cessar-fogo-zelensky-tem-razoes-para-acreditar-que-putin-nao-esta-de-boa-fe-e-que-trump-e-seu-cumplice/6b2562740cf29f111c0f7559"
+    },
+    {
+     "titulo": "\"Este G20 correu bem para Trump e para os seus amigos bilionários, mas correu mal para o mundo\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/este-g20-correu-bem-para-trump-e-para-os-seus-amigos-bilionarios-mas-correu-mal-para-o-mundo/6b2566f60cf2c0fc744ba3ee"
+    },
+    {
+     "titulo": "Morreram após comerem carne de hipopótamo no Quénia. O que aconteceu?",
+     "motivo": "outro país: quenia",
+     "link": "https://cnnportugal.iol.pt/quenia/hipopotamo/morreram-apos-comerem-carne-de-hipopotamo-no-quenia-o-que-aconteceu/20261218/6b2289efd34e08e17ee2de36"
+    },
+    {
+     "titulo": "Natal em modo online: quando a tecnologia nos rouba a disponibilidade emocional",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/sentia-lhe-os-olhos-vazios-em-todas-as-vezes-que-nos-cruzavamos-mesmo-quando-o-dia-era-de-festa-cristina-ferreira-recorda-judite-sousa/6b25244e0cf22114c912b883"
+     "link": "https://cnnportugal.iol.pt/natal-online/tecnostress/sandra-figueiredo-natal-em-modo-online-quando-a-tecnologia-nos-rouba-a-disponibilidade-emocional/20261218/6b25668b0cf294b9345ee643"
     }
    ]
   }
