@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T18:01+00:00",
+ "atualizado": "2026-12-18T22:01+00:00",
  "hoje": "2026-12-18",
  "dias": [
   "2026-11-18",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 15,
+  "https://www.dn.pt/feed": 19,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,28 +53,39 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-18T17:20+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-18T21:37+00:00",
    "motivos": {
+    "secção do jornal": 2,
     "endereço": 2,
-    "secção do jornal": 1
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Marselha disputará os jogos em casa à porta fechada até final da Liga Europa",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/18/desporto/noticia/marselha-disputara-jogos-casa-porta-fechada-ate-final-liga-europa-2198842"
+     "titulo": "Luigi Mangione condenado a mais de 35 anos pela morte do CEO da UnitedHealthcare Brian Thompson",
+     "motivo": "secção do jornal: estados unidos",
+     "link": "https://www.publico.pt/2026/12/18/mundo/noticia/luigi-mangione-condenado-35-anos-morte-ceo-unitedhealthcare-brian-thompson-2198884"
     },
     {
-     "titulo": "Benfica defronta Man. City no play-off de acesso aos “quartos” da Champions feminina",
+     "titulo": "Afinal, faltam nove ou quatro para Cristiano Ronaldo chegar ao golo 1000?",
      "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/18/desporto/noticia/benfica-defronta-man-city-playoff-acesso-quartos-champions-feminina-2198836"
+     "link": "https://www.publico.pt/2026/12/18/desporto/noticia/afinal-faltam-nove-quatro-cristiano-ronaldo-chegar-golo-1000-2198878"
     },
     {
-     "titulo": "Do palito à batata, cinco livros de gastronomia para oferecer este Natal",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.publico.pt/2026/12/18/fugas/noticia/palito-batata-cinco-livros-gastronomia-oferecer-natal-2198230"
+     "titulo": "Congresso dos EUA uniu-se contra Trump no “Dia da Independência do Partido Republicano”",
+     "motivo": "secção do jornal: eua",
+     "link": "https://www.publico.pt/2026/12/18/mundo/noticia/congresso-eua-uniuse-trump-dia-independencia-partido-republicano-2198863"
+    },
+    {
+     "titulo": "Direcção de Informação da Lusa já tem nomes e espera parecer do Conselho de Redacção",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/18/sociedade/noticia/direccao-informacao-lusa-ja-nomes-espera-parecer-conselho-redaccao-2198892"
+    },
+    {
+     "titulo": "Ricardo Horta, uma década escondido e à vista de todos",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/18/desporto/noticia/ricardo-horta-decada-escondido-vista-2198840"
     }
    ]
   },
@@ -82,63 +93,57 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 15,
-   "aceites": 35,
-   "mais_recente": "2026-12-18T16:50+00:00",
+   "sem_categoria": 13,
+   "aceites": 37,
+   "mais_recente": "2026-12-18T21:23+00:00",
    "motivos": {
-    "secção do jornal": 5,
-    "sem palavras de nenhuma categoria": 8,
-    "outro país": 2
+    "secção do jornal": 7,
+    "outro país": 2,
+    "sem palavras de nenhuma categoria": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Alemanha: Câmara alta do parlamento avalia possível proibição da AfD, de extrema-direita",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-18-alemanha-camara-alta-do-parlamento-avalia-possivel-proibicao-da-afd-de-extrema-direita-d0be1890"
+    },
+    {
+     "titulo": "Japão aposta na defesa: contexto de segurança “mais complexo e grave” motiva revisões políticas",
+     "motivo": "outro país: japao",
+     "link": "https://expresso.pt/japao/2026-12-18-japao-aposta-na-defesa-contexto-de-seguranca-mais-complexo-e-grave-motiva-revisoes-politicas-fef70284"
+    },
+    {
+     "titulo": "Estados Unidos classificam grupo de origem russo-ucraniana Manic Murder Cult como organização terrorista",
+     "motivo": "secção do jornal: estados unidos",
+     "link": "https://expresso.pt/eua/2026-12-18-estados-unidos-classificam-grupo-de-origem-russo-ucraniana-manic-murder-cult-como-organizacao-terrorista-cec502dc"
+    },
+    {
+     "titulo": "Dia Internacional do Refugiado: número cai pela primeira vez numa década, mas são ainda 10 “Portugais” a precisar de ajuda",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-18-dia-internacional-do-refugiado-numero-cai-pela-primeira-vez-numa-decada-mas-sao-ainda-10-portugais-a-precisar-de-ajuda-b705d0c4"
+    },
     {
      "titulo": "Inimigo Público. PSD acusa: temporal Diane é plano da oposição para impedir Montenegro de jogar golfe no fim de semana",
      "motivo": "secção do jornal: inimigo publico",
      "link": "https://expresso.pt/inimigo-publico/2026-12-18-inimigo-publico.-psd-acusa-temporal-diane-e-plano-da-oposicao-para-impedir-montenegro-de-jogar-golfe-no-fim-de-semana-79b7942b"
-    },
-    {
-     "titulo": "Rússia acusa Ucrânia de novo ataque contra ponte da Crimeia",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://expresso.pt/guerra-ucrania/2026-12-18-russia-acusa-ucrania-de-novo-ataque-contra-ponte-da-crimeia-70dd5c35"
-    },
-    {
-     "titulo": "Canhão da Nazaré à espera de ondas gigantes: onde comer antes ou depois do grande evento",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://expresso.pt/boa-cama-boa-mesa/restaurantes-gastronomia/2026-12-18-canhao-da-nazare-a-espera-de-ondas-gigantes-onde-comer-antes-ou-depois-do-grande-evento-d160b54b"
-    },
-    {
-     "titulo": "Casas modulares: “Na construção tradicional, uma casa com o mesmo desempenho custaria muito mais”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/chave-na-mao/2026-12-18-casas-modulares-na-construcao-tradicional-uma-casa-com-o-mesmo-desempenho-custaria-muito-mais-263497fc"
-    },
-    {
-     "titulo": "Dua Lipa vai processar a Samsung: a sua imagem foi usada sem permissão em caixas de televisores nos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://expresso.pt/blitz/noticias/2026-12-18-dua-lipa-vai-processar-a-samsung-a-sua-imagem-foi-usada-sem-permissao-em-caixas-de-televisores-nos-eua-bbc216ec"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 29,
-   "sem_categoria": 2,
+   "antigas": 30,
+   "sem_categoria": 1,
    "aceites": 19,
-   "mais_recente": "2026-12-18T13:51+00:00",
+   "mais_recente": "2026-12-18T20:55+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 1
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
      "titulo": "Sai Guterres e lugar de secretário-geral da ONU deve passar para nome interino",
      "motivo": "secção do jornal: mundo",
      "link": "https://www.rtp.pt/noticias/mundo/sai-guterres-e-lugar-de-secretario-geral-da-onu-deve-passar-para-nome-interino_n1786065"
-    },
-    {
-     "titulo": "O Essencial. Governo anuncia bónus no abono de família e Guterres despede-se da ONU",
-     "motivo": "outro país: onu",
-     "link": "https://www.rtp.pt/noticias/politica/o-essencial-governo-anuncia-bonus-no-abono-de-familia-e-guterres-despede-se-da-onu_n1785969"
     }
    ]
   },
@@ -146,11 +151,11 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 18,
-   "aceites": 32,
-   "mais_recente": "2026-12-18T17:50+00:00",
+   "sem_categoria": 17,
+   "aceites": 33,
+   "mais_recente": "2026-12-18T21:45+00:00",
    "motivos": {
-    "outro país": 18
+    "outro país": 17
    },
    "exemplos_fora": [
     {
@@ -186,7 +191,7 @@
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 49,
-   "mais_recente": "2026-12-18T17:23+00:00",
+   "mais_recente": "2026-12-18T21:54+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -204,7 +209,7 @@
    "antigas": 38,
    "sem_categoria": 0,
    "aceites": 12,
-   "mais_recente": "2026-12-18T17:04+00:00"
+   "mais_recente": "2026-12-18T21:10+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
@@ -212,16 +217,16 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 18,
-   "mais_recente": "2026-12-18T17:54+00:00",
+   "mais_recente": "2026-12-18T21:32+00:00",
    "motivos": {
     "outro país": 1,
     "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Petróleo volta a negociar acima dos 90 dólares por barril com tensões no Médio Oriente",
-     "motivo": "outro país: medio oriente",
-     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/bolsas-do-japao-avancam-com-subida-dos-juros-recuperacao-das-tecnologicas-perde-gas"
+     "titulo": "Galp vai recorrer de condenação do Tribunal de Maputo ao pagamento de 150 milhões de euros",
+     "motivo": "outro país: maputo",
+     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/galp-vai-recorrer-de-condenacao-do-tribunal-de-maputo-ao-pagamento-de-150-milhoes-de-euros"
     },
     {
      "titulo": "Congresso dos EUA anula veto de Trump e aprova lei para divulgar mais ficheiros do caso Epstein",
@@ -234,51 +239,55 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 10,
-   "mais_recente": "2026-12-18T18:00+00:00"
-  },
-  "https://www.dn.pt/feed": {
-   "fonte": "Diário de Notícias",
-   "recebidas": 15,
-   "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 11,
-   "mais_recente": "2026-12-18T17:24+00:00",
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-12-18T21:55+00:00",
    "motivos": {
-    "secção do jornal": 3,
-    "endereço": 1
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Eisenkot avisa que Israel não deixará Gaza num “futuro próximo”",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/eisenkot-avisa-que-israel-no-deixar-gaza-num-futuro-prximo"
-    },
+     "titulo": "Galp vai recorrer de condenação do Tribunal de Maputo ao pagamento de 150 milhões",
+     "motivo": "outro país: maputo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/galp-vai-recorrer-de-condenacao-do-tribunal-de-maputo-ao-pagamento-de-150-milhoes/"
+    }
+   ]
+  },
+  "https://www.dn.pt/feed": {
+   "fonte": "Diário de Notícias",
+   "recebidas": 19,
+   "antigas": 0,
+   "sem_categoria": 3,
+   "aceites": 16,
+   "mais_recente": "2026-12-18T21:29+00:00",
+   "motivos": {
+    "endereço": 3
+   },
+   "exemplos_fora": [
     {
-     "titulo": "FC Porto vai abrir o treino aos adeptos no dia 1 de janeiro",
+     "titulo": "Seleção Nacional: 105 anos de uma história que começou em Madrid e que o DN registou em imagens",
      "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/fc-porto-vai-abrir-o-treino-aos-adeptos-no-dia-1-de-janeiro"
+     "link": "https://www.dn.pt/desporto/seleo-nacional-105-anos-de-uma-histria-que-comeou-em-madrid-e-que-o-dn-registou-em-imagens"
     },
     {
-     "titulo": "Netanyahu vai liderar protestos de sábado contra o novo Governo de Israel",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/netanyahu-vai-liderar-protestos-de-sbado-contra-o-novo-governo-de-israel"
+     "titulo": "João Almeida ao lado de Pogacar no Tour 2027",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/joo-almeida-ao-lado-de-pogacar-no-tour-2027"
     },
     {
-     "titulo": "Sismo de 7,2 de magnitude registado no Japão",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/sismo-de-72-de-magnitude-registado-no-japo"
+     "titulo": "António Gaspar deixa Seleção com críticas à Federação: \"Os cargos são temporários. Os valores não\"",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/antnio-gaspar-deixa-seleo-com-crticas-federao-os-cargos-so-temporrios-os-valores-no"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 652,
+   "antigas": 655,
    "sem_categoria": 2,
-   "aceites": 46,
-   "mais_recente": "2026-12-18T17:12+00:00",
+   "aceites": 43,
+   "mais_recente": "2026-12-18T20:28+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -298,12 +307,12 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 582,
-   "sem_categoria": 15,
-   "aceites": 103,
-   "mais_recente": "2026-12-18T17:55+00:00",
+   "antigas": 598,
+   "sem_categoria": 13,
+   "aceites": 89,
+   "mais_recente": "2026-12-18T18:39+00:00",
    "motivos": {
-    "outro país": 15
+    "outro país": 13
    },
    "exemplos_fora": [
     {
@@ -337,38 +346,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 22,
-   "aceites": 28,
-   "mais_recente": "2026-12-18T17:51+00:00",
+   "sem_categoria": 25,
+   "aceites": 25,
+   "mais_recente": "2026-12-18T21:50+00:00",
    "motivos": {
-    "outro país": 13,
-    "sem palavras de nenhuma categoria": 9
+    "outro país": 11,
+    "sem palavras de nenhuma categoria": 13,
+    "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Operação Legoland: como a Europa deixou de apenas defender e passou a atacar a Rússia",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/guerra/ucrania/operacao-legoland-como-a-europa-deixou-de-apenas-defender-e-passou-a-atacar-a-russia/20261218/6b2567bbd34e08e17ee2e1c5"
-    },
-    {
-     "titulo": "\"Se Moscovo não cumprir o cessar-fogo, Zelensky tem razões para acreditar que Putin não está de boa-fé e que Trump é seu cúmplice\"",
+     "titulo": "Trump anuncia reunião com Kim Jong-un no próximo ano",
      "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/se-moscovo-nao-cumprir-o-cessar-fogo-zelensky-tem-razoes-para-acreditar-que-putin-nao-esta-de-boa-fe-e-que-trump-e-seu-cumplice/6b2562740cf29f111c0f7559"
+     "link": "https://cnnportugal.iol.pt/donald-trump/kim-jong-un/trump-anuncia-reuniao-com-kim-jong-un-no-proximo-ano/20261218/6b25aa950cf22114c912b9dc"
     },
     {
-     "titulo": "\"Este G20 correu bem para Trump e para os seus amigos bilionários, mas correu mal para o mundo\"",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/este-g20-correu-bem-para-trump-e-para-os-seus-amigos-bilionarios-mas-correu-mal-para-o-mundo/6b2566f60cf2c0fc744ba3ee"
-    },
-    {
-     "titulo": "Morreram após comerem carne de hipopótamo no Quénia. O que aconteceu?",
-     "motivo": "outro país: quenia",
-     "link": "https://cnnportugal.iol.pt/quenia/hipopotamo/morreram-apos-comerem-carne-de-hipopotamo-no-quenia-o-que-aconteceu/20261218/6b2289efd34e08e17ee2de36"
-    },
-    {
-     "titulo": "Natal em modo online: quando a tecnologia nos rouba a disponibilidade emocional",
+     "titulo": "Portugal não sabe quantos animais passam pelos centros de recolha. Quase 40% dos municípios não enviaram dados. \"Só cumpre quem quer\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/natal-online/tecnostress/sandra-figueiredo-natal-em-modo-online-quando-a-tecnologia-nos-rouba-a-disponibilidade-emocional/20261218/6b25668b0cf294b9345ee643"
+     "link": "https://cnnportugal.iol.pt/centros-de-recolha-oficial/dgav/portugal-nao-sabe-quantos-animais-passam-pelos-centros-de-recolha-quase-40-dos-municipios-nao-enviaram-dados-so-cumpre-quem-quer/20261218/6b2240d10cf29f111c0f7038"
+    },
+    {
+     "titulo": "Euromilhões: conheça a chave desta sexta-feira",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/eurmilhoes/chave-euromilhoes/euromilhoes-conheca-a-chave-desta-sexta-feira/20261218/6b258fd10cf22114c912b99d"
+    },
+    {
+     "titulo": "\"Vou dormir e acordo com telefonemas de amigos, família e fontes a perguntar o que se passa porque estou a pedir-lhes 1.300 euros\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/vou-dormir-e-acordo-com-telefonemas-de-amigos-familia-e-fontes-a-perguntar-o-que-se-passa-porque-estou-a-pedir-lhes-1-300-euros/6b2582b50cf29f111c0f75b7"
+    },
+    {
+     "titulo": "\"É absolutamente fundamental que Zelensky mantenha canais abertos com a Administração Trump\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/e-absolutamente-fundamental-que-zelensky-mantenha-canais-abertos-com-a-administracao-trump/6b2587550cf29f111c0f75c4"
     }
    ]
   }
