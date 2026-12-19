@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T10:01+00:00",
+ "atualizado": "2026-12-19T11:01+00:00",
  "hoje": "2026-12-19",
  "dias": [
   "2026-11-19",
@@ -41,7 +41,7 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
   "https://www.dn.pt/feed": 1,
   "https://www.noticiasaominuto.com/rss/politica": 700,
@@ -53,15 +53,25 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-19T09:34+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-19T10:33+00:00",
    "motivos": {
+    "sem palavras de nenhuma categoria": 3,
     "secção do jornal": 1,
-    "título": 1,
-    "sem palavras de nenhuma categoria": 1
+    "título": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Substituição de Vasco, mascote do Oceanário, por personagens com recurso a IA gera críticas",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/19/local/noticia/substituicao-vasco-mascote-oceanario-personagens-recurso-ia-gera-criticas-2198910"
+    },
+    {
+     "titulo": "O bacalhau está caro, mas para o ano é possível que o preço baixe (possível!...)",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/19/fugas/noticia/bacalhau-caro-ano-possivel-preco-baixe-possivel-2198265"
+    },
     {
      "titulo": "Um concurso para dar a conhecer o bacalhau da Islândia",
      "motivo": "secção do jornal: gastronomia",
@@ -85,7 +95,7 @@
    "antigas": 0,
    "sem_categoria": 13,
    "aceites": 37,
-   "mais_recente": "2026-12-19T09:30+00:00",
+   "mais_recente": "2026-12-19T10:30+00:00",
    "motivos": {
     "sem palavras de nenhuma categoria": 4,
     "secção do jornal": 8,
@@ -122,28 +132,18 @@
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 31,
-   "sem_categoria": 1,
+   "antigas": 32,
+   "sem_categoria": 0,
    "aceites": 18,
-   "mais_recente": "2026-12-18T20:55+00:00",
-   "motivos": {
-    "secção do jornal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Sai Guterres e lugar de secretário-geral da ONU deve passar para nome interino",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/sai-guterres-e-lugar-de-secretario-geral-da-onu-deve-passar-para-nome-interino_n1786065"
-    }
-   ]
+   "mais_recente": "2026-12-18T20:55+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 2,
+   "antigas": 3,
    "sem_categoria": 11,
-   "aceites": 37,
-   "mais_recente": "2026-12-19T09:50+00:00",
+   "aceites": 36,
+   "mais_recente": "2026-12-19T10:19+00:00",
    "motivos": {
     "outro país": 11
    },
@@ -161,7 +161,7 @@
     {
      "titulo": "Zelensky acusa Rússia de bloquear exportações de alimentos pelo mar Negro",
      "motivo": "outro país: russia",
-     "link": "https://www.rtp.pt/noticias/guerra-na-ucrania/zelensky-acusa-russia-de-bloquear-exportacoes-de-alimentos-pelo-mar-negro_n1786327"
+     "link": "https://www.rtp.pt/noticias/economia/zelensky-acusa-russia-de-bloquear-exportacoes-de-alimentos-pelo-mar-negro_n1786327"
     },
     {
      "titulo": "China elabora 100 normas para uniformizar indústria de robôs humanoides até 2028",
@@ -181,7 +181,7 @@
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 49,
-   "mais_recente": "2026-12-19T09:39+00:00",
+   "mais_recente": "2026-12-19T10:37+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -196,10 +196,10 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 36,
+   "antigas": 35,
    "sem_categoria": 1,
-   "aceites": 13,
-   "mais_recente": "2026-12-19T08:52+00:00",
+   "aceites": 14,
+   "mais_recente": "2026-12-19T10:34+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -211,47 +211,13 @@
     }
    ]
   },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 16,
-   "mais_recente": "2026-12-19T10:00+00:00",
-   "motivos": {
-    "outro país": 3,
-    "secção do jornal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Liderança de Feijóo em Espanha ensombrada até 2030 por escolhas de Pedro Sánchez",
-     "motivo": "outro país: espanha",
-     "link": "https://www.jornaldenegocios.pt/economia/politica/detalhe/lideranca-de-feijoo-em-espanha-ensombrada-ate-2030-por-escolhas-de-pedro-sanchez"
-    },
-    {
-     "titulo": "EUA: Maioria democrata aponta fim da guerra no Irão e reversão de cortes na saúde como prioridades",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/eua-maioria-democrata-aponta-fim-da-guerra-no-irao-e-reversao-de-cortes-na-saude-como-prioridades"
-    },
-    {
-     "titulo": "Governo de França sobrevive a moções de censura e garante Orçamento para 2027",
-     "motivo": "secção do jornal: europa",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/detalhe/governo-de-franca-sobrevive-a-mocoes-de-censura-e-garante-orcamento-para-2027"
-    },
-    {
-     "titulo": "Galp vai recorrer de condenação do Tribunal de Maputo ao pagamento de 150 milhões de euros",
-     "motivo": "outro país: maputo",
-     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/galp-vai-recorrer-de-condenacao-do-tribunal-de-maputo-ao-pagamento-de-150-milhoes-de-euros"
-    }
-   ]
-  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 8,
-   "mais_recente": "2026-12-19T09:46+00:00",
+   "mais_recente": "2026-12-19T10:59+00:00",
    "motivos": {
     "secção do jornal": 1,
     "outro país": 1
@@ -293,7 +259,7 @@
    "antigas": 653,
    "sem_categoria": 2,
    "aceites": 45,
-   "mais_recente": "2026-12-19T09:25+00:00",
+   "mais_recente": "2026-12-19T09:30+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -313,9 +279,9 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 611,
+   "antigas": 615,
    "sem_categoria": 8,
-   "aceites": 81,
+   "aceites": 77,
    "mais_recente": "2026-12-19T09:50+00:00",
    "motivos": {
     "outro país": 8
@@ -352,14 +318,29 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 30,
-   "aceites": 20,
-   "mais_recente": "2026-12-19T09:45+00:00",
+   "sem_categoria": 31,
+   "aceites": 19,
+   "mais_recente": "2026-12-19T10:46+00:00",
    "motivos": {
     "outro país": 15,
-    "sem palavras de nenhuma categoria": 15
+    "sem palavras de nenhuma categoria": 16
    },
    "exemplos_fora": [
+    {
+     "titulo": "\"Ucrânia sente-se agora empoderada\", mas \"continua sem capacidade de proteção\"",
+     "motivo": "outro país: ucrania",
+     "link": "https://cnnportugal.iol.pt/videos/ucrania-sente-se-agora-empoderada-mas-continua-sem-capacidade-de-protecao/6b265ae80cf22114c912ba1d"
+    },
+    {
+     "titulo": "Um investigador principal deixa a Google e alerta para o risco de \"um Chernobyl da IA\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/deepmind/google/um-investigador-principal-deixa-a-google-e-alerta-para-o-risco-de-um-chernobyl-da-ia/20261219/6b265d280cf29f111c0f764c"
+    },
+    {
+     "titulo": "Um \"dia de inverno\" e um \"bom nevão\" na Serra da Estrela. As previsões meteorológicas para os próximos dias",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/um-dia-de-inverno-e-um-bom-nevao-na-serra-da-estrela-as-previsoes-meteorologicas-para-os-proximos-dias/6b2658a80cf29f111c0f7649"
+    },
     {
      "titulo": "Hacker que fez desaparecer avião nos EUA pode estar na Rússia",
      "motivo": "outro país: eua",
@@ -369,23 +350,12 @@
      "titulo": "Chegou aos 12 e corre o risco de ser deportada aos 14. Jovem mexicana luta para continuar nos EUA",
      "motivo": "outro país: eua",
      "link": "https://cnnportugal.iol.pt/videos/chegou-aos-12-e-corre-o-risco-de-ser-deportada-aos-14-jovem-mexicana-luta-para-continuar-nos-eua/6b26500e0cf22114c912ba1a"
-    },
-    {
-     "titulo": "Trump revela planos para encontro com Kim Jong-Un",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/trump-revela-planos-para-encontro-com-kim-jong-un/6b264f7c0cf294b9345ee72b"
-    },
-    {
-     "titulo": "Trump ameaça retirar tropas norte-americanas da Coreia do Sul",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/trump-ameaca-retirar-tropas-norte-americanas-da-coreia-do-sul/6b264c050cf22114c912ba16"
-    },
-    {
-     "titulo": "\"Há uma carta nova que vai baralhar o jogo\". E é o \"segundo evento político mais significativo\" deste ano na guerra",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/ha-uma-carta-nova-que-vai-baralhar-o-jogo-e-e-o-segundo-evento-politico-mais-significativo-deste-ano-na-guerra/6b2643d40cf22114c912ba0f"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
