@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T11:01+00:00",
+ "atualizado": "2026-12-19T12:02+00:00",
  "hoje": "2026-12-19",
  "dias": [
   "2026-11-19",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 1,
+  "https://www.dn.pt/feed": 9,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -55,13 +55,18 @@
    "antigas": 0,
    "sem_categoria": 5,
    "aceites": 5,
-   "mais_recente": "2026-12-19T10:33+00:00",
+   "mais_recente": "2026-12-19T11:44+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 3,
-    "secção do jornal": 1,
+    "secção do jornal": 2,
+    "sem palavras de nenhuma categoria": 2,
     "título": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Podcast do Encontro de Leituras: Milton Hatoum no nosso sexto aniversário",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/19/culturaipsilon/noticia/podcast-encontro-leituras-milton-hatoum-sexto-aniversario-2198447"
+    },
     {
      "titulo": "Substituição de Vasco, mascote do Oceanário, por personagens com recurso a IA gera críticas",
      "motivo": "sem palavras de nenhuma categoria",
@@ -81,11 +86,6 @@
      "titulo": "Futebol com \"grandes\" só depois do fim-de-semana",
      "motivo": "título: futebol",
      "link": "https://www.publico.pt/2026/12/19/newsletter/aquecimento"
-    },
-    {
-     "titulo": "A Islândia sem perder o Norte: o que fazer entre cascatas e lava, baleias e banhos",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/19/fugas/reportagem/islandia-perder-norte-cascatas-lava-baleias-banhos-2198314"
     }
    ]
   },
@@ -95,13 +95,18 @@
    "antigas": 0,
    "sem_categoria": 13,
    "aceites": 37,
-   "mais_recente": "2026-12-19T10:30+00:00",
+   "mais_recente": "2026-12-19T11:00+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 4,
-    "secção do jornal": 8,
-    "outro país": 1
+    "outro país": 2,
+    "sem palavras de nenhuma categoria": 3,
+    "secção do jornal": 8
    },
    "exemplos_fora": [
+    {
+     "titulo": "João Maria Jonet e a derrota do veto aos Epstein files no congresso: “Trump perdeu o controlo do Partido Republicano e a votação mostra-o”",
+     "motivo": "outro país: trump",
+     "link": "https://expresso.pt/podcasts/elefante-na-sala/2026-12-19-joao-maria-jonet-e-a-derrota-do-veto-aos-epstein-files-no-congresso-trump-perdeu-o-controlo-do-partido-republicano-e-a-votacao-mostra-o-80aed04d"
+    },
     {
      "titulo": "Rodrigo Vaiapraia (parte 2): “A minha força e rebeldia vem da vulnerabilidade. A maneira de ocupar espaços é desaparecer ou aparecer demais”",
      "motivo": "sem palavras de nenhuma categoria",
@@ -121,28 +126,23 @@
      "titulo": "Magione condenado a mais de 35 anos de prisão pela morte do CEO da UnitedHealthcare",
      "motivo": "secção do jornal: estados unidos",
      "link": "https://expresso.pt/eua/2026-12-18-magione-condenado-a-mais-de-35-anos-de-prisao-pela-morte-do-ceo-da-unitedhealthcare-2928f98a"
-    },
-    {
-     "titulo": "\"Chernobyl da Inteligência Artificial\": investigador de topo na Google demite-se e lança alerta dramático",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-18-chernobyl-da-inteligencia-artificial-investigador-de-topo-na-google-demite-se-e-lanca-alerta-dramatico-a02cb613-1"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 32,
+   "antigas": 33,
    "sem_categoria": 0,
-   "aceites": 18,
+   "aceites": 17,
    "mais_recente": "2026-12-18T20:55+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 3,
+   "antigas": 4,
    "sem_categoria": 11,
-   "aceites": 36,
+   "aceites": 35,
    "mais_recente": "2026-12-19T10:19+00:00",
    "motivos": {
     "outro país": 11
@@ -161,7 +161,7 @@
     {
      "titulo": "Zelensky acusa Rússia de bloquear exportações de alimentos pelo mar Negro",
      "motivo": "outro país: russia",
-     "link": "https://www.rtp.pt/noticias/economia/zelensky-acusa-russia-de-bloquear-exportacoes-de-alimentos-pelo-mar-negro_n1786327"
+     "link": "https://www.rtp.pt/noticias/guerra-na-ucrania/zelensky-acusa-russia-de-bloquear-exportacoes-de-alimentos-pelo-mar-negro_n1786327"
     },
     {
      "titulo": "China elabora 100 normas para uniformizar indústria de robôs humanoides até 2028",
@@ -181,7 +181,7 @@
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 49,
-   "mais_recente": "2026-12-19T10:37+00:00",
+   "mais_recente": "2026-12-19T11:35+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -196,10 +196,10 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 35,
+   "antigas": 34,
    "sem_categoria": 1,
-   "aceites": 14,
-   "mais_recente": "2026-12-19T10:34+00:00",
+   "aceites": 15,
+   "mais_recente": "2026-12-19T11:57+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -215,14 +215,19 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-19T10:59+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-19T12:01+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 1
+    "outro país": 2,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "JAC e Huawei recolhem mais de 25 mil veículos na China por defeito nos travões",
+     "motivo": "outro país: china",
+     "link": "https://jornaleconomico.sapo.pt/noticias/jac-e-huawei-recolhem-mais-de-25-mil-veiculos-na-china-por-defeito-nos-travoes/"
+    },
     {
      "titulo": "Estados Unidos autorizam venda de quase 7 mil milhões em armamento a Israel",
      "motivo": "secção do jornal: mundo",
@@ -237,15 +242,38 @@
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 1,
+   "recebidas": 9,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 0,
-   "mais_recente": "2026-12-19T09:00+00:00",
+   "sem_categoria": 5,
+   "aceites": 4,
+   "mais_recente": "2026-12-19T11:57+00:00",
    "motivos": {
+    "secção Mundo, sem ligação a Portugal": 1,
+    "outro país": 1,
+    "endereço": 2,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Investigador da Google demite-se e alerta para risco de um \"Chernobyl da inteligência artificial\"",
+     "motivo": "secção Mundo, sem ligação a Portugal",
+     "link": "https://www.dn.pt/sociedade/investigador-da-google-demite-se-e-alerta-para-risco-de-um-chernobyl-da-inteligncia-artificial"
+    },
+    {
+     "titulo": "China cancela antestreias de 'Duna III' devido a figurino inspirado no Dalai Lama",
+     "motivo": "outro país: china",
+     "link": "https://www.dn.pt/cultura/china-cancela-antestreias-de-duna-iii-devido-a-figurino-inspirado-no-dalai-lama"
+    },
+    {
+     "titulo": "\"Operário da bola\", Pepê ganha protagonismo e afirma-se como o brasileiro mais longevo dos três grandes",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/operrio-da-bola-pep-ganha-protagonismo-e-afirma-se-como-o-brasileiro-mais-longevo-dos-trs-grandes"
+    },
+    {
+     "titulo": "André Gomes: “Temos boas condições para fazer de 2027 um ano histórico para o turismo algarvio”",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/andr-gomes-temos-boas-condies-para-fazer-de-2027-um-ano-histrico-para-o-turismo-algarvio"
+    },
     {
      "titulo": "Vai ao Brasil? Quais vacinas atualizar antes da viagem e onde se vacinar em Portugal",
      "motivo": "sem palavras de nenhuma categoria",
@@ -256,9 +284,9 @@
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 653,
+   "antigas": 652,
    "sem_categoria": 2,
-   "aceites": 45,
+   "aceites": 46,
    "mais_recente": "2026-12-19T09:30+00:00",
    "motivos": {
     "outro país": 2
@@ -279,12 +307,12 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 615,
-   "sem_categoria": 8,
-   "aceites": 77,
+   "antigas": 620,
+   "sem_categoria": 7,
+   "aceites": 73,
    "mais_recente": "2026-12-19T09:50+00:00",
    "motivos": {
-    "outro país": 8
+    "outro país": 7
    },
    "exemplos_fora": [
     {
@@ -318,38 +346,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 31,
-   "aceites": 19,
-   "mais_recente": "2026-12-19T10:46+00:00",
+   "sem_categoria": 33,
+   "aceites": 17,
+   "mais_recente": "2026-12-19T12:00+00:00",
    "motivos": {
-    "outro país": 15,
-    "sem palavras de nenhuma categoria": 16
+    "sem palavras de nenhuma categoria": 19,
+    "outro país": 14
    },
    "exemplos_fora": [
     {
-     "titulo": "\"Ucrânia sente-se agora empoderada\", mas \"continua sem capacidade de proteção\"",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/ucrania-sente-se-agora-empoderada-mas-continua-sem-capacidade-de-protecao/6b265ae80cf22114c912ba1d"
-    },
-    {
-     "titulo": "Um investigador principal deixa a Google e alerta para o risco de \"um Chernobyl da IA\"",
+     "titulo": "RFK Jr. e vários influencers americanos promovem os benefícios do leite cru. Há fundamento científico?",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/deepmind/google/um-investigador-principal-deixa-a-google-e-alerta-para-o-risco-de-um-chernobyl-da-ia/20261219/6b265d280cf29f111c0f764c"
+     "link": "https://cnnportugal.iol.pt/leite-cru/pasteurizacao/rfk-jr-e-varios-influencers-americanos-promovem-os-beneficios-do-leite-cru-ha-fundamento-cientifico/20261219/6b2143790cf22114c912b27d"
     },
     {
-     "titulo": "Um \"dia de inverno\" e um \"bom nevão\" na Serra da Estrela. As previsões meteorológicas para os próximos dias",
+     "titulo": "\"Caças maioritariamente de ataque, mas também de defesa aérea\". O que se passa na Base das Lajes?",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/um-dia-de-inverno-e-um-bom-nevao-na-serra-da-estrela-as-previsoes-meteorologicas-para-os-proximos-dias/6b2658a80cf29f111c0f7649"
+     "link": "https://cnnportugal.iol.pt/videos/cacas-maioritariamente-de-ataque-mas-tambem-de-defesa-aerea-o-que-se-passa-na-base-das-lajes/6b266d6d0cf22114c912ba37"
     },
     {
-     "titulo": "Hacker que fez desaparecer avião nos EUA pode estar na Rússia",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/hacker-que-fez-desaparecer-aviao-nos-eua-pode-estar-na-russia/6b2650270cf22114c912ba1b"
+     "titulo": "Ataques informáticos estão mais sofisticados e perigosos. E a IA tem um papel determinante",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/ataques-informaticos-estao-mais-sofisticados-e-perigosos-e-a-ia-tem-um-papel-determinante/6b2643d20cf22114c912ba0e"
     },
     {
-     "titulo": "Chegou aos 12 e corre o risco de ser deportada aos 14. Jovem mexicana luta para continuar nos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/chegou-aos-12-e-corre-o-risco-de-ser-deportada-aos-14-jovem-mexicana-luta-para-continuar-nos-eua/6b26500e0cf22114c912ba1a"
+     "titulo": "Rotação de tripulações está a aumentar as movimentações com caças norte-americanos na Base das Lajes",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/rotacao-de-tripulacoes-esta-a-aumentar-as-movimentacoes-com-cacas-norte-americanos-na-base-das-lajes/6b2665040cf29f111c0f7652"
+    },
+    {
+     "titulo": "Quer ter ossos mais fortes à medida que envelhece? Há três exercícios que deve começar a fazer",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/envelhecimento-saudavel/bem-estar/quer-ter-ossos-mais-fortes-a-medida-que-envelhece-ha-tres-exercicios-que-deve-comecar-a-fazer/20261219/6b213d67d34e442fdd39f378"
     }
    ]
   },
