@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T18:01+00:00",
+ "atualizado": "2026-12-19T22:01+00:00",
  "hoje": "2026-12-19",
  "dias": [
   "2026-11-19",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 11,
+  "https://www.dn.pt/feed": 10,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,22 +53,40 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-19T17:01+00:00",
+   "sem_categoria": 7,
+   "aceites": 3,
+   "mais_recente": "2026-12-19T20:53+00:00",
    "motivos": {
-    "secção do jornal": 2
+    "secção do jornal": 2,
+    "endereço": 2,
+    "sem palavras de nenhuma categoria": 1,
+    "outro país": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Henrique Raposo e a educação dos rapazes: “Os homens acham que têm direito ao épico”",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/19/video/henrique-raposo-educacao-rapazes-homens-acham-direito-epico-20261218-121442"
+     "titulo": "Serviços secretos dos EUA apontam o dedo à Rússia na explosão em fábrica de armas na Sérvia",
+     "motivo": "secção do jornal: russia",
+     "link": "https://www.publico.pt/2026/12/19/mundo/noticia/servicos-secretos-eua-apontam-dedo-russia-explosao-mortal-servia-2198936"
     },
     {
-     "titulo": "Administração Trump prepara deportação de mais de 4000 refugiados somalis",
-     "motivo": "secção do jornal: eua",
-     "link": "https://www.publico.pt/2026/12/19/mundo/noticia/administracao-trump-prepara-deportacao-4000-refugiados-somalis-2198926"
+     "titulo": "Amorim e Fábregas empatam na “batalha das revoluções”",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/19/desporto/noticia/amorim-fabregas-empatam-batalha-revolucoes-2198938"
+    },
+    {
+     "titulo": "Armas químicas enviadas por Portugal e apagões na Europa: como a NATO treina para travar ciberataque da Rússia",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/19/mundo/reportagem/armas-quimicas-enviadas-portugal-apagoes-europa-nato-treina-travar-ciberataque-russia-2198554"
+    },
+    {
+     "titulo": "Manifestações em França juntam 70 mil pessoas e mobilizam forte dispositivo policial",
+     "motivo": "outro país: franca",
+     "link": "https://www.publico.pt/2026/12/19/mundo/noticia/manifestacoes-franca-juntam-70-mil-pessoas-mobilizam-forte-dispositivo-policial-2198935"
+    },
+    {
+     "titulo": "Depressão Diane atinge Espanha e volta a cortar eixo ferroviário do acidente de Urda",
+     "motivo": "outro país: espanha",
+     "link": "https://www.publico.pt/2026/12/19/mundo/noticia/depressao-diane-atinge-espanha-volta-cortar-eixo-ferroviario-acidente-urda-2198933"
     }
    ]
   },
@@ -78,13 +96,23 @@
    "antigas": 0,
    "sem_categoria": 17,
    "aceites": 33,
-   "mais_recente": "2026-12-19T17:27+00:00",
+   "mais_recente": "2026-12-19T19:29+00:00",
    "motivos": {
     "secção do jornal": 11,
     "outro país": 3,
     "sem palavras de nenhuma categoria": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Estados Unidos atribuem à Rússia explosões que mataram 16 pessoas na Sérvia, avança “The New York Times”",
+     "motivo": "secção do jornal: europa",
+     "link": "https://expresso.pt/europa/2026-12-19-estados-unidos-atribuem-a-russia-explosoes-que-mataram-16-pessoas-na-servia-avanca-the-new-york-times-bf861f61"
+    },
+    {
+     "titulo": "Polícia detém 370 pessoas nos protestos em França",
+     "motivo": "outro país: franca",
+     "link": "https://expresso.pt/franca/2026-12-19-policia-detem-370-pessoas-nos-protestos-em-franca-ba7cac94"
+    },
     {
      "titulo": "Ucrânia: Roménia abateu drone que violou o seu espaço aéreo sobre o mar Negro",
      "motivo": "secção do jornal: ucrania",
@@ -99,36 +127,26 @@
      "titulo": "ONU alerta que corte na ajuda humanitária ameaça mais de 150 mil crianças no Afeganistão",
      "motivo": "secção do jornal: internacional",
      "link": "https://expresso.pt/internacional/2026-12-19-onu-alerta-que-corte-na-ajuda-humanitaria-ameaca-mais-de-150-mil-criancas-no-afeganistao-72a98e19"
-    },
-    {
-     "titulo": "Presidente francês condena “escalada” russa na guerra na Ucrânia",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://expresso.pt/guerra-ucrania/2026-12-19-presidente-frances-condena-escalada-russa-na-guerra-na-ucrania-8a40c0b5"
-    },
-    {
-     "titulo": "Ucrânia afirma ter atacado uma das maiores refinarias do sul da Rússia",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://expresso.pt/guerra-ucrania/2026-12-19-ucrania-afirma-ter-atacado-uma-das-maiores-refinarias-do-sul-da-russia-fe8223c8"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 37,
+   "antigas": 36,
    "sem_categoria": 0,
-   "aceites": 13,
-   "mais_recente": "2026-12-19T16:24+00:00"
+   "aceites": 14,
+   "mais_recente": "2026-12-19T21:51+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 3,
-   "sem_categoria": 11,
-   "aceites": 36,
-   "mais_recente": "2026-12-19T17:41+00:00",
+   "antigas": 5,
+   "sem_categoria": 10,
+   "aceites": 35,
+   "mais_recente": "2026-12-19T21:46+00:00",
    "motivos": {
-    "outro país": 11
+    "outro país": 10
    },
    "exemplos_fora": [
     {
@@ -144,7 +162,7 @@
     {
      "titulo": "Zelensky acusa Rússia de bloquear exportações de alimentos pelo mar Negro",
      "motivo": "outro país: russia",
-     "link": "https://www.rtp.pt/noticias/economia/zelensky-acusa-russia-de-bloquear-exportacoes-de-alimentos-pelo-mar-negro_n1786327"
+     "link": "https://www.rtp.pt/noticias/guerra-na-ucrania/zelensky-acusa-russia-de-bloquear-exportacoes-de-alimentos-pelo-mar-negro_n1786327"
     },
     {
      "titulo": "China elabora 100 normas para uniformizar indústria de robôs humanoides até 2028",
@@ -164,7 +182,7 @@
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 49,
-   "mais_recente": "2026-12-19T16:24+00:00",
+   "mais_recente": "2026-12-19T21:42+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -179,9 +197,9 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 30,
+   "antigas": 31,
    "sem_categoria": 1,
-   "aceites": 19,
+   "aceites": 18,
    "mais_recente": "2026-12-19T14:29+00:00",
    "motivos": {
     "outro país": 1
@@ -194,55 +212,15 @@
     }
    ]
   },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 15,
-   "mais_recente": "2026-12-19T18:00+00:00",
-   "motivos": {
-    "outro país": 3,
-    "secção do jornal": 2
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Banco da Coreia ameaça greve histórica contra mudança de sede para fora de Seul",
-     "motivo": "outro país: coreia",
-     "link": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/banco-da-coreia-ameaca-greve-historica-contra-mudanca-de-sede-para-fora-de-seul"
-    },
-    {
-     "titulo": "Do Retiro ao Ilha, a Madeira sempre à mesa",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.jornaldenegocios.pt/weekend/gastronomia/detalhe/do-retiro-ao-ilha-a-madeira-sempre-a-mesa"
-    },
-    {
-     "titulo": "Liderança de Feijóo em Espanha ensombrada até 2030 por escolhas de Pedro Sánchez",
-     "motivo": "outro país: espanha",
-     "link": "https://www.jornaldenegocios.pt/economia/politica/detalhe/lideranca-de-feijoo-em-espanha-ensombrada-ate-2030-por-escolhas-de-pedro-sanchez"
-    },
-    {
-     "titulo": "EUA: Maioria democrata aponta fim da guerra no Irão e reversão de cortes na saúde como prioridades",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/eua-maioria-democrata-aponta-fim-da-guerra-no-irao-e-reversao-de-cortes-na-saude-como-prioridades"
-    },
-    {
-     "titulo": "Governo de França sobrevive a moções de censura e garante Orçamento para 2027",
-     "motivo": "secção do jornal: europa",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/detalhe/governo-de-franca-sobrevive-a-mocoes-de-censura-e-garante-orcamento-para-2027"
-    }
-   ]
-  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-19T18:00+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-19T20:16+00:00",
    "motivos": {
-    "secção do jornal": 4,
-    "outro país": 1
+    "secção do jornal": 4
    },
    "exemplos_fora": [
     {
@@ -264,50 +242,46 @@
      "titulo": "“A Arte da Guerra”: “Moçambique é um país muito complexo do ponto de vista étnico”",
      "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-mocambique-e-um-pais-muito-complexo-do-ponto-de-vista-etnico/"
-    },
-    {
-     "titulo": "Dona da Meo fecha acordo para venda da operadora francesa SFR por 20,35 mil milhões",
-     "motivo": "outro país: francesa",
-     "link": "https://jornaleconomico.sapo.pt/noticias/dona-da-meo-fecha-acordo-para-venda-da-operadora-francesa-sfr-por-2035-mil-milhoes/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 11,
+   "recebidas": 10,
    "antigas": 0,
    "sem_categoria": 3,
-   "aceites": 8,
-   "mais_recente": "2026-12-19T17:25+00:00",
+   "aceites": 7,
+   "mais_recente": "2026-12-19T19:33+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "endereço": 1
+    "outro país": 1,
+    "endereço": 1,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "França mobiliza 70 mil polícias e lojas tapam montras com receio de distúrbios antes do Natal",
+     "titulo": "Aeroportos brasileiros devem receber 8,5 milhões de passageiros até 5 de janeiro",
+     "motivo": "outro país: brasileiros",
+     "link": "https://dnbrasil.dn.pt/negcios-br/aeroportos-brasileiros-devem-receber-85-milhes-de-passageiros-at-5-de-janeiro"
+    },
+    {
+     "titulo": "António Silva estreia-se a marcar na Premier League em empate do Bournemouth (com vídeo)",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/antnio-silva-estreia-se-a-marcar-na-premier-league-em-empate-do-bournemouth-com-vdeo"
+    },
+    {
+     "titulo": "Em imagens. Protestos em França com 370 detidos e barricadas em Paris. 70 mil polícias nas ruas",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/frana-mobiliza-70-mil-polcias-e-lojas-tapam-montras-com-receio-de-distrbios-antes-do-natal"
-    },
-    {
-     "titulo": "Vinte anos depois, Rally Dakar volta a ter cunho português. Comitiva nacional iguala recorde histórico",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/vinte-anos-depois-rally-dakar-volta-a-ter-cunho-portugus-comitiva-nacional-iguala-recorde-histrico"
-    },
-    {
-     "titulo": "Roménia acusa Rússia de ataques a navios comerciais no Mar Negro. União Europeia condena \"veementemente\"",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/romnia-acusa-rssia-de-ataques-a-navios-comerciais-no-mar-negro"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 657,
+   "antigas": 664,
    "sem_categoria": 2,
-   "aceites": 41,
-   "mais_recente": "2026-12-19T17:15+00:00",
+   "aceites": 34,
+   "mais_recente": "2026-12-19T20:02+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -327,12 +301,12 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 634,
-   "sem_categoria": 5,
-   "aceites": 61,
-   "mais_recente": "2026-12-19T17:21+00:00",
+   "antigas": 643,
+   "sem_categoria": 4,
+   "aceites": 53,
+   "mais_recente": "2026-12-19T21:01+00:00",
    "motivos": {
-    "outro país": 5
+    "outro país": 4
    },
    "exemplos_fora": [
     {
@@ -354,11 +328,6 @@
      "titulo": "Bolsa de Tóquio abre com Nikkei a subir 1,57%",
      "motivo": "outro país: toquio",
      "link": "https://www.noticiasaominuto.com/economia/3101706/bolsa-de-toquio-abre-com-nikkei-a-subir-1-57#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Greenvolt celebra acordo para alienar projeto eólico na Roménia",
-     "motivo": "outro país: romenia",
-     "link": "https://www.noticiasaominuto.com/economia/3101562/greenvolt-celebra-acordo-para-alienar-projeto-eolico-na-romenia-por-402-me#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -366,40 +335,44 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 30,
-   "aceites": 20,
-   "mais_recente": "2026-12-19T17:49+00:00",
+   "sem_categoria": 29,
+   "aceites": 21,
+   "mais_recente": "2026-12-19T21:44+00:00",
    "motivos": {
-    "outro país": 12,
-    "sem palavras de nenhuma categoria": 18
+    "sem palavras de nenhuma categoria": 11,
+    "outro país": 18
    },
    "exemplos_fora": [
     {
-     "titulo": "Momentos de tensão em Paris: \"Grupos de pessoas organizaram-se em manifestações selvagens\"",
-     "motivo": "outro país: paris",
-     "link": "https://cnnportugal.iol.pt/videos/momentos-de-tensao-em-paris-grupos-de-pessoas-organizaram-se-em-manifestacoes-selvagens/6b26baf70cf2c0fc744ba552"
+     "titulo": "Homem que seguia no avião de publicidade que caiu no mar no Rio de Janeiro \"conseguiu nadar até à margem para se salvar\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/homem-que-seguia-no-aviao-de-publicidade-que-caiu-no-mar-no-rio-de-janeiro-conseguiu-nadar-ate-a-margem-para-se-salvar/6b26f82d0cf22114c912bace"
     },
     {
-     "titulo": "Ministro israelita apela à contenção da violência contra os árabes antes de uma manifestação de direita",
+     "titulo": "Melania Trump nega que os ficheiros de Epstein contenham informações \"embaraçosas\" sobre ela",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/melania-trump/ficheiros-de-epstein/melania-trump-nega-que-os-ficheiros-de-epstein-contenham-informacoes-embaracosas-sobre-ela/20261219/6b26fa700cf29f111c0f7707"
+    },
+    {
+     "titulo": "Explosões na Sérvia podem ter a mão de espiões russos? \"Não me parece que seja uma enorme surpresa\"",
+     "motivo": "outro país: russos",
+     "link": "https://cnnportugal.iol.pt/videos/explosoes-na-servia-podem-ter-a-mao-de-espioes-russos-nao-me-parece-que-seja-uma-enorme-surpresa/6b26d9270cf22114c912bab6"
+    },
+    {
+     "titulo": "Do alargamento da NATO ao \"hard power\" da Europa. O que é que Putin realmente teme?",
+     "motivo": "outro país: putin",
+     "link": "https://cnnportugal.iol.pt/videos/do-alargamento-da-nato-ao-hard-power-da-europa-o-que-e-que-putin-realmente-teme/6b26da200cf294b9345ee7d9"
+    },
+    {
+     "titulo": "Centenas de manifestantes pró-Netanyahu cercaram o presidente do parlamento israelita durante horas",
      "motivo": "outro país: israelita",
-     "link": "https://cnnportugal.iol.pt/yair-golan/seguranca-publica/ministro-israelita-apela-a-contencao-da-violencia-contra-os-arabes-antes-de-uma-manifestacao-de-direita/20261219/6b26be5c0cf294b9345ee7ba"
-    },
-    {
-     "titulo": "Porque é que uma operação em Cuba pode não ser tão simples como a incursão na Venezuela",
-     "motivo": "outro país: venezuela",
-     "link": "https://cnnportugal.iol.pt/operacao-em-cuba/donald-trump/porque-e-que-uma-operacao-em-cuba-pode-nao-ser-tao-simples-como-a-incursao-na-venezuela/20261219/6b26b98b0cf2c0fc744ba550"
-    },
-    {
-     "titulo": "Crianças ucranianas vulneráveis tornaram-se alvos de quem procura material de abuso sexual de menores",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/ucrania/abuso-sexual-infantil/criancas-ucranianas-vulneraveis-tornaram-se-alvos-de-quem-procura-material-de-abuso-sexual-de-menores/20261219/6b26b4490cf29f111c0f76c4"
-    },
-    {
-     "titulo": "Novo mapa da Via Láctea revela milhares de milhões de estrelas e possíveis planetas com um nível de detalhe sem precedentes",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/espaco/via-lactea/novo-mapa-da-via-lactea-revela-milhares-de-milhoes-de-estrelas-e-possiveis-planetas-com-um-nivel-de-detalhe-sem-precedentes/20261219/6b216c080cf22114c912b2f9"
+     "link": "https://cnnportugal.iol.pt/matan-kahana/knesset/centenas-de-manifestantes-pro-netanyahu-cercaram-o-presidente-do-parlamento-israelita-durante-horas/20261219/6b26e69f0cf294b9345ee7e4"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
