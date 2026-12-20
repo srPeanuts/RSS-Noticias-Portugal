@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T10:01+00:00",
+ "atualizado": "2026-12-20T11:01+00:00",
  "hoje": "2026-12-20",
  "dias": [
   "2026-11-20",
@@ -41,10 +41,10 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
+  "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 1,
-  "https://www.noticiasaominuto.com/rss/politica": 700,
+  "https://www.dn.pt/feed": 5,
+  "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
@@ -55,12 +55,23 @@
    "antigas": 0,
    "sem_categoria": 6,
    "aceites": 4,
-   "mais_recente": "2026-12-20T09:34+00:00",
+   "mais_recente": "2026-12-20T10:14+00:00",
    "motivos": {
     "sem palavras de nenhuma categoria": 4,
-    "outro país": 2
+    "secção do jornal": 1,
+    "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Remigração: eufemismo para higienizar deportações em massa e ganhar votos",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/20/newsletter/prova-dos-factos"
+    },
+    {
+     "titulo": "Do panettone à galette des rois : os doces estrangeiros que entraram no Natal português",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.publico.pt/2026/12/20/fugas/noticia/panettone-galette-des-rois-doces-estrangeiros-entraram-natal-portugues-2198374"
+    },
     {
      "titulo": "Em Portugal Selvagem , o território é um “mosaico de habitats interligados”",
      "motivo": "sem palavras de nenhuma categoria",
@@ -75,16 +86,6 @@
      "titulo": "Eisenkot prometeu um novo capítulo, mas aprovou mais de 3000 casas em colonatos na sua primeira semana",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://www.publico.pt/2026/12/20/mundo/noticia/eisenkot-prometeu-novo-capitulo-aprovou-3000-casas-colonatos-primeira-semana-2198802"
-    },
-    {
-     "titulo": "Chinese Dream",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/20/ciencia/ensaio/chinese-dream-2197909"
-    },
-    {
-     "titulo": "A ameaça da Rússia à NATO: entre o alarme e a dissuasão",
-     "motivo": "outro país: russia",
-     "link": "https://www.publico.pt/2026/12/20/mundo/opiniao/ameaca-russia-nato-alarme-dissuasao-2198633"
     }
    ]
   },
@@ -92,15 +93,20 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 20,
-   "aceites": 30,
-   "mais_recente": "2026-12-20T09:22+00:00",
+   "sem_categoria": 21,
+   "aceites": 29,
+   "mais_recente": "2026-12-20T10:00+00:00",
    "motivos": {
+    "sem palavras de nenhuma categoria": 4,
     "secção do jornal": 11,
-    "sem palavras de nenhuma categoria": 3,
     "outro país": 6
    },
    "exemplos_fora": [
+    {
+     "titulo": "Carlos Neto: “O melhor presente de Natal que um pai ou uma mãe pode dar aos filhos é tempo e espaço para brincar, livres”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/andas-a-dormir-com-quem-/2026-12-20-carlos-neto-o-melhor-presente-de-natal-que-um-pai-ou-uma-mae-pode-dar-aos-filhos-e-tempo-e-espaco-para-brincar-livres-3b9cedd4"
+    },
     {
      "titulo": "Dezenas de detenções e 43 polícias feridos nas manifestações em Israel",
      "motivo": "secção do jornal: internacional",
@@ -120,11 +126,6 @@
      "titulo": "Milhares de apoiantes de Netanyahu manifestam-se contra novo Governo de Israel",
      "motivo": "secção do jornal: medio oriente",
      "link": "https://expresso.pt/medio-oriente/2026-12-19-milhares-de-apoiantes-de-netanyahu-manifestam-se-contra-novo-governo-de-israel-3ba4712d"
-    },
-    {
-     "titulo": "Ceuta: Associação marroquina diz que repatriados aumentaram após eleições em Espanha",
-     "motivo": "outro país: espanha",
-     "link": "https://expresso.pt/espanha/2026-12-19-ceuta-associacao-marroquina-diz-que-repatriados-aumentaram-apos-eleicoes-em-espanha-6011395e"
     }
    ]
   },
@@ -140,13 +141,18 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 16,
-   "sem_categoria": 2,
-   "aceites": 32,
-   "mais_recente": "2026-12-20T09:50+00:00",
+   "sem_categoria": 3,
+   "aceites": 31,
+   "mais_recente": "2026-12-20T10:10+00:00",
    "motivos": {
-    "outro país": 2
+    "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Violência e nudez levam regulador iraniano a proibir GTA VI no país",
+     "motivo": "outro país: iraniano",
+     "link": "https://www.rtp.pt/noticias/cultura/violencia-e-nudez-levam-regulador-iraniano-a-proibir-gta-vi-no-pais_n1786856"
+    },
     {
      "titulo": "Austrália investiga ciberataque contra ministério do Interior",
      "motivo": "outro país: australia",
@@ -163,31 +169,26 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 49,
-   "mais_recente": "2026-12-20T09:38+00:00",
-   "motivos": {
-    "outro país": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Suspeitos de assalto ao Novo Banco serão membros da rede criminosa brasileira PCC",
-     "motivo": "outro país: brasileira",
-     "link": "https://www.rtp.pt/noticias/pais/suspeitos-de-assalto-ao-novo-banco-serao-membros-da-rede-criminosa-brasileira-pcc_n1786390"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 50,
+   "mais_recente": "2026-12-20T10:25+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 31,
-   "sem_categoria": 1,
+   "antigas": 30,
+   "sem_categoria": 2,
    "aceites": 18,
-   "mais_recente": "2026-12-19T22:49+00:00",
+   "mais_recente": "2026-12-20T10:10+00:00",
    "motivos": {
-    "outro país": 1
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Violência e nudez levam regulador iraniano a proibir GTA VI no país",
+     "motivo": "outro país: iraniano",
+     "link": "https://www.rtp.pt/noticias/cultura/violencia-e-nudez-levam-regulador-iraniano-a-proibir-gta-vi-no-pais_n1786856"
+    },
     {
      "titulo": "China cancela antestreias de \"Duna 3\" devido a figurino inspirado no Dalai Lama",
      "motivo": "outro país: china",
@@ -195,17 +196,57 @@
     }
    ]
   },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "recebidas": 20,
+   "antigas": 0,
+   "sem_categoria": 4,
+   "aceites": 16,
+   "mais_recente": "2026-12-20T10:42+00:00",
+   "motivos": {
+    "secção do jornal": 2,
+    "outro país": 2
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Ucrânia ataca ponte da Crimeia pela segunda vez em poucos dias",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/ucrania-ataca-ponte-da-crimeia-pela-segunda-vez-em-poucos-dias"
+    },
+    {
+     "titulo": "Trump construiu um império de criptomoedas. Agora, está a vê-lo desmoronar",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/mercados/criptoativos/detalhe/20261218-193433-trump-construiu-um-imperio-de-criptomoedas-agora-esta-a-ve-lo-desmoronar"
+    },
+    {
+     "titulo": "Banco da Coreia ameaça greve histórica contra mudança de sede para fora de Seul",
+     "motivo": "outro país: coreia",
+     "link": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/banco-da-coreia-ameaca-greve-historica-contra-mudanca-de-sede-para-fora-de-seul"
+    },
+    {
+     "titulo": "Do Retiro ao Ilha, a Madeira sempre à mesa",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.jornaldenegocios.pt/weekend/gastronomia/detalhe/do-retiro-ao-ilha-a-madeira-sempre-a-mesa"
+    }
+   ]
+  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-19T22:29+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-20T10:28+00:00",
    "motivos": {
+    "outro país": 1,
     "secção do jornal": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Governo brasileiro propõe adiar entrada em vigor da reforma fiscal",
+     "motivo": "outro país: brasileiro",
+     "link": "https://jornaleconomico.sapo.pt/noticias/governo-brasileiro-propoe-adiar-entrada-em-vigor-da-reforma-fiscal/"
+    },
     {
      "titulo": "Protestos em França com pequenos incidentes e elevado contingente policial",
      "motivo": "secção do jornal: mundo",
@@ -230,15 +271,26 @@
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 1,
+   "recebidas": 5,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 0,
-   "mais_recente": "2026-12-20T08:27+00:00",
+   "sem_categoria": 3,
+   "aceites": 2,
+   "mais_recente": "2026-12-20T10:28+00:00",
    "motivos": {
+    "secção do jornal": 2,
     "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Marco Rubio admite que mudança política em Cuba \"levará tempo\"",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/marco-rubio-admite-que-mudana-poltica-em-cuba-levar-tempo"
+    },
+    {
+     "titulo": "Presidente de Cuba promete \"inferno na Terra\" a qualquer agressor",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/presidente-de-cuba-promete-inferno-na-terra-a-qualquer-agressor"
+    },
     {
      "titulo": "Vai ao Brasil nas festas? Chip, eSIM ou roaming: como usar internet sem gastar muito",
      "motivo": "outro país: brasil",
@@ -248,11 +300,11 @@
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 700,
-   "antigas": 667,
+   "recebidas": 490,
+   "antigas": 456,
    "sem_categoria": 2,
-   "aceites": 31,
-   "mais_recente": "2026-12-19T20:02+00:00",
+   "aceites": 32,
+   "mais_recente": "2026-12-20T10:59+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -272,10 +324,10 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 653,
+   "antigas": 655,
    "sem_categoria": 2,
-   "aceites": 45,
-   "mais_recente": "2026-12-20T08:18+00:00",
+   "aceites": 43,
+   "mais_recente": "2026-12-20T10:38+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -296,45 +348,41 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 36,
-   "aceites": 14,
-   "mais_recente": "2026-12-20T09:24+00:00",
+   "sem_categoria": 39,
+   "aceites": 11,
+   "mais_recente": "2026-12-20T10:48+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 14,
-    "outro país": 21,
+    "sem palavras de nenhuma categoria": 16,
+    "outro país": 22,
     "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "\"Eu não sou daquelas pessoas que acreditam que um dia as máquinas acordam e mandam nas coisas\"",
+     "titulo": "\"A nossa capacidade produtiva não permite gerar muito rendimento para depois pagar aos portugueses\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/ernesto-costa/inteligencia-artificial/eu-nao-sou-daquelas-pessoas-que-acreditam-que-um-dia-as-maquinas-acordam-e-mandam-nas-coisas/20261220/6b279ecc0cf294b9345ee820"
+     "link": "https://cnnportugal.iol.pt/videos/a-nossa-capacidade-produtiva-nao-permite-gerar-muito-rendimento-para-depois-pagar-aos-portugueses/6b27b0140cf29f111c0f7732"
     },
     {
-     "titulo": "Vai fazer mais exercício para queimar as calorias do Natal? \"Esse é o maior erro\" (e há cinco dicas para não o cometer)",
+     "titulo": "Ciberataque ao governo da província de Alberta, na Austrália, expõe dados de 350.000 habitantes",
+     "motivo": "outro país: australia",
+     "link": "https://cnnportugal.iol.pt/ciberataque-alberta/governo-de-alberta/ciberataque-ao-governo-da-provincia-de-alberta-na-australia-expoe-dados-de-350-000-habitantes/20261220/6b27af320cf22114c912baf6"
+    },
+    {
+     "titulo": "\"Ou há uma escalada completa nos próximos meses, ou a Rússia chega aos seus limites\"",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/videos/ou-ha-uma-escalada-completa-nos-proximos-meses-ou-a-russia-chega-aos-seus-limites/6b27abcc0cf22114c912baf0"
+    },
+    {
+     "titulo": "Putin avisa que a Rússia responderá às tentativas estrangeiras de minar a sua soberania",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/vladimir-putin/russia-soberania/putin-avisa-que-a-russia-respondera-as-tentativas-estrangeiras-de-minar-sua-soberania/20261220/6b27aa850cf22114c912baec"
+    },
+    {
+     "titulo": "O Psicólogo Responde: porque é que tenho medo de abrir mensagens ou atender chamadas?",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/vai-fazer-mais-exercicio-para-queimar-as-calorias-do-natal-esse-e-o-maior-erro-e-ha-cinco-dicas-para-nao-o-cometer/6b279a3a0cf2c0fc744ba5b7"
-    },
-    {
-     "titulo": "\"Este pode ser o monumental tiro no pé de Moscovo\"",
-     "motivo": "outro país: moscovo",
-     "link": "https://cnnportugal.iol.pt/videos/este-pode-ser-o-monumental-tiro-no-pe-de-moscovo/6b2790110cf2c0fc744ba5b2"
-    },
-    {
-     "titulo": "Terminar uma relação online não é fácil: estas são as regras tácitas dos rompimentos da Geração Z",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/relacoes/redes-sociais/terminar-uma-relacao-online-nao-e-facil-estas-sao-as-regras-tacitas-dos-rompimentos-da-geracao-z/20261220/6b2180840cf22114c912b34a"
-    },
-    {
-     "titulo": "Irão proíbe venda do videojogo GTA VI por cenas de violência e nudez",
-     "motivo": "outro país: irao",
-     "link": "https://cnnportugal.iol.pt/irao-proibe/gta-vi/irao-proibe-venda-do-videojogo-gta-vi-por-cenas-de-violencia-e-nudez/20261220/6b2794da0cf294b9345ee81c"
+     "link": "https://cnnportugal.iol.pt/medo-mensagens/medo-chamadas/miguel-coutinho-o-psicologo-responde-porque-e-que-tenho-medo-de-abrir-mensagens-ou-atender-chamadas/20261220/6b24684f0cf2c0fc744ba24a"
     }
    ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
