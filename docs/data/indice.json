@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T09:01+00:00",
+ "atualizado": "2026-12-20T10:01+00:00",
  "hoje": "2026-12-20",
  "dias": [
   "2026-11-20",
@@ -41,7 +41,7 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
   "https://www.dn.pt/feed": 1,
   "https://www.noticiasaominuto.com/rss/politica": 700,
@@ -53,14 +53,29 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-20T08:34+00:00",
+   "sem_categoria": 6,
+   "aceites": 4,
+   "mais_recente": "2026-12-20T09:34+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 2,
+    "sem palavras de nenhuma categoria": 4,
     "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Em Portugal Selvagem , o território é um “mosaico de habitats interligados”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/20/azul/noticia/portugal-selvagem-territorio-mosaico-habitats-interligados-2198257"
+    },
+    {
+     "titulo": "Irão proíbe venda do videojogo GTA VI por cenas de nudez, drogas e violência",
+     "motivo": "outro país: irao",
+     "link": "https://www.publico.pt/2026/12/20/enter/noticia/irao-proibe-venda-videojogo-gta-vi-cenas-nudez-drogas-violencia-2198948"
+    },
+    {
+     "titulo": "Eisenkot prometeu um novo capítulo, mas aprovou mais de 3000 casas em colonatos na sua primeira semana",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/20/mundo/noticia/eisenkot-prometeu-novo-capitulo-aprovou-3000-casas-colonatos-primeira-semana-2198802"
+    },
     {
      "titulo": "Chinese Dream",
      "motivo": "sem palavras de nenhuma categoria",
@@ -70,16 +85,6 @@
      "titulo": "A ameaça da Rússia à NATO: entre o alarme e a dissuasão",
      "motivo": "outro país: russia",
      "link": "https://www.publico.pt/2026/12/20/mundo/opiniao/ameaca-russia-nato-alarme-dissuasao-2198633"
-    },
-    {
-     "titulo": "Palcos da semana: uns cantam Bach, outros preferem blues",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/20/culturaipsilon/noticia/palcos-semana-cantam-bach-preferem-blues-2198816"
-    },
-    {
-     "titulo": "O diário pessoal do Papa Francisco: “Sou eu, o Bergoglio”",
-     "motivo": "outro país: papa",
-     "link": "https://www.publico.pt/2026/12/20/culturaipsilon/noticia/diario-pessoal-papa-francisco-bergoglio-2198534"
     }
    ]
   },
@@ -89,13 +94,18 @@
    "antigas": 0,
    "sem_categoria": 20,
    "aceites": 30,
-   "mais_recente": "2026-12-20T08:31+00:00",
+   "mais_recente": "2026-12-20T09:22+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 4,
-    "secção do jornal": 10,
+    "secção do jornal": 11,
+    "sem palavras de nenhuma categoria": 3,
     "outro país": 6
    },
    "exemplos_fora": [
+    {
+     "titulo": "Dezenas de detenções e 43 polícias feridos nas manifestações em Israel",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-20-dezenas-de-detencoes-e-43-policias-feridos-nas-manifestacoes-em-israel-30ae9330"
+    },
     {
      "titulo": "Daniel Oliveira: “A revolução não será televisionada, porque o poder mediático não está a perceber patavina do que está a acontecer”",
      "motivo": "sem palavras de nenhuma categoria",
@@ -115,11 +125,6 @@
      "titulo": "Ceuta: Associação marroquina diz que repatriados aumentaram após eleições em Espanha",
      "motivo": "outro país: espanha",
      "link": "https://expresso.pt/espanha/2026-12-19-ceuta-associacao-marroquina-diz-que-repatriados-aumentaram-apos-eleicoes-em-espanha-6011395e"
-    },
-    {
-     "titulo": "Estados Unidos reconhecem imunidade de Delcy Rodríguez enquanto ocupar cargo na Venezuela",
-     "motivo": "outro país: estados unidos",
-     "link": "https://expresso.pt/venezuela/2026-12-19-estados-unidos-reconhecem-imunidade-de-delcy-rodriguez-enquanto-ocupar-cargo-na-venezuela-83b99b42"
     }
    ]
   },
@@ -134,14 +139,19 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 21,
-   "sem_categoria": 1,
-   "aceites": 28,
-   "mais_recente": "2026-12-19T22:33+00:00",
+   "antigas": 16,
+   "sem_categoria": 2,
+   "aceites": 32,
+   "mais_recente": "2026-12-20T09:50+00:00",
    "motivos": {
-    "outro país": 1
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Austrália investiga ciberataque contra ministério do Interior",
+     "motivo": "outro país: australia",
+     "link": "https://www.rtp.pt/noticias/mundo/australia-investiga-ciberataque-contra-ministerio-do-interior_n1786850"
+    },
     {
      "titulo": "JAC e Huawei recolhem mais de 25 mil veículos na China por defeito nos travões",
      "motivo": "outro país: china",
@@ -155,7 +165,7 @@
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 49,
-   "mais_recente": "2026-12-20T08:57+00:00",
+   "mais_recente": "2026-12-20T09:38+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -170,9 +180,9 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 30,
+   "antigas": 31,
    "sem_categoria": 1,
-   "aceites": 19,
+   "aceites": 18,
    "mais_recente": "2026-12-19T22:49+00:00",
    "motivos": {
     "outro país": 1
@@ -182,40 +192,6 @@
      "titulo": "China cancela antestreias de \"Duna 3\" devido a figurino inspirado no Dalai Lama",
      "motivo": "outro país: china",
      "link": "https://www.rtp.pt/noticias/cultura/china-cancela-antestreias-de-duna-3-devido-a-figurino-inspirado-no-dalai-lama_n1786697"
-    }
-   ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 16,
-   "mais_recente": "2026-12-19T21:00+00:00",
-   "motivos": {
-    "outro país": 3,
-    "secção do jornal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Banco da Coreia ameaça greve histórica contra mudança de sede para fora de Seul",
-     "motivo": "outro país: coreia",
-     "link": "https://www.jornaldenegocios.pt/empresas/banca---financas/detalhe/banco-da-coreia-ameaca-greve-historica-contra-mudanca-de-sede-para-fora-de-seul"
-    },
-    {
-     "titulo": "Do Retiro ao Ilha, a Madeira sempre à mesa",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.jornaldenegocios.pt/weekend/gastronomia/detalhe/do-retiro-ao-ilha-a-madeira-sempre-a-mesa"
-    },
-    {
-     "titulo": "Liderança de Feijóo em Espanha ensombrada até 2030 por escolhas de Pedro Sánchez",
-     "motivo": "outro país: espanha",
-     "link": "https://www.jornaldenegocios.pt/economia/politica/detalhe/lideranca-de-feijoo-em-espanha-ensombrada-ate-2030-por-escolhas-de-pedro-sanchez"
-    },
-    {
-     "titulo": "EUA: Maioria democrata aponta fim da guerra no Irão e reversão de cortes na saúde como prioridades",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/eua-maioria-democrata-aponta-fim-da-guerra-no-irao-e-reversao-de-cortes-na-saude-como-prioridades"
     }
    ]
   },
@@ -296,9 +272,9 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 652,
+   "antigas": 653,
    "sem_categoria": 2,
-   "aceites": 46,
+   "aceites": 45,
    "mais_recente": "2026-12-20T08:18+00:00",
    "motivos": {
     "outro país": 2
@@ -322,39 +298,43 @@
    "antigas": 0,
    "sem_categoria": 36,
    "aceites": 14,
-   "mais_recente": "2026-12-20T08:42+00:00",
+   "mais_recente": "2026-12-20T09:24+00:00",
    "motivos": {
-    "outro país": 22,
-    "sem palavras de nenhuma categoria": 13,
+    "sem palavras de nenhuma categoria": 14,
+    "outro país": 21,
     "título": 1
    },
    "exemplos_fora": [
     {
+     "titulo": "\"Eu não sou daquelas pessoas que acreditam que um dia as máquinas acordam e mandam nas coisas\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/ernesto-costa/inteligencia-artificial/eu-nao-sou-daquelas-pessoas-que-acreditam-que-um-dia-as-maquinas-acordam-e-mandam-nas-coisas/20261220/6b279ecc0cf294b9345ee820"
+    },
+    {
+     "titulo": "Vai fazer mais exercício para queimar as calorias do Natal? \"Esse é o maior erro\" (e há cinco dicas para não o cometer)",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/vai-fazer-mais-exercicio-para-queimar-as-calorias-do-natal-esse-e-o-maior-erro-e-ha-cinco-dicas-para-nao-o-cometer/6b279a3a0cf2c0fc744ba5b7"
+    },
+    {
+     "titulo": "\"Este pode ser o monumental tiro no pé de Moscovo\"",
+     "motivo": "outro país: moscovo",
+     "link": "https://cnnportugal.iol.pt/videos/este-pode-ser-o-monumental-tiro-no-pe-de-moscovo/6b2790110cf2c0fc744ba5b2"
+    },
+    {
+     "titulo": "Terminar uma relação online não é fácil: estas são as regras tácitas dos rompimentos da Geração Z",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/relacoes/redes-sociais/terminar-uma-relacao-online-nao-e-facil-estas-sao-as-regras-tacitas-dos-rompimentos-da-geracao-z/20261220/6b2180840cf22114c912b34a"
+    },
+    {
      "titulo": "Irão proíbe venda do videojogo GTA VI por cenas de violência e nudez",
      "motivo": "outro país: irao",
      "link": "https://cnnportugal.iol.pt/irao-proibe/gta-vi/irao-proibe-venda-do-videojogo-gta-vi-por-cenas-de-violencia-e-nudez/20261220/6b2794da0cf294b9345ee81c"
-    },
-    {
-     "titulo": "Cuba deixa aviso aos EUA: qualquer invasão será transformada num \"inferno na terra\"",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/cuba-deixa-aviso-aos-eua-qualquer-invasao-sera-transformada-num-inferno-na-terra/6b278de90cf294b9345ee819"
-    },
-    {
-     "titulo": "Apoiantes de Netanyahu voltam a encher ruas de Telavive",
-     "motivo": "outro país: netanyahu",
-     "link": "https://cnnportugal.iol.pt/videos/apoiantes-de-netanyahu-voltam-a-encher-ruas-de-telavive/6b278da90cf2c0fc744ba5b1"
-    },
-    {
-     "titulo": "Usou ou está a usar canetas de emagrecimento? Especialistas explicam que cuidados deve ter no Natal",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/canetas-de-emagrecimento/natal/usou-ou-esta-a-usar-canetas-de-emagrecimento-especialistas-explicam-que-cuidados-deve-ter-no-natal/20261220/6b09a0d10cf294b9345ec031"
-    },
-    {
-     "titulo": "Rússia e EUA \"criaram uma sensação de impunidade para os outros países\": a última entrevista de Guterres à CNN como secretário-geral da ONU",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/russia-e-eua-criaram-uma-sensacao-de-impunidade-para-os-outros-paises-a-ultima-entrevista-de-guterres-a-cnn-como-secretario-geral-da-onu/6b26fb6c0cf2c0fc744ba594"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
