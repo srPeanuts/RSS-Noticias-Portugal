@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T11:01+00:00",
+ "atualizado": "2026-12-20T12:02+00:00",
  "hoje": "2026-12-20",
  "dias": [
   "2026-11-20",
@@ -43,8 +43,8 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 5,
-  "https://www.noticiasaominuto.com/rss/politica": 490,
+  "https://www.dn.pt/feed": 7,
+  "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
@@ -53,15 +53,25 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 4,
-   "mais_recente": "2026-12-20T10:14+00:00",
+   "sem_categoria": 7,
+   "aceites": 3,
+   "mais_recente": "2026-12-20T11:47+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 4,
-    "secção do jornal": 1,
-    "outro país": 1
+    "outro país": 3,
+    "sem palavras de nenhuma categoria": 3,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Organização multilateral de IA impulsionada pela China entra em funcionamento",
+     "motivo": "outro país: china",
+     "link": "https://www.publico.pt/2026/12/20/mundo/noticia/organizacao-multilateral-ia-impulsionada-china-entra-funcionamento-2198953"
+    },
+    {
+     "titulo": "Ataque com drone do Exército do Sudão faz 13 mortos em campo de refugiados no Darfur",
+     "motivo": "outro país: sudao",
+     "link": "https://www.publico.pt/2026/12/20/mundo/noticia/ataque-drone-exercito-sudao-faz-13-mortos-campo-refugiados-darfur-2198952"
+    },
     {
      "titulo": "Remigração: eufemismo para higienizar deportações em massa e ganhar votos",
      "motivo": "sem palavras de nenhuma categoria",
@@ -76,16 +86,6 @@
      "titulo": "Em Portugal Selvagem , o território é um “mosaico de habitats interligados”",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://www.publico.pt/2026/12/20/azul/noticia/portugal-selvagem-territorio-mosaico-habitats-interligados-2198257"
-    },
-    {
-     "titulo": "Irão proíbe venda do videojogo GTA VI por cenas de nudez, drogas e violência",
-     "motivo": "outro país: irao",
-     "link": "https://www.publico.pt/2026/12/20/enter/noticia/irao-proibe-venda-videojogo-gta-vi-cenas-nudez-drogas-violencia-2198948"
-    },
-    {
-     "titulo": "Eisenkot prometeu um novo capítulo, mas aprovou mais de 3000 casas em colonatos na sua primeira semana",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/20/mundo/noticia/eisenkot-prometeu-novo-capitulo-aprovou-3000-casas-colonatos-primeira-semana-2198802"
     }
    ]
   },
@@ -93,15 +93,20 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 21,
-   "aceites": 29,
-   "mais_recente": "2026-12-20T10:00+00:00",
+   "sem_categoria": 22,
+   "aceites": 28,
+   "mais_recente": "2026-12-20T11:24+00:00",
    "motivos": {
+    "outro país": 7,
     "sem palavras de nenhuma categoria": 4,
-    "secção do jornal": 11,
-    "outro país": 6
+    "secção do jornal": 11
    },
    "exemplos_fora": [
+    {
+     "titulo": "Zelensky volta a denunciar atraso na entrega de mísseis antibalísticos dos EUA",
+     "motivo": "outro país: eua",
+     "link": "https://expresso.pt/lusa/2026-12-20-zelensky-volta-a-denunciar-atraso-na-entrega-de-misseis-antibalisticos-dos-eua-0b83a90e"
+    },
     {
      "titulo": "Carlos Neto: “O melhor presente de Natal que um pai ou uma mãe pode dar aos filhos é tempo e espaço para brincar, livres”",
      "motivo": "sem palavras de nenhuma categoria",
@@ -121,11 +126,6 @@
      "titulo": "Seis polícias feridos em confrontos com apoiantes de Netanyahu em Telavive",
      "motivo": "secção do jornal: medio oriente",
      "link": "https://expresso.pt/medio-oriente/2026-12-19-seis-policias-feridos-em-confrontos-com-apoiantes-de-netanyahu-em-telavive-c2aa53df"
-    },
-    {
-     "titulo": "Milhares de apoiantes de Netanyahu manifestam-se contra novo Governo de Israel",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/2026-12-19-milhares-de-apoiantes-de-netanyahu-manifestam-se-contra-novo-governo-de-israel-3ba4712d"
     }
    ]
   },
@@ -140,12 +140,13 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 16,
+   "antigas": 19,
    "sem_categoria": 3,
-   "aceites": 31,
+   "aceites": 28,
    "mais_recente": "2026-12-20T10:10+00:00",
    "motivos": {
-    "outro país": 3
+    "outro país": 2,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
@@ -155,7 +156,7 @@
     },
     {
      "titulo": "Austrália investiga ciberataque contra ministério do Interior",
-     "motivo": "outro país: australia",
+     "motivo": "secção do jornal: mundo",
      "link": "https://www.rtp.pt/noticias/mundo/australia-investiga-ciberataque-contra-ministerio-do-interior_n1786850"
     },
     {
@@ -171,7 +172,7 @@
    "antigas": 0,
    "sem_categoria": 0,
    "aceites": 50,
-   "mais_recente": "2026-12-20T10:25+00:00"
+   "mais_recente": "2026-12-20T11:27+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -200,14 +201,19 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 16,
-   "mais_recente": "2026-12-20T10:42+00:00",
+   "sem_categoria": 5,
+   "aceites": 15,
+   "mais_recente": "2026-12-20T11:48+00:00",
    "motivos": {
-    "secção do jornal": 2,
+    "secção do jornal": 3,
     "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Serviços secretos dos EUA suspeitam de envolvimento russo em explosão na Sérvia",
+     "motivo": "secção do jornal: europa",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/detalhe/servicos-secretos-dos-eua-suspeitam-de-envolvimento-russo-em-explosao-na-servia"
+    },
     {
      "titulo": "Ucrânia ataca ponte da Crimeia pela segunda vez em poucos dias",
      "motivo": "secção do jornal: ucrania",
@@ -234,14 +240,19 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-20T10:28+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-20T11:49+00:00",
    "motivos": {
-    "outro país": 1,
-    "secção do jornal": 4
+    "outro país": 2,
+    "secção do jornal": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Zelensky volta a denunciar atraso na entrega de mísseis antibalísticos dos EUA",
+     "motivo": "outro país: eua",
+     "link": "https://jornaleconomico.sapo.pt/noticias/zelensky-volta-a-denunciar-atraso-na-entrega-de-misseis-antibalisticos-dos-eua/"
+    },
     {
      "titulo": "Governo brasileiro propõe adiar entrada em vigor da reforma fiscal",
      "motivo": "outro país: brasileiro",
@@ -256,26 +267,16 @@
      "titulo": "Roménia abateu drone que violou o seu espaço aéreo sobre o mar Negro",
      "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/romenia-abateu-drone-que-violou-o-seu-espaco-aereo-sobre-o-mar-negro/"
-    },
-    {
-     "titulo": "Kiev afirma ter atacado uma das maiores refinarias do sul da Rússia",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/kiev-afirma-ter-atacado-uma-das-maiores-refinarias-do-sul-da-russia/"
-    },
-    {
-     "titulo": "“A Arte da Guerra”: “Moçambique é um país muito complexo do ponto de vista étnico”",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-mocambique-e-um-pais-muito-complexo-do-ponto-de-vista-etnico/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 5,
+   "recebidas": 7,
    "antigas": 0,
    "sem_categoria": 3,
-   "aceites": 2,
-   "mais_recente": "2026-12-20T10:28+00:00",
+   "aceites": 4,
+   "mais_recente": "2026-12-20T11:43+00:00",
    "motivos": {
     "secção do jornal": 2,
     "outro país": 1
@@ -300,10 +301,10 @@
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 456,
+   "recebidas": 700,
+   "antigas": 668,
    "sem_categoria": 2,
-   "aceites": 32,
+   "aceites": 30,
    "mais_recente": "2026-12-20T10:59+00:00",
    "motivos": {
     "outro país": 2
@@ -324,23 +325,18 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 655,
-   "sem_categoria": 2,
-   "aceites": 43,
-   "mais_recente": "2026-12-20T10:38+00:00",
+   "antigas": 661,
+   "sem_categoria": 1,
+   "aceites": 38,
+   "mais_recente": "2026-12-20T11:44+00:00",
    "motivos": {
-    "outro país": 2
+    "outro país": 1
    },
    "exemplos_fora": [
     {
      "titulo": "150 milhões? Galp vai recorrer de condenação do Tribunal de Maputo",
      "motivo": "outro país: maputo",
      "link": "https://www.noticiasaominuto.com/economia/3102244/galp-vai-recorrer-de-condenacao-do-tribunal-de-maputo-ao-pagamento-de-150-me#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Banco Central da Rússia mantém taxa de referência em 14%",
-     "motivo": "outro país: russia",
-     "link": "https://www.noticiasaominuto.com/economia/3101891/banco-central-da-russia-mantem-taxa-de-referencia-em-14#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -350,37 +346,37 @@
    "antigas": 0,
    "sem_categoria": 39,
    "aceites": 11,
-   "mais_recente": "2026-12-20T10:48+00:00",
+   "mais_recente": "2026-12-20T12:00+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 16,
-    "outro país": 22,
+    "sem palavras de nenhuma categoria": 18,
+    "outro país": 20,
     "título": 1
    },
    "exemplos_fora": [
     {
+     "titulo": "Comprou um saco de pano da moda durante as férias? Eis o que isso diz sobre si",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/tote-bags/sacos-de-pano/comprou-um-saco-de-pano-da-moda-durante-as-ferias-eis-o-que-isso-diz-sobre-si/20261220/6b2199810cf294b9345ee05c"
+    },
+    {
+     "titulo": "\"Nunca havia acontecido\". O relato do correspondente da CNN Portugal na manifestação de apoio a Netanyahu",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/nunca-havia-acontecido-o-relato-do-correspondente-da-cnn-portugal-na-manifestacao-de-apoio-a-netanyahu/6b27b7080cf22114c912bafc"
+    },
+    {
+     "titulo": "Nove condenados por terrorismo foram executados este domingo na Jordânia",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/jordania/execucoes-na-jordania/nove-condenados-por-terrorismo-foram-executados-este-domingo-na-jordania/20261220/6b27b7d80cf29f111c0f7733"
+    },
+    {
+     "titulo": "Porque é que casais de todo o mundo incluem \"The Legend of Zelda\" nos seus casamentos",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/casamento/videojogos/porque-e-que-casais-de-todo-o-mundo-incluem-the-legend-of-zelda-nos-seus-casamentos/20261220/6b1c311dd34e08e17ee2d9eb"
+    },
+    {
      "titulo": "\"A nossa capacidade produtiva não permite gerar muito rendimento para depois pagar aos portugueses\"",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://cnnportugal.iol.pt/videos/a-nossa-capacidade-produtiva-nao-permite-gerar-muito-rendimento-para-depois-pagar-aos-portugueses/6b27b0140cf29f111c0f7732"
-    },
-    {
-     "titulo": "Ciberataque ao governo da província de Alberta, na Austrália, expõe dados de 350.000 habitantes",
-     "motivo": "outro país: australia",
-     "link": "https://cnnportugal.iol.pt/ciberataque-alberta/governo-de-alberta/ciberataque-ao-governo-da-provincia-de-alberta-na-australia-expoe-dados-de-350-000-habitantes/20261220/6b27af320cf22114c912baf6"
-    },
-    {
-     "titulo": "\"Ou há uma escalada completa nos próximos meses, ou a Rússia chega aos seus limites\"",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/ou-ha-uma-escalada-completa-nos-proximos-meses-ou-a-russia-chega-aos-seus-limites/6b27abcc0cf22114c912baf0"
-    },
-    {
-     "titulo": "Putin avisa que a Rússia responderá às tentativas estrangeiras de minar a sua soberania",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/vladimir-putin/russia-soberania/putin-avisa-que-a-russia-respondera-as-tentativas-estrangeiras-de-minar-sua-soberania/20261220/6b27aa850cf22114c912baec"
-    },
-    {
-     "titulo": "O Psicólogo Responde: porque é que tenho medo de abrir mensagens ou atender chamadas?",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/medo-mensagens/medo-chamadas/miguel-coutinho-o-psicologo-responde-porque-e-que-tenho-medo-de-abrir-mensagens-ou-atender-chamadas/20261220/6b24684f0cf2c0fc744ba24a"
     }
    ]
   }
