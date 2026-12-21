@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-20T22:01+00:00",
- "hoje": "2026-12-20",
+ "atualizado": "2026-12-21T09:01+00:00",
+ "hoje": "2026-12-21",
  "dias": [
-  "2026-11-20",
   "2026-11-21",
   "2026-11-22",
   "2026-11-23",
@@ -32,7 +31,8 @@
   "2026-12-17",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 8,
+  "https://www.dn.pt/feed": 5,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,33 +53,39 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-20T21:30+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-21T08:35+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "outro país": 2
+    "sem palavras de nenhuma categoria": 1,
+    "secção do jornal": 1,
+    "outro país": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Os robôs de guerra da Ucrânia vão onde ninguém sobrevive, mas ainda não andam sozinhos",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.publico.pt/2026/12/20/mundo/noticia/robos-guerra-ucrania-vao-onde-ninguem-sobrevive-nao-andam-sozinhos-2197295"
+     "titulo": "Primeiros filmes em 3D do batimento do coração criados ao estilo de Hollywood",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/21/ciencia/noticia/filmes-3d-batimento-coracao-criados-estilo-hollywood-2198282"
     },
     {
-     "titulo": "Senado dos EUA quer chips de IA rastreados e aprova travão da venda à China",
-     "motivo": "secção do jornal: eua",
-     "link": "https://www.publico.pt/2026/12/20/enter/noticia/senado-eua-quer-chips-ia-rastreados-aprova-travao-venda-china-2198973"
+     "titulo": "Um guia sempre igual para a televisão de Natal, versão 2026",
+     "motivo": "secção do jornal: televisao",
+     "link": "https://www.publico.pt/2026/12/21/culturaipsilon/noticia/guia-igual-televisao-natal-versao-2026-2198813"
     },
     {
-     "titulo": "RD Congo: morreram 100 pessoas em ataques a hospitais de combate ao ébola em Novembro",
-     "motivo": "outro país: congo",
-     "link": "https://www.publico.pt/2026/12/20/mundo/noticia/rd-congo-morreram-100-pessoas-ataques-hospitais-combate-ebola-novembro-2198969"
+     "titulo": "Japão reabre primeira zona especial de regresso 15 anos após Fukushima",
+     "motivo": "outro país: japao",
+     "link": "https://www.publico.pt/2026/12/21/mundo/noticia/japao-reabre-primeira-zona-especial-regresso-15-anos-apos-fukushima-2198990"
     },
     {
-     "titulo": "Dois adolescentes detidos por planearem ataque contra sede da França Insubmissa",
-     "motivo": "outro país: franca",
-     "link": "https://www.publico.pt/2026/12/20/mundo/noticia/dois-adolescentes-detidos-planearem-ataque-sede-franca-insubmissa-2198970"
+     "titulo": "Marina Silva e o obscurantismo à brasileira",
+     "motivo": "outro país: brasileira",
+     "link": "https://www.publico.pt/2026/12/21/publico-brasil/opiniao/marina-silva-obscurantismo-brasileira-2198974"
+    },
+    {
+     "titulo": "Inundações e deslizamento de terras causam 19 mortos na costa do Equador",
+     "motivo": "outro país: equador",
+     "link": "https://www.publico.pt/2026/12/21/mundo/noticia/inundacoes-deslizamento-terras-causam-19-mortos-costa-equador-2198988"
     }
    ]
   },
@@ -87,39 +93,39 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 22,
-   "aceites": 28,
-   "mais_recente": "2026-12-20T20:53+00:00",
+   "sem_categoria": 17,
+   "aceites": 33,
+   "mais_recente": "2026-12-21T08:00+00:00",
    "motivos": {
-    "outro país": 8,
-    "secção do jornal": 10,
-    "sem palavras de nenhuma categoria": 4
+    "secção do jornal": 8,
+    "outro país": 6,
+    "sem palavras de nenhuma categoria": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Papa pede atenção ao tema da habitação e criação de alojamentos acessíveis para jovens",
-     "motivo": "outro país: papa",
-     "link": "https://expresso.pt/religiao/2026-12-20-papa-pede-atencao-ao-tema-da-habitacao-e-criacao-de-alojamentos-acessiveis-para-jovens-c976e67a"
+     "titulo": "Palavras Cruzadas nº 1626",
+     "motivo": "secção do jornal: palavras cruzadas",
+     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-21-palavras-cruzadas-n-1626-1e43852c"
     },
     {
-     "titulo": "Número de mortes de bebés devido ao frio em acampamentos de Gaza sobe para quatro",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/2026-12-20-numero-de-mortes-de-bebes-devido-ao-frio-em-acampamentos-de-gaza-sobe-para-quatro-86c30441"
+     "titulo": "Lembras-te daquele Natal em que...? Episódio especial com mais acontecimentos do que os elfos do Polo Norte",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://expresso.pt/podcasts/o-mundo-a-seus-pes/2026-12-21-lembras-te-daquele-natal-em-que.--episodio-especial-com-mais-acontecimentos-do-que-os-elfos-do-polo-norte-db4c3186"
     },
     {
-     "titulo": "Ucrânia volta a atacar ponte da Crimeia com mais de 200 drones e mísseis",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://expresso.pt/guerra-ucrania/2026-12-20-ucrania-volta-a-atacar-ponte-da-crimeia-com-mais-de-200-drones-e-misseis-4b78bf79"
+     "titulo": "Das guerras mundiais à Ucrânia: a fatura dos conflitos já ultrapassa €32 biliões",
+     "motivo": "outro país: ucrania",
+     "link": "https://expresso.pt/economia/2026-12-21-das-guerras-mundiais-a-ucrania-a-fatura-dos-conflitos-ja-ultrapassa-32-bilioes-f40ab5c8"
     },
     {
-     "titulo": "Detidos dois jovens em França por planearem atentado contra partido de Mélenchon",
-     "motivo": "outro país: franca",
-     "link": "https://expresso.pt/franca/2026-12-20-detidos-dois-jovens-em-franca-por-planearem-atentado-contra-partido-de-melenchon-f54f8a73"
+     "titulo": "Mais guerra na Europa: a prenda que não queremos no sapato é mais real do que o Pai Natal",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/expresso-da-manha/2026-12-21-mais-guerra-na-europa-a-prenda-que-nao-queremos-no-sapato-e-mais-real-do-que-o-pai-natal-42740941"
     },
     {
-     "titulo": "Senado dos Estados Unidos aprova restrições à exportação de chips após caso Nvidia",
-     "motivo": "outro país: estados unidos",
-     "link": "https://expresso.pt/ia-inteligencia-artificial/2026-12-20-senado-dos-estados-unidos-aprova-restricoes-a-exportacao-de-chips-apos-caso-nvidia-8401df1e"
+     "titulo": "A Europa falará a língua de Le Pen e Meloni e será o seu instrumento",
+     "motivo": "outro país: meloni",
+     "link": "https://expresso.pt/opiniao/2026-12-21-a-europa-falara-a-lingua-de-le-pen-e-meloni-e-sera-o-seu-instrumento-d580d061"
     }
    ]
   },
@@ -134,12 +140,13 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 22,
+   "antigas": 23,
    "sem_categoria": 4,
-   "aceites": 24,
-   "mais_recente": "2026-12-20T21:39+00:00",
+   "aceites": 23,
+   "mais_recente": "2026-12-21T07:13+00:00",
    "motivos": {
-    "outro país": 4
+    "outro país": 3,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
@@ -154,8 +161,8 @@
     },
     {
      "titulo": "Austrália investiga ciberataque contra ministério do Interior",
-     "motivo": "outro país: australia",
-     "link": "https://www.rtp.pt/noticias/economia/australia-investiga-ciberataque-contra-ministerio-do-interior_n1786850"
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.rtp.pt/noticias/mundo/australia-investiga-ciberataque-contra-ministerio-do-interior_n1786850"
     },
     {
      "titulo": "JAC e Huawei recolhem mais de 25 mil veículos na China por defeito nos travões",
@@ -170,62 +177,23 @@
    "antigas": 8,
    "sem_categoria": 0,
    "aceites": 42,
-   "mais_recente": "2026-12-20T21:12+00:00"
+   "mais_recente": "2026-12-21T07:28+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 36,
-   "sem_categoria": 2,
+   "antigas": 37,
+   "sem_categoria": 1,
    "aceites": 12,
-   "mais_recente": "2026-12-20T21:19+00:00",
+   "mais_recente": "2026-12-21T08:06+00:00",
    "motivos": {
-    "outro país": 2
+    "outro país": 1
    },
    "exemplos_fora": [
     {
      "titulo": "Violência e nudez levam regulador iraniano a proibir GTA VI no país",
      "motivo": "outro país: iraniano",
      "link": "https://www.rtp.pt/noticias/cultura/violencia-e-nudez-levam-regulador-iraniano-a-proibir-gta-vi-no-pais_n1786856"
-    },
-    {
-     "titulo": "China cancela antestreias de \"Duna 3\" devido a figurino inspirado no Dalai Lama",
-     "motivo": "outro país: china",
-     "link": "https://www.rtp.pt/noticias/cultura/china-cancela-antestreias-de-duna-3-devido-a-figurino-inspirado-no-dalai-lama_n1786697"
-    }
-   ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 16,
-   "mais_recente": "2026-12-20T21:33+00:00",
-   "motivos": {
-    "secção do jornal": 3,
-    "outro país": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Israel a ferro e fogo. Manifestante incendeiam principal autoestrada de Telavive",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/israel-a-ferro-e-fogo-manifestante-incendeiam-principal-autoestrada-de-telavive"
-    },
-    {
-     "titulo": "Vídeo mostra ataque dos EUA contra alegado barco de narcotráfico",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/video-mostra-ataque-dos-eua-contra-alegado-barco-de-narcotrafico"
-    },
-    {
-     "titulo": "Zelensky procura acordo para troca de prisioneiros com a Rússia antes do Ano Novo",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/zelensky-procura-acordo-para-troca-de-prisioneiros-com-a-russia-antes-do-ano-novo"
-    },
-    {
-     "titulo": "EUA fazem novo aperto na exportação de chips para a China",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/eua-fazem-novo-aperto-na-exportacao-de-chips-para-a-china"
     }
    ]
   },
@@ -233,65 +201,17 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 4,
-   "mais_recente": "2026-12-20T21:52+00:00",
-   "motivos": {
-    "outro país": 3,
-    "secção Mundo, sem ligação a Portugal": 1,
-    "secção do jornal": 2
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Alemanha assume posição igual à da França no capital da empresa de defesa KNDS",
-     "motivo": "outro país: franca",
-     "link": "https://jornaleconomico.sapo.pt/noticias/alemanha-assume-posicao-igual-a-da-franca-no-capital-da-empresa-de-defesa-knds/"
-    },
-    {
-     "titulo": "Senado norte-americano aprova restrições à exportação de chips após caso Nvidia",
-     "motivo": "outro país: americano",
-     "link": "https://jornaleconomico.sapo.pt/noticias/senado-norte-americano-aprova-restricoes-a-exportacao-de-chips-apos-caso-nvidia/"
-    },
-    {
-     "titulo": "ApexBrasil bate recorde na atração de investimentos em 2026: 16 mil milhões de dólares",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://jornaleconomico.sapo.pt/noticias/apexbrasil-bate-recorde-na-atracao-de-investimentos-em-2026-16-mil-milhoes-de-dolares/"
-    },
-    {
-     "titulo": "“A Arte da Guerra”: “A CPLP foi uma forma de ultrapassar o trauma colonial”",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-a-cplp-foi-uma-forma-de-ultrapassar-o-trauma-colonial/"
-    },
-    {
-     "titulo": "Ucrânia: Papa com “esperança” que tréguas natalícias conduzam a “cessar-fogo” definitivo",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/ucrania-papa-com-esperanca-que-treguas-natalicias-conduzam-a-cessar-fogo-definitivo/"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 10,
+   "mais_recente": "2026-12-21T08:52+00:00"
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 8,
-   "antigas": 1,
-   "sem_categoria": 2,
+   "recebidas": 5,
+   "antigas": 0,
+   "sem_categoria": 0,
    "aceites": 5,
-   "mais_recente": "2026-12-20T21:42+00:00",
-   "motivos": {
-    "outro país": 1,
-    "secção do jornal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Brasil Origem Week confirmado no Palácio da Bolsa em abril de 2027",
-     "motivo": "outro país: brasil",
-     "link": "https://dnbrasil.dn.pt/negcios-br/brasil-origem-week-confirmado-no-palcio-da-bolsa-em-abril-de-2027"
-    },
-    {
-     "titulo": "Melania Trump acusa congressista de \"mentir\" sobre ficheiro Epstein, mas ele recusa pedir desculpa",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/melania-trump-acusa-congressista-de-mentir-sobre-ficheiro-epstein-mas-ele-recusa-pedir-desculpa"
-    }
-   ]
+   "mais_recente": "2026-12-21T08:42+00:00"
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
@@ -299,19 +219,39 @@
    "antigas": 682,
    "sem_categoria": 0,
    "aceites": 18,
-   "mais_recente": "2026-12-20T18:45+00:00"
+   "mais_recente": "2026-12-21T08:53+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 677,
-   "sem_categoria": 1,
-   "aceites": 22,
-   "mais_recente": "2026-12-20T21:20+00:00",
+   "antigas": 669,
+   "sem_categoria": 5,
+   "aceites": 26,
+   "mais_recente": "2026-12-21T08:42+00:00",
    "motivos": {
-    "outro país": 1
+    "outro país": 5
    },
    "exemplos_fora": [
+    {
+     "titulo": "Austrália pode estar em recessão devido ao custo de vida e habitação",
+     "motivo": "outro país: australia",
+     "link": "https://www.noticiasaominuto.com/economia/3102914/australia-pode-estar-em-recessao-devido-ao-custo-de-vida-e-habitacao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Produção de rubis em Moçambique já passou em setembro meta para todo o ano",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3102901/producao-de-rubis-em-mocambique-ja-passou-em-setembro-meta-para-todo-o-ano#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "China mantém taxa de juro em 3% pelo 20.º mês consecutivo",
+     "motivo": "outro país: china",
+     "link": "https://www.noticiasaominuto.com/economia/3102882/china-mantem-taxa-de-juro-em-3-pelo-20-mes-consecutivo#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Bolsa de Tóquio abre com Nikkei a subir 0,86%",
+     "motivo": "outro país: toquio",
+     "link": "https://www.noticiasaominuto.com/economia/3102861/bolsa-de-toquio-abre-com-nikkei-a-subir-0-86#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Fitch mantém Moçambique em 'CC' e prevê acordo com o FMI em 2027",
      "motivo": "outro país: mocambique",
@@ -323,41 +263,44 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 38,
-   "aceites": 12,
-   "mais_recente": "2026-12-20T20:52+00:00",
+   "sem_categoria": 31,
+   "aceites": 19,
+   "mais_recente": "2026-12-21T08:42+00:00",
    "motivos": {
-    "outro país": 18,
-    "sem palavras de nenhuma categoria": 17,
-    "título": 3
+    "sem palavras de nenhuma categoria": 14,
+    "outro país": 17
    },
    "exemplos_fora": [
     {
-     "titulo": "Pela primeira vez, a Ucrânia intercetou um drone russo com um laser. Falámos com o líder da unidade responsável",
-     "motivo": "outro país: russo",
-     "link": "https://cnnportugal.iol.pt/videos/pela-primeira-vez-a-ucrania-intercetou-um-drone-russo-com-um-laser-falamos-com-o-lider-da-unidade-responsavel/6b283ad30cf294b9345ee8cb"
-    },
-    {
-     "titulo": "\"Está a acontecer algo\" entre a Rússia e os EUA que \"nunca imaginámos ser possível\"",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/esta-a-acontecer-algo-entre-a-russia-e-os-eua-que-nunca-imaginamos-ser-possivel/6b2831070cf29f111c0f779d"
-    },
-    {
-     "titulo": "\"Muitos israelitas que votaram em Eisenkot, votaram acreditando que ele não dependeria dos partidos árabes\"",
-     "motivo": "outro país: israelitas",
-     "link": "https://cnnportugal.iol.pt/videos/muitos-israelitas-que-votaram-em-eisenkot-votaram-acreditando-que-ele-nao-dependeria-dos-partidos-arabes/6b282b8d0cf29f111c0f779a"
-    },
-    {
-     "titulo": "Site e aplicação da Caixa Geral de Depósitos estão em baixo",
+     "titulo": "Best Of | CNN Portugal Summit | Cidade para Viver",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/caixa-geral-de-depositos/site-cgd/site-e-aplicacao-da-caixa-geral-de-depositos-estao-em-baixo/20261220/6b2839d50cf22114c912bb71"
+     "link": "https://cnnportugal.iol.pt/videos/best-of-cnn-portugal-summit-cidade-para-viver/6b2174c10cf29f111c0f6f50"
     },
     {
-     "titulo": "\"Um ataque no mar territorial da Roménia é um ataque à Roménia\"",
-     "motivo": "outro país: romenia",
-     "link": "https://cnnportugal.iol.pt/videos/um-ataque-no-mar-territorial-da-romenia-e-um-ataque-a-romenia/6b282af90cf294b9345ee8b8"
+     "titulo": "Grupo CaixaBank compra Cetelem ao BNP Paribas em Portugal",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/caixabank/cetelem-portugal/grupo-caixabank-compra-cetelem-ao-bnp-paribas-em-portugal/20261221/6b28d96b0cf294b9345ee952"
+    },
+    {
+     "titulo": "Morreu Frankie Valli, vocalista dos The Four Seasons e inspiração do musical \"Jersey Boys\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/frankie-valli/the-four-seasons/morreu-frankie-valli-vocalista-dos-the-four-seasons-e-inspiracao-do-musical-jersey-boys/20261221/6b28d68c0cf294b9345ee950"
+    },
+    {
+     "titulo": "\"Há a sensação de que estamos longe, mas não estamos\". Fábricas de drones e chips colocam Portugal na mira do Kremlin",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/guerra/ucrania/ha-a-sensacao-de-que-estamos-longe-mas-nao-estamos-fabricas-de-drones-e-chips-colocam-portugal-na-mira-do-kremlin/20261221/6b22b7b10cf22114c912b541"
+    },
+    {
+     "titulo": "Inundações e deslizamentos de terras devastam aldeia no Equador: confirmados 19 mortos e um desaparecido",
+     "motivo": "outro país: equador",
+     "link": "https://cnnportugal.iol.pt/inundacoes-no-equador/deslizamento-de-terras/inundacoes-e-deslizamentos-de-terras-devastam-aldeia-no-equador-confirmados-19-mortos-e-um-desaparecido/20261221/6b28ce160cf294b9345ee94e"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
