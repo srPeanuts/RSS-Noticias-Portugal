@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T09:01+00:00",
+ "atualizado": "2026-12-21T10:01+00:00",
  "hoje": "2026-12-21",
  "dias": [
   "2026-11-21",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
+  "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 5,
+  "https://www.dn.pt/feed": 10,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -93,15 +93,25 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 17,
-   "aceites": 33,
-   "mais_recente": "2026-12-21T08:00+00:00",
+   "sem_categoria": 16,
+   "aceites": 34,
+   "mais_recente": "2026-12-21T09:34+00:00",
    "motivos": {
-    "secção do jornal": 8,
-    "outro país": 6,
-    "sem palavras de nenhuma categoria": 3
+    "sem palavras de nenhuma categoria": 3,
+    "secção do jornal": 7,
+    "outro país": 6
    },
    "exemplos_fora": [
+    {
+     "titulo": "OpenAI desativa modelo experimental após descobrir que agentes de IA agiam por iniciativa própria",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/ia-inteligencia-artificial/2026-12-21-openai-desativa-modelo-experimental-apos-descobrir-que-agentes-de-ia-agiam-por-iniciativa-propria-0185f966"
+    },
+    {
+     "titulo": "Ainda vai a tempo de poupar centenas de euros: 7 coisas que deve fazer com o seu dinheiro antes de 31 de dezembro",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/contas-poupanca/2026-12-21-ainda-vai-a-tempo-de-poupar-centenas-de-euros-7-coisas-que-deve-fazer-com-o-seu-dinheiro-antes-de-31-de-dezembro-b4e82204"
+    },
     {
      "titulo": "Palavras Cruzadas nº 1626",
      "motivo": "secção do jornal: palavras cruzadas",
@@ -116,16 +126,6 @@
      "titulo": "Das guerras mundiais à Ucrânia: a fatura dos conflitos já ultrapassa €32 biliões",
      "motivo": "outro país: ucrania",
      "link": "https://expresso.pt/economia/2026-12-21-das-guerras-mundiais-a-ucrania-a-fatura-dos-conflitos-ja-ultrapassa-32-bilioes-f40ab5c8"
-    },
-    {
-     "titulo": "Mais guerra na Europa: a prenda que não queremos no sapato é mais real do que o Pai Natal",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/expresso-da-manha/2026-12-21-mais-guerra-na-europa-a-prenda-que-nao-queremos-no-sapato-e-mais-real-do-que-o-pai-natal-42740941"
-    },
-    {
-     "titulo": "A Europa falará a língua de Le Pen e Meloni e será o seu instrumento",
-     "motivo": "outro país: meloni",
-     "link": "https://expresso.pt/opiniao/2026-12-21-a-europa-falara-a-lingua-de-le-pen-e-meloni-e-sera-o-seu-instrumento-d580d061"
     }
    ]
   },
@@ -140,12 +140,12 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 23,
-   "sem_categoria": 4,
-   "aceites": 23,
+   "antigas": 25,
+   "sem_categoria": 3,
+   "aceites": 22,
    "mais_recente": "2026-12-21T07:13+00:00",
    "motivos": {
-    "outro país": 3,
+    "outro país": 2,
     "secção do jornal": 1
    },
    "exemplos_fora": [
@@ -162,12 +162,7 @@
     {
      "titulo": "Austrália investiga ciberataque contra ministério do Interior",
      "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/australia-investiga-ciberataque-contra-ministerio-do-interior_n1786850"
-    },
-    {
-     "titulo": "JAC e Huawei recolhem mais de 25 mil veículos na China por defeito nos travões",
-     "motivo": "outro país: china",
-     "link": "https://www.rtp.pt/noticias/economia/jac-e-huawei-recolhem-mais-de-25-mil-veiculos-na-china-por-defeito-nos-travoes_n1786698"
+     "link": "https://www.rtp.pt/noticias/economia/australia-investiga-ciberataque-contra-ministerio-do-interior_n1786850"
     }
    ]
   },
@@ -177,7 +172,7 @@
    "antigas": 8,
    "sem_categoria": 0,
    "aceites": 42,
-   "mais_recente": "2026-12-21T07:28+00:00"
+   "mais_recente": "2026-12-21T09:33+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -197,41 +192,106 @@
     }
    ]
   },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "recebidas": 20,
+   "antigas": 0,
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-21T09:30+00:00",
+   "motivos": {
+    "outro país": 2,
+    "endereço": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "China vai responder às restrições dos EUA à exportação de chips",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/china-vai-responder-as-restricoes-dos-eua-a-exportacao-de-chips"
+    },
+    {
+     "titulo": "Cartoon SA 21-12-2026",
+     "motivo": "endereço: /cartoon",
+     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-21-12-2026"
+    },
+    {
+     "titulo": "Banco central da China mantém juros nos 3%",
+     "motivo": "outro país: china",
+     "link": "https://www.jornaldenegocios.pt/mercados/taxas-de-juro/detalhe/banco-central-da-china-mantem-juros-nos-3"
+    }
+   ]
+  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 10,
-   "mais_recente": "2026-12-21T08:52+00:00"
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-12-21T10:00+00:00",
+   "motivos": {
+    "outro país": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "China promete responder ao reforço das restrições dos EUA à exportação de ‘chips’",
+     "motivo": "outro país: eua",
+     "link": "https://jornaleconomico.sapo.pt/noticias/china-promete-responder-ao-reforco-das-restricoes-dos-eua-a-exportacao-de-chips/"
+    }
+   ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 5,
+   "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 5,
-   "mais_recente": "2026-12-21T08:42+00:00"
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-21T09:24+00:00",
+   "motivos": {
+    "outro país": 1,
+    "secção do jornal": 2
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Chester, tender, farofa e panetones são os mais vendidos nos mercados brasileiros neste Natal",
+     "motivo": "outro país: brasileiros",
+     "link": "https://dnbrasil.dn.pt/chester-tender-farofa-e-panetones-so-os-mais-vendidos-nos-mercados-brasileiros-neste-natal"
+    },
+    {
+     "titulo": "Irão: Dois navios em chamas após serem atingidos por projéteis em Ormuz",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/iro-dois-navios-em-chamas-aps-serem-atingidos-por-projteis-em-ormuz"
+    },
+    {
+     "titulo": "Senador democrata diz que Trump precisa do Congresso para ação militar em Cuba",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/senador-democrata-diz-que-trump-precisa-do-congresso-para-ao-militar-em-cuba"
+    }
+   ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 682,
+   "antigas": 684,
    "sem_categoria": 0,
-   "aceites": 18,
+   "aceites": 16,
    "mais_recente": "2026-12-21T08:53+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
    "antigas": 669,
-   "sem_categoria": 5,
-   "aceites": 26,
-   "mais_recente": "2026-12-21T08:42+00:00",
+   "sem_categoria": 6,
+   "aceites": 25,
+   "mais_recente": "2026-12-21T09:22+00:00",
    "motivos": {
-    "outro país": 5
+    "outro país": 6
    },
    "exemplos_fora": [
+    {
+     "titulo": "Bolsas europeias em alta impulsionadas pela Ásia",
+     "motivo": "outro país: asia",
+     "link": "https://www.noticiasaominuto.com/economia/3102957/bolsas-europeias-em-alta-impulsionadas-pela-asia#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Austrália pode estar em recessão devido ao custo de vida e habitação",
      "motivo": "outro país: australia",
@@ -251,11 +311,6 @@
      "titulo": "Bolsa de Tóquio abre com Nikkei a subir 0,86%",
      "motivo": "outro país: toquio",
      "link": "https://www.noticiasaominuto.com/economia/3102861/bolsa-de-toquio-abre-com-nikkei-a-subir-0-86#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Fitch mantém Moçambique em 'CC' e prevê acordo com o FMI em 2027",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3102776/fitch-mantem-mocambique-em-cc-e-preve-acordo-com-o-fmi-em-2027#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -263,44 +318,40 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 31,
-   "aceites": 19,
-   "mais_recente": "2026-12-21T08:42+00:00",
+   "sem_categoria": 33,
+   "aceites": 17,
+   "mais_recente": "2026-12-21T09:52+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 14,
-    "outro país": 17
+    "outro país": 21,
+    "sem palavras de nenhuma categoria": 12
    },
    "exemplos_fora": [
     {
-     "titulo": "Best Of | CNN Portugal Summit | Cidade para Viver",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/best-of-cnn-portugal-summit-cidade-para-viver/6b2174c10cf29f111c0f6f50"
+     "titulo": "Administração Trump alvo de processo judicial devido à mudança de nome do Lago Ontário: isto é o que se sabe",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/donald-trump/adinistracao-trump/administracao-trump-alvo-de-processo-judicial-devido-a-mudanca-de-nome-do-lago-ontario-isto-e-o-que-se-sabe/20261221/6b28f5c4d34e08e17ee2e3a0"
     },
     {
-     "titulo": "Grupo CaixaBank compra Cetelem ao BNP Paribas em Portugal",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/caixabank/cetelem-portugal/grupo-caixabank-compra-cetelem-ao-bnp-paribas-em-portugal/20261221/6b28d96b0cf294b9345ee952"
+     "titulo": "\"Estratégia europeia de afagar o ego de Donald Trump é redutora\" numa altura em que tem \"terreno fértil para a guerra híbrida\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/estrategia-europeia-de-afagar-o-ego-de-donald-trump-e-redutora-numa-altura-em-que-tem-terreno-fertil-para-a-guerra-hibrida/6b28f2020cf294b9345ee989"
     },
     {
-     "titulo": "Morreu Frankie Valli, vocalista dos The Four Seasons e inspiração do musical \"Jersey Boys\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/frankie-valli/the-four-seasons/morreu-frankie-valli-vocalista-dos-the-four-seasons-e-inspiracao-do-musical-jersey-boys/20261221/6b28d68c0cf294b9345ee950"
+     "titulo": "\"Há uma crise de confiança\". Europa tem receio de que EUA \"transmitam informação à Rússia\"",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/ha-uma-crise-de-confianca-europa-tem-receio-de-que-eua-transmitam-informacao-a-russia/6b28daca0cf22114c912bbf5"
     },
     {
-     "titulo": "\"Há a sensação de que estamos longe, mas não estamos\". Fábricas de drones e chips colocam Portugal na mira do Kremlin",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/guerra/ucrania/ha-a-sensacao-de-que-estamos-longe-mas-nao-estamos-fabricas-de-drones-e-chips-colocam-portugal-na-mira-do-kremlin/20261221/6b22b7b10cf22114c912b541"
+     "titulo": "\"Não há confiança\". Os EUA \"pressionam a Ucrânia para capitular num dia\" e no outro \"dizem que tudo está como antes\"",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/nao-ha-confianca-os-eua-pressionam-a-ucrania-para-capitular-num-dia-e-no-outro-dizem-que-tudo-esta-como-antes/6b28e5060cf294b9345ee957"
     },
     {
-     "titulo": "Inundações e deslizamentos de terras devastam aldeia no Equador: confirmados 19 mortos e um desaparecido",
-     "motivo": "outro país: equador",
-     "link": "https://cnnportugal.iol.pt/inundacoes-no-equador/deslizamento-de-terras/inundacoes-e-deslizamentos-de-terras-devastam-aldeia-no-equador-confirmados-19-mortos-e-um-desaparecido/20261221/6b28ce160cf294b9345ee94e"
+     "titulo": "Da Geórgia ao Texas, as mulheres têm feito história nas urnas. Mas porque continua a presidência dos EUA a escapar-lhes?",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/mulheres-democratas/partido-democrata/da-georgia-ao-texas-as-mulheres-fazem-historia-nas-urnas-mas-porque-continua-a-presidencia-dos-eua-a-escapar-lhes/20261221/6b28eb23d34e08e17ee2e398"
     }
    ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
