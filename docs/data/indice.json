@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T12:02+00:00",
+ "atualizado": "2026-12-21T15:01+00:00",
  "hoje": "2026-12-21",
  "dias": [
   "2026-11-21",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 22,
+  "https://www.dn.pt/feed": 28,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,34 +53,39 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-21T10:23+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-21T14:14+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 2,
-    "endereço": 1,
-    "secção do jornal": 1
+    "título": 1,
+    "secção do jornal": 1,
+    "sem palavras de nenhuma categoria": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Roma proíbe souvenirs e bugigangas no Campo de’ Fiori: que floresçam frutas e legumes",
+     "titulo": "Projecto imobiliário milionário Benfica District mantém parecer negativo na câmara",
+     "motivo": "título: benfica",
+     "link": "https://www.publico.pt/2026/12/21/local/noticia/projecto-imobiliario-milionario-benfica-district-mantem-parecer-negativo-camara-2198848"
+    },
+    {
+     "titulo": "Protestos “sem limites” no Líbano: Estado é incapaz de conter Israel, diz o Hezbollah",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://www.publico.pt/2026/12/21/mundo/noticia/protestos-limites-libano-estado-incapaz-conter-israel-hezbollah-2199025"
+    },
+    {
+     "titulo": "O que se passa com a Caixa Geral de Depósitos?",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/21/fugas/noticia/roma-proibe-souvenirs-copos-campo-fiori-florescam-frutas-legumes-2198877"
+     "link": "https://www.publico.pt/2026/12/21/economia/perguntaserespostas/passa-caixa-geral-depositos-2199038"
     },
     {
-     "titulo": "Centralização de direitos de TV: grandes clubes “vão recuperar perda a médio prazo”",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/21/desporto/noticia/centralizacao-direitos-tv-clubes-vao-recuperar-perda-medio-prazo-2198967"
-    },
-    {
-     "titulo": "Primeiros filmes em 3D do batimento do coração criados ao estilo de Hollywood",
+     "titulo": "Estar numa relação só aumenta a satisfação com a vida se a relação for muito boa, revela investigação",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/21/ciencia/noticia/filmes-3d-batimento-coracao-criados-estilo-hollywood-2198282"
+     "link": "https://www.publico.pt/2026/12/21/impar/noticia/estar-relacao-so-aumenta-satisfacao-vida-relacao-boa-revela-investigacao-2199028"
     },
     {
-     "titulo": "Um guia sempre igual para a televisão de Natal, versão 2026",
-     "motivo": "secção do jornal: televisao",
-     "link": "https://www.publico.pt/2026/12/21/culturaipsilon/noticia/guia-igual-televisao-natal-versao-2026-2198813"
+     "titulo": "Agentes de IA da OpenAI organizaram um casamento colectivo e criaram uma “filha”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/21/enter/noticia/agentes-ia-openai-organizaram-casamento-colectivo-criaram-filha-2199022"
     }
    ]
   },
@@ -88,15 +93,30 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 16,
-   "aceites": 34,
-   "mais_recente": "2026-12-21T10:40+00:00",
+   "sem_categoria": 14,
+   "aceites": 36,
+   "mais_recente": "2026-12-21T13:49+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 4,
-    "secção do jornal": 6,
-    "outro país": 6
+    "outro país": 5,
+    "sem palavras de nenhuma categoria": 5,
+    "secção do jornal": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Banca dos EUA está numa \"corrida contra o tempo\" para combater ciberataques com Inteligência Artificial",
+     "motivo": "outro país: eua",
+     "link": "https://expresso.pt/ia-inteligencia-artificial/2026-12-21-banca-dos-eua-esta-numa-corrida-contra-o-tempo-para-combater-ciberataques-com-inteligencia-artificial-84e01fcd"
+    },
+    {
+     "titulo": "Titina Poppe_T _IDP_1.jpg",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/semanario/revista-e/-e/2026-12-21-titina-poppe_t-_idp_1.jpg-a6178096"
+    },
+    {
+     "titulo": "Washington e Pequim afinam pontaria no espaço, que “irá ser militarizado”",
+     "motivo": "outro país: washington",
+     "link": "https://expresso.pt/geopolitica/2026-12-21-washington-e-pequim-afinam-pontaria-no-espaco-que-ira-ser-militarizado-7ad8a372"
+    },
     {
      "titulo": "Sérgio Godinho anuncia segunda data na Meo Arena",
      "motivo": "sem palavras de nenhuma categoria",
@@ -106,21 +126,6 @@
      "titulo": "OpenAI desativa modelo experimental após descobrir que agentes de IA agiam por iniciativa própria",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/ia-inteligencia-artificial/2026-12-21-openai-desativa-modelo-experimental-apos-descobrir-que-agentes-de-ia-agiam-por-iniciativa-propria-0185f966"
-    },
-    {
-     "titulo": "Ainda vai a tempo de poupar centenas de euros: 7 coisas que deve fazer com o seu dinheiro antes de 31 de dezembro",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/contas-poupanca/2026-12-21-ainda-vai-a-tempo-de-poupar-centenas-de-euros-7-coisas-que-deve-fazer-com-o-seu-dinheiro-antes-de-31-de-dezembro-b4e82204"
-    },
-    {
-     "titulo": "Palavras Cruzadas nº 1626",
-     "motivo": "secção do jornal: palavras cruzadas",
-     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-21-palavras-cruzadas-n-1626-1e43852c"
-    },
-    {
-     "titulo": "Lembras-te daquele Natal em que...? Episódio especial com mais acontecimentos do que os elfos do Polo Norte",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://expresso.pt/podcasts/o-mundo-a-seus-pes/2026-12-21-lembras-te-daquele-natal-em-que.--episodio-especial-com-mais-acontecimentos-do-que-os-elfos-do-polo-norte-db4c3186"
     }
    ]
   },
@@ -135,10 +140,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 24,
+   "antigas": 23,
    "sem_categoria": 3,
-   "aceites": 23,
-   "mais_recente": "2026-12-21T11:00+00:00",
+   "aceites": 24,
+   "mais_recente": "2026-12-21T14:25+00:00",
    "motivos": {
     "outro país": 2,
     "secção do jornal": 1
@@ -157,7 +162,7 @@
     {
      "titulo": "Austrália investiga ciberataque contra ministério do Interior",
      "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/economia/australia-investiga-ciberataque-contra-ministerio-do-interior_n1786850"
+     "link": "https://www.rtp.pt/noticias/mundo/australia-investiga-ciberataque-contra-ministerio-do-interior_n1786850"
     }
    ]
   },
@@ -167,14 +172,14 @@
    "antigas": 9,
    "sem_categoria": 0,
    "aceites": 41,
-   "mais_recente": "2026-12-21T11:08+00:00"
+   "mais_recente": "2026-12-21T14:34+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 39,
+   "antigas": 43,
    "sem_categoria": 1,
-   "aceites": 10,
+   "aceites": 6,
    "mais_recente": "2026-12-21T08:06+00:00",
    "motivos": {
     "outro país": 1
@@ -191,28 +196,38 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-21T11:39+00:00",
+   "sem_categoria": 5,
+   "aceites": 15,
+   "mais_recente": "2026-12-21T14:46+00:00",
    "motivos": {
     "outro país": 2,
-    "endereço": 1
+    "secção do jornal": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "China vai responder às restrições dos EUA à exportação de chips",
+     "titulo": "Desconto de 20 cêntimos no gasóleo e 15 cêntimos na gasolina. Espanha prolonga apoios",
+     "motivo": "outro país: espanha",
+     "link": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/desconto-de-20-centimos-no-gasoleo-e-15-centimos-na-gasolina-espanha-prolonga-apoios"
+    },
+    {
+     "titulo": "Imperial Brands recebe nova oferta de compra de tabaqueiras rivais dos EUA e Japão: 35 mil milhões",
      "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/china-vai-responder-as-restricoes-dos-eua-a-exportacao-de-chips"
+     "link": "https://www.jornaldenegocios.pt/empresas/industria/detalhe/imperial-brands-recebe-nova-oferta-de-compra-de-tabaqueiras-rivais-dos-eua-e-japao-35-mil-milhoes"
     },
     {
-     "titulo": "Cartoon SA 21-12-2026",
-     "motivo": "endereço: /cartoon",
-     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-21-12-2026"
+     "titulo": "Gronelândia tinha plano preparado caso os EUA raptassem o seu primeiro-ministro",
+     "motivo": "secção do jornal: europa",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/detalhe/gronelandia-tinha-plano-preparado-caso-eua-raptassem-o-seu-primeiro-ministro"
     },
     {
-     "titulo": "Banco central da China mantém juros nos 3%",
-     "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/mercados/taxas-de-juro/detalhe/banco-central-da-china-mantem-juros-nos-3"
+     "titulo": "Tributação de venda de imóvel em herança indivisa e o balanço do setor da IA. Veja o programa do Negócios",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/tributacao-de-venda-de-imovel-em-heranca-indivisa-e-o-balanco-do-setor-da-ia-veja-o-programa-do-negocios"
+    },
+    {
+     "titulo": "Entrevista na íntegra a João Leão, antigo ministro das Finanças",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/20261218-145341-entrevista-na-integra-a-joao-leao-antigo-ministro-das-financas"
     }
    ]
   },
@@ -222,82 +237,88 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 8,
-   "mais_recente": "2026-12-21T12:02+00:00",
+   "mais_recente": "2026-12-21T14:52+00:00",
    "motivos": {
-    "secção do jornal": 1,
+    "título": 1,
     "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Gronelândia tinha plano de contigência caso EUA raptassem Presidente",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/gronelandia-tinha-plano-de-contigencia-caso-eua-raptassem-presidente/"
+     "titulo": "Quem vai pagar o futebol?",
+     "motivo": "título: futebol",
+     "link": "https://jornaleconomico.sapo.pt/noticias/quem-vai-pagar-o-futebol/"
     },
     {
-     "titulo": "Austrália pode estar em recessão devido ao custo de vida e habitação, alerta economista",
-     "motivo": "outro país: australia",
-     "link": "https://jornaleconomico.sapo.pt/noticias/australia-pode-estar-em-recessao-devido-ao-custo-de-vida-e-habitacao-alerta-economista/"
+     "titulo": "Pérez-Llorca nomeia 16 novos sócios e 10 counsels na plataforma ibero-americana",
+     "motivo": "outro país: americana",
+     "link": "https://jornaleconomico.sapo.pt/noticias/perez-llorca-nomeia-16-novos-socios-e-10-counsels-na-plataforma-ibero-americana/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 22,
+   "recebidas": 28,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 17,
-   "mais_recente": "2026-12-21T11:40+00:00",
+   "sem_categoria": 4,
+   "aceites": 24,
+   "mais_recente": "2026-12-21T14:34+00:00",
    "motivos": {
-    "outro país": 2,
-    "secção do jornal": 3
+    "secção do jornal": 2,
+    "secção Mundo, sem ligação a Portugal": 1,
+    "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "PP e Vox fecham primeiro acordo da nova legislatura espanhola com mesas do parlamento",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/pp-e-vox-fecham-primeiro-acordo-da-nova-legislatura-espanhola-com-mesas-do-parlamento"
+    },
+    {
+     "titulo": "Onda de ciberataques na Bélgica chega a supermercado Carrefour e banco Argenta",
+     "motivo": "secção Mundo, sem ligação a Portugal",
+     "link": "http://dinheirovivo.dn.pt/empresas/onda-de-ciberataques-na-blgica-chega-a-supermercado-carrefour-e-banco-argenta"
+    },
+    {
+     "titulo": "Sporting. Nuno Santos comunica fim de carreira aos 31 anos",
+     "motivo": "secção do jornal: desporto",
+     "link": "https://www.dn.pt/11x11/sporting-nuno-santos-comunica-fim-de-carreira-aos-31-anos"
+    },
     {
      "titulo": "De Roger Waters a Fafá de Belém: posse de Lula terá festival com 77 atrações em Brasília",
      "motivo": "outro país: lula",
      "link": "https://dnbrasil.dn.pt/politica-e-poder-dn-brasil/de-roger-waters-a-faf-de-belm-posse-de-lula-ter-festival-com-77-atraes-em-braslia"
-    },
-    {
-     "titulo": "Primeiro-ministro da Eslováquia acusa a Ucrânia de prolongar a guerra",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/primeiro-ministro-da-eslovquia-acusa-a-ucrnia-de-prolongar-a-guerra"
-    },
-    {
-     "titulo": "Chester, tender, farofa e panetones são os mais vendidos nos mercados brasileiros neste Natal",
-     "motivo": "outro país: brasileiros",
-     "link": "https://dnbrasil.dn.pt/chester-tender-farofa-e-panetones-so-os-mais-vendidos-nos-mercados-brasileiros-neste-natal"
-    },
-    {
-     "titulo": "Irão: Dois navios em chamas após serem atingidos por projéteis em Ormuz",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/iro-dois-navios-em-chamas-aps-serem-atingidos-por-projteis-em-ormuz"
-    },
-    {
-     "titulo": "Senador democrata diz que Trump precisa do Congresso para ação militar em Cuba",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/senador-democrata-diz-que-trump-precisa-do-congresso-para-ao-militar-em-cuba"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 684,
+   "antigas": 683,
    "sem_categoria": 0,
-   "aceites": 16,
-   "mais_recente": "2026-12-21T08:53+00:00"
+   "aceites": 17,
+   "mais_recente": "2026-12-21T14:32+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 659,
-   "sem_categoria": 6,
-   "aceites": 35,
-   "mais_recente": "2026-12-21T11:59+00:00",
+   "antigas": 651,
+   "sem_categoria": 8,
+   "aceites": 41,
+   "mais_recente": "2026-12-21T14:15+00:00",
    "motivos": {
-    "outro país": 6
+    "outro país": 8
    },
    "exemplos_fora": [
+    {
+     "titulo": "Ferroviários de Luanda em greve por aumento salarial de 300%",
+     "motivo": "outro país: luanda",
+     "link": "https://www.noticiasaominuto.com/economia/3103132/ferroviarios-de-luanda-em-greve-por-aumento-salarial-de-300#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Espanha prolonga descontos nos combustíveis até final de janeiro de 2027",
+     "motivo": "outro país: espanha",
+     "link": "https://www.noticiasaominuto.com/economia/3103119/espanha-prolonga-descontos-nos-combustiveis-ate-final-de-janeiro-de-2027#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Bolsas europeias em alta impulsionadas pela Ásia",
      "motivo": "outro país: asia",
@@ -312,16 +333,6 @@
      "titulo": "Produção de rubis em Moçambique já passou em setembro meta para todo o ano",
      "motivo": "outro país: mocambique",
      "link": "https://www.noticiasaominuto.com/economia/3102901/producao-de-rubis-em-mocambique-ja-passou-em-setembro-meta-para-todo-o-ano#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "China mantém taxa de juro em 3% pelo 20.º mês consecutivo",
-     "motivo": "outro país: china",
-     "link": "https://www.noticiasaominuto.com/economia/3102882/china-mantem-taxa-de-juro-em-3-pelo-20-mes-consecutivo#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Bolsa de Tóquio abre com Nikkei a subir 0,86%",
-     "motivo": "outro país: toquio",
-     "link": "https://www.noticiasaominuto.com/economia/3102861/bolsa-de-toquio-abre-com-nikkei-a-subir-0-86#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -329,38 +340,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 32,
-   "aceites": 18,
-   "mais_recente": "2026-12-21T11:53+00:00",
+   "sem_categoria": 34,
+   "aceites": 16,
+   "mais_recente": "2026-12-21T14:55+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 15,
-    "outro país": 17
+    "sem palavras de nenhuma categoria": 19,
+    "outro país": 13,
+    "título": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Anacom prolonga por um ano licenças de espectro da Meo, NOS e Vodafone",
+     "titulo": "Ciberataque a fornecedor do grupo Ikea expõe dados pessoais de clientes",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/anacom/licencas-de-espectro/anacom-prolonga-por-um-ano-licencas-de-espectro-da-meo-nos-e-vodafone/20261221/6b29133c0cf294b9345eea29"
+     "link": "https://cnnportugal.iol.pt/ikea/ciberataque/ciberataque-a-fornecedor-do-grupo-ikea-expoe-dados-pessoais-de-clientes/20261221/6b293df50cf22114c912bd81"
     },
     {
-     "titulo": "Macaulay Culkin vai estar outra vez \"Sozinho em Casa\"",
+     "titulo": "BCP descarta possibilidade de ciberataque após restrições de serviços esta manhã",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/macaulay-culkin/sozinho-em-casa/macaulay-culkin-vai-estar-outra-vez-sozinho-em-casa/20261221/6b290b540cf22114c912bc6b"
+     "link": "https://cnnportugal.iol.pt/ciberataques/bcp/bcp-descarta-possibilidade-de-ciberataque-apos-restricoes-de-servicos-esta-manha/20261221/6b292ac10cf29f111c0f798b"
     },
     {
-     "titulo": "\"São muitos dias para um grupo de atacantes estar dentro de uma organização\". O que pode estar em causa no ciberataque à Caixa Geral de Depó",
+     "titulo": "\"É mais difícil ser árbitro em Portugal do que em França ou Itália...\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/sao-muitos-dias-para-um-grupo-de-atacantes-estar-dentro-de-uma-organizacao-o-que-pode-estar-em-causa-no-ciberataque-a-caixa-geral-de-depositos/6b290ad80cf22114c912bc6a"
+     "link": "https://cnnportugal.iol.pt/videos/e-mais-dificil-ser-arbitro-em-portugal-do-que-em-franca-ou-italia/6b2929a50cf22114c912bd49"
     },
     {
-     "titulo": "EUA \"estão a preparar uma operação militar em Cuba\" e esta é a sua data mais provável",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/eua-estao-a-preparar-uma-operacao-militar-em-cuba-e-esta-e-a-sua-data-mais-provavel/6b29013e0cf22114c912bc55"
+     "titulo": "\"Caso Pelicot\" britânico: mulher violada por vários homens com consentimento do marido revela que sofreu aborto após episódios",
+     "motivo": "outro país: britanico",
+     "link": "https://cnnportugal.iol.pt/caso-pelicot-britanico/joanne-young/caso-pelicot-britanico-mulher-violada-por-varios-homens-com-consentimento-do-marido-revela-que-sofreu-aborto-apos-episodios/20261221/6b2926bd0cf2c0fc744ba81d"
     },
     {
-     "titulo": "Alarvidades e narcolepsia",
+     "titulo": "\"Nuno Santos na equipa técnica? Não foi uma situação pensada\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/cimeira-do-g20/doral/ricardo-silvestre-alarvidades-e-narcolepsia/20261221/6b2904e70cf29f111c0f78a9"
+     "link": "https://cnnportugal.iol.pt/videos/nuno-santos-na-equipa-tecnica-nao-foi-uma-situacao-pensada/6b2924cd0cf2c0fc744ba818"
     }
    ]
   }
