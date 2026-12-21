@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T11:01+00:00",
+ "atualizado": "2026-12-21T12:02+00:00",
  "hoje": "2026-12-21",
  "dias": [
   "2026-11-21",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 15,
+  "https://www.dn.pt/feed": 22,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -157,24 +157,24 @@
     {
      "titulo": "Austrália investiga ciberataque contra ministério do Interior",
      "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/australia-investiga-ciberataque-contra-ministerio-do-interior_n1786850"
+     "link": "https://www.rtp.pt/noticias/economia/australia-investiga-ciberataque-contra-ministerio-do-interior_n1786850"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 8,
+   "antigas": 9,
    "sem_categoria": 0,
-   "aceites": 42,
-   "mais_recente": "2026-12-21T10:42+00:00"
+   "aceites": 41,
+   "mais_recente": "2026-12-21T11:08+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 38,
+   "antigas": 39,
    "sem_categoria": 1,
-   "aceites": 11,
+   "aceites": 10,
    "mais_recente": "2026-12-21T08:06+00:00",
    "motivos": {
     "outro país": 1
@@ -193,7 +193,7 @@
    "antigas": 0,
    "sem_categoria": 3,
    "aceites": 17,
-   "mais_recente": "2026-12-21T10:44+00:00",
+   "mais_recente": "2026-12-21T11:39+00:00",
    "motivos": {
     "outro país": 2,
     "endereço": 1
@@ -222,35 +222,41 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 8,
-   "mais_recente": "2026-12-21T10:46+00:00",
+   "mais_recente": "2026-12-21T12:02+00:00",
    "motivos": {
-    "outro país": 2
+    "secção do jornal": 1,
+    "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Gronelândia tinha plano de contigência caso EUA raptassem Presidente",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/gronelandia-tinha-plano-de-contigencia-caso-eua-raptassem-presidente/"
+    },
     {
      "titulo": "Austrália pode estar em recessão devido ao custo de vida e habitação, alerta economista",
      "motivo": "outro país: australia",
      "link": "https://jornaleconomico.sapo.pt/noticias/australia-pode-estar-em-recessao-devido-ao-custo-de-vida-e-habitacao-alerta-economista/"
-    },
-    {
-     "titulo": "China promete responder ao reforço das restrições dos EUA à exportação de ‘chips’",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/china-promete-responder-ao-reforco-das-restricoes-dos-eua-a-exportacao-de-chips/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 15,
+   "recebidas": 22,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 11,
-   "mais_recente": "2026-12-21T10:49+00:00",
+   "sem_categoria": 5,
+   "aceites": 17,
+   "mais_recente": "2026-12-21T11:40+00:00",
    "motivos": {
-    "secção do jornal": 3,
-    "outro país": 1
+    "outro país": 2,
+    "secção do jornal": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "De Roger Waters a Fafá de Belém: posse de Lula terá festival com 77 atrações em Brasília",
+     "motivo": "outro país: lula",
+     "link": "https://dnbrasil.dn.pt/politica-e-poder-dn-brasil/de-roger-waters-a-faf-de-belm-posse-de-lula-ter-festival-com-77-atraes-em-braslia"
+    },
     {
      "titulo": "Primeiro-ministro da Eslováquia acusa a Ucrânia de prolongar a guerra",
      "motivo": "secção do jornal: internacional",
@@ -284,10 +290,10 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 669,
+   "antigas": 659,
    "sem_categoria": 6,
-   "aceites": 25,
-   "mais_recente": "2026-12-21T10:56+00:00",
+   "aceites": 35,
+   "mais_recente": "2026-12-21T11:59+00:00",
    "motivos": {
     "outro país": 6
    },
@@ -323,38 +329,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 33,
-   "aceites": 17,
-   "mais_recente": "2026-12-21T10:54+00:00",
+   "sem_categoria": 32,
+   "aceites": 18,
+   "mais_recente": "2026-12-21T11:53+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 14,
-    "outro país": 19
+    "sem palavras de nenhuma categoria": 15,
+    "outro país": 17
    },
    "exemplos_fora": [
+    {
+     "titulo": "Anacom prolonga por um ano licenças de espectro da Meo, NOS e Vodafone",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/anacom/licencas-de-espectro/anacom-prolonga-por-um-ano-licencas-de-espectro-da-meo-nos-e-vodafone/20261221/6b29133c0cf294b9345eea29"
+    },
+    {
+     "titulo": "Macaulay Culkin vai estar outra vez \"Sozinho em Casa\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/macaulay-culkin/sozinho-em-casa/macaulay-culkin-vai-estar-outra-vez-sozinho-em-casa/20261221/6b290b540cf22114c912bc6b"
+    },
+    {
+     "titulo": "\"São muitos dias para um grupo de atacantes estar dentro de uma organização\". O que pode estar em causa no ciberataque à Caixa Geral de Depó",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/sao-muitos-dias-para-um-grupo-de-atacantes-estar-dentro-de-uma-organizacao-o-que-pode-estar-em-causa-no-ciberataque-a-caixa-geral-de-depositos/6b290ad80cf22114c912bc6a"
+    },
+    {
+     "titulo": "EUA \"estão a preparar uma operação militar em Cuba\" e esta é a sua data mais provável",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/eua-estao-a-preparar-uma-operacao-militar-em-cuba-e-esta-e-a-sua-data-mais-provavel/6b29013e0cf22114c912bc55"
+    },
     {
      "titulo": "Alarvidades e narcolepsia",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://cnnportugal.iol.pt/cimeira-do-g20/doral/ricardo-silvestre-alarvidades-e-narcolepsia/20261221/6b2904e70cf29f111c0f78a9"
-    },
-    {
-     "titulo": "Caixa Geral de Depósitos confirma que foi alvo de ciberataque. Contas bancárias não foram comprometidas",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/caixa-geral-de-depositos/cgd/caixa-geral-de-depositos-confirma-que-foi-alvo-de-ciberataque-contas-bancarias-nao-foram-comprometidas/20261221/6b29012e0cf22114c912bc54"
-    },
-    {
-     "titulo": "Papa Leão XIV insta Vaticano a combater casos de abusos sexuais \"com determinação\" e transparência",
-     "motivo": "outro país: papa",
-     "link": "https://cnnportugal.iol.pt/papa-leao-xiv/curia-romana/papa-leao-xiv-insta-vaticano-a-combater-casos-de-abusos-sexuais-com-determinacao-e-transparencia/20261221/6b28fbda0cf2c0fc744ba72a"
-    },
-    {
-     "titulo": "Administração Trump alvo de processo judicial devido à mudança de nome do Lago Ontário: isto é o que se sabe",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/donald-trump/adinistracao-trump/administracao-trump-alvo-de-processo-judicial-devido-a-mudanca-de-nome-do-lago-ontario-isto-e-o-que-se-sabe/20261221/6b28f5c4d34e08e17ee2e3a0"
-    },
-    {
-     "titulo": "\"Estratégia europeia de afagar o ego de Donald Trump é redutora\" numa altura em que tem \"terreno fértil para a guerra híbrida\"",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/estrategia-europeia-de-afagar-o-ego-de-donald-trump-e-redutora-numa-altura-em-que-tem-terreno-fertil-para-a-guerra-hibrida/6b28f2020cf294b9345ee989"
     }
    ]
   }
