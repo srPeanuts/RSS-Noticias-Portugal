@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T09:01+00:00",
+ "atualizado": "2026-12-22T10:01+00:00",
  "hoje": "2026-12-22",
  "dias": [
   "2026-11-22",
@@ -43,9 +43,9 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 4,
+  "https://www.dn.pt/feed": 8,
   "https://www.noticiasaominuto.com/rss/politica": 700,
-  "https://www.noticiasaominuto.com/rss/economia": 700,
+  "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
  "diagnostico": {
@@ -53,23 +53,39 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-22T08:27+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-22T09:50+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "sem palavras de nenhuma categoria": 1
+    "outro país": 1,
+    "sem palavras de nenhuma categoria": 1,
+    "secção do jornal": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Aperto à venda de chips à China volta a pressionar acções das tecnológicas",
+     "motivo": "outro país: china",
+     "link": "https://www.publico.pt/2026/12/22/economia/noticia/aperto-venda-chips-china-volta-pressionar-accoes-tecnologicas-2199142"
+    },
+    {
+     "titulo": "Cuidadores pedem revisão de estatuto e reforço de apoios financeiros",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/22/sociedade/noticia/cuidadores-pedem-revisao-estatuto-reforco-apoios-financeiros-2199144"
+    },
+    {
+     "titulo": "EUA proíbem apostas em guerras ou mortes no mercado de previsões",
+     "motivo": "secção do jornal: eua",
+     "link": "https://www.publico.pt/2026/12/22/mundo/noticia/eua-proibem-apostas-guerras-mortes-mercado-previsoes-2199139"
+    },
+    {
+     "titulo": "Avenida do Brasil: Bel Augusta revela como é empreender com bebidas sem álcool",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/22/publico-brasil/podcast/avenida-brasil-bel-augusta-revela-empreender-bebidas-alcool-2198801"
+    },
     {
      "titulo": "Aprenda a fazer rabanadas recheadas: há até versão salgada!",
      "motivo": "secção do jornal: gastronomia",
      "link": "https://www.publico.pt/2026/12/22/publico-brasil/noticia/aprenda-rabanadas-recheadas-ha-ate-versao-salgada-2199042"
-    },
-    {
-     "titulo": "Mari Krüger: “Sem sentido crítico vai ser impossível sobreviver na Internet”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/22/ciencia/entrevista/mari-kruger-sentido-critico-vai-impossivel-sobreviver-internet-2198222"
     }
    ]
   },
@@ -77,13 +93,13 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 15,
-   "aceites": 35,
-   "mais_recente": "2026-12-22T08:04+00:00",
+   "sem_categoria": 14,
+   "aceites": 36,
+   "mais_recente": "2026-12-22T09:22+00:00",
    "motivos": {
     "outro país": 5,
     "secção do jornal": 6,
-    "sem palavras de nenhuma categoria": 4
+    "sem palavras de nenhuma categoria": 3
    },
    "exemplos_fora": [
     {
@@ -124,15 +140,19 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 6,
+   "antigas": 10,
    "sem_categoria": 7,
-   "aceites": 37,
-   "mais_recente": "2026-12-22T08:56+00:00",
+   "aceites": 33,
+   "mais_recente": "2026-12-22T09:44+00:00",
    "motivos": {
-    "outro país": 6,
-    "secção do jornal": 1
+    "outro país": 7
    },
    "exemplos_fora": [
+    {
+     "titulo": "Congresso dos EUA impõe restrições à exportação de chips com Pequim na mira",
+     "motivo": "outro país: eua",
+     "link": "https://www.rtp.pt/noticias/economia/congresso-dos-eua-impoe-restricoes-a-exportacao-de-chips-com-pequim-na-mira_n1787237"
+    },
     {
      "titulo": "Grupo chinês Geely vai adquirir 75% da fábrica belga da Volvo Cars",
      "motivo": "outro país: chines",
@@ -152,11 +172,6 @@
      "titulo": "Bruxelas e Londres adiam tarifas sobre veículos elétricos por mais dois anos",
      "motivo": "outro país: londres",
      "link": "https://www.rtp.pt/noticias/economia/bruxelas-e-londres-adiam-tarifas-sobre-veiculos-eletricos-por-mais-dois-anos_n1787142"
-    },
-    {
-     "titulo": "Ciberataque rouba milhares de dados de funcionários públicos em cantão suíço",
-     "motivo": "outro país: suico",
-     "link": "https://www.rtp.pt/noticias/economia/ciberataque-rouba-milhares-de-dados-de-funcionarios-publicos-em-cantao-suico_n1786892"
     }
    ]
   },
@@ -166,7 +181,7 @@
    "antigas": 8,
    "sem_categoria": 0,
    "aceites": 42,
-   "mais_recente": "2026-12-22T08:34+00:00"
+   "mais_recente": "2026-12-22T09:53+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -192,12 +207,18 @@
    "antigas": 0,
    "sem_categoria": 7,
    "aceites": 3,
-   "mais_recente": "2026-12-22T08:55+00:00",
+   "mais_recente": "2026-12-22T09:52+00:00",
    "motivos": {
-    "outro país": 6,
+    "secção do jornal": 1,
+    "outro país": 5,
     "secção Mundo, sem ligação a Portugal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Uso de inteligência artificial em artigos científicos cresce a nível internacional",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://jornaleconomico.sapo.pt/noticias/ia-cada-vez-mais-usada-em-artigos-cientificos/"
+    },
     {
      "titulo": "Setor dos chips cai em bolsa com aprovação de restrições pelo senado norte-americano",
      "motivo": "outro país: americano",
@@ -217,26 +238,26 @@
      "titulo": "Grupo chinês Geely vai adquirir 75% da fábrica belga da Volvo Cars",
      "motivo": "outro país: chines",
      "link": "https://jornaleconomico.sapo.pt/noticias/grupo-chines-geely-vai-adquirir-75-da-fabrica-belga-da-volvo-cars/"
-    },
-    {
-     "titulo": "China promete defender interesses após EU contestar tarifas sobre laticínios",
-     "motivo": "outro país: china",
-     "link": "https://jornaleconomico.sapo.pt/noticias/china-promete-defender-interesses-apos-eu-contestar-tarifas-sobre-laticinios/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 4,
+   "recebidas": 8,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 2,
-   "mais_recente": "2026-12-22T08:52+00:00",
+   "sem_categoria": 3,
+   "aceites": 5,
+   "mais_recente": "2026-12-22T09:24+00:00",
    "motivos": {
-    "secção Mundo, sem ligação a Portugal": 1,
+    "secção Mundo, sem ligação a Portugal": 2,
     "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Musk oferece ações da SpaceX às crianças norte-americanas, numa oferta de Natal que pode chegar aos 22 mil milhões de dólares",
+     "motivo": "secção Mundo, sem ligação a Portugal",
+     "link": "https://www.dn.pt/internacional/musk-oferece-aes-da-spacex-s-crianas-norte-americanas-numa-oferta-de-natal-que-pode-chegar-aos-22-mil-milhes-de-dlares"
+    },
     {
      "titulo": "Anthropic obriga os seus agentes de IA a denunciar comportamentos ilícitos a humanos",
      "motivo": "secção Mundo, sem ligação a Portugal",
@@ -259,11 +280,11 @@
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 700,
-   "antigas": 640,
+   "recebidas": 490,
+   "antigas": 424,
    "sem_categoria": 9,
-   "aceites": 51,
-   "mais_recente": "2026-12-22T08:55+00:00",
+   "aceites": 57,
+   "mais_recente": "2026-12-22T09:59+00:00",
    "motivos": {
     "outro país": 9
    },
@@ -299,39 +320,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 37,
-   "aceites": 13,
-   "mais_recente": "2026-12-22T08:57+00:00",
+   "sem_categoria": 38,
+   "aceites": 12,
+   "mais_recente": "2026-12-22T09:28+00:00",
    "motivos": {
+    "outro país": 19,
     "sem palavras de nenhuma categoria": 18,
-    "outro país": 18,
     "título": 1
    },
    "exemplos_fora": [
     {
+     "titulo": "Comando Sul confirma que forças militares dos EUA estão a realizar exercícios perto de Cuba",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/comando-sul-eua/exercicios-militares-eua/comando-sul-confirma-que-forcas-militares-dos-eua-estao-a-realizar-exercicios-perto-de-cuba/20261222/6b2a42a40cf29f111c0f7af4"
+    },
+    {
+     "titulo": "\"Os europeus não vão ceder\". O que a Europa tem de fazer para negociar com a Rússia e os EUA \"sem ser de forma subalterna\"",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/os-europeus-nao-vao-ceder-o-que-a-europa-tem-de-fazer-para-negociar-com-a-russia-e-os-eua-sem-ser-de-forma-subalterna/6b2a34470cf29f111c0f7aae"
+    },
+    {
+     "titulo": "Vai oferecer um animal de estimação este Natal? Há um problema que costuma aparecer semanas depois",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/vai-oferecer-um-animal-de-estimacao-este-natal-ha-um-problema-que-costuma-aparecer-semanas-depois/6b2a323d0cf294b9345eebb2"
+    },
+    {
+     "titulo": "Novo medicamento para o cancro do pâncreas é um avanço, mas custo pode ser uma barreira",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/rasonque/daraxonrasib/novo-medicamento-para-o-cancro-do-pancreas-e-um-avanco-mas-custo-pode-ser-uma-barreira/20261222/6b2a3c8e0cf294b9345eebe0"
+    },
+    {
      "titulo": "Hábitos alimentares das crianças, adolescentes e grupos mais vulneráveis preocupa DGS",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://cnnportugal.iol.pt/inquerito-nacional-alimentacao/atividade-fisica/habitos-alimentares-das-criancas-adolescentes-e-grupos-mais-vulneraveis-preocupa-dgs/20261222/6b2a3a250cf29f111c0f7ae5"
-    },
-    {
-     "titulo": "Da escassez de munições à produção em massa: como a Ucrânia conseguiu travar o avanço russo no terreno em apenas dois anos",
-     "motivo": "outro país: russo",
-     "link": "https://cnnportugal.iol.pt/guerra-na-ucrania/ucrania/da-escassez-de-municoes-a-producao-em-massa-como-a-ucrania-conseguiu-travar-o-avanco-russo-no-terreno/20261222/6b2a2d150cf2c0fc744ba947"
-    },
-    {
-     "titulo": "\"Não é um bom prenúncio para 2027\". Este é \"ultimato\" norte-americano que preocupa a Europa",
-     "motivo": "outro país: americano",
-     "link": "https://cnnportugal.iol.pt/videos/nao-e-um-bom-prenuncio-para-2027-este-e-ultimato-norte-americano-que-preocupa-a-europa/6b2a2c5a0cf29f111c0f7aad"
-    },
-    {
-     "titulo": "China acusa EUA de coagir países terceiros com restrições à exportação de chips",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/china/eua/china-acusa-eua-de-coagir-paises-terceiros-com-restricoes-a-exportacao-de-chips/20261222/6b2a264a0cf294b9345eebab"
-    },
-    {
-     "titulo": "Poupança das famílias enfrenta a mais longa queda desde a crise financeira",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/taxa-de-poupanca/poupanca-das-familias/poupanca-das-familias-enfrenta-a-mais-longa-queda-desde-a-crise-financeira/20261222/6b2a249f0cf22114c912be67"
     }
    ]
   },
