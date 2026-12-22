@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T11:01+00:00",
+ "atualizado": "2026-12-22T12:02+00:00",
  "hoje": "2026-12-22",
  "dias": [
   "2026-11-22",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 13,
+  "https://www.dn.pt/feed": 16,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -116,18 +116,18 @@
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 40,
+   "antigas": 39,
    "sem_categoria": 0,
-   "aceites": 10,
-   "mais_recente": "2026-12-21T22:23+00:00"
+   "aceites": 11,
+   "mais_recente": "2026-12-22T10:42+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 10,
+   "antigas": 9,
    "sem_categoria": 6,
-   "aceites": 34,
-   "mais_recente": "2026-12-22T10:42+00:00",
+   "aceites": 35,
+   "mais_recente": "2026-12-22T11:58+00:00",
    "motivos": {
     "outro país": 6
    },
@@ -162,10 +162,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 10,
+   "antigas": 9,
    "sem_categoria": 0,
-   "aceites": 40,
-   "mais_recente": "2026-12-22T10:31+00:00"
+   "aceites": 41,
+   "mais_recente": "2026-12-22T11:15+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -179,14 +179,25 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 9,
-   "aceites": 11,
-   "mais_recente": "2026-12-22T10:38+00:00",
+   "sem_categoria": 6,
+   "aceites": 14,
+   "mais_recente": "2026-12-22T11:33+00:00",
    "motivos": {
-    "outro país": 8,
+    "secção do jornal": 2,
+    "outro país": 3,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Donald Trump é a personalidade internacional do ano",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/donald-trump-e-a-personalidade-internacional-do-ano"
+    },
+    {
+     "titulo": "Subconcessão do metro do Porto e a Revista do Ano. Veja o programa Negócios",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/subconcessao-do-metro-do-porto-e-a-revista-do-ano-veja-o-programa-negocios"
+    },
     {
      "titulo": "Irão: o ano “horribilis” da guerra é o acontecimento internacional do ano",
      "motivo": "outro país: irao",
@@ -201,16 +212,6 @@
      "titulo": "China acusa EUA de tentar criar monopólio tecnológico com restrições aos chips",
      "motivo": "outro país: eua",
      "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/china-acusa-eua-de-tentar-criar-monopolio-tecnologico-com-restricoes-aos-chips"
-    },
-    {
-     "titulo": "Cartoon SA 22-12-2026",
-     "motivo": "endereço: /cartoon",
-     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-22-12-2026"
-    },
-    {
-     "titulo": "Chinesa Geely vai adquirir 75% da fábrica belga da Volvo",
-     "motivo": "outro país: chinesa",
-     "link": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/chinesa-geely-vai-adquirir-75-da-fabrica-belga-da-volvo"
     }
    ]
   },
@@ -218,49 +219,37 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-22T10:55+00:00",
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-12-22T12:00+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 2,
-    "secção Mundo, sem ligação a Portugal": 1
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Uso de inteligência artificial em artigos científicos cresce a nível internacional",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://jornaleconomico.sapo.pt/noticias/ia-cada-vez-mais-usada-em-artigos-cientificos/"
-    },
-    {
-     "titulo": "Setor dos chips cai em bolsa com aprovação de restrições pelo senado norte-americano",
-     "motivo": "outro país: americano",
-     "link": "https://jornaleconomico.sapo.pt/noticias/setor-dos-chips-cai-em-bolsa-com-aprovacao-de-restricoes-pelo-senado-norte-americano/"
-    },
-    {
-     "titulo": "Falta de combustível em Cuba compromete colheitas e adia cirurgias",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://jornaleconomico.sapo.pt/noticias/falta-de-combustivel-em-cuba-compromete-colheitas-e-adia-cirurgias/"
-    },
-    {
-     "titulo": "China acusa EUA de coagir países terceiros com restrições à exportação de chips",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/china-acusa-eua-de-coagir-paises-terceiros-com-restricoes-a-exportacao-de-chips/"
+     "titulo": "Papa Leão XIV visita Portugal no próximo ano",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/papa-leao-xiv-visita-portugal-no-proximo-ano/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 13,
+   "recebidas": 16,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 9,
-   "mais_recente": "2026-12-22T10:39+00:00",
+   "sem_categoria": 5,
+   "aceites": 11,
+   "mais_recente": "2026-12-22T11:34+00:00",
    "motivos": {
-    "secção do jornal": 2,
+    "secção do jornal": 3,
     "secção Mundo, sem ligação a Portugal": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Bingos, palavras cruzadas e jogos com IA: presidenciáveis franceses levam a campanha para a ceia de Natal",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/bingos-palavras-cruzadas-e-jogos-com-ia-presidenciveis-franceses-levam-a-campanha-para-a-ceia-de-natal"
+    },
     {
      "titulo": "Congresso dos EUA proíbe apostas sobre guerras, atentados e mortes em plataformas como a Polymarket",
      "motivo": "secção do jornal: internacional",
@@ -294,10 +283,10 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 634,
+   "antigas": 633,
    "sem_categoria": 9,
-   "aceites": 57,
-   "mais_recente": "2026-12-22T09:59+00:00",
+   "aceites": 58,
+   "mais_recente": "2026-12-22T11:52+00:00",
    "motivos": {
     "outro país": 9
    },
@@ -333,14 +322,29 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 39,
-   "aceites": 11,
-   "mais_recente": "2026-12-22T10:55+00:00",
+   "sem_categoria": 37,
+   "aceites": 13,
+   "mais_recente": "2026-12-22T11:52+00:00",
    "motivos": {
-    "outro país": 21,
-    "sem palavras de nenhuma categoria": 18
+    "sem palavras de nenhuma categoria": 18,
+    "outro país": 19
    },
    "exemplos_fora": [
+    {
+     "titulo": "Portugal recebe última tranche de 4.700 ME de euros do PRR e completa execução do plano",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/prr-portugal/ultima-tranche/portugal-recebe-ultima-tranche-de-4-700-me-de-euros-do-prr-e-completa-execucao-do-plano/20261222/6b2a646b0cf22114c912bf3d"
+    },
+    {
+     "titulo": "Cabos elétricos cultivados em vez de fabricados? Estas bactérias podem tornar realidade o que parecia ficção científica",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/bacterias-cabo/cabos-eletricos/cabos-eletricos-cultivados-em-vez-de-fabricados-estas-bacterias-podem-tornar-realidade-o-que-parecia-ficcao-cientifica/20261222/6b2a63b40cf294b9345eec8e"
+    },
+    {
+     "titulo": "\"Uma mulher muito corajosa\". Amigos e conhecidos recodam Judite Sousa no velório da antiga jornalista",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/uma-mulher-muito-corajosa-amigos-e-conhecidos-recodam-judite-sousa-no-velorio-da-antiga-jornalista/6b2a5ddb0cf22114c912bf10"
+    },
     {
      "titulo": "Administração Trump \"está em queda livre\" e vão passsar \"próximos dois anos em roda solta\"",
      "motivo": "outro país: trump",
@@ -350,21 +354,6 @@
      "titulo": "\"Não está a ser uma campanha militar brilhante para a Rússia, mas também não está a ser para a Ucrânia\"",
      "motivo": "outro país: russia",
      "link": "https://cnnportugal.iol.pt/videos/nao-esta-a-ser-uma-campanha-militar-brilhante-para-a-russia-mas-tambem-nao-esta-a-ser-para-a-ucrania/6b2a46630cf294b9345eec15"
-    },
-    {
-     "titulo": "2026 termina com as contas certas... mas com os problemas de sempre",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/inflacao-portugal/custo-de-vida/joao-rodrigues-dos-santos-2026-termina-com-as-contas-certas-mas-com-os-problemas-de-sempre/20261222/6b2a4c470cf22114c912bedd"
-    },
-    {
-     "titulo": "\"Dunesday\": como dois gigantes de Hollywood estão a dar uma nova vida aos centros comerciais",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/dunesday/avengers-doomsday/dunesday-como-dois-gigantes-de-hollywood-estao-a-dar-uma-nova-vida-aos-centros-comerciais/20261222/6b2a4be30cf29f111c0f7b2b"
-    },
-    {
-     "titulo": "Comando Sul confirma que forças militares dos EUA estão a realizar exercícios perto de Cuba",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/comando-sul-eua/exercicios-militares-eua/comando-sul-confirma-que-forcas-militares-dos-eua-estao-a-realizar-exercicios-perto-de-cuba/20261222/6b2a42a40cf29f111c0f7af4"
     }
    ]
   }
