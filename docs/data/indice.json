@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T10:01+00:00",
+ "atualizado": "2026-12-22T11:01+00:00",
  "hoje": "2026-12-22",
  "dias": [
   "2026-11-22",
@@ -41,11 +41,11 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
+  "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 8,
+  "https://www.dn.pt/feed": 13,
   "https://www.noticiasaominuto.com/rss/politica": 700,
-  "https://www.noticiasaominuto.com/rss/economia": 490,
+  "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
  "diagnostico": {
@@ -53,13 +53,12 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-22T09:50+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-22T10:37+00:00",
    "motivos": {
     "outro país": 1,
-    "sem palavras de nenhuma categoria": 1,
-    "secção do jornal": 3
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
@@ -71,21 +70,6 @@
      "titulo": "Cuidadores pedem revisão de estatuto e reforço de apoios financeiros",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://www.publico.pt/2026/12/22/sociedade/noticia/cuidadores-pedem-revisao-estatuto-reforco-apoios-financeiros-2199144"
-    },
-    {
-     "titulo": "EUA proíbem apostas em guerras ou mortes no mercado de previsões",
-     "motivo": "secção do jornal: eua",
-     "link": "https://www.publico.pt/2026/12/22/mundo/noticia/eua-proibem-apostas-guerras-mortes-mercado-previsoes-2199139"
-    },
-    {
-     "titulo": "Avenida do Brasil: Bel Augusta revela como é empreender com bebidas sem álcool",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/22/publico-brasil/podcast/avenida-brasil-bel-augusta-revela-empreender-bebidas-alcool-2198801"
-    },
-    {
-     "titulo": "Aprenda a fazer rabanadas recheadas: há até versão salgada!",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.publico.pt/2026/12/22/publico-brasil/noticia/aprenda-rabanadas-recheadas-ha-ate-versao-salgada-2199042"
     }
    ]
   },
@@ -93,12 +77,12 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 14,
-   "aceites": 36,
-   "mais_recente": "2026-12-22T09:22+00:00",
+   "sem_categoria": 13,
+   "aceites": 37,
+   "mais_recente": "2026-12-22T10:22+00:00",
    "motivos": {
     "outro país": 5,
-    "secção do jornal": 6,
+    "secção do jornal": 5,
     "sem palavras de nenhuma categoria": 3
    },
    "exemplos_fora": [
@@ -141,11 +125,11 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 10,
-   "sem_categoria": 7,
-   "aceites": 33,
-   "mais_recente": "2026-12-22T09:44+00:00",
+   "sem_categoria": 6,
+   "aceites": 34,
+   "mais_recente": "2026-12-22T10:42+00:00",
    "motivos": {
-    "outro país": 7
+    "outro país": 6
    },
    "exemplos_fora": [
     {
@@ -178,26 +162,55 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 8,
+   "antigas": 10,
    "sem_categoria": 0,
-   "aceites": 42,
-   "mais_recente": "2026-12-22T09:53+00:00"
+   "aceites": 40,
+   "mais_recente": "2026-12-22T10:31+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 43,
-   "sem_categoria": 1,
+   "antigas": 44,
+   "sem_categoria": 0,
    "aceites": 6,
-   "mais_recente": "2026-12-21T21:30+00:00",
+   "mais_recente": "2026-12-21T21:30+00:00"
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "recebidas": 20,
+   "antigas": 0,
+   "sem_categoria": 9,
+   "aceites": 11,
+   "mais_recente": "2026-12-22T10:38+00:00",
    "motivos": {
-    "outro país": 1
+    "outro país": 8,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Violência e nudez levam regulador iraniano a proibir GTA VI no país",
-     "motivo": "outro país: iraniano",
-     "link": "https://www.rtp.pt/noticias/cultura/violencia-e-nudez-levam-regulador-iraniano-a-proibir-gta-vi-no-pais_n1786856"
+     "titulo": "Irão: o ano “horribilis” da guerra é o acontecimento internacional do ano",
+     "motivo": "outro país: irao",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/irao-o-ano-horribilis-da-guerra-e-o-acontecimento-internacional-do-ano"
+    },
+    {
+     "titulo": "Corredor do Lobito precisa de investimentos avaliados em 14,9 mil milhões, diz Governo de Angola",
+     "motivo": "outro país: angola",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/africa/angola/detalhe/corredor-do-lobito-precisa-de-investimentos-avaliados-em-14-9-mil-milhoes-diz-governo-de-angola"
+    },
+    {
+     "titulo": "China acusa EUA de tentar criar monopólio tecnológico com restrições aos chips",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/china-acusa-eua-de-tentar-criar-monopolio-tecnologico-com-restricoes-aos-chips"
+    },
+    {
+     "titulo": "Cartoon SA 22-12-2026",
+     "motivo": "endereço: /cartoon",
+     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-22-12-2026"
+    },
+    {
+     "titulo": "Chinesa Geely vai adquirir 75% da fábrica belga da Volvo",
+     "motivo": "outro país: chinesa",
+     "link": "https://www.jornaldenegocios.pt/empresas/automovel/detalhe/chinesa-geely-vai-adquirir-75-da-fabrica-belga-da-volvo"
     }
    ]
   },
@@ -205,12 +218,12 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 3,
-   "mais_recente": "2026-12-22T09:52+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-22T10:55+00:00",
    "motivos": {
     "secção do jornal": 1,
-    "outro país": 5,
+    "outro país": 2,
     "secção Mundo, sem ligação a Portugal": 1
    },
    "exemplos_fora": [
@@ -233,26 +246,26 @@
      "titulo": "China acusa EUA de coagir países terceiros com restrições à exportação de chips",
      "motivo": "outro país: eua",
      "link": "https://jornaleconomico.sapo.pt/noticias/china-acusa-eua-de-coagir-paises-terceiros-com-restricoes-a-exportacao-de-chips/"
-    },
-    {
-     "titulo": "Grupo chinês Geely vai adquirir 75% da fábrica belga da Volvo Cars",
-     "motivo": "outro país: chines",
-     "link": "https://jornaleconomico.sapo.pt/noticias/grupo-chines-geely-vai-adquirir-75-da-fabrica-belga-da-volvo-cars/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 8,
+   "recebidas": 13,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 5,
-   "mais_recente": "2026-12-22T09:24+00:00",
+   "sem_categoria": 4,
+   "aceites": 9,
+   "mais_recente": "2026-12-22T10:39+00:00",
    "motivos": {
-    "secção Mundo, sem ligação a Portugal": 2,
-    "secção do jornal": 1
+    "secção do jornal": 2,
+    "secção Mundo, sem ligação a Portugal": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Congresso dos EUA proíbe apostas sobre guerras, atentados e mortes em plataformas como a Polymarket",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/congresso-dos-eua-probe-apostas-sobre-guerras-atentados-e-mortes-em-plataformas-como-a-polymarket"
+    },
     {
      "titulo": "Musk oferece ações da SpaceX às crianças norte-americanas, numa oferta de Natal que pode chegar aos 22 mil milhões de dólares",
      "motivo": "secção Mundo, sem ligação a Portugal",
@@ -273,15 +286,15 @@
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 683,
+   "antigas": 684,
    "sem_categoria": 0,
-   "aceites": 17,
+   "aceites": 16,
    "mais_recente": "2026-12-21T21:48+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 424,
+   "recebidas": 700,
+   "antigas": 634,
    "sem_categoria": 9,
    "aceites": 57,
    "mais_recente": "2026-12-22T09:59+00:00",
@@ -320,45 +333,40 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 38,
-   "aceites": 12,
-   "mais_recente": "2026-12-22T09:28+00:00",
+   "sem_categoria": 39,
+   "aceites": 11,
+   "mais_recente": "2026-12-22T10:55+00:00",
    "motivos": {
-    "outro país": 19,
-    "sem palavras de nenhuma categoria": 18,
-    "título": 1
+    "outro país": 21,
+    "sem palavras de nenhuma categoria": 18
    },
    "exemplos_fora": [
+    {
+     "titulo": "Administração Trump \"está em queda livre\" e vão passsar \"próximos dois anos em roda solta\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/administracao-trump-esta-em-queda-livre-e-vao-passsar-proximos-dois-anos-em-roda-solta/6b2a50480cf22114c912beea"
+    },
+    {
+     "titulo": "\"Não está a ser uma campanha militar brilhante para a Rússia, mas também não está a ser para a Ucrânia\"",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/videos/nao-esta-a-ser-uma-campanha-militar-brilhante-para-a-russia-mas-tambem-nao-esta-a-ser-para-a-ucrania/6b2a46630cf294b9345eec15"
+    },
+    {
+     "titulo": "2026 termina com as contas certas... mas com os problemas de sempre",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/inflacao-portugal/custo-de-vida/joao-rodrigues-dos-santos-2026-termina-com-as-contas-certas-mas-com-os-problemas-de-sempre/20261222/6b2a4c470cf22114c912bedd"
+    },
+    {
+     "titulo": "\"Dunesday\": como dois gigantes de Hollywood estão a dar uma nova vida aos centros comerciais",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/dunesday/avengers-doomsday/dunesday-como-dois-gigantes-de-hollywood-estao-a-dar-uma-nova-vida-aos-centros-comerciais/20261222/6b2a4be30cf29f111c0f7b2b"
+    },
     {
      "titulo": "Comando Sul confirma que forças militares dos EUA estão a realizar exercícios perto de Cuba",
      "motivo": "outro país: eua",
      "link": "https://cnnportugal.iol.pt/comando-sul-eua/exercicios-militares-eua/comando-sul-confirma-que-forcas-militares-dos-eua-estao-a-realizar-exercicios-perto-de-cuba/20261222/6b2a42a40cf29f111c0f7af4"
-    },
-    {
-     "titulo": "\"Os europeus não vão ceder\". O que a Europa tem de fazer para negociar com a Rússia e os EUA \"sem ser de forma subalterna\"",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/os-europeus-nao-vao-ceder-o-que-a-europa-tem-de-fazer-para-negociar-com-a-russia-e-os-eua-sem-ser-de-forma-subalterna/6b2a34470cf29f111c0f7aae"
-    },
-    {
-     "titulo": "Vai oferecer um animal de estimação este Natal? Há um problema que costuma aparecer semanas depois",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/vai-oferecer-um-animal-de-estimacao-este-natal-ha-um-problema-que-costuma-aparecer-semanas-depois/6b2a323d0cf294b9345eebb2"
-    },
-    {
-     "titulo": "Novo medicamento para o cancro do pâncreas é um avanço, mas custo pode ser uma barreira",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/rasonque/daraxonrasib/novo-medicamento-para-o-cancro-do-pancreas-e-um-avanco-mas-custo-pode-ser-uma-barreira/20261222/6b2a3c8e0cf294b9345eebe0"
-    },
-    {
-     "titulo": "Hábitos alimentares das crianças, adolescentes e grupos mais vulneráveis preocupa DGS",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/inquerito-nacional-alimentacao/atividade-fisica/habitos-alimentares-das-criancas-adolescentes-e-grupos-mais-vulneraveis-preocupa-dgs/20261222/6b2a3a250cf29f111c0f7ae5"
     }
    ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
