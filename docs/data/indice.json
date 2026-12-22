@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T15:01+00:00",
+ "atualizado": "2026-12-22T18:01+00:00",
  "hoje": "2026-12-22",
  "dias": [
   "2026-11-22",
@@ -43,8 +43,8 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 21,
-  "https://www.noticiasaominuto.com/rss/politica": 700,
+  "https://www.dn.pt/feed": 19,
+  "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
@@ -53,28 +53,34 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-22T13:41+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-22T17:01+00:00",
    "motivos": {
     "outro país": 2,
-    "secção do jornal": 1
+    "sem palavras de nenhuma categoria": 1,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Hackers chineses usurparam linha de denúncias do The Intercept para obter informações confidenciais",
-     "motivo": "outro país: chineses",
-     "link": "https://www.publico.pt/2026/12/22/mundo/noticia/hackers-chineses-usurparam-linha-denuncias-the-intercept-obter-informacoes-confidenciais-2199186"
+     "titulo": "Cidadãos palestinianos de Israel evitam até falar árabe com medo de ataques",
+     "motivo": "outro país: israel",
+     "link": "https://www.publico.pt/2026/12/22/mundo/noticia/cidadaos-palestinianos-israel-evitam-ate-falar-arabe-medo-ataques-2199202"
     },
     {
-     "titulo": "Polícia realiza buscas em investigação por branqueamento de capitais que envolve Flávio Bolsonaro",
-     "motivo": "outro país: bolsonaro",
-     "link": "https://www.publico.pt/2026/12/22/mundo/noticia/policia-realiza-buscas-investigacao-branqueamento-capitais-envolve-flavio-bolsonaro-2199178"
+     "titulo": "É proibido apanhar pinhas? Depende da época do ano e das quantidades",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/22/azul/noticia/proibido-apanhar-pinhas-depende-epoca-ano-quantidades-2198779"
     },
     {
-     "titulo": "Avenida do Brasil: Bel Augusta ensina como empreender no setor das bebidas artesanais",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/22/video/avenida-brasil-bel-augusta-ensina-empreender-setor-bebidas-artesanais-20261215-151211"
+     "titulo": "Um panda totalmente branco sobrevive, contra todas as probabilidades, na floresta chinesa",
+     "motivo": "outro país: chinesa",
+     "link": "https://www.publico.pt/2026/12/22/p3/noticia/panda-totalmente-branco-sobrevive-probabilidades-floresta-chinesa-2199203"
+    },
+    {
+     "titulo": "Justiça argentina condena os seis profissionais de saúde pela morte de Maradona",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/22/desporto/noticia/justica-argentina-condena-seis-profissionais-saude-morte-maradona-2199206"
     }
    ]
   },
@@ -82,57 +88,57 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 13,
-   "aceites": 37,
-   "mais_recente": "2026-12-22T14:29+00:00",
+   "sem_categoria": 14,
+   "aceites": 36,
+   "mais_recente": "2026-12-22T16:26+00:00",
    "motivos": {
+    "secção do jornal": 3,
     "sem palavras de nenhuma categoria": 6,
-    "outro país": 4,
-    "secção do jornal": 3
+    "outro país": 5
    },
    "exemplos_fora": [
+    {
+     "titulo": "Inimigo Público. Seguro tomou-lhe o gosto: Presidente apareceu de surpresa na Nazaré e surfou uma onda gigante",
+     "motivo": "secção do jornal: inimigo publico",
+     "link": "https://expresso.pt/inimigo-publico/2026-12-22-inimigo-publico.-seguro-tomou-lhe-o-gosto-presidente-apareceu-de-surpresa-na-nazare-e-surfou-uma-onda-gigante-f7d28328"
+    },
+    {
+     "titulo": "Guia de Natal nos ecrãs: 44 sugestões imperdíveis para ver na televisão e em streaming",
+     "motivo": "secção do jornal: televisao",
+     "link": "https://expresso.pt/televisao/2026-12-22-guia-de-natal-nos-ecras-44-sugestoes-imperdiveis-para-ver-na-televisao-e-em-streaming-42c4f467"
+    },
+    {
+     "titulo": "Anthropic prevê ter IA capaz de se melhorar sozinha já no verão de 2027",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/ia-inteligencia-artificial/2026-12-22-anthropic-preve-ter-inteligencia-artificial-capaz-de-se-melhorar-sozinha-ja-no-verao-de-2027-4cb1d18f"
+    },
+    {
+     "titulo": "Escritório de advogados de Flávio Bolsonaro alvo de buscas por suspeitas de branqueamento de capitais",
+     "motivo": "outro país: bolsonaro",
+     "link": "https://expresso.pt/internacional/brasil/2026-12-22-escritorio-de-advogados-de-flavio-bolsonaro-alvo-de-buscas-por-suspeitas-de-branqueamento-de-capitais-c6eacc4f"
+    },
     {
      "titulo": "Classificação da 2.ª Decisão - 2.ª Volta do Global Management Challenge 2026",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/arquivo/economia/worldgmc/2026-12-22-classificacao-da-2.-decisao---2.-volta-do-global-management-challenge-2026-b116f34c"
-    },
-    {
-     "titulo": "Trump procura uma “Delcy cubana”? Porque será mais difícil repetir em Cuba o que aconteceu na Venezuela",
-     "motivo": "outro país: trump",
-     "link": "https://expresso.pt/america-central-caraibas/cuba/2026-12-22-trump-procura-uma-delcy-cubana--porque-sera-mais-dificil-repetir-em-cuba-o-que-aconteceu-na-venezuela-b8411590"
-    },
-    {
-     "titulo": "PRR: Portugal recebe o último cheque e completa execução do plano",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/fundos-europeus/2026-12-22-prr-portugal-recebe-o-ultimo-cheque-e-completa-execucao-do-plano-6f39c148"
-    },
-    {
-     "titulo": "Britney Spears defende Justin Timberlake: “Apesar de ele ter dito logo que não [à gravidez], eu podia ter tomado a minha decisão”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/noticias/2026-12-22-britney-spears-defende-justin-timberlake-apesar-de-ele-ter-dito-logo-que-nao-a-gravidez-eu-podia-ter-tomado-a-minha-decisao-4735a8f2"
-    },
-    {
-     "titulo": "Todos os concertos marcados para 2026 e 2027 em Portugal",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/agenda/2026-12-22-todos-os-concertos-marcados-para-2026-e-2027-em-portugal-53436cea"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 41,
+   "antigas": 44,
    "sem_categoria": 0,
-   "aceites": 9,
+   "aceites": 6,
    "mais_recente": "2026-12-22T13:50+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 13,
+   "antigas": 10,
    "sem_categoria": 5,
-   "aceites": 32,
-   "mais_recente": "2026-12-22T12:58+00:00",
+   "aceites": 35,
+   "mais_recente": "2026-12-22T17:00+00:00",
    "motivos": {
     "outro país": 5
    },
@@ -167,18 +173,18 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 6,
+   "antigas": 2,
    "sem_categoria": 0,
-   "aceites": 44,
-   "mais_recente": "2026-12-22T14:40+00:00"
+   "aceites": 48,
+   "mais_recente": "2026-12-22T17:53+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 44,
+   "antigas": 43,
    "sem_categoria": 1,
-   "aceites": 5,
-   "mais_recente": "2026-12-22T14:49+00:00",
+   "aceites": 6,
+   "mais_recente": "2026-12-22T17:53+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -194,22 +200,17 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 18,
-   "mais_recente": "2026-12-22T14:42+00:00",
+   "sem_categoria": 1,
+   "aceites": 19,
+   "mais_recente": "2026-12-22T17:31+00:00",
    "motivos": {
-    "secção do jornal": 2
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Donald Trump é a personalidade internacional do ano",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/donald-trump-e-a-personalidade-internacional-do-ano"
-    },
-    {
-     "titulo": "Subconcessão do metro do Porto e a Revista do Ano. Veja o programa Negócios",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/subconcessao-do-metro-do-porto-e-a-revista-do-ano-veja-o-programa-negocios"
+     "titulo": "Petróleo dispara mais de 2% com ataques a navios antes de encontro entre Trump e Eisenkot",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/ia-volta-a-enfrentar-turbulencia-e-atira-bolsas-da-asia-para-o-vermelho-olhos-postos-na-europa"
     }
    ]
   },
@@ -217,78 +218,82 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 9,
-   "mais_recente": "2026-12-22T13:39+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-22T17:53+00:00",
    "motivos": {
-    "título": 1
+    "secção do jornal": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Chinesa BYD estuda estreia na Fórmula 1 em 2030",
-     "motivo": "título: formula 1",
-     "link": "https://jornaleconomico.sapo.pt/noticias/chinesa-byd-estuda-estreia-na-formula-1-em-2030/"
+     "titulo": "Polícia brasileira realiza buscas em investigação por branqueamento de capitais envolvendo Flávio Bolsonaro",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/policia-brasileira-realiza-buscas-em-investigacao-por-branqueamento-de-capitais-envolvendo-flavio-bolsonaro/"
+    },
+    {
+     "titulo": "Angolanos da Sonangol põem à venda hotel que custou 597 milhões de euros",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/angolanos-da-sonangol-poe-a-venda-hotel-que-custou-597-milhoes-de-euros/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 21,
-   "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 15,
-   "mais_recente": "2026-12-22T14:40+00:00",
+   "recebidas": 19,
+   "antigas": 1,
+   "sem_categoria": 4,
+   "aceites": 14,
+   "mais_recente": "2026-12-22T17:15+00:00",
    "motivos": {
-    "secção do jornal": 5,
-    "sem palavras de nenhuma categoria": 1
+    "secção do jornal": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Zelensky espera receber defesa aérea depois de conversar com Trump",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/zelensky-espera-receber-defesa-area-depois-de-conversar-com-trump"
+    },
+    {
+     "titulo": "Merz rejeita analisar proibição da AfD",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/merz-rejeita-analisar-proibio-da-afd"
+    },
+    {
+     "titulo": "Juiz exige transparência total às plataformas digitais após sexta condenação no caso de Joanne Young",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/juiz-exige-transparncia-total-s-plataformas-digitais-aps-sexta-condenao-no-caso-de-joanne-young"
+    },
     {
      "titulo": "Justiça acusa 70 pessoas pela explosão no porto de Beirute, incluindo o ex-primeiro-ministro",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/justia-acusa-70-pessoas-pela-exploso-no-porto-de-beirute-incluindo-o-ex-primeiro-ministro"
-    },
-    {
-     "titulo": "Supremo espanhol confirma condenação de Rubiales por beijo não consentido a Jenni Hermoso",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/supremo-espanhol-confirma-condenao-de-rubiales-por-beijo-no-consentido-a-jenni-hermoso"
-    },
-    {
-     "titulo": "Enviado de Trump avisa que EUA só ponderam proteger a Ucrânia se Europa chegar a acordo de segurança com a Rússia",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/enviado-de-trump-avisa-que-eua-s-ponderam-proteger-a-ucrnia-se-europa-chegar-a-acordo-de-segurana-com-a-rssia"
-    },
-    {
-     "titulo": "Brasil. Polícia faz operação contra Flávio Bolsonaro por lavagem de dinheiro via holding em Portugal",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/brasil-polcia-faz-operao-contra-flvio-bolsonaropor-lavagem-de-dinheiro-via-holding-em-portugal"
-    },
-    {
-     "titulo": "Confira o que abre o que fecha nesta semana de Natal em Portugal",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://dnbrasil.dn.pt/confira-o-que-abre-o-que-fecha-nesta-semana-de-natal-em-portugal"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 700,
-   "antigas": 684,
+   "recebidas": 490,
+   "antigas": 475,
    "sem_categoria": 0,
-   "aceites": 16,
-   "mais_recente": "2026-12-22T14:19+00:00"
+   "aceites": 15,
+   "mais_recente": "2026-12-22T17:58+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 624,
-   "sem_categoria": 11,
-   "aceites": 65,
-   "mais_recente": "2026-12-22T14:29+00:00",
+   "antigas": 619,
+   "sem_categoria": 12,
+   "aceites": 69,
+   "mais_recente": "2026-12-22T17:52+00:00",
    "motivos": {
-    "outro país": 11
+    "outro país": 12
    },
    "exemplos_fora": [
+    {
+     "titulo": "Governo angolano estima 14,9 mil milhões de euros para Corredor do Lobito",
+     "motivo": "outro país: angolano",
+     "link": "https://www.noticiasaominuto.com/economia/3103905/governo-angolano-estima-14-9-mil-milhoes-de-euros-para-corredor-do-lobito#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "BNA denuncia mais de 30 instituições financeiras ilegais em Angola",
      "motivo": "outro país: angola",
@@ -308,11 +313,6 @@
      "titulo": "Ferroviários de Luanda em greve por aumento salarial de 300%",
      "motivo": "outro país: luanda",
      "link": "https://www.noticiasaominuto.com/economia/3103132/ferroviarios-de-luanda-em-greve-por-aumento-salarial-de-300#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Espanha prolonga descontos nos combustíveis até final de janeiro de 2027",
-     "motivo": "outro país: espanha",
-     "link": "https://www.noticiasaominuto.com/economia/3103119/espanha-prolonga-descontos-nos-combustiveis-ate-final-de-janeiro-de-2027#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -322,36 +322,36 @@
    "antigas": 0,
    "sem_categoria": 32,
    "aceites": 18,
-   "mais_recente": "2026-12-22T14:38+00:00",
+   "mais_recente": "2026-12-22T17:44+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 16,
-    "outro país": 16
+    "sem palavras de nenhuma categoria": 20,
+    "outro país": 12
    },
    "exemplos_fora": [
     {
-     "titulo": "Museus e monumentos nacionais encerrados nos períodos de Natal e passagem de ano",
+     "titulo": "Gabinete de crise para a cibersegurança ativado em modo de alerta",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/museus-e-monumentos-de-portugal/encerramento-natal/museus-e-monumentos-nacionais-encerrados-nos-periodos-de-natal-e-passagem-de-ano/20261222/6b2a87a60cf29f111c0f7c18"
+     "link": "https://cnnportugal.iol.pt/ciberseguranca/gabinete-de-crise/gabinete-de-crise-para-a-ciberseguranca-ativado-em-modo-de-alerta/20261222/6b2ab6f50cf29f111c0f7cc1"
     },
     {
-     "titulo": "Bruxelas disponível para apoiar UE face a ciberataques à banca e serviços públicos",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/comissao-europeia/ciberataques/bruxelas-disponivel-para-apoiar-ue-face-a-ciberataques-a-banca-e-servicos-publicos/20261222/6b2a76f10cf294b9345eed07"
+     "titulo": "Trump \"pede a flexibilidade que a Europa não está disposta a dar\" para negociar fim da guerra na Ucrânia, mas \"não podemos fazer drama sobre",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/trump-pede-a-flexibilidade-que-a-europa-nao-esta-disposta-a-dar-para-negociar-fim-da-guerra-na-ucrania-mas-nao-podemos-fazer-drama-sobre-esta-materia/6b2aa8af0cf294b9345eedca"
     },
     {
-     "titulo": "\"Uma mulher não é obrigada a tolerar\". Supremo espanhol confirma condenação de Rubiales por beijo a Hermoso",
-     "motivo": "outro país: espanhol",
-     "link": "https://cnnportugal.iol.pt/luis-rubiales/jennifer-hermoso/supremo-espanhol-confirma-condenacao-de-luis-rubiales-por-beijo-a-jennifer-hermoso/20261222/6b2a73650cf294b9345eed03"
+     "titulo": "Anthropic disponibiliza 100 milhões de dólares para testar potenciais de descobertas científicas do Claude",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/anthropic/claude-conjectures/anthropic-disponibiliza-100-milhoes-de-dolares-para-testar-potenciais-de-descobertas-cientificas-do-claude/20261222/6b2aad7f0cf22114c912c092"
     },
     {
-     "titulo": "\"Partilhamos algumas das nossas histórias\": Villas-Boas lembra episódio que deixou Judite Sousa \"muito agradecida\"",
+     "titulo": "Um problema muito humano está a impulsionar os ciberataques com recurso à inteligência artificial",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/partilhamos-algumas-das-nossas-historias-villas-boas-lembra-episodio-que-deixou-judite-sousa-muito-agradecida/6b2a66cb0cf22114c912bf42"
+     "link": "https://cnnportugal.iol.pt/ciberataques/inteligencia-artificial/um-problema-muito-humano-esta-a-impulsionar-os-ciberataques-com-recurso-a-inteligencia-artificial/20261222/6b2aa0d70cf22114c912c075"
     },
     {
-     "titulo": "Prazo para pagamentos ao fisco alargado até 24 de dezembro após ataque informático à CGD",
+     "titulo": "El Niño atinge pico em janeiro e os efeitos vão prolongar-se até março: 2027 poderá ser ainda mais quente do que 2026",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/ataque-informatico-cgd/prazo-pagamentos-fisco/prazo-para-pagamentos-ao-fisco-alargado-ate-24-de-dezembro-apos-ataque-informatico-a-cgd/20261222/6b2a6b2f0cf2c0fc744baa6a"
+     "link": "https://cnnportugal.iol.pt/el-nino/el-nino-2027/el-nino-atinge-pico-em-janeiro-e-os-efeitos-vao-prolongar-se-ate-marco-2027-podera-ser-ainda-mais-quente-do-que-2026/20261222/6b2aa64f0cf22114c912c080"
     }
    ]
   }
