@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T18:01+00:00",
+ "atualizado": "2026-12-23T22:01+00:00",
  "hoje": "2026-12-23",
  "dias": [
   "2026-11-23",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 15,
+  "https://www.dn.pt/feed": 23,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -55,33 +55,32 @@
    "antigas": 0,
    "sem_categoria": 4,
    "aceites": 6,
-   "mais_recente": "2026-12-23T16:56+00:00",
+   "mais_recente": "2026-12-23T21:30+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 1,
-    "outro país": 1,
-    "endereço": 1,
-    "secção do jornal": 1
+    "outro país": 2,
+    "secção do jornal": 1,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Luzes de Natal e hastes de rena no carro podem dar multa até 1250€, mesmo desligadas",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/23/sociedade/noticia/luzes-natal-hastes-rena-carro-podem-dar-multa-ate-1250-desligadas-2199322"
+     "titulo": "Cayetana Álvarez de Toledo: combativa, patriota, aristocrata e terceira figura do Estado espanhol",
+     "motivo": "outro país: espanhol",
+     "link": "https://www.publico.pt/2026/12/23/mundo/perfil/cayetana-alvarez-toledo-combativa-patriota-aristocrata-terceira-figura-estado-espanhol-2199352"
     },
     {
-     "titulo": "Dejan Soskic, o economista que não queria ser político, escolhido para ser primeiro-ministro da Sérvia",
-     "motivo": "outro país: servia",
-     "link": "https://www.publico.pt/2026/12/23/mundo/noticia/dejan-soskic-economista-nao-queria-politico-escolhido-primeiroministro-servia-2199333"
+     "titulo": "Finlândia abate objecto não identificado que entrou no espaço aéreo",
+     "motivo": "outro país: finlandia",
+     "link": "https://www.publico.pt/2026/12/23/mundo/noticia/finlandia-abate-objecto-nao-identificado-entrou-espaco-aereo-2199379"
     },
     {
-     "titulo": "Ficaram penáltis por assinalar no Sporting-Estoril",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/23/desporto/analise/ficaram-penaltis-assinalar-sportingestoril-2199338"
-    },
-    {
-     "titulo": "Beyond Aero One, o primeivo avião executivo a hidrogénio",
+     "titulo": "AfD prepara lei que pode ameaçar liberdade de imprensa alemã. O que está em causa?",
      "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/23/video/beyond-aero-one-primeivo-aviao-executivo-hidrogenio-20261223-124310"
+     "link": "https://www.publico.pt/2026/12/23/video/afd-prepara-lei-pode-ameacar-liberdade-imprensa-alema-esta-causa-20261222-180356"
+    },
+    {
+     "titulo": "O que é que Bruno Nogueira tem?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/23/newsletter/livre-estilo"
     }
    ]
   },
@@ -91,12 +90,28 @@
    "antigas": 0,
    "sem_categoria": 15,
    "aceites": 35,
-   "mais_recente": "2026-12-23T17:00+00:00",
+   "mais_recente": "2026-12-23T21:15+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 11,
-    "secção do jornal": 4
+    "outro país": 2,
+    "secção do jornal": 3,
+    "sem palavras de nenhuma categoria": 10
    },
    "exemplos_fora": [
+    {
+     "titulo": "Ilegalizar a extrema-direita na Alemanha? “Trata-se de uma lição e de um mandato que emanam do nosso passado”",
+     "motivo": "outro país: alemanha",
+     "link": "https://expresso.pt/alemanha/2026-12-23-ilegalizar-a-extrema-direita-na-alemanha--trata-se-de-uma-licao-e-de-um-mandato-que-emanam-do-nosso-passado-1d977227"
+    },
+    {
+     "titulo": "Finlândia abate objeto voador russo que violou o seu espaço aéreo",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://expresso.pt/guerra-ucrania/2026-12-23-finlandia-abate-objeto-voador-russo-que-violou-o-seu-espaco-aereo-0bb3628d"
+    },
+    {
+     "titulo": "Feijóo põe uma das vozes mais duras do PP à frente do Congresso espanhol",
+     "motivo": "outro país: espanhol",
+     "link": "https://expresso.pt/espanha/2026-12-23-feijoo-poe-uma-das-vozes-mais-duras-do-pp-a-frente-do-congresso-espanhol-cd31e5d0"
+    },
     {
      "titulo": "Dito em 2026: “Damos umas passitas de canábis no Natal. Eu, o meu filho, a minha mulher e a minha sogra. É como beber um copito”",
      "motivo": "sem palavras de nenhuma categoria",
@@ -106,41 +121,26 @@
      "titulo": "“Fala”, de Rita Redshoes, não é apenas um álbum: é um manifesto de união no feminino",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/blitz/musica/discos/2026-12-23-fala-de-rita-redshoes-nao-e-apenas-um-album-e-um-manifesto-de-uniao-no-feminino-a5a73c02"
-    },
-    {
-     "titulo": "BLITZ 2026. A lição de Ricardo Ribeiro: “Há pessoas que dizem ‘Porque eu sofri tanto!’ Não bebem o sumo da laranja, carregam as cascas”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/musica/discos/2026-12-23-blitz-2026.-a-licao-de-ricardo-ribeiro-ha-pessoas-que-dizem-porque-eu-sofri-tanto-nao-bebem-o-sumo-da-laranja-carregam-as-cascas-66de0d4f"
-    },
-    {
-     "titulo": "Thomas Massie, o republicano que enfrentou Trump e venceu",
-     "motivo": "secção do jornal: estados unidos",
-     "link": "https://expresso.pt/eua/2026-12-23-thomas-massie-o-republicano-que-enfrentou-trump-e-venceu-1f76d368"
-    },
-    {
-     "titulo": "Poemas de Natal",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/expressinho/2026-12-23-poemas-de-natal-f1a3dc0b"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 30,
+   "antigas": 25,
    "sem_categoria": 0,
-   "aceites": 20,
-   "mais_recente": "2026-12-23T17:57+00:00"
+   "aceites": 25,
+   "mais_recente": "2026-12-23T19:55+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 8,
-   "sem_categoria": 6,
-   "aceites": 36,
-   "mais_recente": "2026-12-23T17:57+00:00",
+   "antigas": 7,
+   "sem_categoria": 5,
+   "aceites": 38,
+   "mais_recente": "2026-12-23T21:20+00:00",
    "motivos": {
-    "outro país": 6
+    "outro país": 5
    },
    "exemplos_fora": [
     {
@@ -173,17 +173,17 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 0,
+   "antigas": 5,
    "sem_categoria": 0,
-   "aceites": 50,
-   "mais_recente": "2026-12-23T16:38+00:00"
+   "aceites": 45,
+   "mais_recente": "2026-12-23T20:56+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 44,
+   "antigas": 45,
    "sem_categoria": 2,
-   "aceites": 4,
+   "aceites": 3,
    "mais_recente": "2026-12-23T14:48+00:00",
    "motivos": {
     "secção do jornal": 1,
@@ -202,129 +202,105 @@
     }
    ]
   },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 13,
-   "mais_recente": "2026-12-23T16:48+00:00",
-   "motivos": {
-    "outro país": 2,
-    "secção do jornal": 4,
-    "endereço": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Petróleo cai com Trump a afastar para já novos ataques ao Irão",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/ia-nao-da-treguas-a-asia-e-atira-pracas-para-o-vermelho-europa-aponta-para-ganhos"
-    },
-    {
-     "titulo": "AIE alerta: guerra no Irão deixará uma marca de 25 anos no petróleo e gás",
-     "motivo": "outro país: irao",
-     "link": "https://www.jornaldenegocios.pt/mercados/materias-primas/petroleo/detalhe/aie-alerta-guerra-no-irao-deixara-uma-marca-de-25-anos-no-petroleo-e-gas"
-    },
-    {
-     "titulo": "Zelensky promulga Orçamento para 2027 com despesas militares recorde",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/zelensky-promulga-orcamento-para-2027-com-despesas-militares-recorde"
-    },
-    {
-     "titulo": "Vêm aí novas regras nas transferências de futebol. Saiba o que muda em janeiro",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/vem-ai-novas-regras-nas-transferencias-de-futebol-saiba-o-que-muda-em-janeiro"
-    },
-    {
-     "titulo": "Ataque russo em Zaporijia faz nove mortos. Uma criança ficou ferida",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/ataque-russo-em-zaporijia-faz-nove-mortos-uma-crianca-ficou-ferida"
-    }
-   ]
-  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-23T17:55+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-23T21:52+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 1
+    "outro país": 3,
+    "secção Mundo, sem ligação a Portugal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "França antecipa eleições presidenciais para 11 e 25 de abril",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/franca-antecipa-eleicoes-presidenciais-para-11-e-25-de-abril/"
+     "titulo": "SpaceX deteta uso generalizado “não autorizado” do Starlink por drones ucranianos",
+     "motivo": "outro país: ucranianos",
+     "link": "https://jornaleconomico.sapo.pt/noticias/spacex-deteta-uso-generalizado-nao-autorizado-do-starlink-por-drones-ucranianos/"
     },
     {
-     "titulo": "Supremo Tribunal espanhol condena Santander a indemnizar Andrea Orcel em 41,4 milhões",
-     "motivo": "outro país: espanhol",
-     "link": "https://jornaleconomico.sapo.pt/noticias/supremo-tribunal-espanhol-condena-santander-a-indemnizar-andrea-orcel-em-414-milhoes/"
+     "titulo": "Eisenkot avisa que ataques aéreos e sanções não chegam para mudar o regime",
+     "motivo": "secção Mundo, sem ligação a Portugal",
+     "link": "https://jornaleconomico.sapo.pt/noticias/eisenkot-avisa-que-ataques-aereos-e-sancoes-nao-chegam-para-mudar-o-regime/"
+    },
+    {
+     "titulo": "Hungria abre investigação às condições de trabalho em fábrica da chinesa BYD",
+     "motivo": "outro país: chinesa",
+     "link": "https://jornaleconomico.sapo.pt/noticias/hungria-abre-investigacao-as-condicoes-de-trabalho-em-fabrica-da-chinesa-byd/"
+    },
+    {
+     "titulo": "Brasil vende mais de três milhões de veículos num ano pela primeira vez desde 2014",
+     "motivo": "outro país: brasil",
+     "link": "https://jornaleconomico.sapo.pt/noticias/brasil-vende-mais-de-tres-milhoes-de-veiculos-num-ano-pela-primeira-vez-desde-2014/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 15,
-   "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 10,
-   "mais_recente": "2026-12-23T17:29+00:00",
+   "recebidas": 23,
+   "antigas": 4,
+   "sem_categoria": 11,
+   "aceites": 8,
+   "mais_recente": "2026-12-23T21:31+00:00",
    "motivos": {
-    "secção do jornal": 4,
-    "sem palavras de nenhuma categoria": 1
+    "secção do jornal": 6,
+    "endereço": 3,
+    "outro país": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Força Aérea da Finlândia abate aparelho suspeito de ser drone ou míssil",
+     "titulo": "\"Isto não pode continuar\". Cruz Vermelha condena ataque que atingiu sede em Kiev",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/fora-area-da-finlndia-abate-aparelho-suspeito-de-ser-drone-ou-mssil"
+     "link": "https://www.dn.pt/internacional/isto-no-pode-continuar-cruz-vermelha-condena-ataque-que-atingiu-sede-em-kiev"
     },
     {
-     "titulo": "Flamengo e Palmeiras abrem 2027 com decisão da Supercopa Rei em Brasília",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://dnbrasil.dn.pt/esporte-dn-brasil/flamengo-e-palmeiras-abrem-2027-com-deciso-da-supercopa-rei-em-braslia"
+     "titulo": "Governo Lula deve abrigar 14 partidos e 409 parlamentares",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/governo-lula-deve-abrigar-14partidos-e-409-parlamentares"
     },
     {
-     "titulo": "França antecipa eleições presidenciais para 11 e 25 de abril, uma semana antes do que estava previsto",
+     "titulo": "Eisenkot e Trump travam ofensiva ao Irão, IDF alertam para ameaças",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/frana-antecipa-eleies-presidenciais-para-11-e-25-de-abril-uma-semana-antes-do-que-estava-previsto"
+     "link": "https://www.dn.pt/internacional/eisenkot-e-trump-travam-ofensiva-ao-iro-idf-alertam-para-ameaas"
     },
     {
-     "titulo": "Ex-presidente alemão recusa alarmismo com governo da AfD e critica liderança do chanceler Merz",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/ex-presidente-alemo-recusa-alarmismo-com-governo-da-afd-e-critica-liderana-do-chanceler-merz"
+     "titulo": "Benfica prende Prestianni até 2031 e sobe a cláusula para 110 milhões",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/cecilia-carmo-dndebenfica-prende-prestianni-at-2031-e-sobe-a-clusula-para-110-milhes"
     },
     {
-     "titulo": "Em imagens. Alunos de mais de 30 universidades marcham em Seul contra a destituição do presidente do Supremo",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/em-imagens-alunos-de-mais-de-30-universidades-marcham-em-seul-contra-a-destituio-do-presidente-do-supremo"
+     "titulo": "Brasil vende mais de três milhões de veículos num ano pela primeira vez desde 2014",
+     "motivo": "outro país: brasil",
+     "link": "https://dnbrasil.dn.pt/negcios-br/brasil-vende-mais-de-trs-milhes-de-veculos-num-ano-pela-primeira-vez-desde-2014"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 679,
+   "antigas": 677,
    "sem_categoria": 0,
-   "aceites": 21,
-   "mais_recente": "2026-12-23T17:53+00:00"
+   "aceites": 23,
+   "mais_recente": "2026-12-23T20:57+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 630,
-   "sem_categoria": 11,
-   "aceites": 59,
-   "mais_recente": "2026-12-23T17:12+00:00",
+   "antigas": 625,
+   "sem_categoria": 12,
+   "aceites": 63,
+   "mais_recente": "2026-12-23T20:32+00:00",
    "motivos": {
-    "outro país": 10,
+    "outro país": 11,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Mau tempo ameaça afetar ligações aéreas nos Estados Unidos durante Natal",
+     "motivo": "outro país: estados unidos",
+     "link": "https://www.noticiasaominuto.com/mundo/3104514/mau-tempo-ameaca-afetar-ligacoes-aereas-nos-estados-unidos-durante-natal#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Macau liga mercado de dívida à China para reforçar papel lusófono",
      "motivo": "outro país: china",
@@ -344,11 +320,6 @@
      "titulo": "Macau prolonga concessão de lotarias chinesas até 31 de dezembro de 2027",
      "motivo": "outro país: chinesas",
      "link": "https://www.noticiasaominuto.com/economia/3104100/macau-prolonga-concessao-de-lotarias-chinesas-ate-31-de-dezembro-de-2027#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Governo angolano aprova aumento de 10% na função pública a partir de 2027",
-     "motivo": "outro país: angolano",
-     "link": "https://www.noticiasaominuto.com/mundo/3104021/governo-angolano-aprova-aumento-de-10-na-funcao-publica-a-partir-de-2027#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -356,41 +327,44 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 26,
-   "aceites": 24,
-   "mais_recente": "2026-12-23T17:43+00:00",
+   "sem_categoria": 20,
+   "aceites": 30,
+   "mais_recente": "2026-12-23T21:32+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 16,
-    "outro país": 9,
-    "título": 1
+    "outro país": 8,
+    "sem palavras de nenhuma categoria": 12
    },
    "exemplos_fora": [
     {
-     "titulo": "Agentes de IA internos da Anthropic podem enganar os controlos de segurança, alerta relatório",
+     "titulo": "Dois detidos e apreendidos explosivos com \"potencial danoso gigantesco\": operação policial trava suspeitos de preparar ataques em Brasília a",
+     "motivo": "outro país: lula",
+     "link": "https://cnnportugal.iol.pt/brasilia/explosivos/dois-detidos-e-apreendidos-explosivos-com-potencial-danoso-gigantesco-operacao-policial-trava-suspeitos-de-preparar-ataques-em-brasilia-antes-da-posse-de-lula/20261223/6b2c23170cf22114c912c2bb"
+    },
+    {
+     "titulo": "Tivemos acesso a imagens nunca antes reveladas da fuga de Vale de Judeus",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/agentes-de-ia/seguranca-da-ia/agentes-de-ia-internos-da-anthropic-podem-contornar-controlos-de-seguranca-alerta-relatorio/20261223/6b2be9390cf29f111c0f7e67"
+     "link": "https://cnnportugal.iol.pt/videos/tivemos-acesso-a-imagens-nunca-antes-reveladas-da-fuga-de-vale-de-judeus/6b2c3a2a0cf29f111c0f7f0d"
     },
     {
-     "titulo": "Polícia denuncia ex-ministro de Jair Bolsonaro por alegada burla com criptoativos",
-     "motivo": "outro país: bolsonaro",
-     "link": "https://cnnportugal.iol.pt/brasil/bolsonaro/policia-denuncia-ex-ministro-de-jair-bolsonaro-por-alegada-burla-com-criptoativos/20261223/6b2c02700cf22114c912c271"
-    },
-    {
-     "titulo": "ERC diz que imposição de touradas na RTP condiciona independência e liberdade de programação",
+     "titulo": "Três dos cinco tinham no currículo fugas ou tentativas de evasão. Mas em Vale de Judeus ninguém parece ter-se importado com isso",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/rtp/erc/erc-diz-que-imposicao-de-touradas-na-rtp-condiciona-independencia-e-liberdade-de-programacao/20261223/6b2bfda40cf29f111c0f7e86"
+     "link": "https://cnnportugal.iol.pt/videos/tres-dos-cinco-tinham-no-curriculo-fugas-ou-tentativas-de-evasao-mas-em-vale-de-judeus-ninguem-parece-ter-se-importado-com-isso/6b2c39a60cf29f111c0f7f0c"
     },
     {
-     "titulo": "Surto de sarampo na Suíça coloca 73 pessoas em quarentena, incluindo nove bebés",
-     "motivo": "outro país: suica",
-     "link": "https://cnnportugal.iol.pt/sarampo/surto-sarampo/surto-de-sarampo-na-suica-coloca-73-pessoas-em-quarentena-incluindo-nove-bebes/20261223/6b2bf88c0cf2c0fc744bad2a"
+     "titulo": "Assembleia Geral da ONU aprova sucessora interina de António Guterres",
+     "motivo": "outro país: onu",
+     "link": "https://cnnportugal.iol.pt/catherine-pollard/secretaria-geral-interina/assembleia-geral-da-onu-aprova-sucessora-interina-de-antonio-guterres/20261223/6b2c33e50cf29f111c0f7f00"
     },
     {
-     "titulo": "França antecipa eleições presidenciais que podem decidir se o país será governado pela esquerda radical ou pela extrema-direita",
-     "motivo": "outro país: franca",
-     "link": "https://cnnportugal.iol.pt/franca/eleicoes-presidenciais-franca/franca-antecipa-eleicoes-presidenciais-que-podem-decidir-se-o-pais-sera-governado-pela-esquerda-radical-ou-pela-extrema-direita/20261223/6b2bf53b0cf294b9345eef92"
+     "titulo": "\"Estes cessar-fogos servem muito para Donald Trump mostrar que há desenvolvimentos e avanços no processo de paz na Ucrânia\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/estes-cessar-fogos-servem-muito-para-donald-trump-mostrar-que-ha-desenvolvimentos-e-avancos-no-processo-de-paz-na-ucrania/6b2c1d1a0cf2c0fc744bad9c"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
