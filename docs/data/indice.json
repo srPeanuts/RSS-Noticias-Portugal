@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T11:01+00:00",
+ "atualizado": "2026-12-23T12:02+00:00",
  "hoje": "2026-12-23",
  "dias": [
   "2026-11-23",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 20,
+  "https://www.dn.pt/feed": 26,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,40 +53,38 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 9,
-   "aceites": 1,
-   "mais_recente": "2026-12-23T09:40+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-23T11:39+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 2,
     "secção do jornal": 3,
-    "outro país": 3,
-    "endereço": 1
+    "sem palavras de nenhuma categoria": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Influencer Ruby Franke, condenada por abuso infantil, vê liberdade condicional recusada",
+     "motivo": "secção do jornal: eua",
+     "link": "https://www.publico.pt/2026/12/23/impar/noticia/influencer-ruby-franke-condenada-abuso-infantil-ve-liberdade-condicional-recusada-2199288"
+    },
+    {
+     "titulo": "Rússia ataca cidades ucranianas horas antes do cessar-fogo: 14 mortos e escola bombardeada",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.publico.pt/2026/12/23/mundo/noticia/russia-ataca-cidades-ucranianas-horas-cessar-fogo-14-mortos-escola-bombardeada-2199287"
+    },
+    {
+     "titulo": "Aumento dos custos e incerteza em relação a 2027 levam ao fim do restaurante Almeja, no Porto",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.publico.pt/2026/12/23/fugas/noticia/aumento-custos-incerteza-relacao-2027-levam-fim-restaurante-almeja-porto-2199243"
+    },
+    {
+     "titulo": "Como evitar que os restos de comida deixem maus cheiros em casa neste Natal?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/23/azul/noticia/evitar-restos-comida-deixem-maus-cheiros-casa-neste-natal-2199224"
+    },
     {
      "titulo": "O Natal não é só das crianças. É das mulheres que o fazem acontecer",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://www.publico.pt/2026/12/23/impar/noticia/natal-nao-so-criancas-mulheres-fazem-acontecer-2199074"
-    },
-    {
-     "titulo": "Como é que te lembraste disso? A história por trás dos relatos cantados de João Ricardo Pateiro",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/23/video/lembraste-historia-tras-relatos-cantados-joao-ricardo-pateiro-20261222-162816"
-    },
-    {
-     "titulo": "Cantora brasileira Simone Mendes e família têm entrada negada nos Estados Unidos",
-     "motivo": "outro país: estados unidos",
-     "link": "https://www.publico.pt/2026/12/23/publico-brasil/noticia/cantora-brasileira-simone-mendes-familia-entrada-negada-estados-unidos-2199281"
-    },
-    {
-     "titulo": "Antigos mineiros da Urgeiriça montam tenda à porta de sede contaminada",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/23/azul/noticia/antigos-mineiros-urgeirica-montam-tenda-porta-sede-contaminada-2199180"
-    },
-    {
-     "titulo": "Sobe para 249 número de presos políticos libertados após perdão na Venezuela",
-     "motivo": "outro país: venezuela",
-     "link": "https://www.publico.pt/2026/12/23/mundo/noticia/sobe-249-numero-presos-politicos-libertados-apos-perdao-venezuela-2199280"
     }
    ]
   },
@@ -94,15 +92,25 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 15,
-   "aceites": 35,
-   "mais_recente": "2026-12-23T10:30+00:00",
+   "sem_categoria": 16,
+   "aceites": 34,
+   "mais_recente": "2026-12-23T11:48+00:00",
    "motivos": {
-    "secção do jornal": 10,
-    "sem palavras de nenhuma categoria": 3,
+    "sem palavras de nenhuma categoria": 5,
+    "secção do jornal": 9,
     "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "“É uma loucura pensar que a minha mãe tinha mais direitos nos anos 90 do que eu tenho hoje”: Olivia Rodrigo fala de retrocessos na América",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/2026-12-23-e-uma-loucura-pensar-que-a-minha-mae-tinha-mais-direitos-nos-anos-90-do-que-eu-tenho-hoje-olivia-rodrigo-fala-de-retrocessos-na-america-78b3e789"
+    },
+    {
+     "titulo": "Os melhores álbuns de 2026 para os leitores da BLITZ: vote aqui nos internacionais!",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/noticias/2026-12-23-os-melhores-albuns-de-2026-para-os-leitores-da-blitz-vote-aqui-nos-internacionais-3ccb9875"
+    },
     {
      "titulo": "Palavras Cruzadas nº 1628",
      "motivo": "secção do jornal: palavras cruzadas",
@@ -117,16 +125,6 @@
      "titulo": "“Está a haver uma evolução muito rápida dos sistemas que destroem sistemas, estamos a criar tecnologia a uma velocidade nunca vista”",
      "motivo": "secção do jornal: liga",
      "link": "https://expresso.pt/podcasts/liga-dos-inovadores/2026-12-23-esta-a-haver-uma-evolucao-muito-rapida-dos-sistemas-que-destroem-sistemas-estamos-a-criar-tecnologia-a-uma-velocidade-nunca-vista-ce2e4445"
-    },
-    {
-     "titulo": "Natal da Paridade: inimigo secreto, mesas divertidas e debates sobre família",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/lei-da-paridade/2026-12-23-natal-da-paridade-inimigo-secreto-mesas-divertidas-e-debates-sobre-familia-330ef265"
-    },
-    {
-     "titulo": "Luana do Bem: “Há qualquer coisa nos doces de Natal que não está bem conseguida. Sabem todos um bocado ao mesmo”",
-     "motivo": "secção do jornal: boa cama boa mesa",
-     "link": "https://expresso.pt/podcasts/boa-cama-boa-mesa-sem-cerimonia/2026-12-23-luana-do-bem-ha-qualquer-coisa-nos-doces-de-natal-que-nao-esta-bem-conseguida.-sabem-todos-um-bocado-ao-mesmo-734b1ea9"
     }
    ]
   },
@@ -141,10 +139,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 7,
+   "antigas": 5,
    "sem_categoria": 6,
-   "aceites": 37,
-   "mais_recente": "2026-12-23T10:54+00:00",
+   "aceites": 39,
+   "mais_recente": "2026-12-23T11:15+00:00",
    "motivos": {
     "outro país": 6
    },
@@ -182,7 +180,7 @@
    "antigas": 1,
    "sem_categoria": 0,
    "aceites": 49,
-   "mais_recente": "2026-12-23T10:25+00:00"
+   "mais_recente": "2026-12-23T11:06+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -202,71 +200,47 @@
     }
    ]
   },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 16,
-   "mais_recente": "2026-12-23T10:44+00:00",
-   "motivos": {
-    "outro país": 3,
-    "endereço": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "EDP paga 145 milhões de euros por distribuidora de energia no Brasil",
-     "motivo": "outro país: brasil",
-     "link": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/edp-paga-145-milhoes-de-euros-por-distribuidora-de-energia-no-brasil"
-    },
-    {
-     "titulo": "Cartoon SA 23-12-2026",
-     "motivo": "endereço: /cartoon",
-     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-23-12-2026"
-    },
-    {
-     "titulo": "Trump está a avaliar novas restrições de chips para a China e é evasivo sobre a sua posição",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-esta-a-avaliar-novas-restricoes-de-chips-para-a-china-e-e-evasivo-sobre-a-sua-posicao"
-    },
-    {
-     "titulo": "Coreia do Sul muda banco central e dezenas de instituições para fora de Seul",
-     "motivo": "outro país: coreia",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/coreia-do-sul-muda-banco-central-e-dezenas-de-instituicoes-para-fora-de-seul"
-    }
-   ]
-  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
    "sem_categoria": 1,
    "aceites": 9,
-   "mais_recente": "2026-12-23T11:00+00:00",
+   "mais_recente": "2026-12-23T11:57+00:00",
    "motivos": {
     "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Petróleo desce com promessa de Trump de não atacar Irão",
-     "motivo": "outro país: trump",
-     "link": "https://jornaleconomico.sapo.pt/noticias/petroleo-desce-com-promessa-de-trump-de-nao-atacar-irao/"
+     "titulo": "Guerra no Irão vai impactar mercado global de energia por 25 anos",
+     "motivo": "outro país: irao",
+     "link": "https://jornaleconomico.sapo.pt/noticias/guerra-no-irao-vai-impactar-mercado-global-de-energia-por-25-anos/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 20,
+   "recebidas": 26,
    "antigas": 0,
-   "sem_categoria": 10,
-   "aceites": 10,
-   "mais_recente": "2026-12-23T10:35+00:00",
+   "sem_categoria": 12,
+   "aceites": 14,
+   "mais_recente": "2026-12-23T11:49+00:00",
    "motivos": {
-    "secção do jornal": 7,
+    "secção do jornal": 9,
     "endereço": 2,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Zelensky promulga Orçamento do Estado da Ucrânia para 2027 com despesas militares recorde",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/zelensky-promulga-oramento-do-estado-da-ucrnia-para-2027-com-despesas-militares-recorde"
+    },
+    {
+     "titulo": "Espanha. Álvarez de Toledo eleita presidente do Congresso e Feijóo planeia investidura para 11 de janeiro",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/espanha-lvarez-de-toledo-eleita-presidente-do-congresso-e-feijo-planeia-investidura-para-11-de-janeiro"
+    },
     {
      "titulo": "Sérvia. Lista Estudantil põe fim ao impasse e escolhe ex-governador do banco central para primeiro-ministro",
      "motivo": "secção do jornal: internacional",
@@ -281,34 +255,24 @@
      "titulo": "Benfica joga a qualificação, FC Porto o segundo lugar e Sporting despede-se do basquetebol europeu",
      "motivo": "endereço: /desporto/",
      "link": "https://www.dn.pt/desporto/benfica-joga-a-qualificao-fc-porto-o-segundo-lugar-e-sporting-despede-se-do-basquetebol-europeu"
-    },
-    {
-     "titulo": "Senador Vicente Sotto III assume a vice-presidência das Filipinas após o 'impeachment' de Sara Duterte",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/senador-vicente-sotto-iii-assume-a-vice-presidncia-das-filipinas-aps-o-impeachment-de-sara-duterte"
-    },
-    {
-     "titulo": "Milei agradece a argentinos por suportarem meses difíceis e defende plano económico",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/milei-agradece-a-argentinos-por-suportarem-meses-difceis-e-defende-plano-econmico"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 683,
+   "antigas": 682,
    "sem_categoria": 0,
-   "aceites": 17,
-   "mais_recente": "2026-12-23T08:30+00:00"
+   "aceites": 18,
+   "mais_recente": "2026-12-23T11:56+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 617,
+   "antigas": 624,
    "sem_categoria": 10,
-   "aceites": 73,
-   "mais_recente": "2026-12-23T10:55+00:00",
+   "aceites": 66,
+   "mais_recente": "2026-12-23T11:41+00:00",
    "motivos": {
     "outro país": 9,
     "endereço": 1
@@ -345,19 +309,24 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 38,
-   "aceites": 12,
-   "mais_recente": "2026-12-23T10:36+00:00",
+   "sem_categoria": 34,
+   "aceites": 16,
+   "mais_recente": "2026-12-23T11:49+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 20,
-    "outro país": 16,
+    "sem palavras de nenhuma categoria": 18,
+    "outro país": 14,
     "título": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "\"Tive uma menina que me apareceu em sepsis já\". Os perigos da doença que os sintomas podem \"mascarar\"",
+     "titulo": "Idade da reforma aumenta para 67 anos em 2028",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/tive-uma-menina-que-me-apareceu-em-sepsis-ja-os-perigos-da-doenca-que-os-sintomas-podem-mascarar/6b2b98ae0cf294b9345eee97"
+     "link": "https://cnnportugal.iol.pt/idade-da-reforma/reforma-2028/idade-da-reforma-aumenta-para-67-anos-em-2028/20261223/6b2bb5560cf22114c912c1dd"
+    },
+    {
+     "titulo": "\"Já tive uma menina que me apareceu em sepsis\". Os perigos da doença que os sintomas podem \"mascarar\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/ja-tive-uma-menina-que-me-apareceu-em-sepsis-os-perigos-da-doenca-que-os-sintomas-podem-mascarar/6b2b98ae0cf294b9345eee97"
     },
     {
      "titulo": "De Steven Spielberg a Viola Davis: celebridades de Hollywood prestam homenagem a Clint Eastwood",
@@ -373,13 +342,12 @@
      "titulo": "A procura de Trump por uma nova \"vitória\" coloca Cuba numa posição delicada",
      "motivo": "outro país: trump",
      "link": "https://cnnportugal.iol.pt/cuba/donald-trump/a-procura-de-trump-por-uma-nova-vitoria-coloca-cuba-numa-posicao-delicada/20261223/6b2b9c870cf22114c912c174"
-    },
-    {
-     "titulo": "Trégua de Natal ou \"um sketch do Raul Solnado, em que a guerra para uns dias para férias, mas é mais intensa nos dias anteriores e nos segui",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/tregua-de-natal-ou-um-sketch-do-raul-solnado-em-que-a-guerra-para-uns-dias-para-ferias-mas-e-mais-intensa-nos-dias-anteriores-e-nos-seguintes-tambem-sera/6b2b92de0cf294b9345eee91"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
