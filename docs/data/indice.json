@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T10:01+00:00",
+ "atualizado": "2026-12-23T11:01+00:00",
  "hoje": "2026-12-23",
  "dias": [
   "2026-11-23",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 9,
+  "https://www.dn.pt/feed": 20,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -94,13 +94,13 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 17,
-   "aceites": 33,
-   "mais_recente": "2026-12-23T09:11+00:00",
+   "sem_categoria": 15,
+   "aceites": 35,
+   "mais_recente": "2026-12-23T10:30+00:00",
    "motivos": {
     "secção do jornal": 10,
-    "sem palavras de nenhuma categoria": 4,
-    "outro país": 3
+    "sem palavras de nenhuma categoria": 3,
+    "outro país": 2
    },
    "exemplos_fora": [
     {
@@ -141,10 +141,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 6,
+   "antigas": 7,
    "sem_categoria": 6,
-   "aceites": 38,
-   "mais_recente": "2026-12-23T09:34+00:00",
+   "aceites": 37,
+   "mais_recente": "2026-12-23T10:54+00:00",
    "motivos": {
     "outro país": 6
    },
@@ -179,10 +179,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 2,
+   "antigas": 1,
    "sem_categoria": 0,
-   "aceites": 48,
-   "mais_recente": "2026-12-23T08:44+00:00"
+   "aceites": 49,
+   "mais_recente": "2026-12-23T10:25+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -206,18 +206,18 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 14,
-   "mais_recente": "2026-12-23T09:46+00:00",
+   "sem_categoria": 4,
+   "aceites": 16,
+   "mais_recente": "2026-12-23T10:44+00:00",
    "motivos": {
-    "outro país": 5,
+    "outro país": 3,
     "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Petróleo cai 2% depois de Trump afastar novos ataques ao Irão. Ouro foge a três sessões de quedas",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/ia-nao-da-treguas-a-asia-e-atira-pracas-para-o-vermelho-europa-aponta-para-ganhos"
+     "titulo": "EDP paga 145 milhões de euros por distribuidora de energia no Brasil",
+     "motivo": "outro país: brasil",
+     "link": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/edp-paga-145-milhoes-de-euros-por-distribuidora-de-energia-no-brasil"
     },
     {
      "titulo": "Cartoon SA 23-12-2026",
@@ -233,11 +233,6 @@
      "titulo": "Coreia do Sul muda banco central e dezenas de instituições para fora de Seul",
      "motivo": "outro país: coreia",
      "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/coreia-do-sul-muda-banco-central-e-dezenas-de-instituicoes-para-fora-de-seul"
-    },
-    {
-     "titulo": "Fabricante do iPhone e Kawasaki criam empresa conjunta de robótica em Taiwan",
-     "motivo": "outro país: taiwan",
-     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/fabricante-do-iphone-e-kawasaki-criam-empresa-conjunta-de-robotica-em-taiwan"
     }
    ]
   },
@@ -245,61 +240,57 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-23T09:41+00:00",
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-12-23T11:00+00:00",
    "motivos": {
-    "secção do jornal": 2
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Brasil e EUA chegam a acordo para ultrapassar crise diplomática sobre embaixadores",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/brasil-e-eua-chegam-a-acordo-para-ultrapassar-crise-diplomatica-sobre-embaixadores/"
-    },
-    {
-     "titulo": "MNE chinês pede à UE que reforce cooperação e evite ver a China como adversário",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/mne-chines-pede-a-ue-que-reforce-cooperacao-e-evite-ver-a-china-como-adversario/"
+     "titulo": "Petróleo desce com promessa de Trump de não atacar Irão",
+     "motivo": "outro país: trump",
+     "link": "https://jornaleconomico.sapo.pt/noticias/petroleo-desce-com-promessa-de-trump-de-nao-atacar-irao/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 9,
+   "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 4,
-   "mais_recente": "2026-12-23T09:00+00:00",
+   "sem_categoria": 10,
+   "aceites": 10,
+   "mais_recente": "2026-12-23T10:35+00:00",
    "motivos": {
-    "secção do jornal": 4,
+    "secção do jornal": 7,
+    "endereço": 2,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
+     "titulo": "Sérvia. Lista Estudantil põe fim ao impasse e escolhe ex-governador do banco central para primeiro-ministro",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/srvia-lista-estudantil-pe-fim-ao-impasse-e-escolhe-ex-governador-do-banco-central-para-primeiro-ministro"
+    },
+    {
+     "titulo": "Zelensky denuncia a \"maldade absolutamente estúpida\" da Rússia a horas do início do cessar-fogo de Natal",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/zelensky-denuncia-a-maldade-absolutamente-estpida-da-rssia-a-horas-do-incio-do-cessar-fogo-de-natal"
+    },
+    {
+     "titulo": "Benfica joga a qualificação, FC Porto o segundo lugar e Sporting despede-se do basquetebol europeu",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/benfica-joga-a-qualificao-fc-porto-o-segundo-lugar-e-sporting-despede-se-do-basquetebol-europeu"
+    },
+    {
+     "titulo": "Senador Vicente Sotto III assume a vice-presidência das Filipinas após o 'impeachment' de Sara Duterte",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/senador-vicente-sotto-iii-assume-a-vice-presidncia-das-filipinas-aps-o-impeachment-de-sara-duterte"
+    },
+    {
      "titulo": "Milei agradece a argentinos por suportarem meses difíceis e defende plano económico",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/milei-agradece-a-argentinos-por-suportarem-meses-difceis-e-defende-plano-econmico"
-    },
-    {
-     "titulo": "Trump diz não haver \"planos imediatos\" para atacar o Irão e espera acordo entre Israel e Síria",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/trump-diz-no-haver-planos-imediatos-para-atacar-o-iro-e-espera-acordo-entre-israel-e-sria"
-    },
-    {
-     "titulo": "Nova franquia em Las Vegas alarga NBA para 31 equipas",
-     "motivo": "secção do jornal: desporto",
-     "link": "https://www.dn.pt/modalidades/nova-franquia-em-las-vegas-alarga-nba-para-31-equipas"
-    },
-    {
-     "titulo": "Componentes fabricados pela Nvidia encontrados em drones iranianos",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/componentes-fabricados-pela-nvidia-encontrados-em-drones-iranianos"
-    },
-    {
-     "titulo": "Embaixada de Portugal no Brasil alerta para antecedência no pedido de visto de estudante",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://dnbrasil.dn.pt/embaixada-de-portugal-no-brasil-alerta-para-antecedncia-no-pedido-de-visto-de-estudante"
     }
    ]
   },
@@ -314,10 +305,10 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 618,
+   "antigas": 617,
    "sem_categoria": 10,
-   "aceites": 72,
-   "mais_recente": "2026-12-23T08:34+00:00",
+   "aceites": 73,
+   "mais_recente": "2026-12-23T10:55+00:00",
    "motivos": {
     "outro país": 9,
     "endereço": 1
@@ -354,39 +345,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 36,
-   "aceites": 14,
-   "mais_recente": "2026-12-23T09:46+00:00",
+   "sem_categoria": 38,
+   "aceites": 12,
+   "mais_recente": "2026-12-23T10:36+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 17,
-    "outro país": 17,
+    "sem palavras de nenhuma categoria": 20,
+    "outro país": 16,
     "título": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "\"Preciso de ajuda\": Justin Timberlake recorda detenção e revela o fim da sua relação com o álcool no seu documentário",
+     "titulo": "\"Tive uma menina que me apareceu em sepsis já\". Os perigos da doença que os sintomas podem \"mascarar\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/justin-timberlake/detencao-justin-timberlake/preciso-de-ajuda-justin-timberlake-recorda-detencao-e-revela-o-fim-da-sua-relacao-com-o-alcool-no-seu-documentario/20261223/6b2b98920cf2c0fc744bac26"
+     "link": "https://cnnportugal.iol.pt/videos/tive-uma-menina-que-me-apareceu-em-sepsis-ja-os-perigos-da-doenca-que-os-sintomas-podem-mascarar/6b2b98ae0cf294b9345eee97"
     },
     {
-     "titulo": "\"Zelensky só pode contar com a sua dimensão interna, porque os EUA são muito dúbios\"",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/zelensky-so-pode-contar-com-a-sua-dimensao-interna-porque-os-eua-sao-muito-dubios/6b2b8af20cf294b9345eee89"
-    },
-    {
-     "titulo": "De brincadeira de crianças a negócio milionário: febre pelas cartas Pokémon provoca roubos e restrições inéditas no Japão",
-     "motivo": "outro país: japao",
-     "link": "https://cnnportugal.iol.pt/cartas-pokemon/japao/de-brincadeira-de-criancas-a-negocio-milionario-febre-pelas-cartas-pokemon-provoca-roubos-e-restricoes-ineditas-no-japao/20261223/6b2b90e70cf2c0fc744bac15"
-    },
-    {
-     "titulo": "\"Estamos sempre a tempo de reinventar as coisas e de dar um sentido ao nosso Natal\"",
+     "titulo": "De Steven Spielberg a Viola Davis: celebridades de Hollywood prestam homenagem a Clint Eastwood",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/estamos-sempre-a-tempo-de-reinventar-as-coisas-e-de-dar-um-sentido-ao-nosso-natal/6b2b7daf0cf29f111c0f7d3c"
+     "link": "https://cnnportugal.iol.pt/clint-eastwood/morte-clint-eastwood/de-steven-spielberg-a-viola-davis-celebridades-de-hollywood-prestam-homenagem-a-clint-eastwood/20261223/6b2ba2950cf294b9345eeebd"
     },
     {
-     "titulo": "Trégua de Natal na Ucrânia: \"Para chegarem a um processo de paz, as duas partes tinham de estar próximas de alcançar os seus objetivos\"",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/tregua-de-natal-na-ucrania-para-chegarem-a-um-processo-de-paz-as-duas-partes-tinham-de-estar-proximas-de-alcancar-os-seus-objetivos/6b2b787d0cf294b9345eee43"
+     "titulo": "Fim da TDT à vista: Deco exige garantias de que os portugueses não serão obrigados a pagar para ver televisão",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/tdt/televisao-digital-terrestre/fim-da-tdt-a-vista-deco-exige-garantias-de-que-os-portugueses-nao-serao-obrigados-a-pagar-para-ver-televisao/20261223/6b2b9efa0cf29f111c0f7d9d"
+    },
+    {
+     "titulo": "A procura de Trump por uma nova \"vitória\" coloca Cuba numa posição delicada",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/cuba/donald-trump/a-procura-de-trump-por-uma-nova-vitoria-coloca-cuba-numa-posicao-delicada/20261223/6b2b9c870cf22114c912c174"
+    },
+    {
+     "titulo": "Trégua de Natal ou \"um sketch do Raul Solnado, em que a guerra para uns dias para férias, mas é mais intensa nos dias anteriores e nos segui",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/tregua-de-natal-ou-um-sketch-do-raul-solnado-em-que-a-guerra-para-uns-dias-para-ferias-mas-e-mais-intensa-nos-dias-anteriores-e-nos-seguintes-tambem-sera/6b2b92de0cf294b9345eee91"
     }
    ]
   }
