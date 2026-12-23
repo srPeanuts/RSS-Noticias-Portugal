@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-22T22:01+00:00",
- "hoje": "2026-12-22",
+ "atualizado": "2026-12-23T09:01+00:00",
+ "hoje": "2026-12-23",
  "dias": [
-  "2026-11-22",
   "2026-11-23",
   "2026-11-24",
   "2026-11-25",
@@ -32,7 +31,8 @@
   "2026-12-19",
   "2026-12-20",
   "2026-12-21",
-  "2026-12-22"
+  "2026-12-22",
+  "2026-12-23"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 20,
+  "https://www.dn.pt/feed": 2,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,28 +53,40 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-22T20:54+00:00",
+   "sem_categoria": 7,
+   "aceites": 3,
+   "mais_recente": "2026-12-23T08:21+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 1,
-    "endereço": 2
+    "secção do jornal": 2,
+    "outro país": 2,
+    "endereço": 1,
+    "sem palavras de nenhuma categoria": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Oito conselhos para reforçar a segurança digital na era da inteligência artificial",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/22/enter/perguntaserespostas/oito-conselhos-reforcar-seguranca-digital-inteligencia-artificial-2199221"
+     "titulo": "EUA matam duas pessoas em ataque contra barco suspeito de transportar droga nas Caraíbas",
+     "motivo": "secção do jornal: eua",
+     "link": "https://www.publico.pt/2026/12/23/mundo/noticia/eua-matam-duas-pessoas-ataque-barco-suspeito-transportar-droga-caraibas-2199279"
     },
     {
-     "titulo": "McNamara acredita que pode ter sido batido um novo recorde nas ondas da Nazaré",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/22/desporto/noticia/mcnamara-acredita-batido-novo-recorde-ondas-nazare-2199238"
+     "titulo": "Da Roupa Velha ao Enterro dos Ossos, o ritual que começa quando a festa acaba",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.publico.pt/2026/12/23/publico-brasil/noticia/roupa-velha-enterro-ossos-ritual-comeca-festa-acaba-2199080"
     },
     {
-     "titulo": "Federação internacional de esgrima desloca provas para fora da UE para russos poderem competir",
+     "titulo": "Gruta na China com importantes manuscritos foi selada há mais de mil anos",
+     "motivo": "outro país: china",
+     "link": "https://www.publico.pt/2026/12/23/ciencia/noticia/gruta-china-importantes-manuscritos-selada-ha-mil-anos-2199207"
+    },
+    {
+     "titulo": "João Ricardo Pateiro, como é que te lembraste disso? Os relatos de futebol a cantar",
      "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/22/desporto/noticia/federacao-internacional-esgrima-desloca-provas-ue-russos-poderem-competir-2199256"
+     "link": "https://www.publico.pt/2026/12/23/desporto/podcast/joao-ricardo-pateiro-lembraste-relatos-futebol-cantar-2199154"
+    },
+    {
+     "titulo": "Ataques paquistaneses causam 12 mortos e 20 feridos no Afeganistão",
+     "motivo": "outro país: afeganistao",
+     "link": "https://www.publico.pt/2026/12/23/mundo/noticia/ataques-paquistaneses-causam-12-mortos-20-feridos-afeganistao-2199277"
     }
    ]
   },
@@ -82,39 +94,39 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 19,
-   "aceites": 31,
-   "mais_recente": "2026-12-22T21:09+00:00",
+   "sem_categoria": 20,
+   "aceites": 30,
+   "mais_recente": "2026-12-23T08:13+00:00",
    "motivos": {
-    "secção do jornal": 7,
-    "outro país": 4,
-    "sem palavras de nenhuma categoria": 8
+    "secção do jornal": 11,
+    "sem palavras de nenhuma categoria": 6,
+    "outro país": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "A IA pode sabotar a IA? Estudo revela falhas de segurança que podem deixar agentes fora de controlo na Anthropic",
-     "motivo": "secção do jornal: tecnologia",
-     "link": "https://expresso.pt/sociedade/tecnologia/2026-12-22-a-ia-pode-sabotar-a-ia--estudo-revela-falhas-de-seguranca-que-podem-deixar-agentes-fora-de-controlo-na-anthropic-c4d18b10"
+     "titulo": "Palavras Cruzadas nº 1628",
+     "motivo": "secção do jornal: palavras cruzadas",
+     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-23-palavras-cruzadas-n-1628-43659951"
     },
     {
-     "titulo": "Irão: Netanyahu avisa que \"tempo está a esgotar-se\" antes de reunião de Trump com Eisenkot",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-22-irao-netanyahu-avisa-que-tempo-esta-a-esgotar-se-antes-de-reuniao-de-trump-com-eisenkot-00fa6897"
-    },
-    {
-     "titulo": "Concorrer a Presidente no Sudão do Sul custa cerca de €7800. Há quem queira pagar com gado",
-     "motivo": "outro país: sudao",
-     "link": "https://expresso.pt/internacional/africa/2026-12-22-concorrer-a-presidente-no-sudao-do-sul-custa-cerca-de-7800.-ha-quem-queira-pagar-com-gado-7c5e9218"
-    },
-    {
-     "titulo": "“O Movimento Moderno em Portugal — 1940-1970”, um guia inesperado e essencial sobre arquitetura e civismo",
+     "titulo": "Os melhores álbuns de 2026 para os leitores da BLITZ: vote aqui nos portugueses!",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/revista/culturas/2026-12-22-o-movimento-moderno-em-portugal--1940-1970-um-guia-inesperado-e-essencial-sobre-arquitetura-e-civismo-572733db"
+     "link": "https://expresso.pt/blitz/noticias/2026-12-23-os-melhores-albuns-de-2026-para-os-leitores-da-blitz-vote-aqui-nos-portugueses-80bb3093"
     },
     {
-     "titulo": "Estados Unidos suspeitam de mão russa na explosão que matou pelo menos 20 pessoas na Sérvia, mas a investigação ainda mal começou",
-     "motivo": "secção do jornal: europa",
-     "link": "https://expresso.pt/europa/2026-12-22-estados-unidos-suspeitam-de-mao-russa-na-explosao-que-matou-pelo-menos-20-pessoas-na-servia-mas-a-investigacao-ainda-mal-comecou-766350df"
+     "titulo": "“Está a haver uma evolução muito rápida dos sistemas que destroem sistemas, estamos a criar tecnologia a uma velocidade nunca vista”",
+     "motivo": "secção do jornal: liga",
+     "link": "https://expresso.pt/podcasts/liga-dos-inovadores/2026-12-23-esta-a-haver-uma-evolucao-muito-rapida-dos-sistemas-que-destroem-sistemas-estamos-a-criar-tecnologia-a-uma-velocidade-nunca-vista-ce2e4445"
+    },
+    {
+     "titulo": "Natal da Paridade: inimigo secreto, mesas divertidas e debates sobre família",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/lei-da-paridade/2026-12-23-natal-da-paridade-inimigo-secreto-mesas-divertidas-e-debates-sobre-familia-330ef265"
+    },
+    {
+     "titulo": "Luana do Bem: “Há qualquer coisa nos doces de Natal que não está bem conseguida. Sabem todos um bocado ao mesmo”",
+     "motivo": "secção do jornal: boa cama boa mesa",
+     "link": "https://expresso.pt/podcasts/boa-cama-boa-mesa-sem-cerimonia/2026-12-23-luana-do-bem-ha-qualquer-coisa-nos-doces-de-natal-que-nao-esta-bem-conseguida.-sabem-todos-um-bocado-ao-mesmo-734b1ea9"
     }
    ]
   },
@@ -130,13 +142,18 @@
    "fonte": "RTP",
    "recebidas": 50,
    "antigas": 7,
-   "sem_categoria": 5,
-   "aceites": 38,
-   "mais_recente": "2026-12-22T20:59+00:00",
+   "sem_categoria": 6,
+   "aceites": 37,
+   "mais_recente": "2026-12-23T06:52+00:00",
    "motivos": {
-    "outro país": 5
+    "outro país": 6
    },
    "exemplos_fora": [
+    {
+     "titulo": "MNE chinês pede à UE que reforce cooperação e evite ver a China como adversário",
+     "motivo": "outro país: china",
+     "link": "https://www.rtp.pt/noticias/economia/mne-chines-pede-a-ue-que-reforce-cooperacao-e-evite-ver-a-china-como-adversario_n1787384"
+    },
     {
      "titulo": "Congresso dos EUA impõe restrições à exportação de chips com Pequim na mira",
      "motivo": "outro país: eua",
@@ -156,21 +173,16 @@
      "titulo": "China acusa EUA de coagir países terceiros com restrições à exportação de chips",
      "motivo": "outro país: eua",
      "link": "https://www.rtp.pt/noticias/economia/china-acusa-eua-de-coagir-paises-terceiros-com-restricoes-a-exportacao-de-chips_n1787220"
-    },
-    {
-     "titulo": "Bruxelas e Londres adiam tarifas sobre veículos elétricos por mais dois anos",
-     "motivo": "outro país: londres",
-     "link": "https://www.rtp.pt/noticias/economia/bruxelas-e-londres-adiam-tarifas-sobre-veiculos-eletricos-por-mais-dois-anos_n1787142"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 3,
+   "antigas": 1,
    "sem_categoria": 0,
-   "aceites": 47,
-   "mais_recente": "2026-12-22T21:55+00:00"
+   "aceites": 49,
+   "mais_recente": "2026-12-23T08:44+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -178,7 +190,7 @@
    "antigas": 46,
    "sem_categoria": 1,
    "aceites": 3,
-   "mais_recente": "2026-12-22T17:53+00:00",
+   "mais_recente": "2026-12-23T06:24+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -194,33 +206,38 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 16,
-   "mais_recente": "2026-12-22T21:30+00:00",
+   "sem_categoria": 8,
+   "aceites": 12,
+   "mais_recente": "2026-12-23T08:40+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "outro país": 2
+    "outro país": 7,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Elon Musk vai dar 18 mil milhões em ações aos jovens dos EUA. O que são as \"contas Trump\"?",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/elon-musk-vai-dar-18-mil-milhoes-em-acoes-aos-jovens-dos-eua-o-que-sao-as-contas-trump"
+     "titulo": "Petróleo cai 2% depois de Trump afastar novos ataques ao Irão. IA não dá tréguas e TSMC cai 3%",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/ia-nao-da-treguas-a-asia-e-atira-pracas-para-o-vermelho-europa-aponta-para-ganhos"
     },
     {
-     "titulo": "Chips travam Wall Street. Nvidia cai mais de 4% com restrições à China e corte de \"rating\"",
-     "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/chips-travam-wall-street-nvidia-cai-mais-de-4-com-restricoes-a-china-e-corte-de-rating"
+     "titulo": "Cartoon SA 23-12-2026",
+     "motivo": "endereço: /cartoon",
+     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-23-12-2026"
     },
     {
-     "titulo": "Depois da Roménia, Greenvolt vende projeto eólico na Polónia por 73 milhões",
-     "motivo": "outro país: polonia",
-     "link": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/depois-da-romenia-greenvolt-vende-projeto-eolico-na-polonia-por-73-milhoes"
+     "titulo": "Trump está a avaliar novas restrições de chips para a China e é evasivo sobre a sua posição",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-esta-a-avaliar-novas-restricoes-de-chips-para-a-china-e-e-evasivo-sobre-a-sua-posicao"
     },
     {
-     "titulo": "Das passkeys aos telemóveis atualizados: o que podemos fazer para 'tentar' estar seguros online?",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/das-passkeys-aos-telemoveis-atualizados-o-que-podemos-fazer-para-tentar-estar-seguros-online"
+     "titulo": "Coreia do Sul muda banco central e dezenas de instituições para fora de Seul",
+     "motivo": "outro país: coreia",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/coreia-do-sul-muda-banco-central-e-dezenas-de-instituicoes-para-fora-de-seul"
+    },
+    {
+     "titulo": "Fabricante do iPhone e Kawasaki criam empresa conjunta de robótica em Taiwan",
+     "motivo": "outro país: taiwan",
+     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/fabricante-do-iphone-e-kawasaki-criam-empresa-conjunta-de-robotica-em-taiwan"
     }
    ]
   },
@@ -228,62 +245,45 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-22T21:51+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-23T08:40+00:00",
    "motivos": {
-    "outro país": 1,
-    "secção do jornal": 1
+    "secção do jornal": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Greenvolt vende projeto eólico na Polónia por 73 milhões de euros",
-     "motivo": "outro país: polonia",
-     "link": "https://jornaleconomico.sapo.pt/noticias/greenvolt-vende-projeto-eolico-na-polonia-por-73-milhoes-de-euros/"
+     "titulo": "Brasil e EUA chegam a acordo para ultrapassar crise diplomática sobre embaixadores",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/brasil-e-eua-chegam-a-acordo-para-ultrapassar-crise-diplomatica-sobre-embaixadores/"
     },
     {
-     "titulo": "Antes da reunião de Trump com Eisenkot, Netanyahu avisa que “tempo está a esgotar-se” para agir contra o Irão",
+     "titulo": "MNE chinês pede à UE que reforce cooperação e evite ver a China como adversário",
      "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/antes-da-reuniao-de-trump-com-eisenkot-netanyahu-avisa-que-tempo-esta-a-esgotar-se-para-agir-contra-o-irao/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/mne-chines-pede-a-ue-que-reforce-cooperacao-e-evite-ver-a-china-como-adversario/"
+    },
+    {
+     "titulo": "Trump evita comprometer-se com novas restrições à exportação de chips",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/trump-evita-comprometer-se-com-novas-restricoes-a-exportacao-de-chips/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 20,
-   "antigas": 1,
-   "sem_categoria": 7,
-   "aceites": 12,
-   "mais_recente": "2026-12-22T21:44+00:00",
+   "recebidas": 2,
+   "antigas": 0,
+   "sem_categoria": 1,
+   "aceites": 1,
+   "mais_recente": "2026-12-23T08:00+00:00",
    "motivos": {
-    "secção do jornal": 5,
-    "endereço": 2
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Restrições de 'chips' para a China fazem o pleno no Congresso dos EUA, mas também entre o rival e os aliados",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/restries-de-chips-para-a-china-fazem-o-pleno-no-congresso-dos-eua-mas-tambm-entre-o-rival-e-os-aliados"
-    },
-    {
-     "titulo": "Trump anuncia contrato de aquisição da sede da Cruz Vermelha. Objetivo é \"integrar no complexo da Casa Branca\"",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/trump-anuncia-contrato-de-aquisio-da-sede-da-cruz-vermelha-objetivo-integrar-no-complexo-da-casa-branca"
-    },
-    {
-     "titulo": "A verdadeira história dos agentes de IA que se \"casaram\" - e como um humano ajudou",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/ciencia/a-verdadeira-histria-dos-agentes-de-ia-que-se-casaram-e-como-um-humano-ajudou"
-    },
-    {
-     "titulo": "A onda da Nazaré que pode ter batido o recorde do mundo",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/a-onda-da-nazar-que-pode-ter-batido-o-recorde-do-mundo"
-    },
-    {
-     "titulo": "Liga de clubes sai da reunião com o Governo com promessa de ser ouvida sobre publicidade às apostas",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/liga-de-clubes-sai-da-reunio-com-o-governo-com-promessa-de-ser-ouvida-sobre-publicidade-s-apostas"
+     "titulo": "Embaixada de Portugal no Brasil alerta para antecedência no pedido de visto de estudante",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://dnbrasil.dn.pt/embaixada-de-portugal-no-brasil-alerta-para-antecedncia-no-pedido-de-visto-de-estudante"
     }
    ]
   },
@@ -293,20 +293,25 @@
    "antigas": 683,
    "sem_categoria": 0,
    "aceites": 17,
-   "mais_recente": "2026-12-22T19:42+00:00"
+   "mais_recente": "2026-12-23T08:30+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 613,
-   "sem_categoria": 14,
-   "aceites": 73,
-   "mais_recente": "2026-12-22T21:52+00:00",
+   "antigas": 617,
+   "sem_categoria": 11,
+   "aceites": 72,
+   "mais_recente": "2026-12-23T08:34+00:00",
    "motivos": {
-    "outro país": 13,
+    "outro país": 10,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Macau prolonga concessão de lotarias chinesas até 31 de dezembro de 2027",
+     "motivo": "outro país: chinesas",
+     "link": "https://www.noticiasaominuto.com/economia/3104100/macau-prolonga-concessao-de-lotarias-chinesas-ate-31-de-dezembro-de-2027#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Governo angolano aprova aumento de 10% na função pública a partir de 2027",
      "motivo": "outro país: angolano",
@@ -326,11 +331,6 @@
      "titulo": "Governo angolano estima 14,9 mil milhões de euros para Corredor do Lobito",
      "motivo": "outro país: angolano",
      "link": "https://www.noticiasaominuto.com/economia/3103905/governo-angolano-estima-14-9-mil-milhoes-de-euros-para-corredor-do-lobito#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "BNA denuncia mais de 30 instituições financeiras ilegais em Angola",
-     "motivo": "outro país: angola",
-     "link": "https://www.noticiasaominuto.com/economia/3103779/bna-denuncia-mais-de-30-instituicoes-financeiras-ilegais-em-angola#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -338,39 +338,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 32,
-   "aceites": 18,
-   "mais_recente": "2026-12-22T21:35+00:00",
+   "sem_categoria": 37,
+   "aceites": 13,
+   "mais_recente": "2026-12-23T08:33+00:00",
    "motivos": {
+    "outro país": 19,
     "sem palavras de nenhuma categoria": 16,
-    "outro país": 15,
-    "título": 1
+    "título": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "\"Mechazilla captura a Starship!\": SpaceX recupera \"pela primeira vez na história\" um megafoguetão orbital na íntegra",
+     "titulo": "\"Um inferno na Terra\": bombardeamentos russos incessantes devastaram uma das maiores cidades da Ucrânia",
+     "motivo": "outro país: ucrania",
+     "link": "https://cnnportugal.iol.pt/ucrania/russia/um-inferno-na-terra-bombardeamentos-russos-incessantes-devastam-uma-das-maiores-cidades-da-ucrania/20261223/6b2b836f0cf22114c912c147"
+    },
+    {
+     "titulo": "A Noruega tinha petróleo. Mas naquele Natal faltou-lhe manteiga — e houve filas, contrabandistas e vacas que ganharam semanas de vida",
+     "motivo": "outro país: noruega",
+     "link": "https://cnnportugal.iol.pt/natal/noruega/a-noruega-tinha-petroleo-mas-naquele-natal-faltou-lhe-manteiga-e-houve-filas-contrabandistas-e-vacas-que-ganharam-semanas-de-vida/20261223/6b2581d8d34e08e17ee2e1da"
+    },
+    {
+     "titulo": "Portugal tem cada vez mais pessoas a viver sozinhas e três em cada quatro famílias não têm crianças",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/spacex-starship/super-heavy/mechazilla-captura-a-starship-spacex-recupera-pela-primeira-vez-na-historia-um-megafoguetao-orbital-na-integra/20261222/6b2ae6c90cf294b9345eee19"
+     "link": "https://cnnportugal.iol.pt/pessoas-sozinhas/agregados-unipessoais/portugal-tem-cada-vez-mais-pessoas-a-viver-sozinhas-e-tres-em-cada-quatro-familias-nao-tem-criancas/20261223/6b2b7eba0cf2c0fc744babfe"
     },
     {
-     "titulo": "Novo míssil ucraniano \"é barato\", mas \"só terá um efeito real se for produzido em grande quantidade\"",
-     "motivo": "outro país: ucraniano",
-     "link": "https://cnnportugal.iol.pt/videos/novo-missil-ucraniano-e-barato-mas-so-tera-um-efeito-real-se-for-produzido-em-grande-quantidade/6b2ae6a60cf22114c912c0e3"
+     "titulo": "China quer regular a inteligência artificial com uma lei nacional inédita em plena rivalidade tecnológica com os EUA",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/inteligencia-artificial/lei-da-inteligencia-artificial/china-quer-regular-a-inteligencia-artificial-com-uma-lei-nacional-inedita-em-plena-rivalidade-tecnologica-com-os-eua/20261223/6b2b6fa50cf29f111c0f7d2f"
     },
     {
-     "titulo": "Homenagem emotiva a Nuno Santos em Alvalade: \"Serei Sporting sempre\"",
-     "motivo": "título: sporting",
-     "link": "https://cnnportugal.iol.pt/videos/homenagem-emotiva-a-nuno-santos-em-alvalade-serei-sporting-sempre/6b2ae1ed0cf29f111c0f7cf9"
-    },
-    {
-     "titulo": "Euromilhões: esta é a chave vencedora desta terça-feira",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/euromilhoes/chave-euromilhoes/euromilhoes-esta-e-a-chave-vencedora-desta-terca-feira/20261222/6b2ade080cf29f111c0f7cf5"
-    },
-    {
-     "titulo": "\"O prazo para fiscalização preventiva acaba amanhã. Se o Presidente diz que hoje ou amanhã haverá novidades, está a contar com esse prazo\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/o-prazo-para-fiscalizacao-preventiva-acaba-amanha-se-o-presidente-diz-que-hoje-ou-amanha-havera-novidades-esta-a-contar-com-esse-prazo/6b2ac4380cf2c0fc744bab97"
+     "titulo": "\"A China é um parceiro da Europa, não um adversário\": Pequim apela à cooperação com Bruxelas em plena tensão comercial",
+     "motivo": "outro país: china",
+     "link": "https://cnnportugal.iol.pt/china/uniao-europeia/a-china-e-um-parceiro-da-europa-nao-um-adversario-pequim-apela-a-cooperacao-com-bruxelas-em-plena-tensao-comercial/20261223/6b2b6d7c0cf2c0fc744babdd"
     }
    ]
   }
