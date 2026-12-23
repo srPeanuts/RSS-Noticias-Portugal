@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T12:02+00:00",
+ "atualizado": "2026-12-23T15:01+00:00",
  "hoje": "2026-12-23",
  "dias": [
   "2026-11-23",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
+  "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 26,
+  "https://www.dn.pt/feed": 19,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,38 +53,34 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-23T11:39+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-23T13:33+00:00",
    "motivos": {
-    "secção do jornal": 3,
-    "sem palavras de nenhuma categoria": 2
+    "secção do jornal": 2,
+    "outro país": 1,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Um menu por badalada: 12 sugestões para um bom réveillon à mesa, fora de casa",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.publico.pt/2026/12/23/fugas/noticia/menu-badalada-12-sugestoes-bom-reveillon-mesa-casa-2199163"
+    },
+    {
+     "titulo": "Starship da SpaceX aterra no Texas e conclui a primeira recuperação completa de um foguetão",
+     "motivo": "outro país: texas",
+     "link": "https://www.publico.pt/2026/12/23/ciencia/noticia/starship-spacex-aterra-texas-conclui-primeira-recuperacao-completa-foguetao-2199289"
+    },
+    {
+     "titulo": "Clint Eastwood: 70 anos de carreira em imagens",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/23/fotogaleria/clint-eastwood-70-anos-carreira-imagens-416418"
+    },
     {
      "titulo": "Influencer Ruby Franke, condenada por abuso infantil, vê liberdade condicional recusada",
      "motivo": "secção do jornal: eua",
      "link": "https://www.publico.pt/2026/12/23/impar/noticia/influencer-ruby-franke-condenada-abuso-infantil-ve-liberdade-condicional-recusada-2199288"
-    },
-    {
-     "titulo": "Rússia ataca cidades ucranianas horas antes do cessar-fogo: 14 mortos e escola bombardeada",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.publico.pt/2026/12/23/mundo/noticia/russia-ataca-cidades-ucranianas-horas-cessar-fogo-14-mortos-escola-bombardeada-2199287"
-    },
-    {
-     "titulo": "Aumento dos custos e incerteza em relação a 2027 levam ao fim do restaurante Almeja, no Porto",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.publico.pt/2026/12/23/fugas/noticia/aumento-custos-incerteza-relacao-2027-levam-fim-restaurante-almeja-porto-2199243"
-    },
-    {
-     "titulo": "Como evitar que os restos de comida deixem maus cheiros em casa neste Natal?",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/23/azul/noticia/evitar-restos-comida-deixem-maus-cheiros-casa-neste-natal-2199224"
-    },
-    {
-     "titulo": "O Natal não é só das crianças. É das mulheres que o fazem acontecer",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/23/impar/noticia/natal-nao-so-criancas-mulheres-fazem-acontecer-2199074"
     }
    ]
   },
@@ -92,57 +88,56 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 16,
-   "aceites": 34,
-   "mais_recente": "2026-12-23T11:48+00:00",
+   "sem_categoria": 13,
+   "aceites": 37,
+   "mais_recente": "2026-12-23T14:42+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 5,
-    "secção do jornal": 9,
-    "outro país": 2
+    "sem palavras de nenhuma categoria": 9,
+    "secção do jornal": 4
    },
    "exemplos_fora": [
     {
-     "titulo": "“É uma loucura pensar que a minha mãe tinha mais direitos nos anos 90 do que eu tenho hoje”: Olivia Rodrigo fala de retrocessos na América",
+     "titulo": "Poemas de Natal",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/2026-12-23-e-uma-loucura-pensar-que-a-minha-mae-tinha-mais-direitos-nos-anos-90-do-que-eu-tenho-hoje-olivia-rodrigo-fala-de-retrocessos-na-america-78b3e789"
+     "link": "https://expresso.pt/expressinho/2026-12-23-poemas-de-natal-f1a3dc0b"
     },
     {
-     "titulo": "Os melhores álbuns de 2026 para os leitores da BLITZ: vote aqui nos internacionais!",
+     "titulo": "Era uma vez... O Natal inesquecível da Matilde",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/noticias/2026-12-23-os-melhores-albuns-de-2026-para-os-leitores-da-blitz-vote-aqui-nos-internacionais-3ccb9875"
+     "link": "https://expresso.pt/expressinho/2026-12-23-era-uma-vez.-o-natal-inesquecivel-da-matilde-543de6d1"
     },
     {
-     "titulo": "Palavras Cruzadas nº 1628",
-     "motivo": "secção do jornal: palavras cruzadas",
-     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-23-palavras-cruzadas-n-1628-43659951"
-    },
-    {
-     "titulo": "Os melhores álbuns de 2026 para os leitores da BLITZ: vote aqui nos portugueses!",
+     "titulo": "Os Simpsons fazem 36 anos! Espreita o trailer do novo filme e as curiosidades",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/noticias/2026-12-23-os-melhores-albuns-de-2026-para-os-leitores-da-blitz-vote-aqui-nos-portugueses-80bb3093"
+     "link": "https://expresso.pt/expressinho/2026-12-23-os-simpsons-fazem-36-anos-espreita-o-trailer-do-novo-filme-e-as-curiosidades-d7a1acbe"
     },
     {
-     "titulo": "“Está a haver uma evolução muito rápida dos sistemas que destroem sistemas, estamos a criar tecnologia a uma velocidade nunca vista”",
-     "motivo": "secção do jornal: liga",
-     "link": "https://expresso.pt/podcasts/liga-dos-inovadores/2026-12-23-esta-a-haver-uma-evolucao-muito-rapida-dos-sistemas-que-destroem-sistemas-estamos-a-criar-tecnologia-a-uma-velocidade-nunca-vista-ce2e4445"
+     "titulo": "De Giorgia Meloni a Peter Thiel: porque está a extrema-direita tão fascinada por Tolkien e pelo “Senhor dos Anéis”?",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-23-de-giorgia-meloni-a-peter-thiel-porque-esta-a-extrema-direita-tao-fascinada-por-tolkien-e-pelo-senhor-dos-aneis--fcfe808c"
+    },
+    {
+     "titulo": "Harry Potter: a magia regressa em série este Natal!",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/expressinho/2026-12-23-harry-potter-a-magia-regressa-em-serie-este-natal-fd261618"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 42,
+   "antigas": 39,
    "sem_categoria": 0,
-   "aceites": 8,
-   "mais_recente": "2026-12-22T19:49+00:00"
+   "aceites": 11,
+   "mais_recente": "2026-12-23T13:16+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 5,
+   "antigas": 7,
    "sem_categoria": 6,
-   "aceites": 39,
-   "mais_recente": "2026-12-23T11:15+00:00",
+   "aceites": 37,
+   "mais_recente": "2026-12-23T13:51+00:00",
    "motivos": {
     "outro país": 6
    },
@@ -180,19 +175,25 @@
    "antigas": 1,
    "sem_categoria": 0,
    "aceites": 49,
-   "mais_recente": "2026-12-23T11:06+00:00"
+   "mais_recente": "2026-12-23T14:29+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 46,
-   "sem_categoria": 1,
-   "aceites": 3,
-   "mais_recente": "2026-12-23T06:24+00:00",
+   "antigas": 44,
+   "sem_categoria": 2,
+   "aceites": 4,
+   "mais_recente": "2026-12-23T14:48+00:00",
    "motivos": {
+    "secção do jornal": 1,
     "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Espanha volta a dizer \"não\" à Eurovisão",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.rtp.pt/noticias/mundo/espanha-volta-a-dizer-nao-a-eurovisao_n1787462"
+    },
     {
      "titulo": "Mariza leva \"Amor\" a China, Brasil e Estados Unidos",
      "motivo": "outro país: estados unidos",
@@ -200,84 +201,127 @@
     }
    ]
   },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "recebidas": 20,
+   "antigas": 0,
+   "sem_categoria": 6,
+   "aceites": 14,
+   "mais_recente": "2026-12-23T14:44+00:00",
+   "motivos": {
+    "outro país": 1,
+    "secção do jornal": 4,
+    "endereço": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "AIE alerta: guerra no Irão deixará uma marca de 25 anos no petróleo e gás",
+     "motivo": "outro país: irao",
+     "link": "https://www.jornaldenegocios.pt/mercados/materias-primas/petroleo/detalhe/aie-alerta-guerra-no-irao-deixara-uma-marca-de-25-anos-no-petroleo-e-gas"
+    },
+    {
+     "titulo": "Zelensky promulga Orçamento para 2027 com despesas militares recorde",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/zelensky-promulga-orcamento-para-2027-com-despesas-militares-recorde"
+    },
+    {
+     "titulo": "Vêm aí novas regras nas transferências de futebol. Saiba o que muda em janeiro",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/vem-ai-novas-regras-nas-transferencias-de-futebol-saiba-o-que-muda-em-janeiro"
+    },
+    {
+     "titulo": "Ataque russo em Zaporijia faz nove mortos. Uma criança ficou ferida",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/ataque-russo-em-zaporijia-faz-nove-mortos-uma-crianca-ficou-ferida"
+    },
+    {
+     "titulo": "O ano dos mega-IPO e a multa aos hospitais privados. Veja o programa do Negócios",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/o-ano-dos-mega-ipo-e-a-multa-aos-hospitais-privados-veja-o-programa-do-negocios"
+    }
+   ]
+  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 9,
-   "mais_recente": "2026-12-23T11:57+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-23T14:30+00:00",
    "motivos": {
-    "outro país": 1
+    "outro país": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Guerra no Irão vai impactar mercado global de energia por 25 anos",
-     "motivo": "outro país: irao",
-     "link": "https://jornaleconomico.sapo.pt/noticias/guerra-no-irao-vai-impactar-mercado-global-de-energia-por-25-anos/"
+     "titulo": "Nova presidente do parlamento espanhol promete não ser “prolongamento do governo”",
+     "motivo": "outro país: espanhol",
+     "link": "https://jornaleconomico.sapo.pt/noticias/nova-presidente-do-parlamento-espanhol-promete-nao-ser-prolongamento-do-governo/"
+    },
+    {
+     "titulo": "Crescimento do PIB de Espanha no terceiro trimestre revisto em alta para 0,7%",
+     "motivo": "outro país: espanha",
+     "link": "https://jornaleconomico.sapo.pt/noticias/crescimento-do-pib-de-espanha-no-terceiro-trimestre-revisto-em-alta-para-07/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 26,
+   "recebidas": 19,
    "antigas": 0,
-   "sem_categoria": 12,
-   "aceites": 14,
-   "mais_recente": "2026-12-23T11:49+00:00",
+   "sem_categoria": 3,
+   "aceites": 16,
+   "mais_recente": "2026-12-23T14:31+00:00",
    "motivos": {
-    "secção do jornal": 9,
-    "endereço": 2,
-    "sem palavras de nenhuma categoria": 1
+    "secção do jornal": 3
    },
    "exemplos_fora": [
-    {
-     "titulo": "Zelensky promulga Orçamento do Estado da Ucrânia para 2027 com despesas militares recorde",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/zelensky-promulga-oramento-do-estado-da-ucrnia-para-2027-com-despesas-militares-recorde"
-    },
     {
      "titulo": "Espanha. Álvarez de Toledo eleita presidente do Congresso e Feijóo planeia investidura para 11 de janeiro",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/espanha-lvarez-de-toledo-eleita-presidente-do-congresso-e-feijo-planeia-investidura-para-11-de-janeiro"
     },
     {
+     "titulo": "Zelensky promulga Orçamento do Estado da Ucrânia para 2027 com despesas militares recorde",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/zelensky-promulga-oramento-do-estado-da-ucrnia-para-2027-com-despesas-militares-recorde"
+    },
+    {
      "titulo": "Sérvia. Lista Estudantil põe fim ao impasse e escolhe ex-governador do banco central para primeiro-ministro",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/srvia-lista-estudantil-pe-fim-ao-impasse-e-escolhe-ex-governador-do-banco-central-para-primeiro-ministro"
-    },
-    {
-     "titulo": "Zelensky denuncia a \"maldade absolutamente estúpida\" da Rússia a horas do início do cessar-fogo de Natal",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/zelensky-denuncia-a-maldade-absolutamente-estpida-da-rssia-a-horas-do-incio-do-cessar-fogo-de-natal"
-    },
-    {
-     "titulo": "Benfica joga a qualificação, FC Porto o segundo lugar e Sporting despede-se do basquetebol europeu",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/benfica-joga-a-qualificao-fc-porto-o-segundo-lugar-e-sporting-despede-se-do-basquetebol-europeu"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 682,
+   "antigas": 684,
    "sem_categoria": 0,
-   "aceites": 18,
+   "aceites": 16,
    "mais_recente": "2026-12-23T11:56+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 624,
+   "antigas": 630,
    "sem_categoria": 10,
-   "aceites": 66,
-   "mais_recente": "2026-12-23T11:41+00:00",
+   "aceites": 60,
+   "mais_recente": "2026-12-23T14:09+00:00",
    "motivos": {
     "outro país": 9,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Reserva financeira de Macau valoriza 4 mil milhões de euros até outubro",
+     "motivo": "outro país: macau",
+     "link": "https://www.noticiasaominuto.com/economia/3104376/reserva-financeira-de-macau-valoriza-4-mil-milhoes-de-euros-ate-outubro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Produção de carne em Moçambique cresce 4% mas atinge apenas 59% da meta",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3104324/producao-de-carne-em-mocambique-cresce-4-mas-atinge-apenas-59-da-meta#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Macau prolonga concessão de lotarias chinesas até 31 de dezembro de 2027",
      "motivo": "outro país: chinesas",
@@ -292,16 +336,6 @@
      "titulo": "Sócios aprovam contas do Marítimo com prejuízo de 69 mil euros",
      "motivo": "endereço: /desporto/",
      "link": "https://www.noticiasaominuto.com/desporto/3104012/socios-aprovam-contas-do-maritimo-com-prejuizo-de-69-mil-euros#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "INE de Cabo Verde: Preços importados aumentam 33,9% em termos homólogos",
-     "motivo": "outro país: cabo verde",
-     "link": "https://www.noticiasaominuto.com/economia/3103924/ine-de-cabo-verde-precos-importados-aumentam-33-9-em-termos-homologos#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Governo angolano estima 14,9 mil milhões de euros para Corredor do Lobito",
-     "motivo": "outro país: angolano",
-     "link": "https://www.noticiasaominuto.com/economia/3103905/governo-angolano-estima-14-9-mil-milhoes-de-euros-para-corredor-do-lobito#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -309,45 +343,41 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 34,
-   "aceites": 16,
-   "mais_recente": "2026-12-23T11:49+00:00",
+   "sem_categoria": 35,
+   "aceites": 15,
+   "mais_recente": "2026-12-23T14:54+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 18,
-    "outro país": 14,
+    "sem palavras de nenhuma categoria": 20,
+    "outro país": 13,
     "título": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Idade da reforma aumenta para 67 anos em 2028",
+     "titulo": "SpaceX anuncia recuperação do Starship e do propulsor Super Heavy",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/idade-da-reforma/reforma-2028/idade-da-reforma-aumenta-para-67-anos-em-2028/20261223/6b2bb5560cf22114c912c1dd"
+     "link": "https://cnnportugal.iol.pt/videos/spacex-anuncia-recuperacao-do-starship-e-do-propulsor-super-heavy/6b2bc4a00cf2c0fc744bacc3"
     },
     {
-     "titulo": "\"Já tive uma menina que me apareceu em sepsis\". Os perigos da doença que os sintomas podem \"mascarar\"",
+     "titulo": "Transtejo Soflusa baixa preço dos passes próprios e encarece bilhetes ocasionais em 2027",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/ja-tive-uma-menina-que-me-apareceu-em-sepsis-os-perigos-da-doenca-que-os-sintomas-podem-mascarar/6b2b98ae0cf294b9345eee97"
+     "link": "https://cnnportugal.iol.pt/transtejo-soflusa/tarifario-transtejo/transtejo-soflusa-baixa-preco-dos-passes-proprios-e-encarece-bilhetes-ocasionais-em-2027/20261223/6b2bd8620cf29f111c0f7e34"
     },
     {
-     "titulo": "De Steven Spielberg a Viola Davis: celebridades de Hollywood prestam homenagem a Clint Eastwood",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/clint-eastwood/morte-clint-eastwood/de-steven-spielberg-a-viola-davis-celebridades-de-hollywood-prestam-homenagem-a-clint-eastwood/20261223/6b2ba2950cf294b9345eeebd"
+     "titulo": "Plano de terror no Brasil: grupo suspeito de preparar ataques violentos durante a tomada de posse de Lula da Silva",
+     "motivo": "outro país: brasil",
+     "link": "https://cnnportugal.iol.pt/ataques-em-brasilia/posse-de-lula/plano-de-terror-no-brasil-grupo-suspeito-de-preparar-ataques-violentos-durante-a-tomada-de-posse-de-lula-da-silva/20261223/6b2bc9140cf2c0fc744baccb"
     },
     {
-     "titulo": "Fim da TDT à vista: Deco exige garantias de que os portugueses não serão obrigados a pagar para ver televisão",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/tdt/televisao-digital-terrestre/fim-da-tdt-a-vista-deco-exige-garantias-de-que-os-portugueses-nao-serao-obrigados-a-pagar-para-ver-televisao/20261223/6b2b9efa0cf29f111c0f7d9d"
+     "titulo": "Nuno Farinha: \"Prestianni vai renovar com o Benfica até 2031\"",
+     "motivo": "título: benfica",
+     "link": "https://cnnportugal.iol.pt/videos/nuno-farinha-prestianni-vai-renovar-com-o-benfica-ate-2031/6b2bbffc0cf2c0fc744bacbc"
     },
     {
-     "titulo": "A procura de Trump por uma nova \"vitória\" coloca Cuba numa posição delicada",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/cuba/donald-trump/a-procura-de-trump-por-uma-nova-vitoria-coloca-cuba-numa-posicao-delicada/20261223/6b2b9c870cf22114c912c174"
+     "titulo": "Casos de gripe começam a aumentar: DGS apela para prevenção e vacinação dos mais vulneráveis",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/gripe-em-portugal/vacinacao-contra-gripe/agencia-lusa-gripe-comeca-a-subir-e-dgs-apela-para-prevencao-e-vacinacao-dos-mais-vulneravies/20261223/6b2bbf120cf22114c912c1f1"
     }
    ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
