@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T11:01+00:00",
+ "atualizado": "2026-12-24T12:02+00:00",
  "hoje": "2026-12-24",
  "dias": [
   "2026-11-24",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 13,
+  "https://www.dn.pt/feed": 19,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,28 +53,22 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-24T10:17+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-24T11:33+00:00",
    "motivos": {
-    "endereço": 2,
-    "secção do jornal": 1
+    "sem palavras de nenhuma categoria": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Prestianni prolonga contrato com Benfica até 30 de Junho de 2031",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/24/desporto/noticia/prestianni-prolonga-contrato-benfica-ate-30-junho-2031-2199395"
+     "titulo": "Segurança alimentar no Natal: como evitar intoxicações com bacalhau, peru e outras sobras",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/24/impar/noticia/seguranca-alimentar-natal-evitar-intoxicacoes-bacalhau-peru-sobras-2199374"
     },
     {
-     "titulo": "Millennials , zoomers , alfas...: para quem é Harry Potter e a Pedra Filosofal ?",
-     "motivo": "secção do jornal: televisao",
-     "link": "https://www.publico.pt/2026/12/24/culturaipsilon/noticia/millennials-zoomers-alfas-harry-potter-pedra-filosofal-2199004"
-    },
-    {
-     "titulo": "“Segui-lo até à casa de banho”: o futebol andou 20 anos para trás",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/24/desporto/noticia/seguilo-ate-casa-banho-futebol-andou-20-anos-tras-2199345"
+     "titulo": "Canais digitais da Caixa regressam, alertas para fraudes continuam",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/24/economia/noticia/canais-digitais-caixa-regressam-alertas-fraudes-continuam-2199401"
     }
    ]
   },
@@ -84,13 +78,23 @@
    "antigas": 0,
    "sem_categoria": 20,
    "aceites": 30,
-   "mais_recente": "2026-12-24T10:08+00:00",
+   "mais_recente": "2026-12-24T11:25+00:00",
    "motivos": {
-    "secção do jornal": 4,
-    "outro país": 4,
-    "sem palavras de nenhuma categoria": 12
+    "secção do jornal": 5,
+    "sem palavras de nenhuma categoria": 12,
+    "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Sérvia: movimento estudantil escolhe antigo governador do banco central para primeiro-ministro",
+     "motivo": "secção do jornal: europa",
+     "link": "https://expresso.pt/europa/2026-12-24-servia-movimento-estudantil-escolhe-antigo-governador-do-banco-central-para-primeiro-ministro-e461f1ab"
+    },
+    {
+     "titulo": "Restaurantes premiados e roteiros vínicos abrem o apetite para 2027",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/boa-cama-boa-mesa/viagens-hoteis/roteiros-escapadinhas/2026-12-24-restaurantes-premiados-e-roteiros-vinicos-abrem-o-apetite-para-2027-ddac2a08"
+    },
     {
      "titulo": "SpaceX deteta uso generalizado ”não autorizado” do Starlink por drones ucranianos",
      "motivo": "secção do jornal: ucrania",
@@ -105,16 +109,6 @@
      "titulo": "“À tarde é muito mais desafiante [fazer rádio]: o ouvinte já teve um dia stressante e não quer levar com duas pessoas demasiado felizes”",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/podcasts/irresistivel/2026-12-24-a-tarde-e-muito-mais-desafiante-fazer-radio-o-ouvinte-ja-teve-um-dia-stressante-e-nao-quer-levar-com-duas-pessoas-demasiado-felizes-1f5f5910"
-    },
-    {
-     "titulo": "Água a borbulhar ou em lume brando ? As dúvidas excruciantes do bacalhau da consoada",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/o-homem-que-comia-tudo/2026-12-24-agua-a-borbulhar-ou-em-lume-brando---as-duvidas-excruciantes-do-bacalhau-da-consoada-84b5cb36"
-    },
-    {
-     "titulo": "Palavras Cruzadas nº 1629",
-     "motivo": "secção do jornal: palavras cruzadas",
-     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-24-palavras-cruzadas-n-1629-a05cd197"
     }
    ]
   },
@@ -129,9 +123,9 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 15,
+   "antigas": 17,
    "sem_categoria": 1,
-   "aceites": 34,
+   "aceites": 32,
    "mais_recente": "2026-12-24T10:26+00:00",
    "motivos": {
     "outro país": 1
@@ -147,9 +141,9 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 2,
+   "antigas": 3,
    "sem_categoria": 0,
-   "aceites": 48,
+   "aceites": 47,
    "mais_recente": "2026-12-24T10:26+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
@@ -181,7 +175,7 @@
    "antigas": 0,
    "sem_categoria": 3,
    "aceites": 17,
-   "mais_recente": "2026-12-24T10:32+00:00",
+   "mais_recente": "2026-12-24T11:41+00:00",
    "motivos": {
     "outro país": 3
    },
@@ -207,11 +201,11 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 3,
-   "mais_recente": "2026-12-24T11:00+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-24T11:52+00:00",
    "motivos": {
-    "outro país": 6,
+    "outro país": 3,
     "secção do jornal": 1
    },
    "exemplos_fora": [
@@ -234,26 +228,26 @@
      "titulo": "Justiça da Coreia do Sul valida pagamento milionário em “divórcio do século”",
      "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/justica-da-coreia-do-sul-valida-pagamento-milionario-em-divorcio-do-seculo/"
-    },
-    {
-     "titulo": "China ameaça retaliar se EUA avançarem com restrições à exportação de chips",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/china-ameaca-retaliar-se-eua-avancarem-com-restricoes-a-exportacao-de-chips/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 13,
+   "recebidas": 19,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 9,
-   "mais_recente": "2026-12-24T10:21+00:00",
+   "sem_categoria": 5,
+   "aceites": 14,
+   "mais_recente": "2026-12-24T11:41+00:00",
    "motivos": {
-    "secção do jornal": 3,
+    "secção do jornal": 4,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Zelensky propõe prolongar trégua até Natal ortodoxo, Rússia denuncia violações do cessar-fogo",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/zelensky-prope-prolongar-trgua-at-natal-ortodoxo-rssia-denuncia-violaes-do-cessar-fogo"
+    },
     {
      "titulo": "Japão: Parlamento aprova redução histórica de 31 lugares na Câmara Baixa",
      "motivo": "secção do jornal: internacional",
@@ -287,10 +281,10 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 630,
+   "antigas": 631,
    "sem_categoria": 16,
-   "aceites": 54,
-   "mais_recente": "2026-12-24T10:50+00:00",
+   "aceites": 53,
+   "mais_recente": "2026-12-24T11:51+00:00",
    "motivos": {
     "outro país": 13,
     "endereço": 3
@@ -327,14 +321,29 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 27,
-   "aceites": 23,
-   "mais_recente": "2026-12-24T10:54+00:00",
+   "sem_categoria": 29,
+   "aceites": 21,
+   "mais_recente": "2026-12-24T11:28+00:00",
    "motivos": {
-    "outro país": 11,
-    "sem palavras de nenhuma categoria": 16
+    "outro país": 12,
+    "sem palavras de nenhuma categoria": 17
    },
    "exemplos_fora": [
+    {
+     "titulo": "Depois do Natal e do Ano Novo, \"dificilmente entraremos diretamente num processo de negociação\" na Ucrânia",
+     "motivo": "outro país: ucrania",
+     "link": "https://cnnportugal.iol.pt/videos/depois-do-natal-e-do-ano-novo-dificilmente-entraremos-diretamente-num-processo-de-negociacao-na-ucrania/6b2ce9680cf22114c912c32f"
+    },
+    {
+     "titulo": "\"Amanhã a guerra regressa e regressará com a intensidade que tinha até agora\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/amanha-a-guerra-regressa-e-regressara-com-a-intensidade-que-tinha-ate-agora/6b2ce9670cf29f111c0f7f63"
+    },
+    {
+     "titulo": "\"Não precisamos de reinventar a ceia de Natal\". Dicas para aproveitar e comer sem qualquer peso na consciência",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/natal/mesa-de-natal/nao-precisamos-de-reinventar-a-ceia-de-natal-dicas-para-aproveitar-e-comer-sem-qualquer-peso-na-consciencia/20261224/6b2288830cf22114c912b4e4"
+    },
     {
      "titulo": "Primeiro dia de cessar-fogo na Ucrânia já deu um \"sinal positivo\"",
      "motivo": "outro país: ucrania",
@@ -344,21 +353,6 @@
      "titulo": "Caixa Geral de Depósitos garante que serviços digitais já estão disponíveis",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://cnnportugal.iol.pt/caixa-geral-de-depositos/homebanking/caixa-geral-de-depositos-garante-que-servicos-digitais-ja-estao-disponiveis/20261224/6b2cf4460cf294b9345ef137"
-    },
-    {
-     "titulo": "Fidelidade contactada por grupo criminoso que diz ter dados de clientes",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/fidelidade/dados-de-clientes/fidelidade-contactada-por-grupo-criminoso-que-diz-ter-dados-de-clientes/20261224/6b2cf2840cf29f111c0f8014"
-    },
-    {
-     "titulo": "Norovírus está a espalhar-se nesta época festiva. Saiba como evitar o contágio e o que fazer se ficar doente",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/norovirus/sintomas-do-norovirus/norovirus-esta-a-espalhar-se-nesta-epoca-festiva-saiba-como-evitar-o-contagio-e-o-que-fazer-se-ficar-doente/20261224/6b2a3ec80cf2c0fc744ba97e"
-    },
-    {
-     "titulo": "Do possível ciberataque contra a Fidelidade ao início do cessar-fogo entre Rússia e Ucrânia: estas são \"as 5 notícias\" que vão marcar o dia",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/do-possivel-ciberataque-contra-a-fidelidade-ao-inicio-do-cessar-fogo-entre-russia-e-ucrania-estas-sao-as-5-noticias-que-vao-marcar-o-dia/6b2ce7a60cf294b9345ef07d"
     }
    ]
   }
