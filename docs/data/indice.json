@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-23T22:01+00:00",
- "hoje": "2026-12-23",
+ "atualizado": "2026-12-24T09:01+00:00",
+ "hoje": "2026-12-24",
  "dias": [
-  "2026-11-23",
   "2026-11-24",
   "2026-11-25",
   "2026-11-26",
@@ -32,7 +31,8 @@
   "2026-12-20",
   "2026-12-21",
   "2026-12-22",
-  "2026-12-23"
+  "2026-12-23",
+  "2026-12-24"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
+  "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 23,
+  "https://www.dn.pt/feed": 7,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,34 +53,28 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-23T21:30+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-24T08:08+00:00",
    "motivos": {
-    "outro país": 2,
-    "secção do jornal": 1,
-    "sem palavras de nenhuma categoria": 1
+    "sem palavras de nenhuma categoria": 2,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Cayetana Álvarez de Toledo: combativa, patriota, aristocrata e terceira figura do Estado espanhol",
-     "motivo": "outro país: espanhol",
-     "link": "https://www.publico.pt/2026/12/23/mundo/perfil/cayetana-alvarez-toledo-combativa-patriota-aristocrata-terceira-figura-estado-espanhol-2199352"
-    },
-    {
-     "titulo": "Finlândia abate objecto não identificado que entrou no espaço aéreo",
-     "motivo": "outro país: finlandia",
-     "link": "https://www.publico.pt/2026/12/23/mundo/noticia/finlandia-abate-objecto-nao-identificado-entrou-espaco-aereo-2199379"
-    },
-    {
-     "titulo": "AfD prepara lei que pode ameaçar liberdade de imprensa alemã. O que está em causa?",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/23/video/afd-prepara-lei-pode-ameacar-liberdade-imprensa-alema-esta-causa-20261222-180356"
-    },
-    {
-     "titulo": "O que é que Bruno Nogueira tem?",
+     "titulo": "Parelha de F-16 sobrevoa Portugal continental na véspera de Natal",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/23/newsletter/livre-estilo"
+     "link": "https://www.publico.pt/2026/12/24/sociedade/noticia/parelha-f16-sobrevoa-portugal-continental-vespera-natal-2199387"
+    },
+    {
+     "titulo": "O bacalhau da consoada tem mais inovação do que imagina",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/24/ciencia/ensaio/bacalhau-consoada-inovacao-imagina-2199361"
+    },
+    {
+     "titulo": "Seguro promulga Orçamento. E Harry Potter regressa a Hogwarts",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/24/politica/podcast/seguro-promulga-orcamento-harry-potter-regressa-hogwarts-2199378"
     }
    ]
   },
@@ -88,39 +82,39 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 15,
-   "aceites": 35,
-   "mais_recente": "2026-12-23T21:15+00:00",
+   "sem_categoria": 19,
+   "aceites": 31,
+   "mais_recente": "2026-12-24T08:00+00:00",
    "motivos": {
-    "outro país": 2,
     "secção do jornal": 3,
-    "sem palavras de nenhuma categoria": 10
+    "sem palavras de nenhuma categoria": 11,
+    "outro país": 5
    },
    "exemplos_fora": [
     {
-     "titulo": "Ilegalizar a extrema-direita na Alemanha? “Trata-se de uma lição e de um mandato que emanam do nosso passado”",
-     "motivo": "outro país: alemanha",
-     "link": "https://expresso.pt/alemanha/2026-12-23-ilegalizar-a-extrema-direita-na-alemanha--trata-se-de-uma-licao-e-de-um-mandato-que-emanam-do-nosso-passado-1d977227"
+     "titulo": "Palavras Cruzadas nº 1629",
+     "motivo": "secção do jornal: palavras cruzadas",
+     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-24-palavras-cruzadas-n-1629-a05cd197"
     },
     {
-     "titulo": "Finlândia abate objeto voador russo que violou o seu espaço aéreo",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://expresso.pt/guerra-ucrania/2026-12-23-finlandia-abate-objeto-voador-russo-que-violou-o-seu-espaco-aereo-0bb3628d"
+     "titulo": "Ana Fernandes:",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://expresso.pt/podcasts/o-tal-podcast/2026-12-24-ha-toda-uma-historia-que-nao-me-foi-contada-na-escola.-um-conhecimento-que-mostra-que-ha-pessoas-negras-como-eu-que-fizeram-tantas-coisas-00c2b119"
     },
     {
-     "titulo": "Feijóo põe uma das vozes mais duras do PP à frente do Congresso espanhol",
-     "motivo": "outro país: espanhol",
-     "link": "https://expresso.pt/espanha/2026-12-23-feijoo-poe-uma-das-vozes-mais-duras-do-pp-a-frente-do-congresso-espanhol-cd31e5d0"
-    },
-    {
-     "titulo": "Dito em 2026: “Damos umas passitas de canábis no Natal. Eu, o meu filho, a minha mulher e a minha sogra. É como beber um copito”",
+     "titulo": "“Queremos fazer aquilo que uma pessoa, há 60 anos, fazia com o apoio da família próxima e da aldeia”: agora há um site que nos ajuda, chama-",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/podcast/posto-emissor/2026-12-23-dito-em-2026-damos-umas-passitas-de-canabis-no-natal.-eu-o-meu-filho-a-minha-mulher-e-a-minha-sogra.-e-como-beber-um-copito-b2cd702c"
+     "link": "https://expresso.pt/podcasts/consulta-aberta/2026-12-24-queremos-fazer-aquilo-que-uma-pessoa-ha-60-anos-fazia-com-o-apoio-da-familia-proxima-e-da-aldeia-agora-ha-um-site-que-nos-ajuda-dde99eea"
     },
     {
-     "titulo": "“Fala”, de Rita Redshoes, não é apenas um álbum: é um manifesto de união no feminino",
+     "titulo": "Uma feia noite de Natal: recorde este episódio sobre o primeiro Natal da ditadura mais longa da Europa ocidental",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/musica/discos/2026-12-23-fala-de-rita-redshoes-nao-e-apenas-um-album-e-um-manifesto-de-uniao-no-feminino-a5a73c02"
+     "link": "https://expresso.pt/podcasts/tempo-ao-tempo/2026-12-24-uma-feia-noite-de-natal-recorde-este-episodio-sobre-o-primeiro-natal-da-ditadura-mais-longa-da-europa-ocidental-12005c33"
+    },
+    {
+     "titulo": "Morreu Robert Bell, baixista dos Blue Nile",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/noticias/2026-12-23-morreu-robert-bell-baixista-dos-blue-nile-7daf47f5"
     }
    ]
   },
@@ -130,17 +124,17 @@
    "antigas": 25,
    "sem_categoria": 0,
    "aceites": 25,
-   "mais_recente": "2026-12-23T19:55+00:00"
+   "mais_recente": "2026-12-23T22:33+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 7,
-   "sem_categoria": 5,
-   "aceites": 38,
-   "mais_recente": "2026-12-23T21:20+00:00",
+   "antigas": 16,
+   "sem_categoria": 2,
+   "aceites": 32,
+   "mais_recente": "2026-12-23T22:09+00:00",
    "motivos": {
-    "outro país": 5
+    "outro país": 2
    },
    "exemplos_fora": [
     {
@@ -152,31 +146,16 @@
      "titulo": "Congresso dos EUA impõe restrições à exportação de chips com Pequim na mira",
      "motivo": "outro país: eua",
      "link": "https://www.rtp.pt/noticias/economia/congresso-dos-eua-impoe-restricoes-a-exportacao-de-chips-com-pequim-na-mira_n1787237"
-    },
-    {
-     "titulo": "Grupo chinês Geely vai adquirir 75% da fábrica belga da Volvo Cars",
-     "motivo": "outro país: chines",
-     "link": "https://www.rtp.pt/noticias/economia/grupo-chines-geely-vai-adquirir-75-da-fabrica-belga-da-volvo-cars_n1787216"
-    },
-    {
-     "titulo": "Milhões de crianças nos EUA recebem ações da SpaceX como prenda de Musk",
-     "motivo": "outro país: eua",
-     "link": "https://www.rtp.pt/noticias/economia/milhoes-de-criancas-nos-eua-recebem-acoes-da-spacex-como-prenda-de-musk_n1787194"
-    },
-    {
-     "titulo": "China acusa EUA de coagir países terceiros com restrições à exportação de chips",
-     "motivo": "outro país: eua",
-     "link": "https://www.rtp.pt/noticias/economia/china-acusa-eua-de-coagir-paises-terceiros-com-restricoes-a-exportacao-de-chips_n1787220"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 5,
+   "antigas": 3,
    "sem_categoria": 0,
-   "aceites": 45,
-   "mais_recente": "2026-12-23T20:56+00:00"
+   "aceites": 47,
+   "mais_recente": "2026-12-24T08:44+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -186,19 +165,41 @@
    "aceites": 3,
    "mais_recente": "2026-12-23T14:48+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 1
+    "outro país": 2
    },
    "exemplos_fora": [
     {
      "titulo": "Espanha volta a dizer \"não\" à Eurovisão",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/espanha-volta-a-dizer-nao-a-eurovisao_n1787462"
+     "motivo": "outro país: espanha",
+     "link": "https://www.rtp.pt/noticias/cultura/espanha-volta-a-dizer-nao-a-eurovisao_n1787462"
     },
     {
      "titulo": "Mariza leva \"Amor\" a China, Brasil e Estados Unidos",
      "motivo": "outro país: estados unidos",
      "link": "https://www.rtp.pt/noticias/cultura/mariza-leva-amor-a-china-brasil-e-estados-unidos_v1787302"
+    }
+   ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "recebidas": 20,
+   "antigas": 0,
+   "sem_categoria": 2,
+   "aceites": 18,
+   "mais_recente": "2026-12-24T08:48+00:00",
+   "motivos": {
+    "outro país": 2
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "EUA e China acordam prolongar por seis meses trégua na guerra comercial",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/eua-e-china-acordam-prolongar-por-seis-meses-tregua-na-guerra-comercial"
+    },
+    {
+     "titulo": "Tréguas comerciais entre China e EUA levam Wall Street ao verde",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/treguas-comerciais-entre-china-e-eua-levam-wall-street-ao-verde"
     }
    ]
   },
@@ -208,118 +209,108 @@
    "antigas": 0,
    "sem_categoria": 4,
    "aceites": 6,
-   "mais_recente": "2026-12-23T21:52+00:00",
+   "mais_recente": "2026-12-24T08:55+00:00",
    "motivos": {
-    "outro país": 3,
-    "secção Mundo, sem ligação a Portugal": 1
+    "secção do jornal": 1,
+    "outro país": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "SpaceX deteta uso generalizado “não autorizado” do Starlink por drones ucranianos",
-     "motivo": "outro país: ucranianos",
-     "link": "https://jornaleconomico.sapo.pt/noticias/spacex-deteta-uso-generalizado-nao-autorizado-do-starlink-por-drones-ucranianos/"
+     "titulo": "Lula cria Ministério do Idoso em governo que deve ultrapassar 40 pastas",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/lula-cria-ministerio-do-idoso-em-governo-que-deve-ultrapassar-40-pastas/"
     },
     {
-     "titulo": "Eisenkot avisa que ataques aéreos e sanções não chegam para mudar o regime",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://jornaleconomico.sapo.pt/noticias/eisenkot-avisa-que-ataques-aereos-e-sancoes-nao-chegam-para-mudar-o-regime/"
+     "titulo": "Investidores dos Emirados saem de empresa de criptoativos ligada a família Trump",
+     "motivo": "outro país: trump",
+     "link": "https://jornaleconomico.sapo.pt/noticias/investidores-dos-emirados-saem-de-empresa-de-criptoativos-ligada-a-familia-trump/"
     },
     {
-     "titulo": "Hungria abre investigação às condições de trabalho em fábrica da chinesa BYD",
-     "motivo": "outro país: chinesa",
-     "link": "https://jornaleconomico.sapo.pt/noticias/hungria-abre-investigacao-as-condicoes-de-trabalho-em-fabrica-da-chinesa-byd/"
+     "titulo": "China confirma extensão da trégua nas tarifas aduaneiras com EUA até 10 de julho",
+     "motivo": "outro país: eua",
+     "link": "https://jornaleconomico.sapo.pt/noticias/china-confirma-extensao-da-tregua-nas-tarifas-aduaneiras-com-eua-ate-10-de-julho/"
     },
     {
-     "titulo": "Brasil vende mais de três milhões de veículos num ano pela primeira vez desde 2014",
-     "motivo": "outro país: brasil",
-     "link": "https://jornaleconomico.sapo.pt/noticias/brasil-vende-mais-de-tres-milhoes-de-veiculos-num-ano-pela-primeira-vez-desde-2014/"
+     "titulo": "Rússia e Ucrânia iniciam cessar-fogo de Natal mediado pelos EUA",
+     "motivo": "outro país: eua",
+     "link": "https://jornaleconomico.sapo.pt/noticias/russia-e-ucrania-iniciam-cessar-fogo-de-natal-mediado-pelos-eua/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 23,
-   "antigas": 4,
-   "sem_categoria": 11,
-   "aceites": 8,
-   "mais_recente": "2026-12-23T21:31+00:00",
+   "recebidas": 7,
+   "antigas": 0,
+   "sem_categoria": 3,
+   "aceites": 4,
+   "mais_recente": "2026-12-24T08:44+00:00",
    "motivos": {
-    "secção do jornal": 6,
-    "endereço": 3,
-    "outro país": 2
+    "sem palavras de nenhuma categoria": 1,
+    "secção do jornal": 1,
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "\"Isto não pode continuar\". Cruz Vermelha condena ataque que atingiu sede em Kiev",
+     "titulo": "Do verão brasileiro ao inverno português: como muda a mesa de Natal",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://dnbrasil.dn.pt/do-vero-brasileiro-ao-inverno-portugus-como-muda-a-mesa-de-natal"
+    },
+    {
+     "titulo": "China e EUA acordam extensão da trégua nas tarifas aduaneiras até 10 de julho",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/isto-no-pode-continuar-cruz-vermelha-condena-ataque-que-atingiu-sede-em-kiev"
+     "link": "https://www.dn.pt/internacional/china-e-eua-acordam-extenso-da-trgua-nas-tarifas-aduaneiras-at-10-de-julho"
     },
     {
-     "titulo": "Governo Lula deve abrigar 14 partidos e 409 parlamentares",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/governo-lula-deve-abrigar-14partidos-e-409-parlamentares"
-    },
-    {
-     "titulo": "Eisenkot e Trump travam ofensiva ao Irão, IDF alertam para ameaças",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/eisenkot-e-trump-travam-ofensiva-ao-iro-idf-alertam-para-ameaas"
-    },
-    {
-     "titulo": "Benfica prende Prestianni até 2031 e sobe a cláusula para 110 milhões",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/cecilia-carmo-dndebenfica-prende-prestianni-at-2031-e-sobe-a-clusula-para-110-milhes"
-    },
-    {
-     "titulo": "Brasil vende mais de três milhões de veículos num ano pela primeira vez desde 2014",
-     "motivo": "outro país: brasil",
-     "link": "https://dnbrasil.dn.pt/negcios-br/brasil-vende-mais-de-trs-milhes-de-veculos-num-ano-pela-primeira-vez-desde-2014"
+     "titulo": "Construído na fé: o legado católico de 450 anos de Macau (I)",
+     "motivo": "outro país: macau",
+     "link": "https://www.dn.pt/sociedade/construdo-na-f-o-legado-catlico-de-450-anos-de-macau-i"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 677,
+   "antigas": 676,
    "sem_categoria": 0,
-   "aceites": 23,
-   "mais_recente": "2026-12-23T20:57+00:00"
+   "aceites": 24,
+   "mais_recente": "2026-12-24T07:32+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 625,
-   "sem_categoria": 12,
-   "aceites": 63,
-   "mais_recente": "2026-12-23T20:32+00:00",
+   "antigas": 628,
+   "sem_categoria": 16,
+   "aceites": 56,
+   "mais_recente": "2026-12-24T08:10+00:00",
    "motivos": {
-    "outro país": 11,
-    "endereço": 1
+    "outro país": 13,
+    "endereço": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Mau tempo ameaça afetar ligações aéreas nos Estados Unidos durante Natal",
-     "motivo": "outro país: estados unidos",
-     "link": "https://www.noticiasaominuto.com/mundo/3104514/mau-tempo-ameaca-afetar-ligacoes-aereas-nos-estados-unidos-durante-natal#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+     "titulo": "Bolsa de Tóquio fecha com Nikkei a ganhar 0,7%",
+     "motivo": "outro país: toquio",
+     "link": "https://www.noticiasaominuto.com/economia/3104686/bolsa-de-toquio-fecha-com-nikkei-a-ganhar-0-7#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     },
     {
-     "titulo": "Macau liga mercado de dívida à China para reforçar papel lusófono",
-     "motivo": "outro país: china",
-     "link": "https://www.noticiasaominuto.com/economia/3104452/macau-liga-mercado-de-divida-a-china-para-reforcar-papel-lusofono#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+     "titulo": "Taiwanesa EVA Air anuncia compra de 16 aviões Boeing por 6.322 milhões",
+     "motivo": "outro país: taiwanesa",
+     "link": "https://www.noticiasaominuto.com/economia/3104670/taiwanesa-eva-air-anuncia-compra-de-16-avioes-boeing-por-6322-milhoes-de-euros#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     },
     {
-     "titulo": "Reserva financeira de Macau valoriza 4 mil milhões de euros até outubro",
-     "motivo": "outro país: macau",
-     "link": "https://www.noticiasaominuto.com/economia/3104376/reserva-financeira-de-macau-valoriza-4-mil-milhoes-de-euros-ate-outubro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+     "titulo": "Bolsa de Tóquio abre com Nikkei a subir 0,48%",
+     "motivo": "outro país: toquio",
+     "link": "https://www.noticiasaominuto.com/economia/3104652/bolsa-de-toquio-abre-com-nikkei-a-subir-0-48#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     },
     {
-     "titulo": "Produção de carne em Moçambique cresce 4% mas atinge apenas 59% da meta",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3104324/producao-de-carne-em-mocambique-cresce-4-mas-atinge-apenas-59-da-meta#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+     "titulo": "Acionistas da SAD do Vitória de Guimarães aprovam aumento de capital",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.noticiasaominuto.com/desporto/3104623/acionistas-da-sad-do-vitoria-de-guimaraes-aprovam-aumento-de-capital-para-8-3-me#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     },
     {
-     "titulo": "Macau prolonga concessão de lotarias chinesas até 31 de dezembro de 2027",
-     "motivo": "outro país: chinesas",
-     "link": "https://www.noticiasaominuto.com/economia/3104100/macau-prolonga-concessao-de-lotarias-chinesas-ate-31-de-dezembro-de-2027#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+     "titulo": "Sporting SAD anuncia conversão obrigatória dos VMOC emitidos em 2010",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.noticiasaominuto.com/desporto/3104622/sporting-sad-anuncia-conversao-obrigatoria-dos-vmoc-emitidos-em-2010#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -327,44 +318,40 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 20,
-   "aceites": 30,
-   "mais_recente": "2026-12-23T21:32+00:00",
+   "sem_categoria": 24,
+   "aceites": 26,
+   "mais_recente": "2026-12-24T08:49+00:00",
    "motivos": {
-    "outro país": 8,
-    "sem palavras de nenhuma categoria": 12
+    "sem palavras de nenhuma categoria": 13,
+    "outro país": 11
    },
    "exemplos_fora": [
     {
-     "titulo": "Dois detidos e apreendidos explosivos com \"potencial danoso gigantesco\": operação policial trava suspeitos de preparar ataques em Brasília a",
-     "motivo": "outro país: lula",
-     "link": "https://cnnportugal.iol.pt/brasilia/explosivos/dois-detidos-e-apreendidos-explosivos-com-potencial-danoso-gigantesco-operacao-policial-trava-suspeitos-de-preparar-ataques-em-brasilia-antes-da-posse-de-lula/20261223/6b2c23170cf22114c912c2bb"
-    },
-    {
-     "titulo": "Tivemos acesso a imagens nunca antes reveladas da fuga de Vale de Judeus",
+     "titulo": "Viúva e filha do primo de José Sócrates despejadas de casa pela própria família",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/tivemos-acesso-a-imagens-nunca-antes-reveladas-da-fuga-de-vale-de-judeus/6b2c3a2a0cf29f111c0f7f0d"
+     "link": "https://cnnportugal.iol.pt/antonio-pinto-de-sousa/maria-lucia-barros-pinto-de-sousa/viuva-e-filha-do-primo-de-jose-socrates-despejadas-de-casa-pela-propria-familia/20261224/6b2cdbb20cf294b9345ef072"
     },
     {
-     "titulo": "Três dos cinco tinham no currículo fugas ou tentativas de evasão. Mas em Vale de Judeus ninguém parece ter-se importado com isso",
+     "titulo": "Tem tudo para ser o prato mais equilibrado da Consoada mas pode ser uma das refeições mais calóricas. O problema está identificado",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/tres-dos-cinco-tinham-no-curriculo-fugas-ou-tentativas-de-evasao-mas-em-vale-de-judeus-ninguem-parece-ter-se-importado-com-isso/6b2c39a60cf29f111c0f7f0c"
+     "link": "https://cnnportugal.iol.pt/bacalhau-com-todos/azeite/tem-tudo-para-ser-o-prato-mais-equilibrado-da-consoada-mas-pode-ser-uma-das-refeicoes-mais-caloricas-o-problema-esta-identificado/20261224/6b0d75f50cf29f111c0f533d"
     },
     {
-     "titulo": "Assembleia Geral da ONU aprova sucessora interina de António Guterres",
-     "motivo": "outro país: onu",
-     "link": "https://cnnportugal.iol.pt/catherine-pollard/secretaria-geral-interina/assembleia-geral-da-onu-aprova-sucessora-interina-de-antonio-guterres/20261223/6b2c33e50cf29f111c0f7f00"
+     "titulo": "A Europa perante o desafio de reforçar a segurança após novos ataques na Ucrânia",
+     "motivo": "outro país: ucrania",
+     "link": "https://cnnportugal.iol.pt/videos/a-europa-perante-o-desafio-de-reforcar-a-seguranca-apos-novos-ataques-na-ucrania/6b2c56ad0cf2c0fc744badcf"
     },
     {
-     "titulo": "\"Estes cessar-fogos servem muito para Donald Trump mostrar que há desenvolvimentos e avanços no processo de paz na Ucrânia\"",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/estes-cessar-fogos-servem-muito-para-donald-trump-mostrar-que-ha-desenvolvimentos-e-avancos-no-processo-de-paz-na-ucrania/6b2c1d1a0cf2c0fc744bad9c"
+     "titulo": "\"Não estamos preparados\" para a guerra híbrida: \"Temos os dados do Estado e dos cidadãos desprotegidos. A nossa tecnologia é espiada e a nos",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/nao-estamos-preparados-para-a-guerra-hibrida-temos-os-dados-do-estado-e-dos-cidadaos-desprotegidos-a-nossa-tecnologia-e-espiada-e-a-nossa-propriedade-intelectual-e-extorquida/6b2c4c350cf2c0fc744badcb"
+    },
+    {
+     "titulo": "PODCAST | Entre Dois Mundos com Gouveia e Melo",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/podcast/almirante-gouveia-e-melo/podcast-entre-dois-mundos-com-almirante-gouveia-e-melo/20260604/6a21600ed34e28842c84d2ad"
     }
    ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
