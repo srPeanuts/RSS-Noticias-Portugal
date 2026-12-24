@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T15:01+00:00",
+ "atualizado": "2026-12-24T18:01+00:00",
  "hoje": "2026-12-24",
  "dias": [
   "2026-11-24",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
+  "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 22,
+  "https://www.dn.pt/feed": 16,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -55,36 +55,38 @@
    "antigas": 0,
    "sem_categoria": 6,
    "aceites": 4,
-   "mais_recente": "2026-12-24T14:04+00:00",
+   "mais_recente": "2026-12-24T17:32+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 4,
-    "secção do jornal": 2
+    "outro país": 3,
+    "secção do jornal": 1,
+    "sem palavras de nenhuma categoria": 1,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "“Trocar um abelharuco por uma trepadeira”: a natureza está nas novas notas do euro",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/24/azul/noticia/trocar-abelharuco-trepadeira-natureza-novas-notas-euro-2199305"
+     "titulo": "Após ciberataques a frigoríficos, Macron exige ao Irão o fim das “acções hostis”",
+     "motivo": "outro país: irao",
+     "link": "https://www.publico.pt/2026/12/24/mundo/noticia/apos-ciberataques-frigorificos-macron-exige-irao-fim-accoes-hostis-2199412"
     },
     {
-     "titulo": "Ucrânia preocupa aliados ao ajudar rebeldes ligados à Al-Qaeda a combater russos",
+     "titulo": "Ucrânia e Rússia acusam-se mutuamente de violar a trégua de Natal",
      "motivo": "secção do jornal: ucrania",
-     "link": "https://www.publico.pt/2026/12/24/mundo/noticia/ucrania-preocupa-aliados-ajudar-rebeldes-ligados-alqaeda-combater-russos-2199114"
+     "link": "https://www.publico.pt/2026/12/24/mundo/noticia/ucrania-russia-acusamse-mutuamente-violar-tregua-natal-2199411"
     },
     {
-     "titulo": "Pierre Hermé, 50 anos de carreira: “A pastelaria existe para ser comida, não apenas para o Instagram”",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.publico.pt/2026/12/24/fugas/noticia/pierre-herme-50-anos-carreira-pastelaria-existe-comida-nao-apenas-instagram-2198698"
+     "titulo": "Brasil pede desculpa a chineses presos e torturados durante ditadura militar",
+     "motivo": "outro país: chineses",
+     "link": "https://www.publico.pt/2026/12/24/publico-brasil/noticia/brasil-pede-desculpa-chineses-presos-torturados-durante-ditadura-militar-2199416"
     },
     {
-     "titulo": "A minha avó já era sustentável antes de a palavra estar na moda",
+     "titulo": "Um espumante da Bairrada para competir com o bom champanhe",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/24/newsletter/azul"
+     "link": "https://www.publico.pt/2026/12/24/terroir/noticia/espumante-bairrada-competir-bom-champanhe-2199166"
     },
     {
-     "titulo": "Segurança alimentar no Natal: como evitar intoxicações com bacalhau, peru e outras sobras",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/24/impar/noticia/seguranca-alimentar-natal-evitar-intoxicacoes-bacalhau-peru-sobras-2199374"
+     "titulo": "Seis anos preso na Venezuela: o pai, a tortura e a missão de Josnars Baduel em liberdade",
+     "motivo": "outro país: venezuela",
+     "link": "https://www.publico.pt/2026/12/24/mundo/noticia/seis-anos-preso-venezuela-pai-tortura-missao-josnars-baduel-liberdade-2199275"
     }
    ]
   },
@@ -92,39 +94,39 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 19,
-   "aceites": 31,
-   "mais_recente": "2026-12-24T14:06+00:00",
+   "sem_categoria": 18,
+   "aceites": 32,
+   "mais_recente": "2026-12-24T17:08+00:00",
    "motivos": {
-    "secção do jornal": 6,
-    "sem palavras de nenhuma categoria": 11,
+    "sem palavras de nenhuma categoria": 9,
+    "secção do jornal": 7,
     "outro país": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Rússia acusa Ucrânia de 346 violações do cessar-fogo e nega prolongamento da trégua",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://expresso.pt/guerra-ucrania/2026-12-24-russia-acusa-ucrania-de-346-violacoes-do-cessar-fogo-e-nega-prolongamento-da-tregua-a9a2426e"
-    },
-    {
-     "titulo": "Sérvia: movimento estudantil escolhe antigo governador do banco central para primeiro-ministro",
-     "motivo": "secção do jornal: europa",
-     "link": "https://expresso.pt/europa/2026-12-24-servia-movimento-estudantil-escolhe-antigo-governador-do-banco-central-para-primeiro-ministro-e461f1ab"
-    },
-    {
-     "titulo": "Restaurantes premiados e roteiros vínicos abrem o apetite para 2027",
+     "titulo": "Grupo criminoso ameaça divulgar dados de clientes da Fidelidade",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/boa-cama-boa-mesa/viagens-hoteis/roteiros-escapadinhas/2026-12-24-restaurantes-premiados-e-roteiros-vinicos-abrem-o-apetite-para-2027-ddac2a08"
+     "link": "https://expresso.pt/ciberseguranca/2026-12-24-grupo-criminoso-ameaca-divulgar-dados-de-clientes-da-fidelidade-8e821251"
     },
     {
-     "titulo": "SpaceX deteta uso generalizado ”não autorizado” do Starlink por drones ucranianos",
+     "titulo": "Inimigo Público: Pai Natal vai usar capacete para se proteger das bastonadas da PSP",
+     "motivo": "secção do jornal: inimigo publico",
+     "link": "https://expresso.pt/inimigo-publico/2026-12-24-inimigo-publico-pai-natal-vai-usar-capacete-para-se-proteger-das-bastonadas-da-psp-ee01cbf5"
+    },
+    {
+     "titulo": "Dito em 2026: “Comprámos vinho, fizemos pães com manteiga e fomos para o cais. Antes de beber, vimos uma luz sobre as nossas cabeças”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/podcast/posto-emissor/2026-12-24-dito-em-2026-compramos-vinho-fizemos-paes-com-manteiga-e-fomos-para-o-cais.-antes-de-beber-vimos-uma-luz-sobre-as-nossas-cabecas-a335a5bb"
+    },
+    {
+     "titulo": "Inimigo Público: RTP vai celebrar o Natal com uma tourada à portuguesa com o toureiro Pai Natal montado numa rena",
+     "motivo": "secção do jornal: inimigo publico",
+     "link": "https://expresso.pt/inimigo-publico/2026-12-24-inimigo-publico-rtp-vai-celebrar-o-natal-com-uma-tourada-a-portuguesa-com-o-toureiro-pai-natal-montado-numa-rena-62e5efaf"
+    },
+    {
+     "titulo": "Tréguas de Natal entre Moscovo e Kiev começam com acusações mútuas de ataques",
      "motivo": "secção do jornal: ucrania",
-     "link": "https://expresso.pt/guerra-ucrania/2026-12-24-spacex-deteta-uso-generalizado-nao-autorizado-do-starlink-por-drones-ucranianos-ee1aece0-1"
-    },
-    {
-     "titulo": "França antecipa eleições presidenciais para 11 e 25 de abril",
-     "motivo": "outro país: franca",
-     "link": "https://expresso.pt/franca/2026-12-24-franca-antecipa-eleicoes-presidenciais-para-11-e-25-de-abril-668b5f80"
+     "link": "https://expresso.pt/guerra-ucrania/2026-12-24-treguas-de-natal-entre-moscovo-e-kiev-comecam-com-acusacoes-mutuas-de-ataques-a9a2426e"
     }
    ]
   },
@@ -139,9 +141,9 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 17,
+   "antigas": 21,
    "sem_categoria": 1,
-   "aceites": 32,
+   "aceites": 28,
    "mais_recente": "2026-12-24T14:19+00:00",
    "motivos": {
     "outro país": 1
@@ -157,17 +159,17 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 8,
+   "antigas": 5,
    "sem_categoria": 0,
-   "aceites": 42,
-   "mais_recente": "2026-12-24T14:04+00:00"
+   "aceites": 45,
+   "mais_recente": "2026-12-24T17:11+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 46,
+   "antigas": 47,
    "sem_categoria": 1,
-   "aceites": 3,
+   "aceites": 2,
    "mais_recente": "2026-12-23T14:48+00:00",
    "motivos": {
     "secção do jornal": 1
@@ -180,68 +182,117 @@
     }
    ]
   },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "recebidas": 20,
+   "antigas": 0,
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-24T17:00+00:00",
+   "motivos": {
+    "outro país": 3
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Wall Street soma ganhos com apoio das \"Sete Magníficas\" após trégua comercial entre Pequim e Washington",
+     "motivo": "outro país: washington",
+     "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-soma-ganhos-com-apoio-das-sete-magnificas-apos-tregua-comercial-entre-pequim-e-washington"
+    },
+    {
+     "titulo": "Macron pede ao Irão que ponha fim às \"ações hostis\" contra a França",
+     "motivo": "outro país: irao",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/macron-pede-ao-irao-que-ponha-fim-as-acoes-hostis-contra-a-franca"
+    },
+    {
+     "titulo": "Megaspeed vai ser acusada em Singapura no caso de desvio de 'chips' para a China",
+     "motivo": "outro país: china",
+     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/megaspeed-vai-ser-acusada-em-singapura-no-caso-de-desvio-de-chips-para-a-china"
+    }
+   ]
+  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 9,
-   "mais_recente": "2026-12-24T14:59+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-24T17:59+00:00",
    "motivos": {
+    "outro país": 2,
     "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Macron pede ao Irão que ponha fim às “ações hostis” contra a França",
+     "titulo": "Tribunal neerlandês proíbe venda de óculos inteligentes da Meta por receios com a privacidade pessoal",
+     "motivo": "outro país: neerlandes",
+     "link": "https://jornaleconomico.sapo.pt/noticias/tribunal-neerlandes-proibe-venda-de-oculos-inteligentes-da-meta-por-receios-com-a-privacidade-pessoal/"
+    },
+    {
+     "titulo": "Zelensky acusa Rússia de violar cessar-fogo de Natal",
      "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/zelensky-acusa-russia-de-violar-cessar-fogo-de-natal/"
+    },
+    {
+     "titulo": "Macron pede ao Irão que ponha fim às “ações hostis” contra a França",
+     "motivo": "outro país: irao",
      "link": "https://jornaleconomico.sapo.pt/noticias/macron-pede-ao-irao-que-ponha-fim-as-acoes-hostis-contra-a-franca/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 22,
+   "recebidas": 16,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 20,
-   "mais_recente": "2026-12-24T14:30+00:00",
+   "sem_categoria": 3,
+   "aceites": 13,
+   "mais_recente": "2026-12-24T17:24+00:00",
    "motivos": {
-    "secção Mundo, sem ligação a Portugal": 1,
-    "secção do jornal": 1
+    "outro país": 1,
+    "secção do jornal": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Superlua. Veja imagens da mais brilhante lua cheia de 2026 ao redor do mundo",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://www.dn.pt/internacional/superlua-veja-imagens-da-mais-brilhante-lua-cheia-de-2026-ao-redor-do-mundo"
+     "titulo": "Tribunal neerlandês decreta suspensão da venda dos óculos da Meta em defesa da privacidade",
+     "motivo": "outro país: neerlandes",
+     "link": "https://www.dn.pt/sociedade/tribunal-neerlands-decreta-suspenso-da-venda-dos-culos-da-meta-em-defesa-da-privacidade"
     },
     {
-     "titulo": "Zelensky propõe prolongar trégua até Natal ortodoxo, Rússia denuncia violações do cessar-fogo",
+     "titulo": "\"Entre para a lista dos que se comportaram bem\" e faça a autodeportação é a campanha de Natal do ICE",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/zelensky-prope-prolongar-trgua-at-natal-ortodoxo-rssia-denuncia-violaes-do-cessar-fogo"
+     "link": "https://www.dn.pt/internacional/entre-para-a-lista-dos-que-se-comportaram-bem-e-faa-a-autodeportao-a-campanha-de-natal-do-ice"
+    },
+    {
+     "titulo": "Zelensky acusa Rússia de violar cessar-fogo de Natal",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/zelensky-acusa-rssia-de-violar-cessar-fogo-de-natal"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 674,
+   "antigas": 675,
    "sem_categoria": 0,
-   "aceites": 26,
-   "mais_recente": "2026-12-24T14:51+00:00"
+   "aceites": 25,
+   "mais_recente": "2026-12-24T15:31+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 635,
+   "antigas": 640,
    "sem_categoria": 14,
-   "aceites": 51,
-   "mais_recente": "2026-12-24T14:15+00:00",
+   "aceites": 46,
+   "mais_recente": "2026-12-24T16:04+00:00",
    "motivos": {
     "outro país": 11,
     "endereço": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Itália. Salários poderão ser proibidos em contas conjuntas em 2027",
+     "motivo": "outro país: italia",
+     "link": "https://www.noticiasaominuto.com/economia/3104848/italia-salarios-poderao-ser-proibidos-em-contas-conjuntas-em-2027#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Bolsa de Tóquio fecha com Nikkei a ganhar 0,7%",
      "motivo": "outro país: toquio",
@@ -261,11 +312,6 @@
      "titulo": "Acionistas da SAD do Vitória de Guimarães aprovam aumento de capital",
      "motivo": "endereço: /desporto/",
      "link": "https://www.noticiasaominuto.com/desporto/3104623/acionistas-da-sad-do-vitoria-de-guimaraes-aprovam-aumento-de-capital-para-8-3-me#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Sporting SAD anuncia conversão obrigatória dos VMOC emitidos em 2010",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.noticiasaominuto.com/desporto/3104622/sporting-sad-anuncia-conversao-obrigatoria-dos-vmoc-emitidos-em-2010#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -275,42 +321,38 @@
    "antigas": 0,
    "sem_categoria": 33,
    "aceites": 17,
-   "mais_recente": "2026-12-24T13:47+00:00",
+   "mais_recente": "2026-12-24T17:52+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 20,
-    "outro país": 13
+    "sem palavras de nenhuma categoria": 22,
+    "outro país": 11
    },
    "exemplos_fora": [
     {
-     "titulo": "Luís Neves reconhece que é normal \"beber mais um copito\" no Natal, mas apela à \"paz nas estradas\"",
+     "titulo": "Pai Natal já está a distribuir presentes pelo mundo. Veja como acompanhar viagem em tempo real",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/luis-neves/seguranca-rodoviaria/luis-neves-reconhece-que-e-normal-beber-mais-um-copito-no-natal-mas-apela-a-paz-nas-estradas/20261224/6b2d200e0cf22114c912c43d"
+     "link": "https://cnnportugal.iol.pt/pai-natal/natal/pai-natal-ja-esta-a-distribuir-presentes-pelo-mundo-veja-como-acompanhar-viagem-em-tempo-real/20261224/6b2d5bf20cf294b9345ef1d4"
     },
     {
-     "titulo": "Ciberataque a plataforma externa do Credibom expõe informação de clientes",
+     "titulo": "\"A evolução tecnológica criou uma linha de atrição em que o ser humano não consegue sobreviver e somente as máquinas conseguem realizar o co",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/credibom/ciberataque-credibom/ciberataque-a-plataforma-externa-do-credibom-expoe-informacao-de-clientes/20261224/6b2d1dfc0cf294b9345ef16f"
+     "link": "https://cnnportugal.iol.pt/videos/a-evolucao-tecnologica-criou-uma-linha-de-atricao-em-que-o-ser-humano-nao-consegue-sobreviver-e-somente-as-maquinas-conseguem-realizar-o-combate/6b2d54010cf29f111c0f80bf"
     },
     {
-     "titulo": "\"Não há condições absolutamente nenhumas de estender este cessar-fogo\"",
+     "titulo": "\"Na linha da frente é muito difícil não retaliar. Os nervos estão à flor da pele e é muito difícil acolher ordens havendo uma falta de confi",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/nao-ha-condicoes-absolutamente-nenhumas-de-estender-este-cessar-fogo/6b2d031c0cf29f111c0f8028"
+     "link": "https://cnnportugal.iol.pt/videos/na-linha-da-frente-e-muito-dificil-nao-retaliar-os-nervos-estao-a-flor-da-pele-e-e-muito-dificil-acolher-ordens-havendo-uma-falta-de-confianca-mutua/6b2d4fc80cf29f111c0f80bd"
     },
     {
-     "titulo": "Bruno Andrade: \"Everton ofereceu entre 20 a 25 milhões por Luis Suárez\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/bruno-andrade-everton-ofereceu-entre-20-a-25-milhoes-por-luis-suarez/6b2d15d10cf294b9345ef15c"
+     "titulo": "\"Reposicionamento e chegada da logística à frente\". Como se vão movimentar as forças russas e ucranianas durante a trégua de Natal?",
+     "motivo": "outro país: russas",
+     "link": "https://cnnportugal.iol.pt/videos/reposicionamento-e-chegada-da-logistica-a-frente-como-se-vao-movimentar-as-forcas-russas-e-ucranianas-durante-a-tregua-de-natal/6b2d193c0cf294b9345ef15e"
     },
     {
-     "titulo": "\"Se foi uma máquina interna de um colaborador dentro da Fidelidade, houve um ransomware e eles não sabem, temos um problema grave\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/se-foi-uma-maquina-interna-de-um-colaborador-dentro-da-fidelidade-houve-um-ransomware-e-eles-nao-sabem-temos-um-problema-grave/6b2d006b0cf29f111c0f8023"
+     "titulo": "Trump diz que Cuba \"não tem petróleo\" e compara pressão dos EUA sobre o país ao lento estrangulamento de uma jiboia",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/estados-unidos/cuba/trump-diz-que-cuba-nao-tem-petroleo-e-compara-pressao-dos-eua-sobre-o-pais-ao-lento-estrangulamento-de-uma-jiboia/20261224/6b2d4da80cf2c0fc744baf98"
     }
    ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
