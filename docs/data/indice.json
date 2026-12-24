@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T10:01+00:00",
+ "atualizado": "2026-12-24T11:01+00:00",
  "hoje": "2026-12-24",
  "dias": [
   "2026-11-24",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
+  "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 11,
+  "https://www.dn.pt/feed": 13,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,33 +53,28 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-24T09:10+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-24T10:17+00:00",
    "motivos": {
-    "endereço": 1,
-    "sem palavras de nenhuma categoria": 3
+    "endereço": 2,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Prestianni prolonga contrato com Benfica até 30 de Junho de 2031",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/24/desporto/noticia/prestianni-prolonga-contrato-benfica-ate-30-junho-2031-2199395"
+    },
+    {
+     "titulo": "Millennials , zoomers , alfas...: para quem é Harry Potter e a Pedra Filosofal ?",
+     "motivo": "secção do jornal: televisao",
+     "link": "https://www.publico.pt/2026/12/24/culturaipsilon/noticia/millennials-zoomers-alfas-harry-potter-pedra-filosofal-2199004"
+    },
     {
      "titulo": "“Segui-lo até à casa de banho”: o futebol andou 20 anos para trás",
      "motivo": "endereço: /desporto/",
      "link": "https://www.publico.pt/2026/12/24/desporto/noticia/seguilo-ate-casa-banho-futebol-andou-20-anos-tras-2199345"
-    },
-    {
-     "titulo": "Após atraso, CGD espera app e homebanking “brevemente disponíveis”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/24/economia/noticia/apos-atraso-cgd-espera-app-homebanking-brevemente-disponiveis-2199392"
-    },
-    {
-     "titulo": "Parelha de F-16 sobrevoa Portugal continental na véspera de Natal",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/24/sociedade/noticia/parelha-f16-sobrevoa-portugal-continental-vespera-natal-2199387"
-    },
-    {
-     "titulo": "O bacalhau da consoada tem mais inovação do que imagina",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/24/ciencia/ensaio/bacalhau-consoada-inovacao-imagina-2199361"
     }
    ]
   },
@@ -87,12 +82,12 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 22,
-   "aceites": 28,
-   "mais_recente": "2026-12-24T09:14+00:00",
+   "sem_categoria": 20,
+   "aceites": 30,
+   "mais_recente": "2026-12-24T10:08+00:00",
    "motivos": {
     "secção do jornal": 4,
-    "outro país": 6,
+    "outro país": 4,
     "sem palavras de nenhuma categoria": 12
    },
    "exemplos_fora": [
@@ -126,18 +121,18 @@
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 25,
+   "antigas": 26,
    "sem_categoria": 0,
-   "aceites": 25,
+   "aceites": 24,
    "mais_recente": "2026-12-23T22:33+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 16,
+   "antigas": 15,
    "sem_categoria": 1,
-   "aceites": 33,
-   "mais_recente": "2026-12-24T09:10+00:00",
+   "aceites": 34,
+   "mais_recente": "2026-12-24T10:26+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -155,7 +150,7 @@
    "antigas": 2,
    "sem_categoria": 0,
    "aceites": 48,
-   "mais_recente": "2026-12-24T09:47+00:00"
+   "mais_recente": "2026-12-24T10:26+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -180,18 +175,61 @@
     }
    ]
   },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "recebidas": 20,
+   "antigas": 0,
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-24T10:32+00:00",
+   "motivos": {
+    "outro país": 3
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Megaspeed vai ser acusada em Singapura no caso de desvio de 'chips' para a China",
+     "motivo": "outro país: china",
+     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/megaspeed-vai-ser-acusada-em-singapura-no-caso-de-desvio-de-chips-para-a-china"
+    },
+    {
+     "titulo": "EUA e China acordam prolongar por seis meses trégua na guerra comercial",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/eua-e-china-acordam-prolongar-por-seis-meses-tregua-na-guerra-comercial"
+    },
+    {
+     "titulo": "Tréguas comerciais entre China e EUA levam Wall Street ao verde",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/treguas-comerciais-entre-china-e-eua-levam-wall-street-ao-verde"
+    }
+   ]
+  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 4,
-   "mais_recente": "2026-12-24T09:54+00:00",
+   "sem_categoria": 7,
+   "aceites": 3,
+   "mais_recente": "2026-12-24T11:00+00:00",
    "motivos": {
-    "secção do jornal": 3,
-    "outro país": 3
+    "outro país": 6,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "“2026 foi um annus horribilis para Donald Trump”. Veja “A Arte da Guerra”",
+     "motivo": "outro país: trump",
+     "link": "https://jornaleconomico.sapo.pt/noticias/2026-foi-um-annus-horribilis-para-donald-trump-veja-a-arte-da-guerra/"
+    },
+    {
+     "titulo": "Julius Baer destaca China como a sua “maior desilução” de investimento de 2026",
+     "motivo": "outro país: china",
+     "link": "https://jornaleconomico.sapo.pt/noticias/julius-baer-destaca-china-como-a-sua-maior-desilucao-de-investimento-de-2026/"
+    },
+    {
+     "titulo": "Encontro reúne seis escritores lusófonos e celebra Camilo Pessanha na Venezuela",
+     "motivo": "outro país: venezuela",
+     "link": "https://jornaleconomico.sapo.pt/noticias/encontro-reune-seis-escritores-lusofonos-e-celebra-camilo-pessanha-na-venezuela/"
+    },
     {
      "titulo": "Justiça da Coreia do Sul valida pagamento milionário em “divórcio do século”",
      "motivo": "secção do jornal: mundo",
@@ -201,31 +239,16 @@
      "titulo": "China ameaça retaliar se EUA avançarem com restrições à exportação de chips",
      "motivo": "outro país: eua",
      "link": "https://jornaleconomico.sapo.pt/noticias/china-ameaca-retaliar-se-eua-avancarem-com-restricoes-a-exportacao-de-chips/"
-    },
-    {
-     "titulo": "Juiz bloqueia decisão de Mamdani sobre entregas em Nova Iorque",
-     "motivo": "outro país: nova iorque",
-     "link": "https://jornaleconomico.sapo.pt/noticias/juiz-bloqueia-decisao-de-mamdani-sobre-entregas-em-nova-iorque/"
-    },
-    {
-     "titulo": "Taiwanesa EVA Air anuncia compra de 16 aviões Boeing por 6.322 milhões",
-     "motivo": "outro país: taiwanesa",
-     "link": "https://jornaleconomico.sapo.pt/noticias/taiwanesa-eva-air-anuncia-compra-de-16-avioes-boeing-por-6-322-milhoes/"
-    },
-    {
-     "titulo": "Austrália suspende acesso online a vários serviços por precaução contra ataques cibernéticos",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/australia-suspende-acesso-online-a-varios-servicos-por-precaucao-contra-ataques-ciberneticos/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 11,
+   "recebidas": 13,
    "antigas": 0,
    "sem_categoria": 4,
-   "aceites": 7,
-   "mais_recente": "2026-12-24T09:56+00:00",
+   "aceites": 9,
+   "mais_recente": "2026-12-24T10:21+00:00",
    "motivos": {
     "secção do jornal": 3,
     "sem palavras de nenhuma categoria": 1
@@ -256,18 +279,18 @@
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 676,
+   "antigas": 674,
    "sem_categoria": 0,
-   "aceites": 24,
-   "mais_recente": "2026-12-24T07:32+00:00"
+   "aceites": 26,
+   "mais_recente": "2026-12-24T10:52+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 631,
+   "antigas": 630,
    "sem_categoria": 16,
-   "aceites": 53,
-   "mais_recente": "2026-12-24T09:33+00:00",
+   "aceites": 54,
+   "mais_recente": "2026-12-24T10:50+00:00",
    "motivos": {
     "outro país": 13,
     "endereço": 3
@@ -304,44 +327,40 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 25,
-   "aceites": 25,
-   "mais_recente": "2026-12-24T09:56+00:00",
+   "sem_categoria": 27,
+   "aceites": 23,
+   "mais_recente": "2026-12-24T10:54+00:00",
    "motivos": {
     "outro país": 11,
-    "sem palavras de nenhuma categoria": 14
+    "sem palavras de nenhuma categoria": 16
    },
    "exemplos_fora": [
+    {
+     "titulo": "Primeiro dia de cessar-fogo na Ucrânia já deu um \"sinal positivo\"",
+     "motivo": "outro país: ucrania",
+     "link": "https://cnnportugal.iol.pt/videos/primeiro-dia-de-cessar-fogo-na-ucrania-ja-deu-um-sinal-positivo/6b2ce9100cf294b9345ef07e"
+    },
+    {
+     "titulo": "Caixa Geral de Depósitos garante que serviços digitais já estão disponíveis",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/caixa-geral-de-depositos/homebanking/caixa-geral-de-depositos-garante-que-servicos-digitais-ja-estao-disponiveis/20261224/6b2cf4460cf294b9345ef137"
+    },
+    {
+     "titulo": "Fidelidade contactada por grupo criminoso que diz ter dados de clientes",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/fidelidade/dados-de-clientes/fidelidade-contactada-por-grupo-criminoso-que-diz-ter-dados-de-clientes/20261224/6b2cf2840cf29f111c0f8014"
+    },
+    {
+     "titulo": "Norovírus está a espalhar-se nesta época festiva. Saiba como evitar o contágio e o que fazer se ficar doente",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/norovirus/sintomas-do-norovirus/norovirus-esta-a-espalhar-se-nesta-epoca-festiva-saiba-como-evitar-o-contagio-e-o-que-fazer-se-ficar-doente/20261224/6b2a3ec80cf2c0fc744ba97e"
+    },
     {
      "titulo": "Do possível ciberataque contra a Fidelidade ao início do cessar-fogo entre Rússia e Ucrânia: estas são \"as 5 notícias\" que vão marcar o dia",
      "motivo": "outro país: russia",
      "link": "https://cnnportugal.iol.pt/videos/do-possivel-ciberataque-contra-a-fidelidade-ao-inicio-do-cessar-fogo-entre-russia-e-ucrania-estas-sao-as-5-noticias-que-vao-marcar-o-dia/6b2ce7a60cf294b9345ef07d"
-    },
-    {
-     "titulo": "China ameaça retaliar com \"contramedidas firmes\" se EUA avançarem com restrições à exportação de chips",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/china/estados-unidos/china-ameaca-retaliar-com-contramedidas-firmes-se-eua-avancarem-com-restricoes-a-exportacao-de-chips/20261224/6b2ce6530cf294b9345ef07c"
-    },
-    {
-     "titulo": "Como evitar que o Natal dos mais novos seja apenas consumo. \"O significado da época também se constrói a partir do que vive em casa\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/natal/presentes-de-natal/como-evitar-que-o-natal-dos-mais-novos-seja-apenas-consumo-o-significado-da-epoca-tambem-se-constroi-a-partir-do-que-vive-em-casa/20261224/6b0968dc0cf2c0fc744b7d26"
-    },
-    {
-     "titulo": "Caixa Geral de Depósitos diz que app e homebanking vão estar \"brevemente disponíveis\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/cgd/caixa-geral-de-depositos/caixa-geral-de-depositos-diz-que-app-e-homebanking-vao-estar-brevemente-disponiveis/20261224/6b2cdec00cf294b9345ef073"
-    },
-    {
-     "titulo": "Viúva e filha do primo de José Sócrates despejadas de casa pela própria família",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/antonio-pinto-de-sousa/maria-lucia-barros-pinto-de-sousa/viuva-e-filha-do-primo-de-jose-socrates-despejadas-de-casa-pela-propria-familia/20261224/6b2cdbb20cf294b9345ef072"
     }
    ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
