@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T12:02+00:00",
+ "atualizado": "2026-12-24T15:01+00:00",
  "hoje": "2026-12-24",
  "dias": [
   "2026-11-24",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 19,
+  "https://www.dn.pt/feed": 22,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,22 +53,38 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-24T11:33+00:00",
+   "sem_categoria": 6,
+   "aceites": 4,
+   "mais_recente": "2026-12-24T14:04+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 2
+    "sem palavras de nenhuma categoria": 4,
+    "secção do jornal": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "“Trocar um abelharuco por uma trepadeira”: a natureza está nas novas notas do euro",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/24/azul/noticia/trocar-abelharuco-trepadeira-natureza-novas-notas-euro-2199305"
+    },
+    {
+     "titulo": "Ucrânia preocupa aliados ao ajudar rebeldes ligados à Al-Qaeda a combater russos",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.publico.pt/2026/12/24/mundo/noticia/ucrania-preocupa-aliados-ajudar-rebeldes-ligados-alqaeda-combater-russos-2199114"
+    },
+    {
+     "titulo": "Pierre Hermé, 50 anos de carreira: “A pastelaria existe para ser comida, não apenas para o Instagram”",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.publico.pt/2026/12/24/fugas/noticia/pierre-herme-50-anos-carreira-pastelaria-existe-comida-nao-apenas-instagram-2198698"
+    },
+    {
+     "titulo": "A minha avó já era sustentável antes de a palavra estar na moda",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/24/newsletter/azul"
+    },
     {
      "titulo": "Segurança alimentar no Natal: como evitar intoxicações com bacalhau, peru e outras sobras",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://www.publico.pt/2026/12/24/impar/noticia/seguranca-alimentar-natal-evitar-intoxicacoes-bacalhau-peru-sobras-2199374"
-    },
-    {
-     "titulo": "Canais digitais da Caixa regressam, alertas para fraudes continuam",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/24/economia/noticia/canais-digitais-caixa-regressam-alertas-fraudes-continuam-2199401"
     }
    ]
   },
@@ -76,15 +92,20 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 20,
-   "aceites": 30,
-   "mais_recente": "2026-12-24T11:25+00:00",
+   "sem_categoria": 19,
+   "aceites": 31,
+   "mais_recente": "2026-12-24T14:06+00:00",
    "motivos": {
-    "secção do jornal": 5,
-    "sem palavras de nenhuma categoria": 12,
-    "outro país": 3
+    "secção do jornal": 6,
+    "sem palavras de nenhuma categoria": 11,
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Rússia acusa Ucrânia de 346 violações do cessar-fogo e nega prolongamento da trégua",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://expresso.pt/guerra-ucrania/2026-12-24-russia-acusa-ucrania-de-346-violacoes-do-cessar-fogo-e-nega-prolongamento-da-tregua-a9a2426e"
+    },
     {
      "titulo": "Sérvia: movimento estudantil escolhe antigo governador do banco central para primeiro-ministro",
      "motivo": "secção do jornal: europa",
@@ -104,11 +125,6 @@
      "titulo": "França antecipa eleições presidenciais para 11 e 25 de abril",
      "motivo": "outro país: franca",
      "link": "https://expresso.pt/franca/2026-12-24-franca-antecipa-eleicoes-presidenciais-para-11-e-25-de-abril-668b5f80"
-    },
-    {
-     "titulo": "“À tarde é muito mais desafiante [fazer rádio]: o ouvinte já teve um dia stressante e não quer levar com duas pessoas demasiado felizes”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/irresistivel/2026-12-24-a-tarde-e-muito-mais-desafiante-fazer-radio-o-ouvinte-ja-teve-um-dia-stressante-e-nao-quer-levar-com-duas-pessoas-demasiado-felizes-1f5f5910"
     }
    ]
   },
@@ -118,7 +134,7 @@
    "antigas": 26,
    "sem_categoria": 0,
    "aceites": 24,
-   "mais_recente": "2026-12-23T22:33+00:00"
+   "mais_recente": "2026-12-24T13:21+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
@@ -126,7 +142,7 @@
    "antigas": 17,
    "sem_categoria": 1,
    "aceites": 32,
-   "mais_recente": "2026-12-24T10:26+00:00",
+   "mais_recente": "2026-12-24T14:19+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -141,59 +157,26 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 3,
+   "antigas": 8,
    "sem_categoria": 0,
-   "aceites": 47,
-   "mais_recente": "2026-12-24T10:26+00:00"
+   "aceites": 42,
+   "mais_recente": "2026-12-24T14:04+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 45,
-   "sem_categoria": 2,
+   "antigas": 46,
+   "sem_categoria": 1,
    "aceites": 3,
    "mais_recente": "2026-12-23T14:48+00:00",
    "motivos": {
-    "outro país": 2
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
      "titulo": "Espanha volta a dizer \"não\" à Eurovisão",
-     "motivo": "outro país: espanha",
-     "link": "https://www.rtp.pt/noticias/cultura/espanha-volta-a-dizer-nao-a-eurovisao_n1787462"
-    },
-    {
-     "titulo": "Mariza leva \"Amor\" a China, Brasil e Estados Unidos",
-     "motivo": "outro país: estados unidos",
-     "link": "https://www.rtp.pt/noticias/cultura/mariza-leva-amor-a-china-brasil-e-estados-unidos_v1787302"
-    }
-   ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-24T11:41+00:00",
-   "motivos": {
-    "outro país": 3
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Megaspeed vai ser acusada em Singapura no caso de desvio de 'chips' para a China",
-     "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/megaspeed-vai-ser-acusada-em-singapura-no-caso-de-desvio-de-chips-para-a-china"
-    },
-    {
-     "titulo": "EUA e China acordam prolongar por seis meses trégua na guerra comercial",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/eua-e-china-acordam-prolongar-por-seis-meses-tregua-na-guerra-comercial"
-    },
-    {
-     "titulo": "Tréguas comerciais entre China e EUA levam Wall Street ao verde",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/treguas-comerciais-entre-china-e-eua-levam-wall-street-ao-verde"
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.rtp.pt/noticias/mundo/espanha-volta-a-dizer-nao-a-eurovisao_n1787462"
     }
    ]
   },
@@ -201,72 +184,41 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-24T11:52+00:00",
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-12-24T14:59+00:00",
    "motivos": {
-    "outro país": 3,
     "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "“2026 foi um annus horribilis para Donald Trump”. Veja “A Arte da Guerra”",
-     "motivo": "outro país: trump",
-     "link": "https://jornaleconomico.sapo.pt/noticias/2026-foi-um-annus-horribilis-para-donald-trump-veja-a-arte-da-guerra/"
-    },
-    {
-     "titulo": "Julius Baer destaca China como a sua “maior desilução” de investimento de 2026",
-     "motivo": "outro país: china",
-     "link": "https://jornaleconomico.sapo.pt/noticias/julius-baer-destaca-china-como-a-sua-maior-desilucao-de-investimento-de-2026/"
-    },
-    {
-     "titulo": "Encontro reúne seis escritores lusófonos e celebra Camilo Pessanha na Venezuela",
-     "motivo": "outro país: venezuela",
-     "link": "https://jornaleconomico.sapo.pt/noticias/encontro-reune-seis-escritores-lusofonos-e-celebra-camilo-pessanha-na-venezuela/"
-    },
-    {
-     "titulo": "Justiça da Coreia do Sul valida pagamento milionário em “divórcio do século”",
+     "titulo": "Macron pede ao Irão que ponha fim às “ações hostis” contra a França",
      "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/justica-da-coreia-do-sul-valida-pagamento-milionario-em-divorcio-do-seculo/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/macron-pede-ao-irao-que-ponha-fim-as-acoes-hostis-contra-a-franca/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 19,
+   "recebidas": 22,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 14,
-   "mais_recente": "2026-12-24T11:41+00:00",
+   "sem_categoria": 2,
+   "aceites": 20,
+   "mais_recente": "2026-12-24T14:30+00:00",
    "motivos": {
-    "secção do jornal": 4,
-    "sem palavras de nenhuma categoria": 1
+    "secção Mundo, sem ligação a Portugal": 1,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Superlua. Veja imagens da mais brilhante lua cheia de 2026 ao redor do mundo",
+     "motivo": "secção Mundo, sem ligação a Portugal",
+     "link": "https://www.dn.pt/internacional/superlua-veja-imagens-da-mais-brilhante-lua-cheia-de-2026-ao-redor-do-mundo"
+    },
     {
      "titulo": "Zelensky propõe prolongar trégua até Natal ortodoxo, Rússia denuncia violações do cessar-fogo",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/zelensky-prope-prolongar-trgua-at-natal-ortodoxo-rssia-denuncia-violaes-do-cessar-fogo"
-    },
-    {
-     "titulo": "Japão: Parlamento aprova redução histórica de 31 lugares na Câmara Baixa",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/japo-parlamento-aprova-reduo-histrica-de-31-lugares-na-cmara-baixa"
-    },
-    {
-     "titulo": "Coreia do Sul. \"Divórcio do século\" termina com indemnização de 662 milhões de euros",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/coreia-do-sul-divrcio-do-sculo-termina-com-indemnizao-de-662-milhes-de-euros"
-    },
-    {
-     "titulo": "Do verão brasileiro ao inverno português: como muda a mesa de Natal",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://dnbrasil.dn.pt/do-vero-brasileiro-ao-inverno-portugus-como-muda-a-mesa-de-natal"
-    },
-    {
-     "titulo": "China e EUA acordam extensão da trégua nas tarifas aduaneiras até 10 de julho",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/china-e-eua-acordam-extenso-da-trgua-nas-tarifas-aduaneiras-at-10-de-julho"
     }
    ]
   },
@@ -276,17 +228,17 @@
    "antigas": 674,
    "sem_categoria": 0,
    "aceites": 26,
-   "mais_recente": "2026-12-24T10:52+00:00"
+   "mais_recente": "2026-12-24T14:51+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 631,
-   "sem_categoria": 16,
-   "aceites": 53,
-   "mais_recente": "2026-12-24T11:51+00:00",
+   "antigas": 635,
+   "sem_categoria": 14,
+   "aceites": 51,
+   "mais_recente": "2026-12-24T14:15+00:00",
    "motivos": {
-    "outro país": 13,
+    "outro país": 11,
     "endereço": 3
    },
    "exemplos_fora": [
@@ -321,40 +273,44 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 29,
-   "aceites": 21,
-   "mais_recente": "2026-12-24T11:28+00:00",
+   "sem_categoria": 33,
+   "aceites": 17,
+   "mais_recente": "2026-12-24T13:47+00:00",
    "motivos": {
-    "outro país": 12,
-    "sem palavras de nenhuma categoria": 17
+    "sem palavras de nenhuma categoria": 20,
+    "outro país": 13
    },
    "exemplos_fora": [
     {
-     "titulo": "Depois do Natal e do Ano Novo, \"dificilmente entraremos diretamente num processo de negociação\" na Ucrânia",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/depois-do-natal-e-do-ano-novo-dificilmente-entraremos-diretamente-num-processo-de-negociacao-na-ucrania/6b2ce9680cf22114c912c32f"
-    },
-    {
-     "titulo": "\"Amanhã a guerra regressa e regressará com a intensidade que tinha até agora\"",
+     "titulo": "Luís Neves reconhece que é normal \"beber mais um copito\" no Natal, mas apela à \"paz nas estradas\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/amanha-a-guerra-regressa-e-regressara-com-a-intensidade-que-tinha-ate-agora/6b2ce9670cf29f111c0f7f63"
+     "link": "https://cnnportugal.iol.pt/luis-neves/seguranca-rodoviaria/luis-neves-reconhece-que-e-normal-beber-mais-um-copito-no-natal-mas-apela-a-paz-nas-estradas/20261224/6b2d200e0cf22114c912c43d"
     },
     {
-     "titulo": "\"Não precisamos de reinventar a ceia de Natal\". Dicas para aproveitar e comer sem qualquer peso na consciência",
+     "titulo": "Ciberataque a plataforma externa do Credibom expõe informação de clientes",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/natal/mesa-de-natal/nao-precisamos-de-reinventar-a-ceia-de-natal-dicas-para-aproveitar-e-comer-sem-qualquer-peso-na-consciencia/20261224/6b2288830cf22114c912b4e4"
+     "link": "https://cnnportugal.iol.pt/credibom/ciberataque-credibom/ciberataque-a-plataforma-externa-do-credibom-expoe-informacao-de-clientes/20261224/6b2d1dfc0cf294b9345ef16f"
     },
     {
-     "titulo": "Primeiro dia de cessar-fogo na Ucrânia já deu um \"sinal positivo\"",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/primeiro-dia-de-cessar-fogo-na-ucrania-ja-deu-um-sinal-positivo/6b2ce9100cf294b9345ef07e"
-    },
-    {
-     "titulo": "Caixa Geral de Depósitos garante que serviços digitais já estão disponíveis",
+     "titulo": "\"Não há condições absolutamente nenhumas de estender este cessar-fogo\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/caixa-geral-de-depositos/homebanking/caixa-geral-de-depositos-garante-que-servicos-digitais-ja-estao-disponiveis/20261224/6b2cf4460cf294b9345ef137"
+     "link": "https://cnnportugal.iol.pt/videos/nao-ha-condicoes-absolutamente-nenhumas-de-estender-este-cessar-fogo/6b2d031c0cf29f111c0f8028"
+    },
+    {
+     "titulo": "Bruno Andrade: \"Everton ofereceu entre 20 a 25 milhões por Luis Suárez\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/bruno-andrade-everton-ofereceu-entre-20-a-25-milhoes-por-luis-suarez/6b2d15d10cf294b9345ef15c"
+    },
+    {
+     "titulo": "\"Se foi uma máquina interna de um colaborador dentro da Fidelidade, houve um ransomware e eles não sabem, temos um problema grave\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/se-foi-uma-maquina-interna-de-um-colaborador-dentro-da-fidelidade-houve-um-ransomware-e-eles-nao-sabem-temos-um-problema-grave/6b2d006b0cf29f111c0f8023"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
