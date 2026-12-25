@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-24T22:01+00:00",
- "hoje": "2026-12-24",
+ "atualizado": "2026-12-25T09:01+00:00",
+ "hoje": "2026-12-25",
  "dias": [
-  "2026-11-24",
   "2026-11-25",
   "2026-11-26",
   "2026-11-27",
@@ -32,7 +31,8 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-25"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 8,
+  "https://www.dn.pt/feed": 0,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,17 +53,22 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 9,
-   "mais_recente": "2026-12-24T21:22+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-25T08:30+00:00",
    "motivos": {
-    "outro país": 1
+    "secção do jornal": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Após ciberataques a frigoríficos, Macron exige ao Irão o fim das “acções hostis”",
-     "motivo": "outro país: irao",
-     "link": "https://www.publico.pt/2026/12/24/mundo/noticia/apos-ciberataques-frigorificos-macron-exige-irao-fim-accoes-hostis-2199412"
+     "titulo": "Saiba onde passar o réveillon com direito à ceia e brinde na virada",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.publico.pt/2026/12/25/publico-brasil/noticia/saiba-onde-passar-reveillon-direito-ceia-brinde-virada-2199072"
+    },
+    {
+     "titulo": "Porque comemos o que comemos no Natal?",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/25/fugas/podcast/comemos-comemos-natal-2199398"
     }
    ]
   },
@@ -71,15 +76,30 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 18,
-   "aceites": 32,
-   "mais_recente": "2026-12-24T21:31+00:00",
+   "sem_categoria": 20,
+   "aceites": 30,
+   "mais_recente": "2026-12-25T08:07+00:00",
    "motivos": {
+    "sem palavras de nenhuma categoria": 9,
     "secção do jornal": 9,
-    "outro país": 2,
-    "sem palavras de nenhuma categoria": 7
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Rui Tavares: “A Arrifana tem duas grandes famílias: Marcelino e Tavares. Eu sou das duas, feitas as contas só 25 pessoas não são minhas prim",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/a-minha-avo-portuguesa/2026-12-25-a-arrifana-tem-duas-grandes-familias-marcelino-e-tavares.-eu-sou-das-duas-feitas-as-contas-so-25-pessoas-nao-sao-minhas-primas-na-aldeia-084064b2"
+    },
+    {
+     "titulo": "Michael Schwartz: “I always had this philosophy as a chef that the food is not the most important part of the experience”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/the-heart-and-hustle-of-portugal/2026-12-25-michael-schwartz-i-always-had-this-philosophy-as-a-chef-that-the-food-is-not-the-most-important-part-of-the-experience-230ad04c"
+    },
+    {
+     "titulo": "O jet set mundial tem casa num hiperexclusivo clube da Comporta. 1º lugar no pódio dos mais ouvidos de 2026",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/expresso-da-manha/2026-12-25-o-jet-set-mundial-tem-casa-num-hiperexclusivo-clube-da-comporta.-1-lugar-no-podio-dos-mais-ouvidos-de-2026-b8ac79f9"
+    },
     {
      "titulo": "Inimigo Público: Pai Natal avisa que pode chegar só no dia 26 devido ao caos nos aeroportos",
      "motivo": "secção do jornal: inimigo publico",
@@ -89,21 +109,6 @@
      "titulo": "Tribunal neerlandês proíbe venda de óculos inteligentes da Meta por riscos para a privacidade",
      "motivo": "outro país: neerlandes",
      "link": "https://expresso.pt/privacidade-dados/2026-12-24-tribunal-neerlandes-proibe-venda-de-oculos-inteligentes-da-meta-por-riscos-para-a-privacidade-30ba5a55"
-    },
-    {
-     "titulo": "Putin garante que trégua de Natal está a ser respeitada, apesar das acusações mútuas de violações",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://expresso.pt/guerra-ucrania/2026-12-24-putin-garante-que-tregua-de-natal-esta-a-ser-respeitada-apesar-das-acusacoes-mutuas-de-violacoes-ef580ce3"
-    },
-    {
-     "titulo": "Grupo criminoso ameaça divulgar dados de clientes da Fidelidade",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/ciberseguranca/2026-12-24-grupo-criminoso-ameaca-divulgar-dados-de-clientes-da-fidelidade-8e821251"
-    },
-    {
-     "titulo": "Inimigo Público: Pai Natal vai usar capacete para se proteger das bastonadas da PSP",
-     "motivo": "secção do jornal: inimigo publico",
-     "link": "https://expresso.pt/inimigo-publico/2026-12-24-inimigo-publico-pai-natal-vai-usar-capacete-para-se-proteger-das-bastonadas-da-psp-ee01cbf5"
     }
    ]
   },
@@ -118,35 +123,35 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 26,
+   "antigas": 27,
    "sem_categoria": 1,
-   "aceites": 23,
-   "mais_recente": "2026-12-24T14:19+00:00",
+   "aceites": 22,
+   "mais_recente": "2026-12-24T22:04+00:00",
    "motivos": {
     "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "MNE chinês pede à UE que reforce cooperação e evite ver a China como adversário",
-     "motivo": "outro país: china",
-     "link": "https://www.rtp.pt/noticias/economia/mne-chines-pede-a-ue-que-reforce-cooperacao-e-evite-ver-a-china-como-adversario_n1787384"
+     "titulo": "Trump não vai vetar lei que restringe exportações de semicondutores",
+     "motivo": "outro país: trump",
+     "link": "https://www.rtp.pt/noticias/economia/trump-nao-vai-vetar-lei-que-restringe-exportacoes-de-semicondutores_n1787663"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 5,
+   "antigas": 8,
    "sem_categoria": 0,
-   "aceites": 45,
-   "mais_recente": "2026-12-24T20:36+00:00"
+   "aceites": 42,
+   "mais_recente": "2026-12-25T08:49+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 47,
+   "antigas": 48,
    "sem_categoria": 1,
-   "aceites": 2,
+   "aceites": 1,
    "mais_recente": "2026-12-23T14:48+00:00",
    "motivos": {
     "secção do jornal": 1
@@ -155,30 +160,7 @@
     {
      "titulo": "Espanha volta a dizer \"não\" à Eurovisão",
      "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/espanha-volta-a-dizer-nao-a-eurovisao_n1787462"
-    }
-   ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 18,
-   "mais_recente": "2026-12-24T19:00+00:00",
-   "motivos": {
-    "outro país": 2
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Wall Street soma ganhos com apoio das \"Sete Magníficas\" após trégua comercial entre Pequim e Washington",
-     "motivo": "outro país: washington",
-     "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-soma-ganhos-com-apoio-das-sete-magnificas-apos-tregua-comercial-entre-pequim-e-washington"
-    },
-    {
-     "titulo": "Macron pede ao Irão que ponha fim às \"ações hostis\" contra a França",
-     "motivo": "outro país: irao",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/macron-pede-ao-irao-que-ponha-fim-as-acoes-hostis-contra-a-franca"
+     "link": "https://www.rtp.pt/noticias/cultura/espanha-volta-a-dizer-nao-a-eurovisao_n1787462"
     }
    ]
   },
@@ -218,52 +200,42 @@
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 8,
+   "recebidas": 0,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 5,
-   "mais_recente": "2026-12-24T21:42+00:00",
-   "motivos": {
-    "secção do jornal": 3
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Rei Felipe VI alerta para clima de confronto em Espanha",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/rei-felipe-vi-alerta-para-clima-de-confronto-em-espanha"
-    },
-    {
-     "titulo": "Trump diz que decide nas “próximas semanas” eventual intervenção militar em Cuba",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/trump-diz-que-decide-nas-prximas-semanas-eventual-interveno-militar-em-cuba"
-    },
-    {
-     "titulo": "Duplo sismo na Venezuela: estudo aponta para quase 35 mil mortos, mais de 5 vezes acima dos números oficiais",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/duplo-sismo-na-venezuela-estudo-aponta-para-quase-35-mil-mortos-mais-de-5-vezes-acima-dos-nmeros-oficiais"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 0,
+   "mais_recente": null
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 678,
+   "antigas": 681,
    "sem_categoria": 0,
-   "aceites": 22,
+   "aceites": 19,
    "mais_recente": "2026-12-24T15:31+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 650,
-   "sem_categoria": 11,
-   "aceites": 39,
-   "mais_recente": "2026-12-24T16:04+00:00",
+   "antigas": 652,
+   "sem_categoria": 12,
+   "aceites": 36,
+   "mais_recente": "2026-12-25T08:13+00:00",
    "motivos": {
-    "outro país": 9,
+    "outro país": 10,
     "endereço": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Bolsa de Tóquio fecha com Nikkei a perder 0,61%",
+     "motivo": "outro país: toquio",
+     "link": "https://www.noticiasaominuto.com/economia/3104938/bolsa-de-toquio-fecha-com-nikkei-a-perder-0-61#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Taxa de desemprego no Japão atinge 2,5% em novembro",
+     "motivo": "outro país: japao",
+     "link": "https://www.noticiasaominuto.com/economia/3104911/taxa-de-desemprego-no-japao-atinge-2-5-em-novembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Itália. Salários poderão ser proibidos em contas conjuntas em 2027",
      "motivo": "outro país: italia",
@@ -278,16 +250,6 @@
      "titulo": "Taiwanesa EVA Air anuncia compra de 16 aviões Boeing por 6.322 milhões",
      "motivo": "outro país: taiwanesa",
      "link": "https://www.noticiasaominuto.com/economia/3104670/taiwanesa-eva-air-anuncia-compra-de-16-avioes-boeing-por-6322-milhoes-de-euros#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Bolsa de Tóquio abre com Nikkei a subir 0,48%",
-     "motivo": "outro país: toquio",
-     "link": "https://www.noticiasaominuto.com/economia/3104652/bolsa-de-toquio-abre-com-nikkei-a-subir-0-48#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Acionistas da SAD do Vitória de Guimarães aprovam aumento de capital",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.noticiasaominuto.com/desporto/3104623/acionistas-da-sad-do-vitoria-de-guimaraes-aprovam-aumento-de-capital-para-8-3-me#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -297,38 +259,42 @@
    "antigas": 0,
    "sem_categoria": 34,
    "aceites": 16,
-   "mais_recente": "2026-12-24T21:53+00:00",
+   "mais_recente": "2026-12-25T08:56+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 22,
-    "outro país": 12
+    "outro país": 15,
+    "sem palavras de nenhuma categoria": 19
    },
    "exemplos_fora": [
     {
-     "titulo": "Eurodreams: esta é a chave desta quinta-feira",
+     "titulo": "China cancela segunda ronda de antestreias de \"Dune: Part Three\". E esta peça de roupa é a responsável",
+     "motivo": "outro país: china",
+     "link": "https://cnnportugal.iol.pt/dune-part-three/antestreias-na-china/china-cancela-segunda-ronda-de-antestreias-de-dune-part-three-e-esta-peca-de-roupa-e-a-responsavel/20261225/6b2e2b4c0cf294b9345ef21f"
+    },
+    {
+     "titulo": "Quantos presentes são demasiados? \"É possível acolher o entusiasmo por um brinquedo e estabelecer limites\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/eurodreams/eurodreams-hoje/eurodreams-esta-e-a-chave-desta-quinta-feira/20261224/6b2d94290cf22114c912c4e7"
+     "link": "https://cnnportugal.iol.pt/natal/presentes-de-natal/quantos-presentes-sao-demasiados-e-possivel-acolher-o-entusiasmo-por-um-brinquedo-e-estabelecer-limites/20261225/6b0968610cf29f111c0f4e5e"
     },
     {
-     "titulo": "Trump não vai vetar lei que restringe exportações de semicondutores",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/trump/semicondutores/trump-nao-vai-vetar-lei-que-restringe-exportacoes-de-semicondutores/20261224/6b2d8eae0cf29f111c0f8101"
+     "titulo": "\"Que a paz do Natal se difunda hoje em todo o mundo\": as palavras do Papa Leão XIV na missa do galo",
+     "motivo": "outro país: papa",
+     "link": "https://cnnportugal.iol.pt/papa-leao-xiv/missa-do-galo/que-a-paz-do-natal-se-difunda-hoje-em-todo-o-mundo-as-palavras-do-papa-leao-xiv-na-missa-do-galo/20261224/6b2d9dfa0cf29f111c0f8107"
     },
     {
-     "titulo": "Donald Trump decidirá \"nas próximas semanas\" se irá intervir militarmente em Cuba",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/estados-unidos/estados-unidos-cuba/donald-trump-decidira-nas-proximas-semanas-se-ira-intervir-militarmente-em-cuba/20261224/6b2d7ee20cf294b9345ef208"
+     "titulo": "Rei Felipe VI alerta para clima de confronto em Espanha e pede serenidade",
+     "motivo": "outro país: espanha",
+     "link": "https://cnnportugal.iol.pt/rei-de-espanha/rei-felipe-vi/rei-felipe-vi-alerta-para-clima-de-confronto-em-espanha-e-pede-serenidade/20261224/6b2d98550cf294b9345ef20d"
     },
     {
-     "titulo": "Putin \"é o grande promotor deste conflito, é ele que quer continuar, apesar de tentar criar a aparência de que depende somente da Ucrânia\"",
-     "motivo": "outro país: putin",
-     "link": "https://cnnportugal.iol.pt/videos/putin-e-o-grande-promotor-deste-conflito-e-ele-que-quer-continuar-apesar-de-tentar-criar-a-aparencia-de-que-depende-somente-da-ucrania/6b2d6a630cf2c0fc744bafbf"
-    },
-    {
-     "titulo": "\"Era impossível combater fuga do Vale de Judeus com os poucos guardar prisionais que tínhamos na cadeia\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/era-impossivel-combater-fuga-do-vale-de-judeus-com-os-poucos-guardar-prisionais-que-tinhamos-na-cadeia/6b2d762c0cf22114c912c4cd"
+     "titulo": "Macau para lá das luzes: património, rivalidades e espaços escondidos",
+     "motivo": "outro país: macau",
+     "link": "https://cnnportugal.iol.pt/cnn-travel/macau/macau-para-la-das-luzes-patrimonio-rivalidades-e-espacos-escondidos/20261224/6b2926f20cf294b9345eea9c"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
