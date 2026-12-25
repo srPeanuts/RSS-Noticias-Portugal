@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T15:01+00:00",
+ "atualizado": "2026-12-25T18:01+00:00",
  "hoje": "2026-12-25",
  "dias": [
   "2026-11-25",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 14,
+  "https://www.dn.pt/feed": 9,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,23 +53,34 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-25T14:17+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-25T17:35+00:00",
    "motivos": {
-    "outro país": 1,
-    "secção do jornal": 1
+    "outro país": 2,
+    "sem palavras de nenhuma categoria": 1,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Presidente finlandês diz que objecto abatido na quarta-feira será míssil de cruzeiro russo, NATO condena incidente",
-     "motivo": "outro país: russo",
-     "link": "https://www.publico.pt/2026/12/25/mundo/noticia/presidente-finlandes-objecto-abatido-quartafeira-sera-missil-cruzeiro-russo-nato-condena-incidente-2199445"
+     "titulo": "Tribunal holandês manda Meta suspender venda de óculos inteligentes por ameaça à privacidade",
+     "motivo": "outro país: holandes",
+     "link": "https://www.publico.pt/2026/12/25/enter/noticia/tribunal-holandes-manda-meta-suspender-venda-oculos-inteligentes-ameaca-privacidade-2199452"
     },
     {
-     "titulo": "Dois marinheiros desaparecidos em ataque contra petroleiro perto de Omã",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://www.publico.pt/2026/12/25/mundo/noticia/dois-marinheiros-desaparecidos-ataque-petroleiro-perto-oma-2199442"
+     "titulo": "Em 1971, com 11 anos, ela deu uma lição sobre igualdade de género; hoje, é advogada",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/25/impar/noticia/1971-11-anos-deu-licao-igualdade-genero-hoje-advogada-2199010"
+    },
+    {
+     "titulo": "A autonomia do desporto e a neutralidade política",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/25/desporto/opiniao/autonomia-desporto-neutralidade-politica-2199450"
+    },
+    {
+     "titulo": "Tropas de Bukele estão no Haiti há dois meses e há milhares de civis “encurralados”",
+     "motivo": "outro país: haiti",
+     "link": "https://www.publico.pt/2026/12/25/mundo/noticia/tropas-bukele-estao-haiti-ha-dois-meses-ha-milhares-civis-encurralados-2199409"
     }
    ]
   },
@@ -79,13 +90,18 @@
    "antigas": 0,
    "sem_categoria": 21,
    "aceites": 29,
-   "mais_recente": "2026-12-25T14:00+00:00",
+   "mais_recente": "2026-12-25T17:00+00:00",
    "motivos": {
     "sem palavras de nenhuma categoria": 8,
     "secção do jornal": 9,
     "outro país": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Os melhores álbuns de 2026: a pop em esteroides de Slayyyter, a “Wor$t Girl in America”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/musica/discos/2026-12-25-os-melhores-albuns-de-2026-a-pop-em-esteroides-de-slayyyter-a-wort-girl-in-america-6100c04b"
+    },
     {
      "titulo": "Dito em 2026: “Foi o meu último dia de menina e o primeiro em que fui mulher. Ninguém sabia que a minha filha estava naquele vestidinho”",
      "motivo": "sem palavras de nenhuma categoria",
@@ -105,28 +121,23 @@
      "titulo": "O vídeo (muito) sugestivo de François Hollande: é o regresso ao futuro do ex-Presidente de França?",
      "motivo": "outro país: franca",
      "link": "https://expresso.pt/franca/2026-12-25-o-video--muito--sugestivo-de-francois-hollande-e-o-regresso-ao-futuro-do-ex-presidente-de-franca--b9fb3904"
-    },
-    {
-     "titulo": "Sérvia realiza eleições presidenciais com candidato da Lista dos Estudantes como favorito",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-25-servia-realiza-eleicoes-presidenciais-com-candidato-da-lista-dos-estudantes-como-favorito-7018efae"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 31,
+   "antigas": 39,
    "sem_categoria": 0,
-   "aceites": 19,
+   "aceites": 11,
    "mais_recente": "2026-12-25T13:42+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 31,
+   "antigas": 34,
    "sem_categoria": 1,
-   "aceites": 18,
+   "aceites": 15,
    "mais_recente": "2026-12-25T13:22+00:00",
    "motivos": {
     "outro país": 1
@@ -142,10 +153,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 5,
+   "antigas": 7,
    "sem_categoria": 0,
-   "aceites": 45,
-   "mais_recente": "2026-12-25T14:35+00:00"
+   "aceites": 43,
+   "mais_recente": "2026-12-25T16:46+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -161,12 +172,17 @@
    "antigas": 0,
    "sem_categoria": 5,
    "aceites": 15,
-   "mais_recente": "2026-12-25T13:18+00:00",
+   "mais_recente": "2026-12-25T16:31+00:00",
    "motivos": {
-    "outro país": 4,
-    "secção do jornal": 1
+    "secção do jornal": 2,
+    "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Revista do Ano 2026",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/revista-do-ano-2026"
+    },
     {
      "titulo": "Governo do Japão dá luz verde a orçamento com gastos recorde em defesa",
      "motivo": "outro país: japao",
@@ -186,11 +202,6 @@
      "titulo": "Wall Street soma ganhos com apoio das \"Sete Magníficas\" após trégua comercial entre Pequim e Washington",
      "motivo": "outro país: washington",
      "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-soma-ganhos-com-apoio-das-sete-magnificas-apos-tregua-comercial-entre-pequim-e-washington"
-    },
-    {
-     "titulo": "Macron pede ao Irão que ponha fim às \"ações hostis\" contra a França",
-     "motivo": "outro país: irao",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/macron-pede-ao-irao-que-ponha-fim-as-acoes-hostis-contra-a-franca"
     }
    ]
   },
@@ -198,14 +209,29 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-25T14:41+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-25T17:17+00:00",
    "motivos": {
-    "secção do jornal": 2,
+    "secção do jornal": 4,
     "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Ikea junta-se à onda de ciberataques que atinge empresas em Espanha",
+     "motivo": "secção do jornal: europa",
+     "link": "https://jornaleconomico.sapo.pt/noticias/ikea-junta-se-a-onda-de-ciberataques-que-atinge-empresas-em-espanha/"
+    },
+    {
+     "titulo": "China quer realizar oito novas missões espaciais em 2027 e explorar polo sul da Lua",
+     "motivo": "outro país: china",
+     "link": "https://jornaleconomico.sapo.pt/noticias/china-quer-realizar-oito-novas-missoes-espaciais-em-2027-e-explorar-polo-sul-da-lua/"
+    },
+    {
+     "titulo": "O que alimentou as tempestades e o calor extraordinários de 2026? O El Niño é apenas parte da resposta",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/o-que-alimentou-as-tempestades-e-o-calor-extraordinarios-de-2026-o-el-nino-e-apenas-parte-da-resposta/"
+    },
     {
      "titulo": "Bruxelas e Berlim condenam violação do espaço finlandês por “provável” míssel de cruzeiro russo",
      "motivo": "secção do jornal: mundo",
@@ -215,64 +241,64 @@
      "titulo": "Papa Leão XIV deseja que a “paz do Natal” se espalhe por todo o mundo",
      "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/papa-leao-xiv-deseja-que-a-paz-do-natal-se-espalhe-por-todo-o-mundo/"
-    },
-    {
-     "titulo": "Perfume brasileiro é o mais vendido do mundo",
-     "motivo": "outro país: brasileiro",
-     "link": "https://jornaleconomico.sapo.pt/noticias/perfume-brasileiro-e-o-mais-vendido-do-mundo/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 14,
+   "recebidas": 9,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 10,
-   "mais_recente": "2026-12-25T14:46+00:00",
+   "sem_categoria": 5,
+   "aceites": 4,
+   "mais_recente": "2026-12-25T17:36+00:00",
    "motivos": {
-    "secção do jornal": 4
+    "secção do jornal": 5
    },
    "exemplos_fora": [
+    {
+     "titulo": "Eisenkot reúne-se com Netanyahu e promete retomar a tradição dos encontros regulares com a oposição",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/eisenkot-rene-se-com-netanyahu-e-promete-retomar-a-tradio-dos-encontros-regulares-com-a-oposio"
+    },
+    {
+     "titulo": "Morreu, aos 28 anos, o velocista olímpico sul-africano Clarence Munyai",
+     "motivo": "secção do jornal: desporto",
+     "link": "https://www.dn.pt/modalidades/morreu-aos-28-anos-o-velocista-olmpico-sul-africano-clarence-munyai"
+    },
+    {
+     "titulo": "Rei Carlos III pede que não se deixe a IA ofuscar humanidade",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/rei-carlos-iii-pede-que-no-se-deixe-a-ia-ofuscar-humanidade"
+    },
+    {
+     "titulo": "Pelo menos 19 mortos e 12 feridos em falsa entrega gratuita de arroz na Nigéria",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/pelo-menos-19-mortos-e-12-feridos-em-falsa-entrega-gratuita-de-arroz-na-nigria"
+    },
     {
      "titulo": "Governo da AfD na Saxónia-Anhalt nomeia condenado por agressão para chefe de gabinete da Justiça",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/governo-da-afd-na-saxnia-anhalt-nomeia-condenado-por-agresso-para-chefe-de-gabinete-da-justia"
-    },
-    {
-     "titulo": "66 mortos e mais de 1200 casas destruídas na época de chuvas em Moçambique",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/66-mortos-e-mais-de-1200-casas-destrudas-na-poca-de-chuvas-em-moambique"
-    },
-    {
-     "titulo": "Finlândia identifica míssil de cruzeiro russo no abate sobre o centro do país e descarta \"ato deliberado\"",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/finlndia-identifica-mssil-de-cruzeiro-russo-no-abate-sobre-o-centro-do-pas-e-descarta-ato-deliberado"
-    },
-    {
-     "titulo": "Trindade e Tobago corta relações com Cuba após mais de 50 anos e Havana acusa \"submissão total\" aos EUA",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/trindade-e-tobago-corta-relaes-com-cuba-aps-mais-de-50-anos-e-havana-acusa-submisso-total-aos-eua"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 682,
+   "antigas": 689,
    "sem_categoria": 0,
-   "aceites": 18,
+   "aceites": 11,
    "mais_recente": "2026-12-24T15:31+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 662,
-   "sem_categoria": 10,
-   "aceites": 28,
-   "mais_recente": "2026-12-25T12:10+00:00",
+   "antigas": 665,
+   "sem_categoria": 9,
+   "aceites": 26,
+   "mais_recente": "2026-12-25T16:04+00:00",
    "motivos": {
-    "outro país": 8,
+    "outro país": 7,
     "endereço": 2
    },
    "exemplos_fora": [
@@ -307,38 +333,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 34,
-   "aceites": 16,
-   "mais_recente": "2026-12-25T12:47+00:00",
+   "sem_categoria": 37,
+   "aceites": 13,
+   "mais_recente": "2026-12-25T17:29+00:00",
    "motivos": {
-    "outro país": 17,
-    "sem palavras de nenhuma categoria": 17
+    "sem palavras de nenhuma categoria": 21,
+    "outro país": 16
    },
    "exemplos_fora": [
     {
-     "titulo": "Papa foi ao \"âmago do problema\" da IA e exigiu um \"despertar da consciência\"",
-     "motivo": "outro país: papa",
-     "link": "https://cnnportugal.iol.pt/videos/papa-foi-ao-amago-do-problema-da-ia-e-exigiu-um-despertar-da-consciencia/6b2e54d50cf294b9345ef239"
-    },
-    {
-     "titulo": "Finlândia diz que objeto abatido no seu espaço aéreo era \"muito provavelmente\" um míssil russo equipado com explosivos",
-     "motivo": "outro país: russo",
-     "link": "https://cnnportugal.iol.pt/finlandia/espaco-aereo-finlandes/finlandia-diz-que-objeto-voador-abatido-na-quarta-feira-era-muito-provavelmente-um-missil-russo-equipado-com-explosivos/20261225/6b2e5dc40cf29f111c0f813e"
-    },
-    {
-     "titulo": "Será que a IA pode melhorar o sabor da cerveja sem álcool?",
+     "titulo": "Esta cidade siciliana vai multar visitantes que tirarem selfies junto aos túmulos de chefes da Máfia",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/cerveja-sem-alcool/inteligencia-artificial/sera-que-a-ia-pode-melhorar-o-sabor-da-cerveja-sem-alcool/20261225/6b1bf1070cf29f111c0f6888"
+     "link": "https://cnnportugal.iol.pt/corleone/sicilia/esta-cidade-siciliana-vai-multar-visitantes-que-tirarem-selfies-junto-aos-tumulos-de-chefes-da-mafia/20261225/6b28521d0cf294b9345ee8e7"
     },
     {
-     "titulo": "Algarvios não falham tradição: está dado o tradicional mergulho de Natal",
+     "titulo": "\"À medida que o brilho da tecnologia resplandece, não se deve permitir que ele ofusque a luz da humanidade\": o apelo do rei Carlos III este ",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/algarvios-nao-falham-tradicao-esta-dado-o-tradicional-mergulho-de-natal/6b2e4dde0cf22114c912c514"
+     "link": "https://cnnportugal.iol.pt/carlos-iii/rei-carlos-iii/a-medida-que-o-brilho-da-tecnologia-resplandece-nao-se-deve-permitir-que-ele-ofusque-a-luz-da-humanidade-o-apelo-do-rei-carlos-iii-este-natal/20261225/6b2e9a570cf294b9345ef268"
     },
     {
-     "titulo": "Esta nação insular do Ártico é agora um destino muito procurado pelos turistas chineses",
-     "motivo": "outro país: chineses",
-     "link": "https://cnnportugal.iol.pt/geral/20261225/esta-nacao-insular-do-artico-e-agora-um-destino-muito-procurado-pelos-turistas-chineses/20261225/6b2922450cf2c0fc744ba812"
+     "titulo": "Trump está a contribuir para o fim da guerra \"da forma que nós não gostaríamos, ajundando Putin a saturar a Ucrânia\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/trump-esta-a-contribuir-para-o-fim-da-guerra-da-forma-que-nos-nao-gostariamos-ajundando-putin-a-saturar-a-ucrania/6b2e8d090cf294b9345ef25c"
+    },
+    {
+     "titulo": "Balanço do ano. Megainvestimento na Defesa começou a ganhar forma com novos caças no horizonte",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/defesa/defesa-portugal/balanco-do-ano-megainvestimento-na-defesa-comecou-a-ganhar-forma-com-novos-cacas-no-horizonte/20261225/6b16777f0cf29f111c0f5fec"
+    },
+    {
+     "titulo": "Mensagem de Leão XIV trouxe uma \"novidade em relação a outros papas\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/mensagem-de-leao-xiv-trouxe-uma-novidade-em-relacao-a-outros-papas/6b2e891a0cf2c0fc744bb03f"
     }
    ]
   }
