@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T11:01+00:00",
+ "atualizado": "2026-12-25T12:02+00:00",
  "hoje": "2026-12-25",
  "dias": [
   "2026-11-25",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 1,
+  "https://www.dn.pt/feed": 2,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,14 +53,25 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-25T10:30+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-25T11:34+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "sem palavras de nenhuma categoria": 1
+    "outro país": 1,
+    "sem palavras de nenhuma categoria": 2,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Governo do Japão dá luz verde a orçamento com gastos recorde em defesa",
+     "motivo": "outro país: japao",
+     "link": "https://www.publico.pt/2026/12/25/mundo/noticia/governo-japao-luz-verde-orcamento-gastos-recorde-defesa-2199433"
+    },
+    {
+     "titulo": "O jogo em que cumprir as regras de trânsito é que é fixe",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/25/p3/noticia/jogo-cumprir-regras-transito-fixe-2199312"
+    },
     {
      "titulo": "“Muito esforço para acabar em segundos”: a fábrica que Kristin destruiu pouco depois de abrir",
      "motivo": "secção do jornal: video",
@@ -70,11 +81,6 @@
      "titulo": "Um Parque Encantado, novo circo e Cinderela no sapatinho: sete passeios em família",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://www.publico.pt/2026/12/25/impar/noticia/parque-encantado-novo-circo-cinderela-sapatinho-sete-passeios-familia-2199318"
-    },
-    {
-     "titulo": "Saiba onde passar o réveillon com direito à ceia e brinde na virada",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.publico.pt/2026/12/25/publico-brasil/noticia/saiba-onde-passar-reveillon-direito-ceia-brinde-virada-2199072"
     }
    ]
   },
@@ -129,9 +135,9 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 29,
+   "antigas": 31,
    "sem_categoria": 1,
-   "aceites": 20,
+   "aceites": 18,
    "mais_recente": "2026-12-24T22:04+00:00",
    "motivos": {
     "outro país": 1
@@ -147,9 +153,9 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 8,
+   "antigas": 9,
    "sem_categoria": 0,
-   "aceites": 42,
+   "aceites": 41,
    "mais_recente": "2026-12-25T09:50+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
@@ -174,13 +180,24 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-25T10:53+00:00",
+   "sem_categoria": 5,
+   "aceites": 15,
+   "mais_recente": "2026-12-25T11:31+00:00",
    "motivos": {
-    "outro país": 3
+    "outro país": 4,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Governo do Japão dá luz verde a orçamento com gastos recorde em defesa",
+     "motivo": "outro país: japao",
+     "link": "https://www.jornaldenegocios.pt/economia/defesa/detalhe/governo-do-japao-da-luz-verde-a-orcamento-com-gastos-recorde-em-defesa"
+    },
+    {
+     "titulo": "Papa Leão XIV reza pela \"paz no Natal\"",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/papa-leao-xiv-reza-pela-paz-no-natal"
+    },
     {
      "titulo": "Irão ameaça paralisar produção regional de petróleo e gás se for novamente atacado",
      "motivo": "outro país: irao",
@@ -202,11 +219,11 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-25T10:50+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-25T11:10+00:00",
    "motivos": {
-    "secção do jornal": 2,
+    "secção do jornal": 1,
     "outro país": 2
    },
    "exemplos_fora": [
@@ -224,21 +241,16 @@
      "titulo": "Putin diz que trégua de Natal está a ser respeitada, nega ter recebido pedido para a estender e reitera condições para “paz eterna” com Ucrâ",
      "motivo": "outro país: putin",
      "link": "https://jornaleconomico.sapo.pt/noticias/putin-diz-que-tregua-de-natal-esta-a-ser-respeitada-nega-ter-recebido-pedido-para-a-estender-e-reitera-condicoes-para-paz-eterna-com-a-ucrania/"
-    },
-    {
-     "titulo": "Democratas afirmam que se vão opor a qualquer ação militar dos EUA em Cuba",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/democratas-afirmam-que-se-vao-opor-a-qualquer-acao-militar-dos-eua-em-cuba/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 1,
+   "recebidas": 2,
    "antigas": 0,
    "sem_categoria": 1,
-   "aceites": 0,
-   "mais_recente": "2026-12-25T09:00+00:00",
+   "aceites": 1,
+   "mais_recente": "2026-12-25T10:53+00:00",
    "motivos": {
     "sem palavras de nenhuma categoria": 1
    },
@@ -253,17 +265,17 @@
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 681,
+   "antigas": 682,
    "sem_categoria": 0,
-   "aceites": 19,
+   "aceites": 18,
    "mais_recente": "2026-12-24T15:31+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 655,
+   "antigas": 659,
    "sem_categoria": 12,
-   "aceites": 33,
+   "aceites": 29,
    "mais_recente": "2026-12-25T08:13+00:00",
    "motivos": {
     "outro país": 10,
@@ -303,12 +315,27 @@
    "antigas": 0,
    "sem_categoria": 33,
    "aceites": 17,
-   "mais_recente": "2026-12-25T10:44+00:00",
+   "mais_recente": "2026-12-25T11:43+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 20,
-    "outro país": 13
+    "sem palavras de nenhuma categoria": 18,
+    "outro país": 15
    },
    "exemplos_fora": [
+    {
+     "titulo": "Algarvios não falham tradição: está dado o tradicional mergulho de Natal",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/algarvios-nao-falham-tradicao-esta-dado-o-tradicional-mergulho-de-natal/6b2e4dde0cf22114c912c514"
+    },
+    {
+     "titulo": "Esta nação insular do Ártico é agora um destino muito procurado pelos turistas chineses",
+     "motivo": "outro país: chineses",
+     "link": "https://cnnportugal.iol.pt/geral/20261225/esta-nacao-insular-do-artico-e-agora-um-destino-muito-procurado-pelos-turistas-chineses/20261225/6b2922450cf2c0fc744ba812"
+    },
+    {
+     "titulo": "Papa diz que a raiz das guerras é o \"desprezo pela pessoa humana\"",
+     "motivo": "outro país: papa",
+     "link": "https://cnnportugal.iol.pt/papa-leao-xiv/missa-de-natal/papa-diz-que-a-raiz-das-guerras-e-o-desprezo-pela-pessoa-humana/20261225/6b2e4c6e0cf29f111c0f812c"
+    },
     {
      "titulo": "\"Achava que o cessar-fogo podia estar no caminho certo. Tragicamente, parece não estar\"",
      "motivo": "sem palavras de nenhuma categoria",
@@ -318,21 +345,6 @@
      "titulo": "Já não aguenta mais o Natal? Eis um guia de sobrevivência à época festiva",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://cnnportugal.iol.pt/natal/sobreviver-ao-natal/ja-nao-aguenta-mais-o-natal-eis-um-guia-de-sobrevivencia-a-epoca-festiva/20261225/6b2911a50cf2c0fc744ba776"
-    },
-    {
-     "titulo": "Trindade e Tobago rompem relações diplomáticas com Cuba. Havana fala em \"submissão total\" aos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/cuba/trindade-e-tobago/trindade-e-tobago-rompem-relacoes-diplomaticas-com-cuba-havana-fala-em-submissao-total-aos-eua/20261225/6b2e3b530cf2c0fc744bb008"
-    },
-    {
-     "titulo": "Consegue resolver os desafios do postal de Natal da agência britânica de espionagem?",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/postal-de-natal/desafios/consegue-resolver-os-desafios-do-postal-de-natal-da-agencia-britanica-de-espionagem/20261225/6b1c08a0d34e442fdd39ef33"
-    },
-    {
-     "titulo": "China cancela segunda ronda de antestreias de \"Dune: Part Three\". E esta peça de roupa é a responsável",
-     "motivo": "outro país: china",
-     "link": "https://cnnportugal.iol.pt/dune-part-three/antestreias-na-china/china-cancela-segunda-ronda-de-antestreias-de-dune-part-three-e-esta-peca-de-roupa-e-a-responsavel/20261225/6b2e2b4c0cf294b9345ef21f"
     }
    ]
   }
