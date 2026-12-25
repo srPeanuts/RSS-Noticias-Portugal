@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T10:01+00:00",
+ "atualizado": "2026-12-25T11:01+00:00",
  "hoje": "2026-12-25",
  "dias": [
   "2026-11-25",
@@ -41,7 +41,7 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
+  "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
   "https://www.dn.pt/feed": 1,
   "https://www.noticiasaominuto.com/rss/politica": 700,
@@ -53,22 +53,28 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-25T08:30+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-25T10:30+00:00",
    "motivos": {
-    "secção do jornal": 2
+    "secção do jornal": 2,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "“Muito esforço para acabar em segundos”: a fábrica que Kristin destruiu pouco depois de abrir",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/12/25/video/esforco-acabar-segundos-fabrica-kristin-destruiu-abrir-20261221-192623"
+    },
+    {
+     "titulo": "Um Parque Encantado, novo circo e Cinderela no sapatinho: sete passeios em família",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/25/impar/noticia/parque-encantado-novo-circo-cinderela-sapatinho-sete-passeios-familia-2199318"
+    },
     {
      "titulo": "Saiba onde passar o réveillon com direito à ceia e brinde na virada",
      "motivo": "secção do jornal: gastronomia",
      "link": "https://www.publico.pt/2026/12/25/publico-brasil/noticia/saiba-onde-passar-reveillon-direito-ceia-brinde-virada-2199072"
-    },
-    {
-     "titulo": "Porque comemos o que comemos no Natal?",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/25/fugas/podcast/comemos-comemos-natal-2199398"
     }
    ]
   },
@@ -78,13 +84,18 @@
    "antigas": 0,
    "sem_categoria": 20,
    "aceites": 30,
-   "mais_recente": "2026-12-25T09:02+00:00",
+   "mais_recente": "2026-12-25T10:36+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 9,
-    "secção do jornal": 9,
+    "secção do jornal": 10,
+    "sem palavras de nenhuma categoria": 8,
     "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Sérvia realiza eleições presidenciais com candidato da Lista dos Estudantes como favorito",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-25-servia-realiza-eleicoes-presidenciais-com-candidato-da-lista-dos-estudantes-como-favorito-7018efae"
+    },
     {
      "titulo": "Rui Tavares: “A Arrifana tem duas grandes famílias: Marcelino e Tavares. Eu sou das duas, feitas as contas só 25 pessoas não são minhas prim",
      "motivo": "sem palavras de nenhuma categoria",
@@ -104,11 +115,6 @@
      "titulo": "Inimigo Público: Pai Natal avisa que pode chegar só no dia 26 devido ao caos nos aeroportos",
      "motivo": "secção do jornal: inimigo publico",
      "link": "https://expresso.pt/inimigo-publico/2026-12-24-inimigo-publico-pai-natal-avisa-que-pode-chegar-so-no-dia-26-devido-ao-caos-nos-aeroportos-96e651b1"
-    },
-    {
-     "titulo": "Tribunal neerlandês proíbe venda de óculos inteligentes da Meta por riscos para a privacidade",
-     "motivo": "outro país: neerlandes",
-     "link": "https://expresso.pt/privacidade-dados/2026-12-24-tribunal-neerlandes-proibe-venda-de-oculos-inteligentes-da-meta-por-riscos-para-a-privacidade-30ba5a55"
     }
    ]
   },
@@ -123,9 +129,9 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 28,
+   "antigas": 29,
    "sem_categoria": 1,
-   "aceites": 21,
+   "aceites": 20,
    "mais_recente": "2026-12-24T22:04+00:00",
    "motivos": {
     "outro país": 1
@@ -141,9 +147,9 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 6,
+   "antigas": 8,
    "sem_categoria": 0,
-   "aceites": 44,
+   "aceites": 42,
    "mais_recente": "2026-12-25T09:50+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
@@ -164,16 +170,44 @@
     }
    ]
   },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "recebidas": 20,
+   "antigas": 0,
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-25T10:53+00:00",
+   "motivos": {
+    "outro país": 3
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Irão ameaça paralisar produção regional de petróleo e gás se for novamente atacado",
+     "motivo": "outro país: irao",
+     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/irao-ameaca-paralisar-producao-regional-de-petroleo-e-gas-se-for-novamente-atacado"
+    },
+    {
+     "titulo": "Wall Street soma ganhos com apoio das \"Sete Magníficas\" após trégua comercial entre Pequim e Washington",
+     "motivo": "outro país: washington",
+     "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/wall-street-soma-ganhos-com-apoio-das-sete-magnificas-apos-tregua-comercial-entre-pequim-e-washington"
+    },
+    {
+     "titulo": "Macron pede ao Irão que ponha fim às \"ações hostis\" contra a França",
+     "motivo": "outro país: irao",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/macron-pede-ao-irao-que-ponha-fim-as-acoes-hostis-contra-a-franca"
+    }
+   ]
+  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-25T10:00+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-25T10:50+00:00",
    "motivos": {
     "secção do jornal": 2,
-    "outro país": 3
+    "outro país": 2
    },
    "exemplos_fora": [
     {
@@ -195,11 +229,6 @@
      "titulo": "Democratas afirmam que se vão opor a qualquer ação militar dos EUA em Cuba",
      "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/democratas-afirmam-que-se-vao-opor-a-qualquer-acao-militar-dos-eua-em-cuba/"
-    },
-    {
-     "titulo": "Tribunal neerlandês proíbe venda de óculos inteligentes da Meta por receios com a privacidade pessoal",
-     "motivo": "outro país: neerlandes",
-     "link": "https://jornaleconomico.sapo.pt/noticias/tribunal-neerlandes-proibe-venda-de-oculos-inteligentes-da-meta-por-receios-com-a-privacidade-pessoal/"
     }
    ]
   },
@@ -232,9 +261,9 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 652,
+   "antigas": 655,
    "sem_categoria": 12,
-   "aceites": 36,
+   "aceites": 33,
    "mais_recente": "2026-12-25T08:13+00:00",
    "motivos": {
     "outro país": 10,
@@ -272,14 +301,24 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 34,
-   "aceites": 16,
-   "mais_recente": "2026-12-25T09:45+00:00",
+   "sem_categoria": 33,
+   "aceites": 17,
+   "mais_recente": "2026-12-25T10:44+00:00",
    "motivos": {
-    "outro país": 15,
-    "sem palavras de nenhuma categoria": 19
+    "sem palavras de nenhuma categoria": 20,
+    "outro país": 13
    },
    "exemplos_fora": [
+    {
+     "titulo": "\"Achava que o cessar-fogo podia estar no caminho certo. Tragicamente, parece não estar\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/achava-que-o-cessar-fogo-podia-estar-no-caminho-certo-tragicamente-parece-nao-estar/6b2e2e390cf2c0fc744baffc"
+    },
+    {
+     "titulo": "Já não aguenta mais o Natal? Eis um guia de sobrevivência à época festiva",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/natal/sobreviver-ao-natal/ja-nao-aguenta-mais-o-natal-eis-um-guia-de-sobrevivencia-a-epoca-festiva/20261225/6b2911a50cf2c0fc744ba776"
+    },
     {
      "titulo": "Trindade e Tobago rompem relações diplomáticas com Cuba. Havana fala em \"submissão total\" aos EUA",
      "motivo": "outro país: eua",
@@ -294,22 +333,8 @@
      "titulo": "China cancela segunda ronda de antestreias de \"Dune: Part Three\". E esta peça de roupa é a responsável",
      "motivo": "outro país: china",
      "link": "https://cnnportugal.iol.pt/dune-part-three/antestreias-na-china/china-cancela-segunda-ronda-de-antestreias-de-dune-part-three-e-esta-peca-de-roupa-e-a-responsavel/20261225/6b2e2b4c0cf294b9345ef21f"
-    },
-    {
-     "titulo": "Quantos presentes são demasiados? \"É possível acolher o entusiasmo por um brinquedo e estabelecer limites\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/natal/presentes-de-natal/quantos-presentes-sao-demasiados-e-possivel-acolher-o-entusiasmo-por-um-brinquedo-e-estabelecer-limites/20261225/6b0968610cf29f111c0f4e5e"
-    },
-    {
-     "titulo": "\"Que a paz do Natal se difunda hoje em todo o mundo\": as palavras do Papa Leão XIV na missa do galo",
-     "motivo": "outro país: papa",
-     "link": "https://cnnportugal.iol.pt/papa-leao-xiv/missa-do-galo/que-a-paz-do-natal-se-difunda-hoje-em-todo-o-mundo-as-palavras-do-papa-leao-xiv-na-missa-do-galo/20261224/6b2d9dfa0cf29f111c0f8107"
     }
    ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
