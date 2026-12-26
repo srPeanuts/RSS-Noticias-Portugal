@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-25T22:01+00:00",
- "hoje": "2026-12-25",
+ "atualizado": "2026-12-26T09:01+00:00",
+ "hoje": "2026-12-26",
  "dias": [
-  "2026-11-25",
   "2026-11-26",
   "2026-11-27",
   "2026-11-28",
@@ -32,7 +31,8 @@
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 8,
+  "https://www.dn.pt/feed": 0,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -55,21 +55,21 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 8,
-   "mais_recente": "2026-12-25T21:49+00:00",
+   "mais_recente": "2026-12-26T08:16+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "endereço": 1
+    "outro país": 1,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Vídeo: Fernando Pessoa e a “alma portuguesa” na mensagem de Natal de Montenegro",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/25/video/video-montenegro-evoca-fernando-pessoa-alma-portuguesa-mensagem-natal-20261224-165705"
+     "titulo": "Incêndio causa pelo menos 14 mortos em lar de idosos no Sul do Brasil",
+     "motivo": "outro país: brasil",
+     "link": "https://www.publico.pt/2026/12/26/mundo/noticia/incendio-causa-menos-14-mortos-lar-idosos-sul-brasil-2199472"
     },
     {
-     "titulo": "Arouca, um clube que aprendeu a reinventar-se",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/25/desporto/noticia/arouca-clube-aprendeu-reinventarse-2199460"
+     "titulo": "Entrega de bodycams às polícias derrapa para 2027, armas taser já estão a chegar",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/26/sociedade/noticia/entrega-bodycams-policias-derrapa-2027-armas-tasers-ja-estao-chegar-2199126"
     }
    ]
   },
@@ -79,13 +79,28 @@
    "antigas": 0,
    "sem_categoria": 22,
    "aceites": 28,
-   "mais_recente": "2026-12-25T21:41+00:00",
+   "mais_recente": "2026-12-26T08:29+00:00",
    "motivos": {
-    "secção do jornal": 11,
-    "sem palavras de nenhuma categoria": 8,
+    "secção do jornal": 10,
+    "sem palavras de nenhuma categoria": 9,
     "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Avião militar russo suspeito de violar espaço aéreo da Finlândia no Natal",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-26-aviao-militar-russo-suspeito-de-violar-espaco-aereo-da-finlandia-no-natal-32f4edaa"
+    },
+    {
+     "titulo": "“Não acredito em pessoas que dizem não gostar de receber presentes. E dizê-lo em voz alta também é fazer uma desfeita ao outro”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/irritacoes/2026-12-25-nao-acredito-em-pessoas-que-dizem-nao-gostar-de-receber-presentes.-e-dize-lo-em-voz-alta-tambem-e-fazer-uma-desfeita-ao-outro-b113e128"
+    },
+    {
+     "titulo": "Fim da trégua de Natal marcada por explosões e alerta de mísseis em Kiev",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://expresso.pt/guerra-ucrania/2026-12-25-fim-da-tregua-de-natal-marcada-por-explosoes-e-alerta-de-misseis-em-kiev-c64d2e89"
+    },
     {
      "titulo": "Trégua de 48 horas entre Moscovo e Kiev chegou ao fim",
      "motivo": "secção do jornal: ucrania",
@@ -95,21 +110,6 @@
      "titulo": "Trump ataca os democratas e imigrantes na sua mensagem de Natal",
      "motivo": "secção do jornal: estados unidos",
      "link": "https://expresso.pt/eua/2026-12-25-trump-ataca-os-democratas-e-imigrantes-na-sua-mensagem-de-natal-23460f17"
-    },
-    {
-     "titulo": "Hillary Clinton viveu o seu próprio \"Sozinho em Casa”: esqueceu-se da filha no Kremlin numa visita oficial a Moscovo",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-25-a-vez-em-que-hillary-clinton-viveu-o-seu-proprio-sozinho-em-casa-e-se-esqueceu-da-filha-no-kremlin-4b155504"
-    },
-    {
-     "titulo": "Dito em 2026: “Cheguei à consulta, sentei-me e um rapaz diz: ‘Olá Luísa’. Pensei: ‘engraçado, não parece o psicólogo da foto do Whatsapp’”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/podcast/posto-emissor/2026-12-25-dito-em-2026-cheguei-a-consulta-sentei-me-e-um-rapaz-diz-ola-luisa.-pensei-engracado-nao-parece-o-psicologo-da-foto-do-whatsapp-c3cfe43b"
-    },
-    {
-     "titulo": "Os melhores álbuns de 2026: a pop em esteroides de Slayyyter, a “Wor$t Girl in America”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/musica/discos/2026-12-25-os-melhores-albuns-de-2026-a-pop-em-esteroides-de-slayyyter-a-wort-girl-in-america-6100c04b"
     }
    ]
   },
@@ -119,14 +119,14 @@
    "antigas": 47,
    "sem_categoria": 0,
    "aceites": 3,
-   "mais_recente": "2026-12-25T13:42+00:00"
+   "mais_recente": "2026-12-25T22:22+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 43,
+   "antigas": 44,
    "sem_categoria": 1,
-   "aceites": 6,
+   "aceites": 5,
    "mais_recente": "2026-12-25T21:28+00:00",
    "motivos": {
     "outro país": 1
@@ -142,10 +142,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 4,
+   "antigas": 9,
    "sem_categoria": 0,
-   "aceites": 46,
-   "mais_recente": "2026-12-25T21:09+00:00"
+   "aceites": 41,
+   "mais_recente": "2026-12-26T08:42+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -161,7 +161,7 @@
    "antigas": 0,
    "sem_categoria": 4,
    "aceites": 16,
-   "mais_recente": "2026-12-25T21:04+00:00",
+   "mais_recente": "2026-12-25T23:02+00:00",
    "motivos": {
     "secção do jornal": 2,
     "outro país": 2
@@ -193,15 +193,20 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-25T21:12+00:00",
+   "sem_categoria": 6,
+   "aceites": 4,
+   "mais_recente": "2026-12-26T08:00+00:00",
    "motivos": {
+    "secção do jornal": 2,
     "secção Mundo, sem ligação a Portugal": 2,
-    "outro país": 2,
-    "secção do jornal": 1
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Fim da trégua de 48 horas entre Moscovo e Kiev",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/fim-da-tregua-de-48-horas-entre-moscovo-e-kiev/"
+    },
     {
      "titulo": "IA identifica clarão de teste nuclear em foto da missão Apollo 8 em 1968",
      "motivo": "secção Mundo, sem ligação a Portugal",
@@ -221,65 +226,34 @@
      "titulo": "O que alimentou as tempestades e o calor extraordinários de 2026? O El Niño é apenas parte da resposta",
      "motivo": "secção Mundo, sem ligação a Portugal",
      "link": "https://jornaleconomico.sapo.pt/noticias/o-que-alimentou-as-tempestades-e-o-calor-extraordinarios-de-2026-o-el-nino-e-apenas-parte-da-resposta/"
-    },
-    {
-     "titulo": "Bruxelas e Berlim condenam violação do espaço finlandês por “provável” míssel de cruzeiro russo",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/bruxelas-e-berlim-condenam-violacao-do-espaco-finlandes-por-provavel-missel-de-cruzeiro-russo/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 8,
+   "recebidas": 0,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 4,
-   "mais_recente": "2026-12-25T20:54+00:00",
-   "motivos": {
-    "secção do jornal": 4
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Trump aproveita mensagem de Natal para atacar oposição, destacar combate ao crime e elogiar economia",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/trump-aproveita-mensagem-de-natal-para-atacar-oposio-destacar-combate-ao-crime-e-elogiar-economia"
-    },
-    {
-     "titulo": "Novos deslizamentos agravam tragédia no Peru. Número de mortos sobe para pelo menos 73",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/novos-deslizamentos-agravam-tragdia-no-peru-nmero-de-mortos-sobe-para-pelo-menos-73"
-    },
-    {
-     "titulo": "Português detido na Galiza após conduzir seis quilómetros em contramão e adormecer na autoestrada",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/portugus-detido-na-galiza-aps-conduzir-seis-quilmetros-em-contramo-e-adormecer-na-autoestrada"
-    },
-    {
-     "titulo": "Austrália continental regista primeiro \"Natal branco\" em 20 anos",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/austrlia-continental-regista-primeiro-natal-branco-em-20-anos"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 0,
+   "mais_recente": null
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 691,
+   "antigas": 687,
    "sem_categoria": 0,
-   "aceites": 9,
-   "mais_recente": "2026-12-25T21:52+00:00"
+   "aceites": 13,
+   "mais_recente": "2026-12-26T07:32+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 674,
-   "sem_categoria": 8,
-   "aceites": 18,
-   "mais_recente": "2026-12-25T16:04+00:00",
+   "antigas": 680,
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-26T08:37+00:00",
    "motivos": {
-    "outro país": 6,
-    "endereço": 2
+    "outro país": 3
    },
    "exemplos_fora": [
     {
@@ -296,16 +270,6 @@
      "titulo": "Itália. Salários poderão ser proibidos em contas conjuntas em 2027",
      "motivo": "outro país: italia",
      "link": "https://www.noticiasaominuto.com/economia/3104848/italia-salarios-poderao-ser-proibidos-em-contas-conjuntas-em-2027#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Bolsa de Tóquio fecha com Nikkei a ganhar 0,7%",
-     "motivo": "outro país: toquio",
-     "link": "https://www.noticiasaominuto.com/economia/3104686/bolsa-de-toquio-fecha-com-nikkei-a-ganhar-0-7#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Taiwanesa EVA Air anuncia compra de 16 aviões Boeing por 6.322 milhões",
-     "motivo": "outro país: taiwanesa",
-     "link": "https://www.noticiasaominuto.com/economia/3104670/taiwanesa-eva-air-anuncia-compra-de-16-avioes-boeing-por-6322-milhoes-de-euros#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -313,38 +277,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 35,
-   "aceites": 15,
-   "mais_recente": "2026-12-25T21:57+00:00",
+   "sem_categoria": 31,
+   "aceites": 19,
+   "mais_recente": "2026-12-26T08:51+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 17,
-    "outro país": 18
+    "outro país": 13,
+    "sem palavras de nenhuma categoria": 18
    },
    "exemplos_fora": [
     {
-     "titulo": "Euromilhões: conheça a chave desta sexta-feira",
+     "titulo": "China promete adotar \"contramedidas firmes\" e antevê caos se Trump promulgar restrições às exportações de semicondutores",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/china/donald-trump/china-promete-adotar-contramedidas-firmes-e-anteve-caos-se-trump-promulgar-restricoes-as-exportacoes-de-semicondutores/20261226/6b2f79e60cf2c0fc744bb093"
+    },
+    {
+     "titulo": "China, Myanmar e Tailândia detêm 478 suspeitos de burlas informáticas",
+     "motivo": "outro país: china",
+     "link": "https://cnnportugal.iol.pt/burlas-informaticas/myanmar/china-myanmar-e-tailandia-detem-478-suspeitos-de-burlas-informaticas/20261226/6b2f79180cf29f111c0f81a8"
+    },
+    {
+     "titulo": "Canetas de emagrecimento calam a fome, mas não tratam a relação com a comida",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/eurmilhoes/chave-euromilhoes/euromilhoes-conheca-a-chave-desta-sexta-feira/20261225/6b2ed5da0cf2c0fc744bb073"
+     "link": "https://cnnportugal.iol.pt/canetas-de-emagrecimento/perder-peso/canetas-de-emagrecimento-calam-a-fome-mas-nao-tratam-a-relacao-com-a-comida/20261226/6aec69f3d34e9ce6f1b43212"
     },
     {
-     "titulo": "Voos cancelados e cortes de energia nos Estados Unidos devido a uma forte tempestade no Natal",
-     "motivo": "outro país: estados unidos",
-     "link": "https://cnnportugal.iol.pt/estados-unidos/neve/voos-cancelados-e-cortes-de-energia-nos-estados-unidos-devido-a-uma-forte-tempestade-no-natal/20261225/6b2ecac20cf294b9345ef28b"
+     "titulo": "Explosões e alerta de mísseis em Kiev pouco depois do fim da trégua de Natal",
+     "motivo": "outro país: kiev",
+     "link": "https://cnnportugal.iol.pt/ucrania/guerra-ucrania/explosoes-e-alerta-de-misseis-em-kiev-pouco-depois-do-fim-da-tregua-de-natal/20261225/6b2ef3800cf294b9345ef29e"
     },
     {
-     "titulo": "\"Há uma dimensão de baixa expectativa de que este cessar-fogo se prolongue e que se traduza num comprometimento de Putin pela paz\"",
-     "motivo": "outro país: putin",
-     "link": "https://cnnportugal.iol.pt/videos/ha-uma-dimensao-de-baixa-expectativa-de-que-este-cessar-fogo-se-prolongue-e-que-se-traduza-num-comprometimento-de-putin-pela-paz/6b2eb8b20cf2c0fc744bb063"
-    },
-    {
-     "titulo": "Nudez, \"salas de diversão para adultos\" e regras rigorosas: a bordo do maior cruzeiro \"estilo de vida\" do mundo",
+     "titulo": "\"No essencial, o cessar-fogo foi cumprido, o que é algo muito pouco habitual nesta guerra\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/bliss-cruise/wonderland-cruise/nudez-salas-de-diversao-para-adultos-e-regras-rigorosas-a-bordo-do-maior-cruzeiro-estilo-de-vida-do-mundo/20261225/6b1c006b0cf22114c912ac7d"
-    },
-    {
-     "titulo": "\"Quase não há energia elétrica, mas ucranianos estão a tentar esquecer isso e usufruir do cessar-fogo\" durante o Natal",
-     "motivo": "outro país: ucranianos",
-     "link": "https://cnnportugal.iol.pt/videos/quase-nao-ha-energia-eletrica-mas-ucranianos-estao-a-tentar-esquecer-isso-e-usufruir-do-cessar-fogo-durante-o-natal/6b2eb2a20cf22114c912c554"
+     "link": "https://cnnportugal.iol.pt/videos/no-essencial-o-cessar-fogo-foi-cumprido-o-que-e-algo-muito-pouco-habitual-nesta-guerra/6b2eede90cf2c0fc744bb07e"
     }
    ]
   }
