@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T15:01+00:00",
+ "atualizado": "2026-12-26T18:01+00:00",
  "hoje": "2026-12-26",
  "dias": [
   "2026-11-26",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 12,
+  "https://www.dn.pt/feed": 8,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,38 +53,33 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-26T14:04+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-26T17:00+00:00",
    "motivos": {
-    "outro país": 4,
-    "sem palavras de nenhuma categoria": 1
+    "secção do jornal": 1,
+    "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Moscovo ataca Kiev momentos após fim do cessar-fogo de Natal",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/12/26/video/moscovo-ataca-kiev-momentos-apos-fim-cessarfogo-natal-20261226-155833"
+    },
+    {
+     "titulo": "Ataques israelitas matam oito palestinianos, incluindo uma criança, na Faixa de Gaza",
+     "motivo": "outro país: gaza",
+     "link": "https://www.publico.pt/2026/12/26/mundo/noticia/ataques-israelitas-matam-oito-palestinianos-incluindo-crianca-faixa-gaza-2199495"
+    },
+    {
+     "titulo": "Sudão acusa Etiópia de apoiar os paramilitares sudaneses na guerra civil",
+     "motivo": "outro país: etiopia",
+     "link": "https://www.publico.pt/2026/12/26/mundo/noticia/sudao-acusa-etiopia-apoiar-paramilitares-sudaneses-guerra-civil-2199496"
+    },
     {
      "titulo": "Navio de guerra dos EUA avistado ao largo de Cuba",
      "motivo": "outro país: eua",
      "link": "https://www.publico.pt/2026/12/26/mundo/noticia/navio-guerra-eua-avistado-largo-cuba-2199492"
-    },
-    {
-     "titulo": "Depois do míssil, um avião militar russo terá violado o espaço aéreo da Finlândia",
-     "motivo": "outro país: russo",
-     "link": "https://www.publico.pt/2026/12/26/mundo/noticia/missil-aviao-militar-russo-tera-violado-espaco-aereo-finlandia-2199485"
-    },
-    {
-     "titulo": "Surto de ébola na R.D. Congo já superou os sete mil mortos e segue fora de controlo",
-     "motivo": "outro país: congo",
-     "link": "https://www.publico.pt/2026/12/26/mundo/noticia/surto-ebola-rd-congo-ja-superou-sete-mil-mortos-segue-controlo-2199487"
-    },
-    {
-     "titulo": "Em plano contra antissemitismo, NY cita judeus que fugiram do Brasil quando Portugal retomou controle do Recife",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/26/publico-brasil/noticia/plano-antissemitismo-ny-cita-judeus-fugiram-brasil-portugal-retomou-controle-recife-2199484"
-    },
-    {
-     "titulo": "Zohran Mamdani completa um ano de “socialismo do esgoto” em Nova Iorque",
-     "motivo": "outro país: nova iorque",
-     "link": "https://www.publico.pt/2026/12/26/mundo/noticia/zohran-mamdani-completa-ano-socialismo-esgoto-nova-iorque-2199478"
     }
    ]
   },
@@ -94,13 +89,18 @@
    "antigas": 0,
    "sem_categoria": 21,
    "aceites": 29,
-   "mais_recente": "2026-12-26T13:16+00:00",
+   "mais_recente": "2026-12-26T16:00+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 10,
-    "secção do jornal": 8,
+    "secção do jornal": 9,
+    "sem palavras de nenhuma categoria": 9,
     "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Ucrânia: mais de 3 mil edifícios residenciais sem aquecimento em Kiev após ataques",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://expresso.pt/guerra-ucrania/2026-12-26-ucrania-mais-de-3-mil-edificios-residenciais-sem-aquecimento-em-kiev-apos-ataques-9755b55e"
+    },
     {
      "titulo": "Áurea: “Sempre fui uma menina muito tímida: cheguei à faculdade e a primeira aula foi de corpo e confiança. Coloquei-me no sítio certo”",
      "motivo": "sem palavras de nenhuma categoria",
@@ -120,11 +120,6 @@
      "titulo": "U2 divulgam especial de Natal em memória de Glen Hansard, falecido este ano",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/blitz/noticias/2026-12-26-u2-divulgam-especial-de-natal-em-memoria-de-glen-hansard-falecido-este-ano-746c27b5"
-    },
-    {
-     "titulo": "Dave Keuning, guitarrista dos Killers, vai ser operado ao coração",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/noticias/2026-12-26-dave-keuning-guitarrista-dos-killers-vai-ser-operado-ao-coracao-ef2070d3"
     }
    ]
   },
@@ -157,9 +152,9 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 9,
+   "antigas": 17,
    "sem_categoria": 1,
-   "aceites": 40,
+   "aceites": 32,
    "mais_recente": "2026-12-26T14:52+00:00",
    "motivos": {
     "outro país": 1
@@ -186,12 +181,17 @@
    "antigas": 0,
    "sem_categoria": 5,
    "aceites": 15,
-   "mais_recente": "2026-12-26T14:39+00:00",
+   "mais_recente": "2026-12-26T16:25+00:00",
    "motivos": {
     "secção do jornal": 3,
     "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Zelensky alerta para ataque russo de grande escala até ao final do ano",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/zelensky-alerta-para-ataque-russo-de-grande-escala-ate-ao-final-do-ano"
+    },
     {
      "titulo": "Filhos do Sado: conversas à volta da caldeirada",
      "motivo": "secção do jornal: gastronomia",
@@ -211,11 +211,6 @@
      "titulo": "China prevê caos se Trump promulgar restrições às exportações de semicondutores",
      "motivo": "outro país: trump",
      "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/china-preve-caos-se-trump-promulgar-restricoes-as-exportacoes-de-semicondutores"
-    },
-    {
-     "titulo": "Revista do Ano 2026",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/revista-do-ano-2026"
     }
    ]
   },
@@ -223,56 +218,56 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-26T14:34+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-26T17:49+00:00",
    "motivos": {
+    "secção do jornal": 2,
     "outro país": 2
    },
    "exemplos_fora": [
     {
+     "titulo": "China insta EUA a pôr fim às ameaças de intervenção militar contra Cuba",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/china-insta-eua-a-por-fim-as-ameacas-de-intervencao-militar-contra-cuba/"
+    },
+    {
+     "titulo": "Ucrânia: Zelensky alerta para ataque russo de grande escala até ao final do ano",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/ucrania-zelensky-alerta-para-ataque-russo-de-grande-escala-ate-ao-final-do-ano/"
+    },
+    {
+     "titulo": "Cluster de Saúde pede mais 6 milhões de euros para resposta humanitária em Moçambique",
+     "motivo": "outro país: mocambique",
+     "link": "https://jornaleconomico.sapo.pt/noticias/cluster-de-saude-pede-mais-6-milhoes-de-euros-para-resposta-humanitaria-em-mocambique/"
+    },
+    {
      "titulo": "Irão: Quatro petroleiros atingidos por explosões nas águas do estreito de Ormuz",
      "motivo": "outro país: irao",
      "link": "https://jornaleconomico.sapo.pt/noticias/irao-quatro-petroleiros-atingidos-por-explosoes-nas-aguas-do-estreito-de-ormuz/"
-    },
-    {
-     "titulo": "China prevê caos se Trump promulgar restrições às exportações de semicondutores",
-     "motivo": "outro país: trump",
-     "link": "https://jornaleconomico.sapo.pt/noticias/china-preve-caos-se-trump-promulgar-restricoes-as-exportacoes-de-semicondutores/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 12,
-   "antigas": 1,
-   "sem_categoria": 4,
-   "aceites": 7,
-   "mais_recente": "2026-12-26T14:30+00:00",
+   "recebidas": 8,
+   "antigas": 0,
+   "sem_categoria": 2,
+   "aceites": 6,
+   "mais_recente": "2026-12-26T16:39+00:00",
    "motivos": {
-    "endereço": 2,
     "secção do jornal": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "500 quilómetros: Portugal vai receber a maior corrida em trilhos de sempre",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/500-quilmetros-portugal-vai-receber-a-maior-corrida-em-trilhos-de-sempre"
-    },
-    {
-     "titulo": "Kiev sofre ataque com mísseis, uma hora após fim do cessar-fogo natalício",
+     "titulo": "Hezbollah interrompe trégua de Natal e bloqueia o aeroporto de Beirute (veja imagens)",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/kiev-sofre-ataque-com-msseis-uma-hora-aps-fim-do-cessar-fogo-natalcio"
+     "link": "https://www.dn.pt/internacional/hezbollah-interrompe-trgua-de-natal-e-bloqueia-o-aeroporto-de-beirute-veja-imagens"
     },
     {
-     "titulo": "Tragédia do Sul do Brasil: 14 pessoas morrem em lar de idosos consumido por incêndio",
+     "titulo": "Papa denuncia contradições de um mundo que pede paz, mas alimenta a guerra",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/tragdia-do-sul-do-brasil-14-pessoas-morrem-em-lar-de-idosos-consumido-por-incndio"
-    },
-    {
-     "titulo": "Nunca um futebolista valeu tanto quanto Lamine Yamal",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/nunca-um-futebolista-valeu-tanto-quanto-lamine-yamal"
+     "link": "https://www.dn.pt/internacional/papa-denuncia-contradies-de-um-mundo-que-pede-paz-mas-alimenta-a-guerra"
     }
    ]
   },
@@ -282,17 +277,17 @@
    "antigas": 689,
    "sem_categoria": 0,
    "aceites": 11,
-   "mais_recente": "2026-12-26T12:37+00:00"
+   "mais_recente": "2026-12-26T17:49+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 687,
-   "sem_categoria": 3,
+   "antigas": 688,
+   "sem_categoria": 2,
    "aceites": 10,
    "mais_recente": "2026-12-26T14:10+00:00",
    "motivos": {
-    "outro país": 3
+    "outro país": 2
    },
    "exemplos_fora": [
     {
@@ -304,11 +299,6 @@
      "titulo": "Taxa de desemprego no Japão atinge 2,5% em novembro",
      "motivo": "outro país: japao",
      "link": "https://www.noticiasaominuto.com/economia/3104911/taxa-de-desemprego-no-japao-atinge-2-5-em-novembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Itália. Salários poderão ser proibidos em contas conjuntas em 2027",
-     "motivo": "outro país: italia",
-     "link": "https://www.noticiasaominuto.com/economia/3104848/italia-salarios-poderao-ser-proibidos-em-contas-conjuntas-em-2027#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -316,38 +306,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 29,
-   "aceites": 21,
-   "mais_recente": "2026-12-26T14:52+00:00",
+   "sem_categoria": 31,
+   "aceites": 19,
+   "mais_recente": "2026-12-26T17:30+00:00",
    "motivos": {
-    "outro país": 16,
-    "sem palavras de nenhuma categoria": 13
+    "outro país": 21,
+    "sem palavras de nenhuma categoria": 10
    },
    "exemplos_fora": [
     {
-     "titulo": "Cidade de 7.500 habitantes evacuada no Paraguai devido a cheias provocadas pelo El Niño",
-     "motivo": "outro país: paraguai",
-     "link": "https://cnnportugal.iol.pt/alberdi/paraguai/cidade-de-7-500-habitantes-evacuada-no-paraguai-devido-a-cheias-provocadas-pelo-el-nino/20261226/6b2fd4c20cf2c0fc744bb128"
+     "titulo": "\"Com esta administração, os EUA como mediadores não são minimamente credíveis\"",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/com-esta-administracao-os-eua-como-mediadores-nao-sao-minimamente-crediveis/6b2ff8180cf294b9345ef38f"
     },
     {
-     "titulo": "Ciberataques: \"Quem defende tem de acertar sempre, quem ataca só tem de acertar uma vez\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/ciberataques-quem-defende-tem-de-acertar-sempre-quem-ataca-so-tem-de-acertar-uma-vez/6b2fb7540cf29f111c0f8221"
+     "titulo": "Balanço do ano. Trump foi o protagonista de um ano de guerra, crise económica e derrota eleitoral",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/donald-trump/nicolas-maduro/balanco-do-ano-trump-foi-o-protagonista-de-um-ano-de-guerra-crise-economica-e-derrota-eleitoral/20261226/6b1674b20cf294b9345ed070"
     },
     {
-     "titulo": "Zelensky acusa Putin de tentar \"descredibilizar\" os esforços diplomáticos para a paz",
-     "motivo": "outro país: putin",
-     "link": "https://cnnportugal.iol.pt/zelensky/putin/zelensky-acusa-putin-de-tentar-descredibilizar-os-esforcos-diplomaticos-para-a-paz/20261226/6b2fc5470cf2c0fc744bb11e"
+     "titulo": "Moscovo \"volta a provocar\". Caças polacos intercetam avião militar russo sobre o Báltico",
+     "motivo": "outro país: russo",
+     "link": "https://cnnportugal.iol.pt/aviao-russo/cacas-polacos/moscovo-volta-a-provocar-cacas-polacos-intercetam-aviao-militar-russo-sobre-o-baltico/20261226/6b2ff0970cf29f111c0f8297"
     },
     {
-     "titulo": "\"A Federação Russa há muito tempo que está em guerra com a Europa\"",
-     "motivo": "outro país: russa",
-     "link": "https://cnnportugal.iol.pt/videos/a-federacao-russa-ha-muito-tempo-que-esta-em-guerra-com-a-europa/6b2fb2290cf2c0fc744bb112"
+     "titulo": "Finlândia alerta para comportamento \"agressivo\" do Kremlin e não descarta \"qualquer cenário\" após incidente com míssil russo",
+     "motivo": "outro país: russo",
+     "link": "https://cnnportugal.iol.pt/missil-russo/finlandia/finlandia-alerta-para-comportamento-agressivo-do-kremlin-e-nao-descarta-qualquer-cenario-apos-incidente-com-missil-russo/20261226/6b2fdf680cf29f111c0f827f"
     },
     {
-     "titulo": "\"A Rússia tem de provar do seu próprio veneno\": e se a NATO responder na mesma moeda?",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/a-russia-tem-de-provar-do-seu-proprio-veneno-e-se-a-nato-responder-na-mesma-moeda/6b2fb2f70cf29f111c0f821f"
+     "titulo": "Iraque reafirma compromisso com o Irão para evitar um \"derramamento de sangue\" após ameaças do Kataib Hezbollah",
+     "motivo": "outro país: irao",
+     "link": "https://cnnportugal.iol.pt/iraque/irao/iraque-reafirma-compromisso-com-o-irao-para-evitar-um-derramamento-de-sangue-apos-ameacas-do-kataib-hezbollah/20261226/6b2fddd00cf2c0fc744bb159"
     }
    ]
   }

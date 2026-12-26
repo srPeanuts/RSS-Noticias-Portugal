@@ -12,28 +12,21 @@
   "fontes": [
    "CNN Portugal",
    "Diário de Notícias",
-   "Expresso",
    "Jornal Económico",
    "Jornal de Negócios",
    "Notícias ao Minuto",
    "Público",
    "RTP"
   ],
-  "n_fontes": 8,
-  "n_artigos": 9,
-  "pontuacao": 33,
+  "n_fontes": 7,
+  "n_artigos": 8,
+  "pontuacao": 29,
   "artigos": [
    {
     "titulo": "Combustíveis voltam a subir na segunda-feira",
     "link": "https://www.rtp.pt/noticias/economia/combustiveis-voltam-a-subir-na-segunda-feira_v1787759",
     "fonte": "RTP",
     "data": "2026-12-25T21:28:49+00:00"
-   },
-   {
-    "titulo": "Gasóleo e gasolina voltam a subir na próxima semana: conheça os valores previstos",
-    "link": "https://expresso.pt/economia/economia_energia/2026-12-25-gasoleo-devera-subir-dois-centimos-e-gasolina-15-centimos-na-proxima-semana-13ebdf89",
-    "fonte": "Expresso",
-    "data": "2026-12-25T17:00:00+00:00"
    },
    {
     "titulo": "Anarec: gasóleo deve subir 2 cêntimos e gasolina 1,5 cêntimos na próxima semana",
@@ -147,7 +140,7 @@
    "mortos",
    "operacao",
    "nove",
-   "graves"
+   "feridos graves"
   ],
   "fontes": [
    "CNN Portugal",
@@ -257,7 +250,7 @@
   "categoria": "politica",
   "palavras": [
    "ps",
-   "autoajuda",
+   "discurso autoajuda",
    "acusa",
    "deslocado"
   ],
@@ -298,14 +291,60 @@
   ]
  },
  {
+  "titulo": "Cardeal Américo Aguiar pede atenção “aos que precisam de ser cuidados” no Natal",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "cardeal",
+   "aguiar pede",
+   "cuidados natal",
+   "atencao precisam"
+  ],
+  "fontes": [
+   "Diário de Notícias",
+   "Expresso",
+   "Jornal Económico",
+   "Público"
+  ],
+  "n_fontes": 4,
+  "n_artigos": 4,
+  "pontuacao": 16,
+  "artigos": [
+   {
+    "titulo": "Cardeal Américo Aguiar pede atenção “aos que precisam de ser cuidados” no Natal",
+    "link": "https://www.publico.pt/2026/12/25/sociedade/noticia/cardeal-americo-aguiar-pede-atencao-precisam-cuidados-natal-2199432",
+    "fonte": "Público",
+    "data": "2026-12-25T13:00:01+00:00"
+   },
+   {
+    "titulo": "Cardeal Américo Aguiar pede atenção “aos que precisam de ser cuidados” no Natal",
+    "link": "https://www.dn.pt/sociedade/cardeal-amrico-aguiar-pede-ateno-aos-que-precisam-de-ser-cuidados-no-natal",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-25T12:31:38+00:00"
+   },
+   {
+    "titulo": "Cardeal Américo Aguiar pede atenção “aos que precisam de ser cuidados” no Natal",
+    "link": "https://jornaleconomico.sapo.pt/noticias/cardeal-americo-aguiar-pede-atencao-aos-que-precisam-de-ser-cuidados-no-natal/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-25T10:35:57+00:00"
+   },
+   {
+    "titulo": "Cardeal Américo Aguiar pede atenção “aos que precisam de ser cuidados” no Natal",
+    "link": "https://expresso.pt/religiao/2026-12-25-cardeal-americo-aguiar-pede-atencao-aos-que-precisam-de-ser-cuidados-no-natal-86d1c964",
+    "fonte": "Expresso",
+    "data": "2026-12-25T09:02:19+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "BE acusa Montenegro de fazer \"discurso pequenino face a um país grande\"",
   "resumo": "Para José Manuel Pureza, \"este foi um discurso pequenino face a um país grande que se levantou este ano, que derrotou o pacote laboral, que se levantou pela habitação e que vai derrotar a lei de Montenegro e de Ventura sobre o aumento das rendas sem limite\".",
   "categoria": "politica",
   "palavras": [
    "discurso pequenino",
-   "face grande",
    "pequenino face",
-   "montenegro fazer"
+   "face grande",
+   "be"
   ],
   "fontes": [
    "CNN Portugal",
@@ -349,9 +388,9 @@
   "categoria": "sociedade",
   "palavras": [
    "jovem",
-   "povoa varzim",
-   "buscas",
-   "praia"
+   "povoa",
+   "varzim",
+   "buscas"
   ],
   "fontes": [
    "CNN Portugal",
@@ -386,91 +425,6 @@
     "link": "https://cnnportugal.iol.pt/povoa-de-varzim/jovem-desaparecido/policia-maritima-realiza-buscas-por-jovem-desaparecido-em-praia-na-povoa-de-varzim/20261225/6b2e93890cf294b9345ef264",
     "fonte": "CNN Portugal",
     "data": "2026-12-25T16:02:13+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Cardeal Américo Aguiar pede atenção “aos que precisam de ser cuidados” no Natal",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "cardeal",
-   "aguiar pede",
-   "cuidados natal",
-   "precisam"
-  ],
-  "fontes": [
-   "Diário de Notícias",
-   "Expresso",
-   "Jornal Económico",
-   "Público"
-  ],
-  "n_fontes": 4,
-  "n_artigos": 4,
-  "pontuacao": 16,
-  "artigos": [
-   {
-    "titulo": "Cardeal Américo Aguiar pede atenção “aos que precisam de ser cuidados” no Natal",
-    "link": "https://www.publico.pt/2026/12/25/sociedade/noticia/cardeal-americo-aguiar-pede-atencao-precisam-cuidados-natal-2199432",
-    "fonte": "Público",
-    "data": "2026-12-25T13:00:01+00:00"
-   },
-   {
-    "titulo": "Cardeal Américo Aguiar pede atenção “aos que precisam de ser cuidados” no Natal",
-    "link": "https://www.dn.pt/sociedade/cardeal-amrico-aguiar-pede-ateno-aos-que-precisam-de-ser-cuidados-no-natal",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-25T12:31:38+00:00"
-   },
-   {
-    "titulo": "Cardeal Américo Aguiar pede atenção “aos que precisam de ser cuidados” no Natal",
-    "link": "https://jornaleconomico.sapo.pt/noticias/cardeal-americo-aguiar-pede-atencao-aos-que-precisam-de-ser-cuidados-no-natal/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-25T10:35:57+00:00"
-   },
-   {
-    "titulo": "Cardeal Américo Aguiar pede atenção “aos que precisam de ser cuidados” no Natal",
-    "link": "https://expresso.pt/religiao/2026-12-25-cardeal-americo-aguiar-pede-atencao-aos-que-precisam-de-ser-cuidados-no-natal-86d1c964",
-    "fonte": "Expresso",
-    "data": "2026-12-25T09:02:19+00:00"
-   }
-  ]
- },
- {
-  "titulo": "CDS-PP destaca mensagem \"cautelosa, humilde e responsável\" de Montenegro",
-  "resumo": "",
-  "categoria": "politica",
-  "palavras": [
-   "destaca mensagem",
-   "cds-pp destaca",
-   "responsavel",
-   "humilde"
-  ],
-  "fontes": [
-   "Expresso",
-   "Jornal de Negócios",
-   "Notícias ao Minuto"
-  ],
-  "n_fontes": 3,
-  "n_artigos": 3,
-  "pontuacao": 12,
-  "artigos": [
-   {
-    "titulo": "CDS-PP destaca mensagem \"cautelosa, humilde e responsável\" de Montenegro",
-    "link": "https://www.noticiasaominuto.com/politica/3105048/cds-pp-destaca-mensagem-cautelosa-humilde-e-responsavel-de-montenegro#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
-    "fonte": "Notícias ao Minuto",
-    "data": "2026-12-25T23:19:58+00:00"
-   },
-   {
-    "titulo": "CDS-PP destaca mensagem de Natal \"cautelosa, humilde e responsável\" de Montenegro",
-    "link": "https://www.jornaldenegocios.pt/economia/detalhe/cds-pp-destaca-mensagem-de-natal-cautelosa-humilde-e-responsavel-de-montenegro",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-25T22:26:08+00:00"
-   },
-   {
-    "titulo": "CDS-PP destaca mensagem de Natal de Montenegro \"positiva e que, de facto, deve levar Portugal para a frente\"",
-    "link": "https://expresso.pt/parlamento/2026-12-25-cds-pp-destaca-mensagem-de-natal-de-montenegro-positiva-e-que-de-facto-deve-levar-portugal-para-a-frente-d7fead3c",
-    "fonte": "Expresso",
-    "data": "2026-12-25T22:13:28+00:00"
    }
   ]
  },
@@ -514,52 +468,14 @@
   ]
  },
  {
-  "titulo": "PSD diz que Montenegro revelou ligação à realidade dos portugueses",
-  "resumo": "\"É um primeiro-ministro com esperança, com ambição, que sabe o que tem vindo a fazer para transformar o país\", disse Alexandre Poço.",
-  "categoria": "economia",
-  "palavras": [
-   "psd",
-   "realidade",
-   "montenegro ligado"
-  ],
-  "fontes": [
-   "Expresso",
-   "Jornal de Negócios",
-   "Notícias ao Minuto"
-  ],
-  "n_fontes": 3,
-  "n_artigos": 3,
-  "pontuacao": 12,
-  "artigos": [
-   {
-    "titulo": "PSD diz que Montenegro revelou ligação à realidade dos portugueses",
-    "link": "https://www.jornaldenegocios.pt/economia/detalhe/psd-diz-que-montenegro-revelou-ligacao-a-realidade-dos-portugueses-c-audio",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-25T22:31:00+00:00"
-   },
-   {
-    "titulo": "PSD diz que Montenegro está \"ligado à realidade de cada português\"",
-    "link": "https://www.noticiasaominuto.com/politica/3105052/psd-diz-que-montenegro-revelou-ligacao-a-realidade-dos-portugueses#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
-    "fonte": "Notícias ao Minuto",
-    "data": "2026-12-25T22:29:17+00:00"
-   },
-   {
-    "titulo": "Mensagem de Natal: PSD vê Montenegro \"ligado aos portugueses e ciente das dificuldades pelas quais muitos passam\"",
-    "link": "https://expresso.pt/parlamento/2026-12-25-mensagem-de-natal-psd-ve-montenegro-ligado-aos-portugueses-e-ciente-das-dificuldades-pelas-quais-muitos-passam-8f6931ca",
-    "fonte": "Expresso",
-    "data": "2026-12-25T22:19:20+00:00"
-   }
-  ]
- },
- {
   "titulo": "Patriarca de Lisboa alerta para o aumento das situações de pobreza na capital",
   "resumo": "Rui Valério disse que se tem registado \"um significativo aumento das situações de pobreza\" na capital.",
   "categoria": "sociedade",
   "palavras": [
    "aumento",
    "alerta",
-   "pobreza",
-   "situacoes"
+   "situacoes",
+   "pobreza"
   ],
   "fontes": [
    "Expresso",
@@ -591,41 +507,80 @@
   ]
  },
  {
-  "titulo": "Patriarca de Lisboa defende na homilia de Natal condições para as famílias",
-  "resumo": "Patriarca sublinhou que o desenvolvimento de um país pede condições em que os jovens encontrem razões para se comprometer e em que os idosos sejam cuidados com respeito.",
-  "categoria": "sociedade",
+  "titulo": "CDS-PP destaca mensagem \"cautelosa, humilde e responsável\" de Montenegro",
+  "resumo": "",
+  "categoria": "politica",
   "palavras": [
-   "condicoes",
-   "familias",
-   "lisboa defende",
-   "defende homilia"
+   "cds-pp destaca",
+   "destaca mensagem",
+   "responsavel montenegro",
+   "cautelosa"
   ],
   "fontes": [
-   "Diário de Notícias",
-   "Jornal Económico",
-   "Público"
+   "Expresso",
+   "Jornal de Negócios",
+   "Notícias ao Minuto"
   ],
   "n_fontes": 3,
   "n_artigos": 3,
   "pontuacao": 12,
   "artigos": [
    {
-    "titulo": "Patriarca de Lisboa defende na homilia de Natal condições para as famílias",
-    "link": "https://www.publico.pt/2026/12/25/sociedade/noticia/patriarca-lisboa-defende-homilia-natal-condicoes-familias-2199446",
-    "fonte": "Público",
-    "data": "2026-12-25T13:17:27+00:00"
+    "titulo": "CDS-PP destaca mensagem \"cautelosa, humilde e responsável\" de Montenegro",
+    "link": "https://www.noticiasaominuto.com/politica/3105048/cds-pp-destaca-mensagem-cautelosa-humilde-e-responsavel-de-montenegro#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-25T23:19:58+00:00"
    },
    {
-    "titulo": "Patriarca de Lisboa defende na homilia de Natal condições para as famílias",
-    "link": "https://jornaleconomico.sapo.pt/noticias/patriarca-de-lisboa-defende-na-homilia-de-natal-condicoes-para-as-familias/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-25T13:02:59+00:00"
+    "titulo": "CDS-PP destaca mensagem de Natal \"cautelosa, humilde e responsável\" de Montenegro",
+    "link": "https://www.jornaldenegocios.pt/economia/detalhe/cds-pp-destaca-mensagem-de-natal-cautelosa-humilde-e-responsavel-de-montenegro",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-25T22:26:08+00:00"
    },
    {
-    "titulo": "Patriarca de Lisboa defende na homilia de Natal condições para as famílias",
-    "link": "https://www.dn.pt/sociedade/patriarca-de-lisboa-defende-na-homilia-de-natal-condies-para-as-famlias",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-25T12:43:03+00:00"
+    "titulo": "CDS-PP destaca mensagem de Natal de Montenegro \"positiva e que, de facto, deve levar Portugal para a frente\"",
+    "link": "https://expresso.pt/parlamento/2026-12-25-cds-pp-destaca-mensagem-de-natal-de-montenegro-positiva-e-que-de-facto-deve-levar-portugal-para-a-frente-d7fead3c",
+    "fonte": "Expresso",
+    "data": "2026-12-25T22:13:28+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "PSD diz que Montenegro revelou ligação à realidade dos portugueses",
+  "resumo": "\"É um primeiro-ministro com esperança, com ambição, que sabe o que tem vindo a fazer para transformar o país\", disse Alexandre Poço.",
+  "categoria": "economia",
+  "palavras": [
+   "psd",
+   "realidade",
+   "ligado",
+   "montenegro"
+  ],
+  "fontes": [
+   "Expresso",
+   "Jornal de Negócios",
+   "Notícias ao Minuto"
+  ],
+  "n_fontes": 3,
+  "n_artigos": 3,
+  "pontuacao": 12,
+  "artigos": [
+   {
+    "titulo": "PSD diz que Montenegro revelou ligação à realidade dos portugueses",
+    "link": "https://www.jornaldenegocios.pt/economia/detalhe/psd-diz-que-montenegro-revelou-ligacao-a-realidade-dos-portugueses-c-audio",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-25T22:31:00+00:00"
+   },
+   {
+    "titulo": "PSD diz que Montenegro está \"ligado à realidade de cada português\"",
+    "link": "https://www.noticiasaominuto.com/politica/3105052/psd-diz-que-montenegro-revelou-ligacao-a-realidade-dos-portugueses#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-25T22:29:17+00:00"
+   },
+   {
+    "titulo": "Mensagem de Natal: PSD vê Montenegro \"ligado aos portugueses e ciente das dificuldades pelas quais muitos passam\"",
+    "link": "https://expresso.pt/parlamento/2026-12-25-mensagem-de-natal-psd-ve-montenegro-ligado-aos-portugueses-e-ciente-das-dificuldades-pelas-quais-muitos-passam-8f6931ca",
+    "fonte": "Expresso",
+    "data": "2026-12-25T22:19:20+00:00"
    }
   ]
  },
@@ -669,6 +624,45 @@
   ]
  },
  {
+  "titulo": "Patriarca de Lisboa defende na homilia de Natal condições para as famílias",
+  "resumo": "Patriarca sublinhou que o desenvolvimento de um país pede condições em que os jovens encontrem razões para se comprometer e em que os idosos sejam cuidados com respeito.",
+  "categoria": "sociedade",
+  "palavras": [
+   "condicoes",
+   "familias",
+   "lisboa defende",
+   "defende homilia"
+  ],
+  "fontes": [
+   "Diário de Notícias",
+   "Jornal Económico",
+   "Público"
+  ],
+  "n_fontes": 3,
+  "n_artigos": 3,
+  "pontuacao": 12,
+  "artigos": [
+   {
+    "titulo": "Patriarca de Lisboa defende na homilia de Natal condições para as famílias",
+    "link": "https://www.publico.pt/2026/12/25/sociedade/noticia/patriarca-lisboa-defende-homilia-natal-condicoes-familias-2199446",
+    "fonte": "Público",
+    "data": "2026-12-25T13:17:27+00:00"
+   },
+   {
+    "titulo": "Patriarca de Lisboa defende na homilia de Natal condições para as famílias",
+    "link": "https://jornaleconomico.sapo.pt/noticias/patriarca-de-lisboa-defende-na-homilia-de-natal-condicoes-para-as-familias/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-25T13:02:59+00:00"
+   },
+   {
+    "titulo": "Patriarca de Lisboa defende na homilia de Natal condições para as famílias",
+    "link": "https://www.dn.pt/sociedade/patriarca-de-lisboa-defende-na-homilia-de-natal-condies-para-as-famlias",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-25T12:43:03+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "Líder da OpenAI diz que IA atingiu ponto de viragem e pede maior supervisão",
   "resumo": "\"O povo norte-americano e a nossa indústria, no seu todo, beneficiariam de uma orientação clara por parte do Governo federal, à medida que a superinteligência surge no mundo\", afirmou Altman, numa referência a uma IA mais inteligente ou capaz do que os seres humanos.",
   "categoria": "economia",
@@ -676,7 +670,7 @@
    "supervisao",
    "lider openai",
    "ia",
-   "certos"
+   "importantes"
   ],
   "fontes": [
    "CNN Portugal",
@@ -701,78 +695,14 @@
   ]
  },
  {
-  "titulo": "Derrame de fuelóleo na ribeira dos Socorridos, na Madeira: até três mil litros e ordem de descontaminação urgente",
-  "resumo": "Numa nota enviada às redacções, a Secretaria Regional de Turismo, Ambiente e Cultura indicou que foi registado um derrame de fuelóleo na ribeira dos Socorridos.",
-  "categoria": "sociedade",
-  "palavras": [
-   "socorridos",
-   "ribeira",
-   "madeira",
-   "toneladas combustivel"
-  ],
-  "fontes": [
-   "CNN Portugal",
-   "Público"
-  ],
-  "n_fontes": 2,
-  "n_artigos": 2,
-  "pontuacao": 8,
-  "artigos": [
-   {
-    "titulo": "Derrame de fuelóleo na ribeira dos Socorridos, na Madeira: até três mil litros e ordem de descontaminação urgente",
-    "link": "https://www.publico.pt/2026/12/25/azul/noticia/derrame-fueloleo-ribeira-socorridos-madeira-ate-tres-mil-litros-ordem-descontaminacao-urgente-2199465",
-    "fonte": "Público",
-    "data": "2026-12-25T20:54:11+00:00"
-   },
-   {
-    "titulo": "Toneladas de combustível foram derramadas na Ribeira dos Socorridos. Governo da Madeira acompanha ocorrência",
-    "link": "https://cnnportugal.iol.pt/madeira/derrame-combustivel/toneladas-de-combustivel-foram-derramadas-na-ribeira-dos-socorridos-governo-da-madeira-acompanha-ocorrencia/20261225/6b2ed17f0cf22114c912c56e",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-25T20:26:27+00:00"
-   }
-  ]
- },
- {
-  "titulo": "PSP abate javali na via pública em Vila Nova de Famalicão",
-  "resumo": "O animal foi avistado numa via do concelho. A PSP diz que foram esgotadas as alternativas de remoção em segurança.",
-  "categoria": "sociedade",
-  "palavras": [
-   "famalicao",
-   "javali",
-   "abate",
-   "psp"
-  ],
-  "fontes": [
-   "CNN Portugal",
-   "Público"
-  ],
-  "n_fontes": 2,
-  "n_artigos": 2,
-  "pontuacao": 8,
-  "artigos": [
-   {
-    "titulo": "PSP abate javali na via pública em Vila Nova de Famalicão",
-    "link": "https://www.publico.pt/2026/12/25/azul/noticia/psp-abate-javali-via-publica-vila-nova-famalicao-2199453",
-    "fonte": "Público",
-    "data": "2026-12-25T17:35:14+00:00"
-   },
-   {
-    "titulo": "PSP abate javali em Famalicão devido \"ao potencial perigo para a segurança dos cidadãos\"",
-    "link": "https://cnnportugal.iol.pt/javali/javali-abatido/psp-abate-javali-em-famalicao-devido-ao-potencial-perigo-para-a-seguranca-dos-cidadaos/20261225/6b2ea6f70cf2c0fc744bb05d",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-25T17:25:07+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Evocando “alma portuguesa”, Montenegro promete seguir governação sem “vender ilusões”",
-  "resumo": "Na mensagem de Natal, o primeiro-ministro evoca “alma portuguesa” de Fernando Pessoa para defender o rumo do Governo e rejeitar medidas “populistas” da oposição. “Está a valer a pena”, diz Montenegro.",
+  "titulo": "Montenegro deseja feliz Natal à população e promete \"seguir em frente com confiança e com a alma portuguesa\"",
+  "resumo": "",
   "categoria": "governo",
   "palavras": [
    "seguir",
    "promete",
    "alma",
-   "populacao"
+   "montenegro deseja"
   ],
   "fontes": [
    "CNN Portugal",
@@ -797,14 +727,46 @@
   ]
  },
  {
+  "titulo": "Derrame de fuelóleo na ribeira dos Socorridos, na Madeira: até três mil litros e ordem de descontaminação urgente",
+  "resumo": "Numa nota enviada às redacções, a Secretaria Regional de Turismo, Ambiente e Cultura indicou que foi registado um derrame de fuelóleo na ribeira dos Socorridos.",
+  "categoria": "sociedade",
+  "palavras": [
+   "ribeira socorridos",
+   "madeira",
+   "derramadas",
+   "ocorrencia"
+  ],
+  "fontes": [
+   "CNN Portugal",
+   "Público"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "Derrame de fuelóleo na ribeira dos Socorridos, na Madeira: até três mil litros e ordem de descontaminação urgente",
+    "link": "https://www.publico.pt/2026/12/25/azul/noticia/derrame-fueloleo-ribeira-socorridos-madeira-ate-tres-mil-litros-ordem-descontaminacao-urgente-2199465",
+    "fonte": "Público",
+    "data": "2026-12-25T20:54:11+00:00"
+   },
+   {
+    "titulo": "Toneladas de combustível foram derramadas na Ribeira dos Socorridos. Governo da Madeira acompanha ocorrência",
+    "link": "https://cnnportugal.iol.pt/madeira/derrame-combustivel/toneladas-de-combustivel-foram-derramadas-na-ribeira-dos-socorridos-governo-da-madeira-acompanha-ocorrencia/20261225/6b2ed17f0cf22114c912c56e",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-25T20:26:27+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "Cinco urgências de ginecologia e obstetrícia encerradas no dia de Natal",
   "resumo": "De acordo com a informação disponível na página do Serviço Nacional de Saúde, estão encerradas as urgências de ginecologia e obstetrícia de Portimão, Portalegre, Santarém, Abrantes e Caldas da Rainha.",
   "categoria": "sociedade",
   "palavras": [
-   "obstetricia",
    "urgencias",
-   "ginecologia",
-   "encerradas"
+   "obstetricia",
+   "encerradas",
+   "ginecologia"
   ],
   "fontes": [
    "Público",
@@ -825,6 +787,38 @@
     "link": "https://www.rtp.pt/noticias/pais/cinco-urgencias-de-ginecologia-e-obstetricia-encerradas-no-dia-de-natal_n1787707",
     "fonte": "RTP",
     "data": "2026-12-25T09:24:54+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "PSP abate javali na via pública em Vila Nova de Famalicão",
+  "resumo": "O animal foi avistado numa via do concelho. A PSP diz que foram esgotadas as alternativas de remoção em segurança.",
+  "categoria": "sociedade",
+  "palavras": [
+   "javali",
+   "famalicao",
+   "psp abate",
+   "seguranca"
+  ],
+  "fontes": [
+   "CNN Portugal",
+   "Público"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "PSP abate javali na via pública em Vila Nova de Famalicão",
+    "link": "https://www.publico.pt/2026/12/25/azul/noticia/psp-abate-javali-via-publica-vila-nova-famalicao-2199453",
+    "fonte": "Público",
+    "data": "2026-12-25T17:35:14+00:00"
+   },
+   {
+    "titulo": "PSP abate javali em Famalicão devido \"ao potencial perigo para a segurança dos cidadãos\"",
+    "link": "https://cnnportugal.iol.pt/javali/javali-abatido/psp-abate-javali-em-famalicao-devido-ao-potencial-perigo-para-a-seguranca-dos-cidadaos/20261225/6b2ea6f70cf2c0fc744bb05d",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-25T17:25:07+00:00"
    }
   ]
  },
@@ -860,39 +854,14 @@
   ]
  },
  {
-  "titulo": "Pergunte ao Advogado. Perdi meu voo por demora na imigração. Alguém pode ser responsabilizado?",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "alguem responsabilizado",
-   "demora imigracao",
-   "voo",
-   "pergunte"
-  ],
-  "fontes": [
-   "Diário de Notícias"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Pergunte ao Advogado. Perdi meu voo por demora na imigração. Alguém pode ser responsabilizado?",
-    "link": "https://dnbrasil.dn.pt/pergunte-ao-advogado/pergunte-ao-advogado-perdi-meu-voo-por-demora-na-imigrao-algum-pode-ser-responsabilizado",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-25T18:09:00+00:00"
-   }
-  ]
- },
- {
   "titulo": "\"A ideia de que Montenegro não está a governar para algumas elites marcou o discurso\" de Natal",
   "resumo": "",
   "categoria": "governo",
   "palavras": [
-   "algumas",
-   "marcou",
-   "elites",
-   "montenegro nao"
+   "ideia",
+   "elites marcou",
+   "montenegro nao",
+   "marcou discurso"
   ],
   "fontes": [
    "CNN Portugal"
@@ -910,14 +879,89 @@
   ]
  },
  {
+  "titulo": "\"O grande problema de Luís Montenegro é que o tempo vai passando e os resultados não aparecem\"",
+  "resumo": "",
+  "categoria": "governo",
+  "palavras": [
+   "problema",
+   "aparecem",
+   "resultados nao",
+   "passando resultados"
+  ],
+  "fontes": [
+   "CNN Portugal"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "\"O grande problema de Luís Montenegro é que o tempo vai passando e os resultados não aparecem\"",
+    "link": "https://cnnportugal.iol.pt/videos/o-grande-problema-de-luis-montenegro-e-que-o-tempo-vai-passando-e-os-resultados-nao-aparecem/6b2edf8d0cf29f111c0f818e",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-25T21:41:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Pergunte ao Advogado. Perdi meu voo por demora na imigração. Alguém pode ser responsabilizado?",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "voo demora",
+   "advogado",
+   "demora imigracao",
+   "alguem"
+  ],
+  "fontes": [
+   "Diário de Notícias"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Pergunte ao Advogado. Perdi meu voo por demora na imigração. Alguém pode ser responsabilizado?",
+    "link": "https://dnbrasil.dn.pt/pergunte-ao-advogado/pergunte-ao-advogado-perdi-meu-voo-por-demora-na-imigrao-algum-pode-ser-responsabilizado",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-25T18:09:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Depois dos excessos do Natal, pode vir o desconforto alimentar. Como aliviar o mal-estar?",
+  "resumo": "Fazer exercício físico e refeições “mais frequentes e menos volumosas” pode ajudar a aliviar a indisposição alimentar. Para o Ano Novo, o conselho é “saber controlar as quantidades” do que se come",
+  "categoria": "sociedade",
+  "palavras": [
+   "aliviar",
+   "alimentar",
+   "natal vir",
+   "mal-estar"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Depois dos excessos do Natal, pode vir o desconforto alimentar. Como aliviar o mal-estar?",
+    "link": "https://expresso.pt/sociedade/2026-12-25-depois-dos-excessos-do-natal-pode-vir-o-desconforto-alimentar.-como-aliviar-o-mal-estar--61cc95a6",
+    "fonte": "Expresso",
+    "data": "2026-12-25T15:00:00+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "Entre a raiva e o amor, “o disco de 40 anos” de Filipe Sambado",
   "resumo": "Álbum-súmula da sua discografia, V3rd4d3 vai do irresistível apelo pop ao experimentalismo e ao desabafo sobre o estado do mundo. Em Fevereiro, será apresentado ao vivo em Lisboa e Porto.",
   "categoria": "sociedade",
   "palavras": [
-   "amor disco",
    "raiva amor",
-   "40",
-   "sambado"
+   "disco 40",
+   "filipe",
+   "amor disco"
   ],
   "fontes": [
    "Público"
@@ -931,56 +975,6 @@
     "link": "https://www.publico.pt/2026/12/25/culturaipsilon/noticia/raiva-amor-disco-40-anos-filipe-sambado-2199229",
     "fonte": "Público",
     "data": "2026-12-25T20:00:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Morreu José Manuel Lopes Cordeiro, referência na história do património industrial",
-  "resumo": "Tinha 73 anos e foi fundador e director do Museu da Ciência e da Indústria do Porto e do Museu da Indústria Têxtil da Bacia do Ave, sendo autor da obra de referência 1820. Revolução Liberal do Porto .",
-  "categoria": "sociedade",
-  "palavras": [
-   "referencia",
-   "patrimonio industrial",
-   "historia patrimonio",
-   "lopes"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Morreu José Manuel Lopes Cordeiro, referência na história do património industrial",
-    "link": "https://www.publico.pt/2026/12/25/culturaipsilon/noticia/morreu-jose-manuel-lopes-cordeiro-referencia-historia-patrimonio-industrial-2199466",
-    "fonte": "Público",
-    "data": "2026-12-25T21:30:19+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Michael Burry aposta na Broadcom e afasta-se da Nvidia",
-  "resumo": "O investidor que ganhou fama durante o colapso do mercado imobiliário norte-americano está a avisar, desde o ano passado, para a excessiva confiança do mercado na Nvidia.",
-  "categoria": "economia",
-  "palavras": [
-   "nvidia",
-   "aposta broadcom",
-   "afasta-se",
-   "michael burry"
-  ],
-  "fontes": [
-   "Jornal de Negócios"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Michael Burry aposta na Broadcom e afasta-se da Nvidia",
-    "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/michael-burry-aposta-na-broadcom-e-afasta-se-da-nvidia",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-25T16:31:59+00:00"
    }
   ]
  },
@@ -1008,27 +1002,251 @@
   ]
  },
  {
-  "titulo": "\"O grande problema de Luís Montenegro é que o tempo vai passando e os resultados não aparecem\"",
-  "resumo": "",
-  "categoria": "governo",
+  "titulo": "O Natal na Terra Santa é celebrado numa igreja marcada por fogo posto",
+  "resumo": "Taybeh, a última localidade inteiramente cristã na Cisjordânia ocupada, acendeu a árvore de Natal dois dias depois de um ataque atribuído a colonos judeus. “Nada nos vai travar”, diz o autarca.",
+  "categoria": "politica",
   "palavras": [
-   "aparecem",
-   "montenegro tempo",
-   "tempo passando",
-   "grande problema"
+   "santa celebrado",
+   "igreja marcada",
+   "natal terra",
+   "posto"
   ],
   "fontes": [
-   "CNN Portugal"
+   "Público"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "\"O grande problema de Luís Montenegro é que o tempo vai passando e os resultados não aparecem\"",
-    "link": "https://cnnportugal.iol.pt/videos/o-grande-problema-de-luis-montenegro-e-que-o-tempo-vai-passando-e-os-resultados-nao-aparecem/6b2edf8d0cf29f111c0f818e",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-25T21:41:00+00:00"
+    "titulo": "O Natal na Terra Santa é celebrado numa igreja marcada por fogo posto",
+    "link": "https://www.publico.pt/2026/12/25/mundo/reportagem/natal-terra-santa-celebrado-igreja-marcada-fogo-posto-2199434",
+    "fonte": "Público",
+    "data": "2026-12-25T14:17:18+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Morreu José Manuel Lopes Cordeiro, referência na história do património industrial",
+  "resumo": "Tinha 73 anos e foi fundador e director do Museu da Ciência e da Indústria do Porto e do Museu da Indústria Têxtil da Bacia do Ave, sendo autor da obra de referência 1820. Revolução Liberal do Porto .",
+  "categoria": "sociedade",
+  "palavras": [
+   "referencia",
+   "museu",
+   "patrimonio",
+   "manuel lopes"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Morreu José Manuel Lopes Cordeiro, referência na história do património industrial",
+    "link": "https://www.publico.pt/2026/12/25/culturaipsilon/noticia/morreu-jose-manuel-lopes-cordeiro-referencia-historia-patrimonio-industrial-2199466",
+    "fonte": "Público",
+    "data": "2026-12-25T21:30:19+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Natal com patrulhas do PSP. Trabalhar na noite de Natal \"faz parte\"",
+  "resumo": "Na noite de consoada o mundo não para e há quem tenha mesmo de trabalhar. É o caso dos agentes da PSP.",
+  "categoria": "sociedade",
+  "palavras": [
+   "trabalhar",
+   "noite",
+   "patrulhas",
+   "natal faz"
+  ],
+  "fontes": [
+   "RTP"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Natal com patrulhas do PSP. Trabalhar na noite de Natal \"faz parte\"",
+    "link": "https://www.rtp.pt/noticias/pais/natal-com-patrulhas-do-psp-trabalhar-na-noite-de-natal-faz-parte_v1787720",
+    "fonte": "RTP",
+    "data": "2026-12-25T13:20:50+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "BLITZ 2026. Kanye West no Estádio Algarve: a polémica ficou à porta, as canções ficaram em palco e o público respirou de alívio",
+  "resumo": "Recordamos alguns dos destaques dos últimos doze meses. Em agosto, Faro acolheu Kanye West, roupa vermelha, rosto ocultado, pronto a tomar o lugar que sempre acreditou piamente ser seu: o topo do mundo. Duas horas e 39 canções depois, saiu-se de um Estádio Algarve não esgotado com muitas palavras na cabeça – e nenhuma delas foi ‘vergonha’. Em muitos fãs, a palavra principal terá sido mesmo ‘alívio’. Para a redenção, porém, ainda falta muito",
+  "categoria": "sociedade",
+  "palavras": [
+   "west",
+   "kanye",
+   "alivio",
+   "cancoes ficaram"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "BLITZ 2026. Kanye West no Estádio Algarve: a polémica ficou à porta, as canções ficaram em palco e o público respirou de alívio",
+    "link": "https://expresso.pt/blitz/musica/ao-vivo/concertos/2026-12-25-blitz-2026.-kanye-west-no-estadio-algarve-a-polemica-ficou-a-porta-as-cancoes-ficaram-em-palco-e-o-publico-respirou-de-alivio-93d50f19",
+    "fonte": "Expresso",
+    "data": "2026-12-25T17:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "\"Floresta Encantada\" em Arcos de Valdevez. Esperados 100 visitantes até 10 de janeiro",
+  "resumo": "A Floresta Encantada de Arcos de Valdevez deve atingir os 100 mil visitantes. Está de portas abertas até 10 de janeiro, no Parque Biológico da Porta do Mezio.",
+  "categoria": "sociedade",
+  "palavras": [
+   "visitantes",
+   "100",
+   "10 janeiro",
+   "floresta"
+  ],
+  "fontes": [
+   "RTP"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "\"Floresta Encantada\" em Arcos de Valdevez. Esperados 100 visitantes até 10 de janeiro",
+    "link": "https://www.rtp.pt/noticias/cultura/floresta-encantada-em-arcos-de-valdevez-esperados-100-visitantes-ate-10-de-janeiro_v1787737",
+    "fonte": "RTP",
+    "data": "2026-12-25T14:37:49+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "\"Bem sabemos as dificuldades por que passam tantos portugueses\": Montenegro traz o custo de vida para a mensagem de Natal (vídeo)",
+  "resumo": "Da guerra à bomba de gasolina, da habitação à inteligência artificial: em cerca de nove minutos e meio, Luís Montenegro percorre os desafios do país, destaca os resultados económicos e cita Fernando Pessoa para pedir confiança em 2027. Veja na íntegra a mensagem de Natal do primeiro-ministro",
+  "categoria": "governo",
+  "palavras": [
+   "traz custo",
+   "bem sabemos",
+   "tantos montenegro",
+   "vida mensagem"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "\"Bem sabemos as dificuldades por que passam tantos portugueses\": Montenegro traz o custo de vida para a mensagem de Natal (vídeo)",
+    "link": "https://expresso.pt/governo/2026-12-25-bem-sabemos-as-dificuldades-por-que-passam-tantos-portugueses-montenegro-traz-o-custo-de-vida-para-a-mensagem-de-natal--video--65a5e97a",
+    "fonte": "Expresso",
+    "data": "2026-12-25T21:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Palestiniano em Lisboa vende artesanato feito em Belém",
+  "resumo": "Em dia de Natal uma das poucas lojas abertas em Lisboa é de um palestiniano cristão, natural de Belém, na Cisjordânia.",
+  "categoria": "sociedade",
+  "palavras": [
+   "palestiniano",
+   "belem",
+   "artesanato feito",
+   "vende artesanato"
+  ],
+  "fontes": [
+   "RTP"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Palestiniano em Lisboa vende artesanato feito em Belém",
+    "link": "https://www.rtp.pt/noticias/pais/palestiniano-em-lisboa-vende-artesanato-feito-em-belem_v1787755",
+    "fonte": "RTP",
+    "data": "2026-12-25T20:25:50+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Agentes de IA que se \"casaram\": relatório final da OpenAI desmonta rebelião e aponta falha humana deliberada",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "deliberada",
+   "humana",
+   "desmonta",
+   "final openai"
+  ],
+  "fontes": [
+   "Diário de Notícias"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Agentes de IA que se \"casaram\": relatório final da OpenAI desmonta rebelião e aponta falha humana deliberada",
+    "link": "https://www.dn.pt/ciencia/agentes-de-ia-que-se-casaram-relatrio-final-da-openai-desmonta-rebelio-e-aponta-falha-humana-deliberada",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-25T19:09:36+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Operações de Natal. Subiu para 9 o número de mortes nas estradas",
+  "resumo": "Já morreram nove pessoas nas estradas portuguesas durante as operações de Natal da GNR e da PSP.",
+  "categoria": "sociedade",
+  "palavras": [
+   "operacoes natal",
+   "subiu",
+   "mortes"
+  ],
+  "fontes": [
+   "RTP"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Operações de Natal. Subiu para 9 o número de mortes nas estradas",
+    "link": "https://www.rtp.pt/noticias/pais/operacoes-de-natal-subiu-para-9-o-numero-de-mortes-nas-estradas_v1787753",
+    "fonte": "RTP",
+    "data": "2026-12-25T20:09:49+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Primeiro-ministro apela à alma portuguesa e defende “respostas moderadas e realistas” às dificuldades sem “vender ilusões”",
+  "resumo": "Na sua terceira mensagem de Natal , Luís Montenegro voltou a referir-se à mentalidade vencedora a que aludiu no texto do ano passado, então associada ao futebolista Cristiano Ronaldo, mas este ano centrada “na alma portuguesa”, evocando o poeta Fernando Pessoa.",
+  "categoria": "governo",
+  "palavras": [
+   "respostas moderadas",
+   "dificuldades vender",
+   "moderadas realistas",
+   "apela alma"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Primeiro-ministro apela à alma portuguesa e defende “respostas moderadas e realistas” às dificuldades sem “vender ilusões”",
+    "link": "https://jornaleconomico.sapo.pt/noticias/primeiro-ministro-apela-a-alma-portuguesa-e-defende-respostas-moderadas-e-realistas-as-dificuldades-sem-vender-ilusoes/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-25T21:12:50+00:00"
    }
   ]
  },
@@ -1039,8 +1257,8 @@
   "palavras": [
    "passear",
    "caes",
-   "esperam-nos",
-   "sabados irmos"
+   "sabados irmos",
+   "uppa esperam-nos"
   ],
   "fontes": [
    "Público"
@@ -1058,13 +1276,287 @@
   ]
  },
  {
+  "titulo": "Montenegro aplaude caminho de Portugal e a consolidação do seu lugar no mundo. “Está a valer a pena”",
+  "resumo": "Na sua mensagem de Natal, o primeiro-ministro falou das conquistas do país, tanto cá como lá fora, dizendo que \"vale a pena ir mais longe por Portugal e pelos portugueses\". E deixou um recado: \"não contem connosco para adotarmos medidas (...) que possam pôr em risco as nossas contas públicas\".",
+  "categoria": "governo",
+  "palavras": [
+   "pena",
+   "mundo valer",
+   "montenegro aplaude",
+   "aplaude caminho"
+  ],
+  "fontes": [
+   "Jornal de Negócios"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Montenegro aplaude caminho de Portugal e a consolidação do seu lugar no mundo. “Está a valer a pena”",
+    "link": "https://www.jornaldenegocios.pt/economia/politica/detalhe/montenegro-aplaude-caminho-de-portugal-e-a-consolidacao-do-seu-lugar-no-mundo-esta-a-valer-a-pena",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-25T21:04:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "\"A nossa intenção é retomar as buscas amanhã. Neste momento, não temos condições de segurança para continuar\"",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "intencao",
+   "temos condicoes",
+   "retomar",
+   "condicoes seguranca"
+  ],
+  "fontes": [
+   "CNN Portugal"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "\"A nossa intenção é retomar as buscas amanhã. Neste momento, não temos condições de segurança para continuar\"",
+    "link": "https://cnnportugal.iol.pt/videos/a-nossa-intencao-e-retomar-as-buscas-amanha-neste-momento-nao-temos-condicoes-de-seguranca-para-continuar/6b2ea7f00cf2c0fc744bb05e",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-25T17:29:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Michael Burry aposta na Broadcom e afasta-se da Nvidia",
+  "resumo": "O investidor que ganhou fama durante o colapso do mercado imobiliário norte-americano está a avisar, desde o ano passado, para a excessiva confiança do mercado na Nvidia.",
+  "categoria": "economia",
+  "palavras": [
+   "nvidia",
+   "burry aposta",
+   "broadcom afasta-se",
+   "michael burry"
+  ],
+  "fontes": [
+   "Jornal de Negócios"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Michael Burry aposta na Broadcom e afasta-se da Nvidia",
+    "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/michael-burry-aposta-na-broadcom-e-afasta-se-da-nvidia",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-25T16:31:59+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Bispo de Angra afirma que paz tem origem em Deus e não apenas de tratados humanos",
+  "resumo": "O bispo de Angra, Armando Esteves Domingues, afirmou hoje na homilia de Natal que num contexto mundial marcado por conflitos, sofrimento, insegurança e profundas incertezas, a verdadeira paz \"não nasce apenas de tratados humanos\", mas tem origem em Deus.",
+  "categoria": "sociedade",
+  "palavras": [
+   "paz",
+   "angra",
+   "bispo",
+   "tratados"
+  ],
+  "fontes": [
+   "RTP"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Bispo de Angra afirma que paz tem origem em Deus e não apenas de tratados humanos",
+    "link": "https://www.rtp.pt/noticias/pais/bispo-de-angra-afirma-que-paz-tem-origem-em-deus-e-nao-apenas-de-tratados-humanos_n1787732",
+    "fonte": "RTP",
+    "data": "2026-12-25T15:18:40+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Luxo europeu regista pior ano bolsista da sua história",
+  "resumo": "A Hermès e a LVMH estão a ter os exercícios mais penalizadores desde a sua entrada em bolsa. O índice europeu do setor cai 25%. Fora do luxo, quem está a marcar pontos na moda é a Inditex.",
+  "categoria": "economia",
+  "palavras": [
+   "luxo",
+   "europeu",
+   "bolsista historia",
+   "regista"
+  ],
+  "fontes": [
+   "Jornal de Negócios"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Luxo europeu regista pior ano bolsista da sua história",
+    "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/luxo-europeu-regista-pior-ano-bolsista-da-sua-historia",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-25T13:18:19+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Vem aí uma nova geração de trabalhadores industriais",
+  "resumo": "Os robôs humanoides estão a deixar os laboratórios para entrar nas fábricas. Equipados com inteligência artificial, sensores e capacidade de aprendizagem, prometem revolucionar as linhas de produção. O preço base de cada exemplar ronda os 150 mil euros.",
+  "categoria": "economia",
+  "palavras": [
+   "industriais",
+   "geracao",
+   "vem ai"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Vem aí uma nova geração de trabalhadores industriais",
+    "link": "https://jornaleconomico.sapo.pt/noticias/edicao-especial-vem-ai-uma-nova-geracao-de-trabalhadores-industriais/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-25T09:35:54+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Agência Espacial Europeia não descarta possibilidade de vida em Mercúrio",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "nao descarta",
+   "possibilidade vida",
+   "europeia nao",
+   "espacial europeia"
+  ],
+  "fontes": [
+   "Diário de Notícias"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Agência Espacial Europeia não descarta possibilidade de vida em Mercúrio",
+    "link": "https://www.dn.pt/ciencia/agncia-espacial-europeia-no-descarta-possibilidade-de-vida-em-mercrio",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-25T14:15:10+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "\"Jogamos Todos\". Projeto procura promover a inclusão social",
+  "resumo": "Quatro dias por semana, o Futebol Clube da Foz, na cidade do Porto abre as portas do estádio a 80 atletas com deficiência intelectual.",
+  "categoria": "sociedade",
+  "palavras": [
+   "inclusao",
+   "jogamos projeto",
+   "projeto procura",
+   "promover"
+  ],
+  "fontes": [
+   "RTP"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "\"Jogamos Todos\". Projeto procura promover a inclusão social",
+    "link": "https://www.rtp.pt/noticias/pais/jogamos-todos-projeto-procura-promover-a-inclusao-social_v1787731",
+    "fonte": "RTP",
+    "data": "2026-12-25T14:15:49+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Michael Schwartz: “Como chef, sempre tive a filosofia de que a comida não é a parte mais importante da experiência”",
+  "resumo": "As mesas dos restaurantes de alta cozinha de Lisboa não costumam receber influências do outro lado do Atlântico, mas, em outubro, a capital portuguesa foi palco de um encontro pouco habitual entre dois universos gastronómicos. Henrique Sá Pessoa, chef lisboeta distinguido com duas estrelas Michelin, e Michael Schwartz, chef de Miami, juntaram-se para cozinhar para 650 convidados no “Dinner of the Year”, um evento que reuniu sete chefes no coração da cidade. No podcast “The Heart & Hustle of Portugal”, os dois conversam sobre amizade, identidade e os desafios de gerir um negócio na restauração",
+  "categoria": "sociedade",
+  "palavras": [
+   "experiencia",
+   "importante",
+   "sempre tive",
+   "schwartz"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Michael Schwartz: “Como chef, sempre tive a filosofia de que a comida não é a parte mais importante da experiência”",
+    "link": "https://expresso.pt/podcasts/the-heart-and-hustle-of-portugal/2026-12-25-michael-schwartz-como-chef-sempre-tive-a-filosofia-de-que-a-comida-nao-e-a-parte-mais-importante-da-experiencia-72110586",
+    "fonte": "Expresso",
+    "data": "2026-12-25T07:10:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "O regresso do vinil foi triunfal. Agora, será a vez do CD — e também em Portugal",
+  "resumo": "Vendas e receitas da música neste suporte analógico, mais barato do que o vinil mas igualmente vetusto e nostálgico, estão a subir um pouco por todo o mundo.",
+  "categoria": "sociedade",
+  "palavras": [
+   "vinil",
+   "triunfal agora",
+   "agora cd",
+   "regresso"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "O regresso do vinil foi triunfal. Agora, será a vez do CD — e também em Portugal",
+    "link": "https://www.publico.pt/2026/12/25/culturaipsilon/noticia/regresso-vinil-triunfal-sera-cd-tambem-portugal-2199447",
+    "fonte": "Público",
+    "data": "2026-12-25T16:32:55+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Radie Peat: “Queremos algo humano, orgânico e real, que soe a uma pessoa verdadeira”",
+  "resumo": "No Human Tongue Can Tell , nove canções do cancioneiro folk, mulheres no centro, que nos conduzem ao coração das emoções humanas mais intensas. É o 2.º melhor álbum de 2026 para o Ípsilon.",
+  "categoria": "sociedade",
+  "palavras": [
+   "queremos algo",
+   "radie",
+   "algo humano",
+   "pessoa verdadeira"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Radie Peat: “Queremos algo humano, orgânico e real, que soe a uma pessoa verdadeira”",
+    "link": "https://www.publico.pt/2026/12/25/culturaipsilon/entrevista/radie-peat-queremos-algo-humano-organico-real-soe-pessoa-verdadeira-2199090",
+    "fonte": "Público",
+    "data": "2026-12-25T07:00:00+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "Em nove anos, as exportações alimentares portuguesas aumentaram 86%",
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "exportacoes",
    "aumentaram 86",
-   "alimentares aumentaram"
+   "alimentares",
+   "nove exportacoes"
   ],
   "fontes": [
    "Notícias ao Minuto"
@@ -1078,6 +1570,56 @@
     "link": "https://www.noticiasaominuto.com/economia/3104261/em-nove-anos-as-exportacoes-alimentares-portuguesas-aumentaram-86#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
     "fonte": "Notícias ao Minuto",
     "data": "2026-12-25T16:04:19+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Da crise na habitação a uma médica em zonas carenciadas: quatro vidas que 2026 mudou",
+  "resumo": "Augusto, Carlos, Sara e Nelson têm uma coisa em comum: apesar das dificuldades vividas em 2026, terminam o ano com razões para sorrir. Por causa de uma casa, da IA, de um emprego e de um negócio.",
+  "categoria": "economia",
+  "palavras": [
+   "habitacao medica",
+   "carenciadas",
+   "vidas",
+   "mudou"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Da crise na habitação a uma médica em zonas carenciadas: quatro vidas que 2026 mudou",
+    "link": "https://www.publico.pt/2026/12/25/sociedade/reportagem/crise-habitacao-medica-zonas-carenciadas-quatro-vidas-2026-mudou-2199031",
+    "fonte": "Público",
+    "data": "2026-12-25T10:30:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Melhores concertos de 2026: o colosso Benjamin Clementine cantou a esperança em Paredes de Coura",
+  "resumo": "Recordamos os melhores concertos de 2026 em Portugal. Em agosto, no anfiteatro natural courense, Benjamin Clementine fez justiça ao estatuto que alcançou em Portugal no 26º concerto por cá: por toda a envolvência com o público, por toda a força imprimida na voz e nos versos, foi provavelmente um dos melhores concertos que vimos dele. Em 2027, vamos reencontrá-lo não uma, não duas, mas 24 vezes",
+  "categoria": "sociedade",
+  "palavras": [
+   "clementine",
+   "benjamin",
+   "melhores concertos",
+   "concertos 2026"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Melhores concertos de 2026: o colosso Benjamin Clementine cantou a esperança em Paredes de Coura",
+    "link": "https://expresso.pt/blitz/musica/ao-vivo/2026-12-25-melhores-concertos-de-2026-o-colosso-benjamin-clementine-cantou-a-esperanca-em-paredes-de-coura-cacb33db",
+    "fonte": "Expresso",
+    "data": "2026-12-25T10:00:00+00:00"
    }
   ]
  },
@@ -1111,10 +1653,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "destroi casa",
    "caparica",
-   "casa madeira",
-   "desalojados"
+   "madeira charneca",
+   "deixa dois",
+   "casa madeira"
   ],
   "fontes": [
    "Diário de Notícias"
@@ -1132,538 +1674,13 @@
   ]
  },
  {
-  "titulo": "\"Jogamos Todos\". Projeto procura promover a inclusão social",
-  "resumo": "Quatro dias por semana, o Futebol Clube da Foz, na cidade do Porto abre as portas do estádio a 80 atletas com deficiência intelectual.",
-  "categoria": "sociedade",
-  "palavras": [
-   "inclusao",
-   "promover",
-   "projeto procura",
-   "jogamos projeto"
-  ],
-  "fontes": [
-   "RTP"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "\"Jogamos Todos\". Projeto procura promover a inclusão social",
-    "link": "https://www.rtp.pt/noticias/pais/jogamos-todos-projeto-procura-promover-a-inclusao-social_v1787731",
-    "fonte": "RTP",
-    "data": "2026-12-25T14:15:49+00:00"
-   }
-  ]
- },
- {
-  "titulo": "\"Floresta Encantada\" em Arcos de Valdevez. Esperados 100 visitantes até 10 de janeiro",
-  "resumo": "A Floresta Encantada de Arcos de Valdevez deve atingir os 100 mil visitantes. Está de portas abertas até 10 de janeiro, no Parque Biológico da Porta do Mezio.",
-  "categoria": "sociedade",
-  "palavras": [
-   "100",
-   "10 janeiro",
-   "valdevez",
-   "encantada"
-  ],
-  "fontes": [
-   "RTP"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "\"Floresta Encantada\" em Arcos de Valdevez. Esperados 100 visitantes até 10 de janeiro",
-    "link": "https://www.rtp.pt/noticias/cultura/floresta-encantada-em-arcos-de-valdevez-esperados-100-visitantes-ate-10-de-janeiro_v1787737",
-    "fonte": "RTP",
-    "data": "2026-12-25T14:37:49+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Natal em Monchique. Novo circo francês atua até 3 de janeiro",
-  "resumo": "O novo circo, ou circo contemporâneo, é uma das atrações de Natal em vários países.",
-  "categoria": "sociedade",
-  "palavras": [
-   "circo",
-   "frances",
-   "monchique",
-   "atua janeiro"
-  ],
-  "fontes": [
-   "RTP"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Natal em Monchique. Novo circo francês atua até 3 de janeiro",
-    "link": "https://www.rtp.pt/noticias/pais/natal-em-monchique-novo-circo-frances-atua-ate-3-de-janeiro_v1787734",
-    "fonte": "RTP",
-    "data": "2026-12-25T14:32:49+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Agentes de IA que se \"casaram\": relatório final da OpenAI desmonta rebelião e aponta falha humana deliberada",
-  "resumo": "",
-  "categoria": "economia",
-  "palavras": [
-   "aponta",
-   "humana deliberada",
-   "desmonta",
-   "casaram relatorio"
-  ],
-  "fontes": [
-   "Diário de Notícias"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Agentes de IA que se \"casaram\": relatório final da OpenAI desmonta rebelião e aponta falha humana deliberada",
-    "link": "https://www.dn.pt/ciencia/agentes-de-ia-que-se-casaram-relatrio-final-da-openai-desmonta-rebelio-e-aponta-falha-humana-deliberada",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-25T19:09:36+00:00"
-   }
-  ]
- },
- {
-  "titulo": "PSD e CDS-PP elogiam mensagem com \"os pés assentes no chão\" de Montenegro no Natal",
-  "resumo": "",
-  "categoria": "governo",
-  "palavras": [
-   "assentes chao",
-   "elogiam",
-   "montenegro natal",
-   "pes assentes"
-  ],
-  "fontes": [
-   "CNN Portugal"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "PSD e CDS-PP elogiam mensagem com \"os pés assentes no chão\" de Montenegro no Natal",
-    "link": "https://cnnportugal.iol.pt/governo/montenegro/psd-e-cds-pp-elogiam-mensagem-com-os-pes-assentes-no-chao-de-montenegro-no-natal/20261225/6b2eecd00cf22114c912c579",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-25T22:22:25+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Primeiro-ministro apela à alma portuguesa e defende “respostas moderadas e realistas” às dificuldades sem “vender ilusões”",
-  "resumo": "Na sua terceira mensagem de Natal , Luís Montenegro voltou a referir-se à mentalidade vencedora a que aludiu no texto do ano passado, então associada ao futebolista Cristiano Ronaldo, mas este ano centrada “na alma portuguesa”, evocando o poeta Fernando Pessoa.",
-  "categoria": "governo",
-  "palavras": [
-   "respostas moderadas",
-   "moderadas realistas",
-   "defende respostas",
-   "alma defende"
-  ],
-  "fontes": [
-   "Jornal Económico"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Primeiro-ministro apela à alma portuguesa e defende “respostas moderadas e realistas” às dificuldades sem “vender ilusões”",
-    "link": "https://jornaleconomico.sapo.pt/noticias/primeiro-ministro-apela-a-alma-portuguesa-e-defende-respostas-moderadas-e-realistas-as-dificuldades-sem-vender-ilusoes/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-25T21:12:50+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Montenegro aplaude caminho de Portugal e a consolidação do seu lugar no mundo. “Está a valer a pena”",
-  "resumo": "Na sua mensagem de Natal, o primeiro-ministro falou das conquistas do país, tanto cá como lá fora, dizendo que \"vale a pena ir mais longe por Portugal e pelos portugueses\". E deixou um recado: \"não contem connosco para adotarmos medidas (...) que possam pôr em risco as nossas contas públicas\".",
-  "categoria": "governo",
-  "palavras": [
-   "pena",
-   "caminho consolidacao",
-   "mundo valer",
-   "montenegro aplaude"
-  ],
-  "fontes": [
-   "Jornal de Negócios"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Montenegro aplaude caminho de Portugal e a consolidação do seu lugar no mundo. “Está a valer a pena”",
-    "link": "https://www.jornaldenegocios.pt/economia/politica/detalhe/montenegro-aplaude-caminho-de-portugal-e-a-consolidacao-do-seu-lugar-no-mundo-esta-a-valer-a-pena",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-25T21:04:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Palestiniano em Lisboa vende artesanato feito em Belém",
-  "resumo": "Em dia de Natal uma das poucas lojas abertas em Lisboa é de um palestiniano cristão, natural de Belém, na Cisjordânia.",
-  "categoria": "sociedade",
-  "palavras": [
-   "palestiniano",
-   "belem",
-   "artesanato feito",
-   "lisboa vende"
-  ],
-  "fontes": [
-   "RTP"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Palestiniano em Lisboa vende artesanato feito em Belém",
-    "link": "https://www.rtp.pt/noticias/pais/palestiniano-em-lisboa-vende-artesanato-feito-em-belem_v1787755",
-    "fonte": "RTP",
-    "data": "2026-12-25T20:25:50+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Luxo europeu regista pior ano bolsista da sua história",
-  "resumo": "A Hermès e a LVMH estão a ter os exercícios mais penalizadores desde a sua entrada em bolsa. O índice europeu do setor cai 25%. Fora do luxo, quem está a marcar pontos na moda é a Inditex.",
-  "categoria": "economia",
-  "palavras": [
-   "luxo",
-   "europeu",
-   "bolsista historia",
-   "pior bolsista"
-  ],
-  "fontes": [
-   "Jornal de Negócios"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Luxo europeu regista pior ano bolsista da sua história",
-    "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/luxo-europeu-regista-pior-ano-bolsista-da-sua-historia",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-25T13:18:19+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Bangladesh: ex-primeira-ministra Sheikh Hasina planeia regressar ao país apesar de sentença de morte",
-  "resumo": "Partido Liga Awami diz que Sheikh Hasina irá regressar na segunda-feira e apela a apoiantes que se desloquem ao local onde quer passar a fronteira.",
-  "categoria": "governo",
-  "palavras": [
-   "hasina",
-   "sheikh",
-   "regressar",
-   "sentenca morte"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Bangladesh: ex-primeira-ministra Sheikh Hasina planeia regressar ao país apesar de sentença de morte",
-    "link": "https://www.publico.pt/2026/12/25/mundo/noticia/bangladesh-exprimeiraministra-sheikh-hasina-planeia-regressar-pais-apesar-sentenca-morte-2199451",
-    "fonte": "Público",
-    "data": "2026-12-25T17:25:09+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Bispo de Angra afirma que paz tem origem em Deus e não apenas de tratados humanos",
-  "resumo": "O bispo de Angra, Armando Esteves Domingues, afirmou hoje na homilia de Natal que num contexto mundial marcado por conflitos, sofrimento, insegurança e profundas incertezas, a verdadeira paz \"não nasce apenas de tratados humanos\", mas tem origem em Deus.",
-  "categoria": "sociedade",
-  "palavras": [
-   "bispo",
-   "paz",
-   "angra",
-   "apenas tratados"
-  ],
-  "fontes": [
-   "RTP"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Bispo de Angra afirma que paz tem origem em Deus e não apenas de tratados humanos",
-    "link": "https://www.rtp.pt/noticias/pais/bispo-de-angra-afirma-que-paz-tem-origem-em-deus-e-nao-apenas-de-tratados-humanos_n1787732",
-    "fonte": "RTP",
-    "data": "2026-12-25T15:18:40+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Vem aí uma nova geração de trabalhadores industriais",
-  "resumo": "Os robôs humanoides estão a deixar os laboratórios para entrar nas fábricas. Equipados com inteligência artificial, sensores e capacidade de aprendizagem, prometem revolucionar as linhas de produção. O preço base de cada exemplar ronda os 150 mil euros.",
-  "categoria": "economia",
-  "palavras": [
-   "trabalhadores industriais",
-   "geracao",
-   "vem ai"
-  ],
-  "fontes": [
-   "Jornal Económico"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Vem aí uma nova geração de trabalhadores industriais",
-    "link": "https://jornaleconomico.sapo.pt/noticias/edicao-especial-vem-ai-uma-nova-geracao-de-trabalhadores-industriais/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-25T09:35:54+00:00"
-   }
-  ]
- },
- {
-  "titulo": "BLITZ 2026. Amor, urinóis e arroz de pato: um dia na rua com o candidato Manuel João Vieira",
-  "resumo": "Neste final de ano, recordamos alguns dos maiores destaques dos últimos doze meses. Candidato singular nas Presidenciais, Manuel João Vieira dedicou o mais intenso dia de campanha a Campo de Ourique, o bairro lisboeta onde vive há 60 anos. O músico dos Ena Pá 2000 e Irmãos Catita deixou por vezes o ‘nonsense’ e a ironia, lamentou a gentrificação e insurgiu-se contra o abate de árvores centenárias. Recorde aqui",
-  "categoria": "politica",
-  "palavras": [
-   "manuel joao",
-   "vieira",
-   "candidato",
-   "blitz"
-  ],
-  "fontes": [
-   "Expresso"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "BLITZ 2026. Amor, urinóis e arroz de pato: um dia na rua com o candidato Manuel João Vieira",
-    "link": "https://expresso.pt/blitz/noticias/2026-12-25-blitz-2026.-amor-urinois-e-arroz-de-pato-um-dia-na-rua-com-o-candidato-manuel-joao-vieira-84148b1e",
-    "fonte": "Expresso",
-    "data": "2026-12-25T11:00:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Depois dos excessos do Natal, pode vir o desconforto alimentar. Como aliviar o mal-estar?",
-  "resumo": "Fazer exercício físico e refeições “mais frequentes e menos volumosas” pode ajudar a aliviar a indisposição alimentar. Para o Ano Novo, o conselho é “saber controlar as quantidades” do que se come",
-  "categoria": "sociedade",
-  "palavras": [
-   "aliviar",
-   "alimentar",
-   "natal vir",
-   "excessos natal"
-  ],
-  "fontes": [
-   "Expresso"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Depois dos excessos do Natal, pode vir o desconforto alimentar. Como aliviar o mal-estar?",
-    "link": "https://expresso.pt/sociedade/2026-12-25-depois-dos-excessos-do-natal-pode-vir-o-desconforto-alimentar.-como-aliviar-o-mal-estar--61cc95a6",
-    "fonte": "Expresso",
-    "data": "2026-12-25T15:00:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Oswaldo Montenegro traz \"A Dança dos Signos\" a Portugal com shows no Porto e em Lisboa",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "montenegro traz",
-   "shows",
-   "danca",
-   "oswaldo montenegro"
-  ],
-  "fontes": [
-   "Diário de Notícias"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Oswaldo Montenegro traz \"A Dança dos Signos\" a Portugal com shows no Porto e em Lisboa",
-    "link": "https://dnbrasil.dn.pt/oswaldo-montenegro-traz-a-dana-dos-signos-a-portugal-com-shows-no-porto-e-em-lisboa",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-25T13:00:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Agência Espacial Europeia não descarta possibilidade de vida em Mercúrio",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "agencia espacial",
-   "vida mercurio",
-   "descarta",
-   "europeia"
-  ],
-  "fontes": [
-   "Diário de Notícias"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Agência Espacial Europeia não descarta possibilidade de vida em Mercúrio",
-    "link": "https://www.dn.pt/ciencia/agncia-espacial-europeia-no-descarta-possibilidade-de-vida-em-mercrio",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-25T14:15:10+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Michael Schwartz: “Como chef, sempre tive a filosofia de que a comida não é a parte mais importante da experiência”",
-  "resumo": "As mesas dos restaurantes de alta cozinha de Lisboa não costumam receber influências do outro lado do Atlântico, mas, em outubro, a capital portuguesa foi palco de um encontro pouco habitual entre dois universos gastronómicos. Henrique Sá Pessoa, chef lisboeta distinguido com duas estrelas Michelin, e Michael Schwartz, chef de Miami, juntaram-se para cozinhar para 650 convidados no “Dinner of the Year”, um evento que reuniu sete chefes no coração da cidade. No podcast “The Heart & Hustle of Portugal”, os dois conversam sobre amizade, identidade e os desafios de gerir um negócio na restauração",
-  "categoria": "sociedade",
-  "palavras": [
-   "experiencia",
-   "importante",
-   "sempre tive",
-   "michael schwartz"
-  ],
-  "fontes": [
-   "Expresso"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Michael Schwartz: “Como chef, sempre tive a filosofia de que a comida não é a parte mais importante da experiência”",
-    "link": "https://expresso.pt/podcasts/the-heart-and-hustle-of-portugal/2026-12-25-michael-schwartz-como-chef-sempre-tive-a-filosofia-de-que-a-comida-nao-e-a-parte-mais-importante-da-experiencia-72110586",
-    "fonte": "Expresso",
-    "data": "2026-12-25T07:10:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "O Natal na Terra Santa é celebrado numa igreja marcada por fogo posto",
-  "resumo": "Taybeh, a última localidade inteiramente cristã na Cisjordânia ocupada, acendeu a árvore de Natal dois dias depois de um ataque atribuído a colonos judeus. “Nada nos vai travar”, diz o autarca.",
-  "categoria": "politica",
-  "palavras": [
-   "celebrado",
-   "natal terra",
-   "fogo",
-   "igreja"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "O Natal na Terra Santa é celebrado numa igreja marcada por fogo posto",
-    "link": "https://www.publico.pt/2026/12/25/mundo/reportagem/natal-terra-santa-celebrado-igreja-marcada-fogo-posto-2199434",
-    "fonte": "Público",
-    "data": "2026-12-25T14:17:18+00:00"
-   }
-  ]
- },
- {
-  "titulo": "O regresso do vinil foi triunfal. Agora, será a vez do CD — e também em Portugal",
-  "resumo": "Vendas e receitas da música neste suporte analógico, mais barato do que o vinil mas igualmente vetusto e nostálgico, estão a subir um pouco por todo o mundo.",
-  "categoria": "sociedade",
-  "palavras": [
-   "vinil",
-   "cd",
-   "regresso",
-   "triunfal agora"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "O regresso do vinil foi triunfal. Agora, será a vez do CD — e também em Portugal",
-    "link": "https://www.publico.pt/2026/12/25/culturaipsilon/noticia/regresso-vinil-triunfal-sera-cd-tambem-portugal-2199447",
-    "fonte": "Público",
-    "data": "2026-12-25T16:32:55+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Radie Peat: “Queremos algo humano, orgânico e real, que soe a uma pessoa verdadeira”",
-  "resumo": "No Human Tongue Can Tell , nove canções do cancioneiro folk, mulheres no centro, que nos conduzem ao coração das emoções humanas mais intensas. É o 2.º melhor álbum de 2026 para o Ípsilon.",
-  "categoria": "sociedade",
-  "palavras": [
-   "algo",
-   "queremos",
-   "radie",
-   "pessoa verdadeira"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Radie Peat: “Queremos algo humano, orgânico e real, que soe a uma pessoa verdadeira”",
-    "link": "https://www.publico.pt/2026/12/25/culturaipsilon/entrevista/radie-peat-queremos-algo-humano-organico-real-soe-pessoa-verdadeira-2199090",
-    "fonte": "Público",
-    "data": "2026-12-25T07:00:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Melhores concertos de 2026: o colosso Benjamin Clementine cantou a esperança em Paredes de Coura",
-  "resumo": "Recordamos os melhores concertos de 2026 em Portugal. Em agosto, no anfiteatro natural courense, Benjamin Clementine fez justiça ao estatuto que alcançou em Portugal no 26º concerto por cá: por toda a envolvência com o público, por toda a força imprimida na voz e nos versos, foi provavelmente um dos melhores concertos que vimos dele. Em 2027, vamos reencontrá-lo não uma, não duas, mas 24 vezes",
-  "categoria": "sociedade",
-  "palavras": [
-   "concertos",
-   "benjamin clementine",
-   "melhores",
-   "colosso"
-  ],
-  "fontes": [
-   "Expresso"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Melhores concertos de 2026: o colosso Benjamin Clementine cantou a esperança em Paredes de Coura",
-    "link": "https://expresso.pt/blitz/musica/ao-vivo/2026-12-25-melhores-concertos-de-2026-o-colosso-benjamin-clementine-cantou-a-esperanca-em-paredes-de-coura-cacb33db",
-    "fonte": "Expresso",
-    "data": "2026-12-25T10:00:00+00:00"
-   }
-  ]
- },
- {
   "titulo": "“Mínimos Climáticos”: Provedor do Clima ouve cidadãos sobre o que é preciso fazer já",
   "resumo": "Até 31 de Dezembro, cidadãos e organizações podem propor as dez medidas que o Estado podia aplicar já. Propostas vão da habitação à mobilidade e democracia participativa.",
   "categoria": "economia",
   "palavras": [
    "cidadaos",
-   "minimos",
    "clima",
-   "preciso"
+   "minimos"
   ],
   "fontes": [
    "Público"
@@ -1681,89 +1698,14 @@
   ]
  },
  {
-  "titulo": "Da crise na habitação a uma médica em zonas carenciadas: quatro vidas que 2026 mudou",
-  "resumo": "Augusto, Carlos, Sara e Nelson têm uma coisa em comum: apesar das dificuldades vividas em 2026, terminam o ano com razões para sorrir. Por causa de uma casa, da IA, de um emprego e de um negócio.",
-  "categoria": "economia",
-  "palavras": [
-   "vidas 2026",
-   "medica",
-   "2026 mudou",
-   "zonas"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Da crise na habitação a uma médica em zonas carenciadas: quatro vidas que 2026 mudou",
-    "link": "https://www.publico.pt/2026/12/25/sociedade/reportagem/crise-habitacao-medica-zonas-carenciadas-quatro-vidas-2026-mudou-2199031",
-    "fonte": "Público",
-    "data": "2026-12-25T10:30:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "The Legendary Tigerman cumpre a 25 e 26 a sua tradição de Natal na ZDB, em Lisboa",
-  "resumo": "O espectáculo “Fuck Christmas, I’ve got the blues” marca a data na Galeria Zé dos Bois, no Bairro Alto, desde 1999, com escassas interrupções.",
-  "categoria": "sociedade",
-  "palavras": [
-   "the",
-   "zdb lisboa",
-   "tigerman cumpre",
-   "tradicao"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "The Legendary Tigerman cumpre a 25 e 26 a sua tradição de Natal na ZDB, em Lisboa",
-    "link": "https://www.publico.pt/2026/12/25/culturaipsilon/noticia/the-legendary-tigerman-cumpre-25-26-tradicao-natal-zdb-lisboa-2199440",
-    "fonte": "Público",
-    "data": "2026-12-25T12:28:38+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Natal com patrulhas do PSP. Trabalhar na noite de Natal \"faz parte\"",
-  "resumo": "Na noite de consoada o mundo não para e há quem tenha mesmo de trabalhar. É o caso dos agentes da PSP.",
-  "categoria": "sociedade",
-  "palavras": [
-   "trabalhar",
-   "noite",
-   "faz parte",
-   "natal faz"
-  ],
-  "fontes": [
-   "RTP"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Natal com patrulhas do PSP. Trabalhar na noite de Natal \"faz parte\"",
-    "link": "https://www.rtp.pt/noticias/pais/natal-com-patrulhas-do-psp-trabalhar-na-noite-de-natal-faz-parte_v1787720",
-    "fonte": "RTP",
-    "data": "2026-12-25T13:20:50+00:00"
-   }
-  ]
- },
- {
   "titulo": "Do sertão baiano a Lisboa, brasileiro vence competição internacional",
   "resumo": "André Alves começou num projeto social na Bahia, formou-se em Lisboa e hoje ensina crianças em Maceió. Ficou em primeiro lugar no violoncelo na competição online e disputa três finais internacionais.",
   "categoria": "sociedade",
   "palavras": [
    "competicao",
-   "internacional",
-   "vence",
-   "sertao"
+   "sertao",
+   "lisboa brasileiro",
+   "baiano lisboa"
   ],
   "fontes": [
    "Público"
@@ -1785,10 +1727,10 @@
   "resumo": "Vulnerabilidade pode ter sido explorada num ataque “extremamente sofisticado” contra alvos específicos. Empresa não revela quem foram os visados.",
   "categoria": "economia",
   "palavras": [
-   "actualizacao corrigir",
-   "apple lanca",
-   "lanca actualizacao",
-   "corrigir falha"
+   "lanca",
+   "falha seguranca",
+   "corrigir",
+   "actualizacao"
   ],
   "fontes": [
    "Público"
@@ -1806,14 +1748,39 @@
   ]
  },
  {
+  "titulo": "The Legendary Tigerman cumpre a 25 e 26 a sua tradição de Natal na ZDB, em Lisboa",
+  "resumo": "O espectáculo “Fuck Christmas, I’ve got the blues” marca a data na Galeria Zé dos Bois, no Bairro Alto, desde 1999, com escassas interrupções.",
+  "categoria": "sociedade",
+  "palavras": [
+   "the",
+   "legendary tigerman",
+   "26 tradicao",
+   "zdb"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "The Legendary Tigerman cumpre a 25 e 26 a sua tradição de Natal na ZDB, em Lisboa",
+    "link": "https://www.publico.pt/2026/12/25/culturaipsilon/noticia/the-legendary-tigerman-cumpre-25-26-tradicao-natal-zdb-lisboa-2199440",
+    "fonte": "Público",
+    "data": "2026-12-25T12:28:38+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "Recebeu dinheiro no Natal? Saiba se precisa de declarar ao Fisco",
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "precisa declarar",
    "dinheiro natal",
-   "recebeu dinheiro",
-   "fisco"
+   "fisco",
+   "declarar",
+   "precisa"
   ],
   "fontes": [
    "Notícias ao Minuto"
@@ -1835,10 +1802,10 @@
   "resumo": "Estudo realizado por investigador do MIT sugere que a descrição da estrela deve ser entendida mais como uma narrativa bíblica (ou conto) do que propriamente como um acontecimento astronómico.",
   "categoria": "politica",
   "palavras": [
-   "estrela",
    "astronomico",
-   "belem nunca",
-   "existido"
+   "estrela",
+   "existido",
+   "nunca"
   ],
   "fontes": [
    "Público"
@@ -1860,10 +1827,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "cenario perpetuar",
-   "lixo transbordar",
-   "caixas",
-   "durante varios"
+   "perpetuar durante",
+   "papel embrulho",
+   "durante varios",
+   "transbordar caixas"
   ],
   "fontes": [
    "CNN Portugal"
@@ -1886,9 +1853,9 @@
   "categoria": "sociedade",
   "palavras": [
    "presepio",
-   "lugar",
    "conviver",
-   "iniciativa quer"
+   "moradores",
+   "lugar iniciativa"
   ],
   "fontes": [
    "RTP"
@@ -1906,14 +1873,39 @@
   ]
  },
  {
+  "titulo": "Natal em Monchique. Novo circo francês atua até 3 de janeiro",
+  "resumo": "O novo circo, ou circo contemporâneo, é uma das atrações de Natal em vários países.",
+  "categoria": "sociedade",
+  "palavras": [
+   "circo",
+   "atua",
+   "frances",
+   "natal monchique"
+  ],
+  "fontes": [
+   "RTP"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Natal em Monchique. Novo circo francês atua até 3 de janeiro",
+    "link": "https://www.rtp.pt/noticias/pais/natal-em-monchique-novo-circo-frances-atua-ate-3-de-janeiro_v1787734",
+    "fonte": "RTP",
+    "data": "2026-12-25T14:32:49+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "\"Focinhos com história\". Associação dedica-se a acolher cães idosos",
   "resumo": "Os centros de resgate animal estão cada vez mais ocupados e os cães de idade avançada são os mais difíceis de adotar.",
   "categoria": "sociedade",
   "palavras": [
    "caes",
+   "focinhos historia",
    "historia associacao",
-   "associacao dedica-se",
-   "dedica-se acolher"
+   "associacao dedica-se"
   ],
   "fontes": [
    "RTP"
@@ -1931,30 +1923,29 @@
   ]
  },
  {
-  "titulo": "Escalada do preço do petróleo e venda na Namíbia. Galp Energia é a ação nacional do ano",
-  "resumo": "A subida dos preços do petróleo nos mercados internacionais e dos refinados ditou a evolução dos títulos, que atingiram um recorde em 2017. Mopane e Moeve contribuíram em sentidos contrários.",
-  "categoria": "economia",
+  "titulo": "Seguro considera que o interior \"tem sido muito esquecido\"",
+  "resumo": "O Presidente da República diz que o interior do país tem sido esquecido e que tem de ser valorizado com mais investimento e desenvolvimento.",
+  "categoria": "politica",
   "palavras": [
-   "petroleo",
-   "acao",
-   "galp",
-   "venda"
+   "interior",
+   "esquecido",
+   "seguro",
+   "considera"
   ],
   "fontes": [
-   "Jornal de Negócios"
+   "RTP"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Escalada do preço do petróleo e venda na Namíbia. Galp Energia é a ação nacional do ano",
-    "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/escalada-do-preco-petroleo-e-a-venda-na-namibia-galp-energia-e-a-acao-nacional-do-ano",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-25T11:01:00+00:00"
+    "titulo": "Seguro considera que o interior \"tem sido muito esquecido\"",
+    "link": "https://www.rtp.pt/noticias/politica/seguro-considera-que-o-interior-tem-sido-muito-esquecido_v1787724",
+    "fonte": "RTP",
+    "data": "2026-12-25T13:42:49+00:00"
    }
-  ],
-  "rubrica": true
+  ]
  },
  {
   "titulo": "Desperdício alimentar no Natal. Especialistas alertam para necessidade de planear",
@@ -1982,39 +1973,14 @@
   ]
  },
  {
-  "titulo": "Seguro considera que o interior \"tem sido muito esquecido\"",
-  "resumo": "O Presidente da República diz que o interior do país tem sido esquecido e que tem de ser valorizado com mais investimento e desenvolvimento.",
-  "categoria": "politica",
-  "palavras": [
-   "esquecido",
-   "interior",
-   "seguro considera",
-   "republica"
-  ],
-  "fontes": [
-   "RTP"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Seguro considera que o interior \"tem sido muito esquecido\"",
-    "link": "https://www.rtp.pt/noticias/politica/seguro-considera-que-o-interior-tem-sido-muito-esquecido_v1787724",
-    "fonte": "RTP",
-    "data": "2026-12-25T13:42:49+00:00"
-   }
-  ]
- },
- {
   "titulo": "Natal no São Francisco Xavier. Utentes passam a quadra internados no hospital",
   "resumo": "A noite de Natal é também de trabalho para muitos profissionais de saúde.",
   "categoria": "sociedade",
   "palavras": [
-   "xavier utentes",
-   "internados",
+   "xavier",
    "hospital",
-   "quadra"
+   "internados",
+   "utentes"
   ],
   "fontes": [
    "RTP"
@@ -2036,10 +2002,10 @@
   "resumo": "O Negócios apresenta as escolhas da redação sobre o ano que está quase a terminar.",
   "categoria": "economia",
   "palavras": [
-   "negocios",
    "escolhas",
-   "revista",
-   "2026"
+   "negocios",
+   "revista 2026",
+   "terminar"
   ],
   "fontes": [
    "Jornal de Negócios"
@@ -2057,39 +2023,14 @@
   ]
  },
  {
-  "titulo": "Operações de Natal. Subiu para 9 o número de mortes nas estradas",
-  "resumo": "Já morreram nove pessoas nas estradas portuguesas durante as operações de Natal da GNR e da PSP.",
-  "categoria": "sociedade",
-  "palavras": [
-   "operacoes natal",
-   "natal subiu",
-   "mortes",
-   "subiu numero"
-  ],
-  "fontes": [
-   "RTP"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Operações de Natal. Subiu para 9 o número de mortes nas estradas",
-    "link": "https://www.rtp.pt/noticias/pais/operacoes-de-natal-subiu-para-9-o-numero-de-mortes-nas-estradas_v1787753",
-    "fonte": "RTP",
-    "data": "2026-12-25T20:09:49+00:00"
-   }
-  ]
- },
- {
   "titulo": "À procura de casa? Eis os 10 municípios onde comprar ficou mais barato",
   "resumo": "",
   "categoria": "economia",
   "palavras": [
    "casa eis",
-   "eis 10",
-   "ficou barato",
-   "onde comprar"
+   "comprar",
+   "10 municipios",
+   "procura casa"
   ],
   "fontes": [
    "Notícias ao Minuto"
@@ -2107,39 +2048,14 @@
   ]
  },
  {
-  "titulo": "\"Não sou de prometer tudo a todos\": Montenegro defende contas equilibradas na mensagem de Natal",
-  "resumo": "Primeiro-ministro reconhece as dificuldades criadas pelo custo de vida, pela habitação e pela demora dos serviços públicos, mas avisa que não porá em risco as contas do Estado. Na mensagem de Natal, Luís Montenegro destaca o suplemento ao abono de família e garante que “está mesmo a valer a pena”",
-  "categoria": "governo",
-  "palavras": [
-   "contas",
-   "tudo montenegro",
-   "montenegro defende",
-   "prometer"
-  ],
-  "fontes": [
-   "Expresso"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "\"Não sou de prometer tudo a todos\": Montenegro defende contas equilibradas na mensagem de Natal",
-    "link": "https://expresso.pt/governo/2026-12-25-video-nao-sou-de-prometer-tudo-a-todos-montenegro-defende-contas-equilibradas-na-mensagem-de-natal-383962da",
-    "fonte": "Expresso",
-    "data": "2026-12-25T21:00:00+00:00"
-   }
-  ]
- },
- {
   "titulo": "Verificar o que se lê online ainda não é hábito entre os jovens — nem entre os melhores alunos",
   "resumo": "O diálogo com os pais e uma escola que incentiva o espírito crítico estão associados a mais verificação. Quase metade dos alunos passa três ou mais horas por dia nas redes sociais.",
   "categoria": "sociedade",
   "palavras": [
    "alunos",
-   "le online",
+   "online nao",
    "verificar",
-   "online nao"
+   "habito jovens"
   ],
   "fontes": [
    "Público"
@@ -2157,27 +2073,78 @@
   ]
  },
  {
-  "titulo": "Época de gripe atrasada devido a temperaturas mais altas que o habitual",
-  "resumo": "Os casos de gripe estão a crescer em Portugal. Os especialistas esperam que nas próximas semanas suba o numero de casos ainda mais por causa das festas. A época de gripe não deverá ser tão severa este ano.",
-  "categoria": "sociedade",
+  "titulo": "Escalada do preço do petróleo e venda na Namíbia. Galp Energia é a ação nacional do ano",
+  "resumo": "A subida dos preços do petróleo nos mercados internacionais e dos refinados ditou a evolução dos títulos, que atingiram um recorde em 2017. Mopane e Moeve contribuíram em sentidos contrários.",
+  "categoria": "economia",
   "palavras": [
-   "gripe",
-   "epoca",
-   "altas",
-   "temperaturas"
+   "petroleo",
+   "galp energia",
+   "energia acao",
+   "venda namibia"
   ],
   "fontes": [
-   "RTP"
+   "Jornal de Negócios"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Época de gripe atrasada devido a temperaturas mais altas que o habitual",
-    "link": "https://www.rtp.pt/noticias/pais/epoca-de-gripe-atrasada-devido-a-temperaturas-mais-altas-que-o-habitual_v1787754",
-    "fonte": "RTP",
-    "data": "2026-12-25T20:18:49+00:00"
+    "titulo": "Escalada do preço do petróleo e venda na Namíbia. Galp Energia é a ação nacional do ano",
+    "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/escalada-do-preco-petroleo-e-a-venda-na-namibia-galp-energia-e-a-acao-nacional-do-ano",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-25T11:01:00+00:00"
+   }
+  ],
+  "rubrica": true
+ },
+ {
+  "titulo": "PSD e CDS-PP elogiam mensagem com \"os pés assentes no chão\" de Montenegro no Natal",
+  "resumo": "",
+  "categoria": "governo",
+  "palavras": [
+   "pes",
+   "assentes chao",
+   "elogiam",
+   "chao montenegro"
+  ],
+  "fontes": [
+   "CNN Portugal"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "PSD e CDS-PP elogiam mensagem com \"os pés assentes no chão\" de Montenegro no Natal",
+    "link": "https://cnnportugal.iol.pt/governo/montenegro/psd-e-cds-pp-elogiam-mensagem-com-os-pes-assentes-no-chao-de-montenegro-no-natal/20261225/6b2eecd00cf22114c912c579",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-25T22:22:25+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Bangladesh: ex-primeira-ministra Sheikh Hasina planeia regressar ao país apesar de sentença de morte",
+  "resumo": "Partido Liga Awami diz que Sheikh Hasina irá regressar na segunda-feira e apela a apoiantes que se desloquem ao local onde quer passar a fronteira.",
+  "categoria": "governo",
+  "palavras": [
+   "regressar",
+   "sheikh hasina",
+   "morte",
+   "planeia"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Bangladesh: ex-primeira-ministra Sheikh Hasina planeia regressar ao país apesar de sentença de morte",
+    "link": "https://www.publico.pt/2026/12/25/mundo/noticia/bangladesh-exprimeiraministra-sheikh-hasina-planeia-regressar-pais-apesar-sentenca-morte-2199451",
+    "fonte": "Público",
+    "data": "2026-12-25T17:25:09+00:00"
    }
   ]
  },
@@ -2186,9 +2153,9 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "varzim faz",
-   "gas povoa",
-   "ferido grave",
+   "botija gas",
+   "quatro feridos",
+   "grave quatro",
    "faz ferido"
   ],
   "fontes": [
@@ -2207,27 +2174,27 @@
   ]
  },
  {
-  "titulo": "\"A nossa intenção é retomar as buscas amanhã. Neste momento, não temos condições de segurança para continuar\"",
+  "titulo": "Oswaldo Montenegro traz \"A Dança dos Signos\" a Portugal com shows no Porto e em Lisboa",
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "buscas neste",
-   "neste momento",
-   "condicoes seguranca",
-   "temos condicoes"
+   "shows",
+   "porto lisboa",
+   "traz danca",
+   "oswaldo montenegro"
   ],
   "fontes": [
-   "CNN Portugal"
+   "Diário de Notícias"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "\"A nossa intenção é retomar as buscas amanhã. Neste momento, não temos condições de segurança para continuar\"",
-    "link": "https://cnnportugal.iol.pt/videos/a-nossa-intencao-e-retomar-as-buscas-amanha-neste-momento-nao-temos-condicoes-de-seguranca-para-continuar/6b2ea7f00cf2c0fc744bb05e",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-25T17:29:00+00:00"
+    "titulo": "Oswaldo Montenegro traz \"A Dança dos Signos\" a Portugal com shows no Porto e em Lisboa",
+    "link": "https://dnbrasil.dn.pt/oswaldo-montenegro-traz-a-dana-dos-signos-a-portugal-com-shows-no-porto-e-em-lisboa",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-25T13:00:00+00:00"
    }
   ]
  },
@@ -2237,9 +2204,9 @@
   "categoria": "sociedade",
   "palavras": [
    "origem",
-   "ver",
+   "olhar ver",
    "lisboa apela",
-   "apela olhar"
+   "diferencas"
   ],
   "fontes": [
    "RTP"
@@ -2253,6 +2220,56 @@
     "link": "https://www.rtp.pt/noticias/pais/patriarca-de-lisboa-apela-ao-olhar-para-o-outro-sem-ver-origem-ou-diferencas_v1787730",
     "fonte": "RTP",
     "data": "2026-12-25T13:53:49+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Época de gripe atrasada devido a temperaturas mais altas que o habitual",
+  "resumo": "Os casos de gripe estão a crescer em Portugal. Os especialistas esperam que nas próximas semanas suba o numero de casos ainda mais por causa das festas. A época de gripe não deverá ser tão severa este ano.",
+  "categoria": "sociedade",
+  "palavras": [
+   "gripe",
+   "epoca",
+   "casos",
+   "devido temperaturas"
+  ],
+  "fontes": [
+   "RTP"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Época de gripe atrasada devido a temperaturas mais altas que o habitual",
+    "link": "https://www.rtp.pt/noticias/pais/epoca-de-gripe-atrasada-devido-a-temperaturas-mais-altas-que-o-habitual_v1787754",
+    "fonte": "RTP",
+    "data": "2026-12-25T20:18:49+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "BLITZ 2026. Amor, urinóis e arroz de pato: um dia na rua com o candidato Manuel João Vieira",
+  "resumo": "Neste final de ano, recordamos alguns dos maiores destaques dos últimos doze meses. Candidato singular nas Presidenciais, Manuel João Vieira dedicou o mais intenso dia de campanha a Campo de Ourique, o bairro lisboeta onde vive há 60 anos. O músico dos Ena Pá 2000 e Irmãos Catita deixou por vezes o ‘nonsense’ e a ironia, lamentou a gentrificação e insurgiu-se contra o abate de árvores centenárias. Recorde aqui",
+  "categoria": "politica",
+  "palavras": [
+   "manuel joao",
+   "candidato",
+   "vieira",
+   "urinois"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "BLITZ 2026. Amor, urinóis e arroz de pato: um dia na rua com o candidato Manuel João Vieira",
+    "link": "https://expresso.pt/blitz/noticias/2026-12-25-blitz-2026.-amor-urinois-e-arroz-de-pato-um-dia-na-rua-com-o-candidato-manuel-joao-vieira-84148b1e",
+    "fonte": "Expresso",
+    "data": "2026-12-25T11:00:00+00:00"
    }
   ]
  },
