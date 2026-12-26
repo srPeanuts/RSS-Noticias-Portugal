@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T18:01+00:00",
+ "atualizado": "2026-12-26T22:01+00:00",
  "hoje": "2026-12-26",
  "dias": [
   "2026-11-26",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 8,
+  "https://www.dn.pt/feed": 9,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,33 +53,39 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-26T17:00+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-26T21:00+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 3
+    "outro país": 3,
+    "endereço": 1,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Moscovo ataca Kiev momentos após fim do cessar-fogo de Natal",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/26/video/moscovo-ataca-kiev-momentos-apos-fim-cessarfogo-natal-20261226-155833"
+     "titulo": "Pelo menos 39 mortos em dois dias durante distribuição de alimentos na Nigéria",
+     "motivo": "outro país: nigeria",
+     "link": "https://www.publico.pt/2026/12/26/mundo/noticia/menos-39-mortos-dois-dias-durante-distribuicao-alimentos-nigeria-2199513"
     },
     {
-     "titulo": "Ataques israelitas matam oito palestinianos, incluindo uma criança, na Faixa de Gaza",
-     "motivo": "outro país: gaza",
-     "link": "https://www.publico.pt/2026/12/26/mundo/noticia/ataques-israelitas-matam-oito-palestinianos-incluindo-crianca-faixa-gaza-2199495"
+     "titulo": "Dez anos de Guterres na ONU: um secretário-geral que ficou aquém",
+     "motivo": "outro país: onu",
+     "link": "https://www.publico.pt/2026/12/26/mundo/noticia/dez-anos-guterres-onu-secretariogeral-ficou-aquem-2199272"
     },
     {
-     "titulo": "Sudão acusa Etiópia de apoiar os paramilitares sudaneses na guerra civil",
-     "motivo": "outro país: etiopia",
-     "link": "https://www.publico.pt/2026/12/26/mundo/noticia/sudao-acusa-etiopia-apoiar-paramilitares-sudaneses-guerra-civil-2199496"
+     "titulo": "Quatro petroleiros incendiados depois de colidirem com minas navais no estreito de Ormuz, diz o Irão",
+     "motivo": "outro país: irao",
+     "link": "https://www.publico.pt/2026/12/26/mundo/noticia/quatro-petroleiros-incendiados-colidirem-minas-navais-estreito-ormuz-irao-2199510"
     },
     {
-     "titulo": "Navio de guerra dos EUA avistado ao largo de Cuba",
-     "motivo": "outro país: eua",
-     "link": "https://www.publico.pt/2026/12/26/mundo/noticia/navio-guerra-eua-avistado-largo-cuba-2199492"
+     "titulo": "Johan Manzambi é um homem de esquerda. E de direita. E do centrão",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/26/desporto/noticia/johan-manzambi-homem-esquerda-direita-centrao-2199512"
+    },
+    {
+     "titulo": "Zelensky denuncia escalada militar “maníaca” da Rússia após cessar-fogo de Natal",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.publico.pt/2026/12/26/mundo/noticia/zelensky-denuncia-escalada-militar-maniaca-russia-apos-cessarfogo-natal-2199505"
     }
    ]
   },
@@ -87,15 +93,30 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 21,
-   "aceites": 29,
-   "mais_recente": "2026-12-26T16:00+00:00",
+   "sem_categoria": 23,
+   "aceites": 27,
+   "mais_recente": "2026-12-26T20:56+00:00",
    "motivos": {
+    "outro país": 4,
     "secção do jornal": 9,
-    "sem palavras de nenhuma categoria": 9,
-    "outro país": 3
+    "sem palavras de nenhuma categoria": 10
    },
    "exemplos_fora": [
+    {
+     "titulo": "Sinal de GPS de mais de 2000 voos britânicos pirateado: Rússia é a principal suspeita",
+     "motivo": "outro país: russia",
+     "link": "https://expresso.pt/economia/transportes/aviacao/2026-12-26-sinal-de-gps-de-mais-de-2000-voos-britanicos-pirateado-russia-e-a-principal-suspeita-96d1fb0e"
+    },
+    {
+     "titulo": "Com Netanyahu a mobilizar a oposição, Eisenkot denuncia campanha de “mentiras” contra governo de Israel",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/2026-12-26-com-netanyahu-a-mobilizar-a-oposicao-eisenkot-denuncia-campanha-de-mentiras-contra-governo-de-israel-b3b99b04"
+    },
+    {
+     "titulo": "Descubra como transformar 22 dias de férias em mais de 60 dias de descanso em 2027",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/revista/fisga/2026-12-26-ferias-2027-como-combinar-feriados-e-pontes-para-aumentar-os-dias-de-descanso-2d9451c7"
+    },
     {
      "titulo": "Ucrânia: mais de 3 mil edifícios residenciais sem aquecimento em Kiev após ataques",
      "motivo": "secção do jornal: ucrania",
@@ -105,21 +126,6 @@
      "titulo": "Áurea: “Sempre fui uma menina muito tímida: cheguei à faculdade e a primeira aula foi de corpo e confiança. Coloquei-me no sítio certo”",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/blitz/podcast/posto-emissor/2026-12-26-sempre-fui-uma-menina-muito-timida-cheguei-a-faculdade-e-a-primeira-aula-foi-de-corpo-e-confianca.-coloquei-me-no-sitio-certo-1ca42066"
-    },
-    {
-     "titulo": "BLITZ 2026. Entrevista a Pedro Abrunhosa: “Se não fosse músico, era monge”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/entrevistas/2026-12-26-blitz-2026.-entrevista-a-pedro-abrunhosa-se-nao-fosse-musico-era-monge-2cd33241"
-    },
-    {
-     "titulo": "Melhores concertos de 2026: a noite para fãs da velha-guarda (e sem telemóveis) dos Placebo no Campo Pequeno",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/musica/ao-vivo/concertos/2026-12-26-melhores-concertos-de-2026-a-noite-para-fas-da-velha-guarda--e-sem-telemoveis--dos-placebo-no-campo-pequeno-f51d8e25"
-    },
-    {
-     "titulo": "U2 divulgam especial de Natal em memória de Glen Hansard, falecido este ano",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/noticias/2026-12-26-u2-divulgam-especial-de-natal-em-memoria-de-glen-hansard-falecido-este-ano-746c27b5"
     }
    ]
   },
@@ -134,10 +140,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 47,
+   "antigas": 46,
    "sem_categoria": 1,
-   "aceites": 2,
-   "mais_recente": "2026-12-25T21:28+00:00",
+   "aceites": 3,
+   "mais_recente": "2026-12-26T20:42+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -152,10 +158,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 17,
+   "antigas": 18,
    "sem_categoria": 1,
-   "aceites": 32,
-   "mais_recente": "2026-12-26T14:52+00:00",
+   "aceites": 31,
+   "mais_recente": "2026-12-26T20:30+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -181,7 +187,7 @@
    "antigas": 0,
    "sem_categoria": 5,
    "aceites": 15,
-   "mais_recente": "2026-12-26T16:25+00:00",
+   "mais_recente": "2026-12-26T19:07+00:00",
    "motivos": {
     "secção do jornal": 3,
     "outro país": 2
@@ -250,24 +256,40 @@
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 8,
+   "recebidas": 9,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 6,
-   "mais_recente": "2026-12-26T16:39+00:00",
+   "sem_categoria": 6,
+   "aceites": 3,
+   "mais_recente": "2026-12-26T21:06+00:00",
    "motivos": {
-    "secção do jornal": 2
+    "secção do jornal": 4,
+    "outro país": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Hezbollah interrompe trégua de Natal e bloqueia o aeroporto de Beirute (veja imagens)",
+     "titulo": "ONG avisa que novas regras de imigração para estudantes afastam Reino Unido do resto da Europa",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/hezbollah-interrompe-trgua-de-natal-e-bloqueia-o-aeroporto-de-beirute-veja-imagens"
+     "link": "https://www.dn.pt/internacional/ong-avisa-que-novas-regras-de-imigrao-para-estudantes-afastam-reino-unido-do-resto-da-europa"
     },
     {
-     "titulo": "Papa denuncia contradições de um mundo que pede paz, mas alimenta a guerra",
+     "titulo": "Zelensky alerta para ataque russo de grande escala até ao final do ano",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/papa-denuncia-contradies-de-um-mundo-que-pede-paz-mas-alimenta-a-guerra"
+     "link": "https://www.dn.pt/internacional/zelensky-alerta-para-ataque-russo-de-grande-escala-at-ao-final-do-ano"
+    },
+    {
+     "titulo": "Universidades chinesas cortam nas ciências sociais para apostar na inteligência artificial",
+     "motivo": "outro país: chinesas",
+     "link": "https://www.dn.pt/internacional/universidades-chinesas-cortam-nas-cincias-sociais-para-apostar-na-inteligncia-artificial"
+    },
+    {
+     "titulo": "Póvoa do Varzim. \"A água batia na canela dele\": brasileira relata como amigo foi arrastado por onda forte",
+     "motivo": "outro país: brasileira",
+     "link": "https://dnbrasil.dn.pt/pvoa-do-varzim-a-gua-batia-na-canela-dele-brasileira-relata-como-amigo-foi-arrastado-por-onda-forte"
+    },
+    {
+     "titulo": "Navio de guerra dos EUA avistado ao largo da costa de Cuba",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/navio-de-guerra-dos-eua-avistado-ao-largo-da-costa-de-cuba"
     }
    ]
   },
@@ -306,38 +328,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 31,
-   "aceites": 19,
-   "mais_recente": "2026-12-26T17:30+00:00",
+   "sem_categoria": 30,
+   "aceites": 20,
+   "mais_recente": "2026-12-26T21:53+00:00",
    "motivos": {
     "outro país": 21,
-    "sem palavras de nenhuma categoria": 10
+    "sem palavras de nenhuma categoria": 9
    },
    "exemplos_fora": [
     {
-     "titulo": "\"Com esta administração, os EUA como mediadores não são minimamente credíveis\"",
+     "titulo": "\"Os EUA invocaram o derrube de uma aeronave que se dirigia para Cuba em 1996 para agora acusarem Raúl Castro do alto dos seus 95 anos\"",
      "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/com-esta-administracao-os-eua-como-mediadores-nao-sao-minimamente-crediveis/6b2ff8180cf294b9345ef38f"
+     "link": "https://cnnportugal.iol.pt/videos/os-eua-invocaram-o-derrube-de-uma-aeronave-que-se-dirigia-para-cuba-em-1996-para-agora-acusarem-raul-castro-do-alto-dos-seus-95-anos/6b3035d70cf294b9345ef3cb"
     },
     {
-     "titulo": "Balanço do ano. Trump foi o protagonista de um ano de guerra, crise económica e derrota eleitoral",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/donald-trump/nicolas-maduro/balanco-do-ano-trump-foi-o-protagonista-de-um-ano-de-guerra-crise-economica-e-derrota-eleitoral/20261226/6b1674b20cf294b9345ed070"
+     "titulo": "\"A sensação que fica é que os dois lados aceitaram estas tréguas para agradar aos EUA\"",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/a-sensacao-que-fica-e-que-os-dois-lados-aceitaram-estas-treguas-para-agradar-aos-eua/6b30132c0cf29f111c0f82c0"
     },
     {
-     "titulo": "Moscovo \"volta a provocar\". Caças polacos intercetam avião militar russo sobre o Báltico",
-     "motivo": "outro país: russo",
-     "link": "https://cnnportugal.iol.pt/aviao-russo/cacas-polacos/moscovo-volta-a-provocar-cacas-polacos-intercetam-aviao-militar-russo-sobre-o-baltico/20261226/6b2ff0970cf29f111c0f8297"
+     "titulo": "Ucrânia e Rússia \"têm neste momento objetivos um pouco diferentes\"",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/videos/ucrania-e-russia-tem-neste-momento-objetivos-um-pouco-diferentes/6b3011b60cf2c0fc744bb19b"
     },
     {
-     "titulo": "Finlândia alerta para comportamento \"agressivo\" do Kremlin e não descarta \"qualquer cenário\" após incidente com míssil russo",
-     "motivo": "outro país: russo",
-     "link": "https://cnnportugal.iol.pt/missil-russo/finlandia/finlandia-alerta-para-comportamento-agressivo-do-kremlin-e-nao-descarta-qualquer-cenario-apos-incidente-com-missil-russo/20261226/6b2fdf680cf29f111c0f827f"
+     "titulo": "Ataques russos deixam grande parte de Kiev sem água e eletricidade após o fim da trégua de Natal",
+     "motivo": "outro país: kiev",
+     "link": "https://cnnportugal.iol.pt/kiev/ataques-russos/ataques-russos-deixam-grande-parte-de-kiev-sem-agua-e-eletricidade-apos-o-fim-da-tregua-de-natal/20261226/6b3012660cf2c0fc744bb19d"
     },
     {
-     "titulo": "Iraque reafirma compromisso com o Irão para evitar um \"derramamento de sangue\" após ameaças do Kataib Hezbollah",
-     "motivo": "outro país: irao",
-     "link": "https://cnnportugal.iol.pt/iraque/irao/iraque-reafirma-compromisso-com-o-irao-para-evitar-um-derramamento-de-sangue-apos-ameacas-do-kataib-hezbollah/20261226/6b2fddd00cf2c0fc744bb159"
+     "titulo": "\"Ao aceitar o cessar-fogo\", a Rússia \"está a fazer um favor à administração americana\"",
+     "motivo": "outro país: americana",
+     "link": "https://cnnportugal.iol.pt/videos/ao-aceitar-o-cessar-fogo-a-russia-esta-a-fazer-um-favor-a-administracao-americana/6b3007b80cf294b9345ef39b"
     }
    ]
   }
