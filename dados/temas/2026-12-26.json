@@ -116,9 +116,9 @@
   "categoria": "economia",
   "palavras": [
    "ryanair",
-   "lei denuncia",
-   "mal lei",
-   "denuncia ilegalidades"
+   "lei",
+   "denuncia ilegalidades",
+   "conviver"
   ],
   "fontes": [
    "Diário de Notícias",
@@ -162,9 +162,9 @@
   "categoria": "economia",
   "palavras": [
    "ciberataques",
-   "apoios",
    "imobiliarias",
-   "pedem"
+   "apoios governo",
+   "pedem apoios"
   ],
   "fontes": [
    "Diário de Notícias",
@@ -336,10 +336,9 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "porto gaia",
-   "rubi",
    "linha",
-   "intermodal porto"
+   "porto gaia",
+   "rubi"
   ],
   "fontes": [
    "Diário de Notícias",
@@ -409,14 +408,14 @@
   ]
  },
  {
-  "titulo": "Urgências. Mais de quatro horas de espera para primeira observação na Grande Lisboa",
+  "titulo": "Noite violenta na Grande Lisboa: jovem de 18 anos baleado no peito está em estado muito grave",
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
    "grande lisboa",
    "urgencias quatro",
-   "observacao grande",
-   "horas espera"
+   "horas espera",
+   "espera primeira"
   ],
   "fontes": [
    "CNN Portugal",
@@ -448,7 +447,7 @@
    "discurso natal",
    "montenegro",
    "natal vazio",
-   "esquerda criticam"
+   "esquerda"
   ],
   "fontes": [
    "CNN Portugal",
@@ -473,76 +472,12 @@
   ]
  },
  {
-  "titulo": "Greve: Natal passou, o lixo ficou. Resíduos acumulam-se nas ruas",
-  "resumo": "",
+  "titulo": "BMW vai ter de chamar até dois milhões de veículos à oficina devido a problema técnico",
+  "resumo": "De acordo com o jornal Bild, o problema estará no motor de arranque dos veículos.",
   "categoria": "economia",
   "palavras": [
-   "ruas",
-   "lixo",
-   "greve",
-   "braganca enfrenta"
-  ],
-  "fontes": [
-   "CNN Portugal",
-   "Diário de Notícias"
-  ],
-  "n_fontes": 2,
-  "n_artigos": 2,
-  "pontuacao": 8,
-  "artigos": [
-   {
-    "titulo": "Não é só Lisboa. Bragança também enfrenta greve e lixo acumula nas ruas",
-    "link": "https://www.dn.pt/sociedade/no-s-lisboa-bragana-tambm-enfrenta-greve-e-lixo-acumula-nas-ruas",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-26T15:15:00+00:00"
-   },
-   {
-    "titulo": "Greve: Natal passou, o lixo ficou. Resíduos acumulam-se nas ruas",
-    "link": "https://cnnportugal.iol.pt/videos/greve-natal-passou-o-lixo-ficou-residuos-acumulam-se-nas-ruas/6b2f88fb0cf22114c912c5a8",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-26T09:55:11+00:00"
-   }
-  ]
- },
- {
-  "titulo": "O ano ainda não acabou e Portugal regista maior número de mortes de mulheres em quatro anos",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "maior numero",
-   "fechar",
-   "restaurantes",
-   "regista maior"
-  ],
-  "fontes": [
-   "Diário de Notícias",
-   "RTP"
-  ],
-  "n_fontes": 2,
-  "n_artigos": 2,
-  "pontuacao": 8,
-  "artigos": [
-   {
-    "titulo": "Mais restaurantes a fechar. Maior número de insolvências dos últimos 5 anos",
-    "link": "https://www.rtp.pt/noticias/economia/mais-restaurantes-a-fechar-maior-numero-de-insolvencias-dos-ultimos-5-anos_v1787856",
-    "fonte": "RTP",
-    "data": "2026-12-26T20:42:49+00:00"
-   },
-   {
-    "titulo": "O ano ainda não acabou e Portugal regista maior número de mortes de mulheres em quatro anos",
-    "link": "https://www.dn.pt/sociedade/o-ano-ainda-no-acabou-e-portugal-regista-maior-nmero-de-mortes-de-mulheres-em-quatro-anos",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-26T14:00:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "BMW chama até dois milhões de carros às oficinas por risco de incêndio mesmo com o motor desligado",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "bmw",
    "dois milhoes",
+   "bmw",
    "motor",
    "problema"
   ],
@@ -569,8 +504,136 @@
   ]
  },
  {
-  "titulo": "Mais frio e possibilidade de chuva na passagem de ano. Temperaturas podem chegar aos zero graus no interior",
+  "titulo": "Greve: Natal passou, o lixo ficou. Resíduos acumulam-se nas ruas",
   "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "ruas",
+   "lixo",
+   "greve",
+   "nao lisboa"
+  ],
+  "fontes": [
+   "CNN Portugal",
+   "Diário de Notícias"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "Não é só Lisboa. Bragança também enfrenta greve e lixo acumula nas ruas",
+    "link": "https://www.dn.pt/sociedade/no-s-lisboa-bragana-tambm-enfrenta-greve-e-lixo-acumula-nas-ruas",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-26T15:15:00+00:00"
+   },
+   {
+    "titulo": "Greve: Natal passou, o lixo ficou. Resíduos acumulam-se nas ruas",
+    "link": "https://cnnportugal.iol.pt/videos/greve-natal-passou-o-lixo-ficou-residuos-acumulam-se-nas-ruas/6b2f88fb0cf22114c912c5a8",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-26T09:55:11+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Mais restaurantes a fechar. Maior número de insolvências dos últimos 5 anos",
+  "resumo": "Estão a fechar mais restaurantes. O número de falências é mesmo o mais elevado dos últimos cinco anos. Quase mil fecharam este ano.",
+  "categoria": "economia",
+  "palavras": [
+   "maior numero",
+   "fechar",
+   "restaurantes",
+   "nao acabou"
+  ],
+  "fontes": [
+   "Diário de Notícias",
+   "RTP"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "Mais restaurantes a fechar. Maior número de insolvências dos últimos 5 anos",
+    "link": "https://www.rtp.pt/noticias/economia/mais-restaurantes-a-fechar-maior-numero-de-insolvencias-dos-ultimos-5-anos_v1787856",
+    "fonte": "RTP",
+    "data": "2026-12-26T20:42:49+00:00"
+   },
+   {
+    "titulo": "O ano ainda não acabou e Portugal regista maior número de mortes de mulheres em quatro anos",
+    "link": "https://www.dn.pt/sociedade/o-ano-ainda-no-acabou-e-portugal-regista-maior-nmero-de-mortes-de-mulheres-em-quatro-anos",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-26T14:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Cinco homens armados amarram funcionária e assaltam ourivesaria em Viana do Castelo",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "viana castelo",
+   "ourivesaria",
+   "assaltada viana",
+   "armados"
+  ],
+  "fontes": [
+   "CNN Portugal",
+   "Diário de Notícias"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "Ourivesaria é assaltada em Viana do Castelo",
+    "link": "https://www.dn.pt/sociedade/ourivesaria-assaltada-em-viana-do-castelo",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-26T14:46:00+00:00"
+   },
+   {
+    "titulo": "Cinco homens armados amarram funcionária e assaltam ourivesaria em Viana do Castelo",
+    "link": "https://cnnportugal.iol.pt/ourivesaria-jade/assalto-armado/cinco-homens-encapuzados-e-armados-assaltam-ourivesaria-em-viana-do-castelo-e-amarram-funcionaria/20261226/6b2fca6f0cf22114c912c610",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-26T14:08:47+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Operação Natal e Ano Novo: GNR detém na A3 homem procurado por homicídio nos Países Baixos",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "homicidio",
+   "procurado",
+   "detem",
+   "gnr"
+  ],
+  "fontes": [
+   "CNN Portugal",
+   "Público"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "GNR detém em Braga neerlandês de 43 anos procurado por homicídio",
+    "link": "https://www.publico.pt/2026/12/26/sociedade/noticia/gnr-detem-braga-neerlandes-43-anos-procurado-homicidio-2199514",
+    "fonte": "Público",
+    "data": "2026-12-26T20:05:30+00:00"
+   },
+   {
+    "titulo": "Operação Natal e Ano Novo: GNR detém na A3 homem procurado por homicídio nos Países Baixos",
+    "link": "https://cnnportugal.iol.pt/gnr/a3/operacao-natal-e-ano-novo-gnr-detem-na-a3-homem-procurado-por-homicidio-nos-paises-baixos/20261226/6b3014b30cf22114c912c679",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-26T19:25:39+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "IPMA prevê descida de temperaturas e chuva fraca para o fim de ano em Portugal",
+  "resumo": "As temperaturas deverão descer nos últimos dois dias do ano em Portugal continental, estando também prevista a possibilidade de chuva fraca, sobretudo nas regiões Norte e Centro, informou hoje o Instituto Português do Mar e da Atmosfera (IPMA).",
   "categoria": "sociedade",
   "palavras": [
    "chuva",
@@ -601,110 +664,14 @@
   ]
  },
  {
-  "titulo": "Cinco homens armados amarram funcionária e assaltam ourivesaria em Viana do Castelo",
+  "titulo": "Pedro Santa Clara considera \"absurdo\" que 30% dos jovens tenham emigrado",
   "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "viana castelo",
-   "ourivesaria",
-   "assaltada viana",
-   "amarram funcionaria"
-  ],
-  "fontes": [
-   "CNN Portugal",
-   "Diário de Notícias"
-  ],
-  "n_fontes": 2,
-  "n_artigos": 2,
-  "pontuacao": 8,
-  "artigos": [
-   {
-    "titulo": "Ourivesaria é assaltada em Viana do Castelo",
-    "link": "https://www.dn.pt/sociedade/ourivesaria-assaltada-em-viana-do-castelo",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-26T14:46:00+00:00"
-   },
-   {
-    "titulo": "Cinco homens armados amarram funcionária e assaltam ourivesaria em Viana do Castelo",
-    "link": "https://cnnportugal.iol.pt/ourivesaria-jade/assalto-armado/cinco-homens-encapuzados-e-armados-assaltam-ourivesaria-em-viana-do-castelo-e-amarram-funcionaria/20261226/6b2fca6f0cf22114c912c610",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-26T14:08:47+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Operação Natal e Ano Novo: GNR detém na A3 homem procurado por homicídio nos Países Baixos",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "homicidio",
-   "gnr detem",
-   "procurado",
-   "a3 homem"
-  ],
-  "fontes": [
-   "CNN Portugal",
-   "Público"
-  ],
-  "n_fontes": 2,
-  "n_artigos": 2,
-  "pontuacao": 8,
-  "artigos": [
-   {
-    "titulo": "GNR detém em Braga neerlandês de 43 anos procurado por homicídio",
-    "link": "https://www.publico.pt/2026/12/26/sociedade/noticia/gnr-detem-braga-neerlandes-43-anos-procurado-homicidio-2199514",
-    "fonte": "Público",
-    "data": "2026-12-26T20:05:30+00:00"
-   },
-   {
-    "titulo": "Operação Natal e Ano Novo: GNR detém na A3 homem procurado por homicídio nos Países Baixos",
-    "link": "https://cnnportugal.iol.pt/gnr/a3/operacao-natal-e-ano-novo-gnr-detem-na-a3-homem-procurado-por-homicidio-nos-paises-baixos/20261226/6b3014b30cf22114c912c679",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-26T19:25:39+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Contentores cheios e lixo nas ruas devido à greve em cinco concelhos de Bragança",
-  "resumo": "O protesto afeta cinco concelhos do nordeste transmontano, Alfândega da Fé, Carrazeda de Ansiães, Macedo de Cavaleiros, Mirandela e Vila Flor, onde o serviço é prestado pelo consórcio Terra Quente Transmontana ACE",
-  "categoria": "sociedade",
-  "palavras": [
-   "concelhos",
-   "greve",
-   "braganca",
-   "cinco"
-  ],
-  "fontes": [
-   "Expresso",
-   "RTP"
-  ],
-  "n_fontes": 2,
-  "n_artigos": 2,
-  "pontuacao": 8,
-  "artigos": [
-   {
-    "titulo": "Greve na recolha do lixo. Cinco concelhos afetados no distrito de Bragança",
-    "link": "https://www.rtp.pt/noticias/pais/greve-na-recolha-do-lixo-cinco-concelhos-afetados-no-distrito-de-braganca_v1787816",
-    "fonte": "RTP",
-    "data": "2026-12-26T14:13:48+00:00"
-   },
-   {
-    "titulo": "Contentores cheios e lixo nas ruas devido à greve em cinco concelhos de Bragança",
-    "link": "https://expresso.pt/poder-local/2026-12-26-contentores-cheios-e-lixo-nas-ruas-devido-a-greve-em-cinco-concelhos-de-braganca-07079ee0",
-    "fonte": "Expresso",
-    "data": "2026-12-26T12:11:05+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Pedro Santa Clara defende crescimento económico para atrair jovens",
-  "resumo": "O professor catedrático de Finanças considera um \"absurdo\" que 30% dos jovens portugueses tenham emigrado.",
   "categoria": "economia",
   "palavras": [
    "jovens",
-   "pedro santa",
    "clara",
-   "considera absurdo"
+   "pedro santa",
+   "emigrado"
   ],
   "fontes": [
    "Jornal Económico",
@@ -733,8 +700,8 @@
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "movimento desde",
    "funchal movimento",
+   "movimento desde",
    "porto funchal",
    "desde inicio"
   ],
@@ -761,14 +728,46 @@
   ]
  },
  {
+  "titulo": "Contentores cheios e lixo nas ruas devido à greve em cinco concelhos de Bragança",
+  "resumo": "O protesto afeta cinco concelhos do nordeste transmontano, Alfândega da Fé, Carrazeda de Ansiães, Macedo de Cavaleiros, Mirandela e Vila Flor, onde o serviço é prestado pelo consórcio Terra Quente Transmontana ACE",
+  "categoria": "sociedade",
+  "palavras": [
+   "cinco concelhos",
+   "greve",
+   "braganca",
+   "lixo"
+  ],
+  "fontes": [
+   "Expresso",
+   "RTP"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "Greve na recolha do lixo. Cinco concelhos afetados no distrito de Bragança",
+    "link": "https://www.rtp.pt/noticias/pais/greve-na-recolha-do-lixo-cinco-concelhos-afetados-no-distrito-de-braganca_v1787816",
+    "fonte": "RTP",
+    "data": "2026-12-26T14:13:48+00:00"
+   },
+   {
+    "titulo": "Contentores cheios e lixo nas ruas devido à greve em cinco concelhos de Bragança",
+    "link": "https://expresso.pt/poder-local/2026-12-26-contentores-cheios-e-lixo-nas-ruas-devido-a-greve-em-cinco-concelhos-de-braganca-07079ee0",
+    "fonte": "Expresso",
+    "data": "2026-12-26T12:11:05+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "PCP acusa Montenegro de \"narrativa efabulada\" distante do \"país real\"",
   "resumo": "",
   "categoria": "politica",
   "palavras": [
-   "montenegro narrativa",
+   "efabulada distante",
    "pcp acusa",
-   "acusa montenegro",
-   "efabulada distante"
+   "distante real",
+   "montenegro narrativa"
   ],
   "fontes": [
    "Jornal de Negócios",
@@ -799,8 +798,7 @@
   "palavras": [
    "decisao",
    "orcamento estado",
-   "seguro tomou",
-   "inevitavel"
+   "inevitavel orcamento"
   ],
   "fontes": [
    "CNN Portugal"
@@ -824,39 +822,13 @@
   ]
  },
  {
-  "titulo": "Seis coisas que os médicos querem que saiba sobre as canetas de emagrecimento",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "canetas emagrecimento",
-   "saiba",
-   "coisas medicos",
-   "seis coisas"
-  ],
-  "fontes": [
-   "CNN Portugal"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Seis coisas que os médicos querem que saiba sobre as canetas de emagrecimento",
-    "link": "https://cnnportugal.iol.pt/canetas-de-emagrecimento/emagrecer/seis-coisas-que-os-medicos-querem-que-saiba-sobre-as-canetas-de-emagrecimento/20261226/6aec6c09d34e9ce6f1b43220",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-26T18:00:00+00:00"
-   }
-  ]
- },
- {
   "titulo": "Portugal e o mundo 26: Economia em revista",
   "resumo": "Quase no fim de 2026, fazemos a primeira revista do ano: começamos pela economia.",
   "categoria": "economia",
   "palavras": [
    "revista",
    "economia",
-   "mundo 26",
-   "fim 2026"
+   "mundo 26"
   ],
   "fontes": [
    "RTP"
@@ -874,14 +846,64 @@
   ]
  },
  {
+  "titulo": "Seis coisas que os médicos querem que saiba sobre as canetas de emagrecimento",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "saiba",
+   "emagrecimento",
+   "canetas",
+   "coisas medicos"
+  ],
+  "fontes": [
+   "CNN Portugal"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Seis coisas que os médicos querem que saiba sobre as canetas de emagrecimento",
+    "link": "https://cnnportugal.iol.pt/canetas-de-emagrecimento/emagrecer/seis-coisas-que-os-medicos-querem-que-saiba-sobre-as-canetas-de-emagrecimento/20261226/6aec6c09d34e9ce6f1b43220",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-26T18:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Amazon em negociações com Meta e OpenAI para acesso de agentes de IA ao site",
+  "resumo": "A Amazon estabeleceu uma parceria com o agente de IA Instinct que permite que o Instict se conecte ao agente de compras da Amazon.",
+  "categoria": "economia",
+  "palavras": [
+   "amazon",
+   "ia",
+   "agentes",
+   "site"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Amazon em negociações com Meta e OpenAI para acesso de agentes de IA ao site",
+    "link": "https://jornaleconomico.sapo.pt/noticias/amazon-em-negociacoes-com-meta-e-openai-para-acesso-de-agentes-de-ia-ao-site/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-26T15:48:04+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "CEO da Rheinmetall perde mais de quatro milhões de euros com ações da própria empresa",
   "resumo": "Armin Papperger investiu 14,6 milhões de euros na fabricante alemã de armamento ao longo de 2026, mas a queda das ações reduziu o valor desses títulos em mais de 4 milhões. O gestor não vendeu qualquer uma das participações, pelo que as perdas são, para já, apenas potenciais.",
   "categoria": "economia",
   "palavras": [
    "acoes",
    "milhoes euros",
-   "propria",
-   "perde"
+   "rheinmetall perde",
+   "perde quatro"
   ],
   "fontes": [
    "Jornal de Negócios"
@@ -903,10 +925,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "crimes",
+   "reais chega",
    "costa serie",
-   "chega netflix",
-   "reais chega"
+   "estripador lisboa",
+   "crimes"
   ],
   "fontes": [
    "Diário de Notícias"
@@ -928,10 +950,10 @@
   "resumo": "Finalista do Prémio Booker 2026, “The Disappearers”, do escritor jamaicano Marlon James, tem publicação prevista para junho pela Relógio D’Água.",
   "categoria": "sociedade",
   "palavras": [
-   "tavares novidades",
-   "editoriais",
+   "editoriais 2027",
    "garcia marquez",
-   "ineditos"
+   "novidades editoriais",
+   "ineditos garcia"
   ],
   "fontes": [
    "Jornal Económico"
@@ -955,8 +977,8 @@
   "palavras": [
    "saldos inverno",
    "presentes",
-   "inverno cuidados",
-   "devem consumidores"
+   "devem consumidores",
+   "inverno cuidados"
   ],
   "fontes": [
    "Expresso"
@@ -978,10 +1000,10 @@
   "resumo": "As empresas em questão são a Alcazar Holdings e a Cathedral Holdings, ambas ligadas ao advogado Willer Tomaz, amigo de Flávio Bolsonaro.",
   "categoria": "economia",
   "palavras": [
-   "flavio bolsonaro",
+   "flavio",
+   "bolsonaro",
    "empresas",
-   "caso flavio",
-   "instaladas madeira"
+   "envolvidas"
   ],
   "fontes": [
    "Jornal Económico"
@@ -1004,9 +1026,9 @@
   "categoria": "sociedade",
   "palavras": [
    "plastico",
-   "alimentares",
-   "produziu",
-   "mit"
+   "alimentares mit",
+   "proteicas",
+   "barras"
   ],
   "fontes": [
    "Expresso"
@@ -1028,10 +1050,10 @@
   "resumo": "Tocar flauta sem ver ou jogar voleibol sentado: oficinas que simulam a deficiência põem crianças do 1º ciclo no lugar do outro. Conceito não é consensual, mas o município vê um passo para a integração",
   "categoria": "sociedade",
   "palavras": [
-   "ensina-se",
-   "tudo matosinhos",
+   "matosinhos",
+   "fazer",
    "inversa",
-   "fazer tudo"
+   "ensina-se empatia"
   ],
   "fontes": [
    "Público"
@@ -1053,10 +1075,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "museus",
-   "patrimonio embora",
-   "balanco prr",
-   "continuem varios"
+   "monumentos",
+   "obras continuem",
+   "meta patrimonio",
+   "prr"
   ],
   "fontes": [
    "CNN Portugal"
@@ -1078,10 +1100,10 @@
   "resumo": "É um policial inspirado na história que, por estes dias, ameaça repetir-se. \"Os Guerreiros do Inverno\", do francês Olivier Norek, lembra a resistência finlandesa contra a invasão soviética de 1939.",
   "categoria": "sociedade",
   "palavras": [
-   "olivier norek",
+   "olivier",
+   "norek",
    "guerreiros inverno",
-   "policial",
-   "historia"
+   "policial"
   ],
   "fontes": [
    "RTP"
@@ -1099,39 +1121,14 @@
   ]
  },
  {
-  "titulo": "Nota do Global Media Group pelo falecimento de Maria Fernanda de São João Cardoso",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "maria fernanda",
-   "group falecimento",
-   "fernanda joao",
-   "joao cardoso"
-  ],
-  "fontes": [
-   "Diário de Notícias"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Nota do Global Media Group pelo falecimento de Maria Fernanda de São João Cardoso",
-    "link": "https://www.dn.pt/sociedade/nota-do-global-media-group-pelo-falecimento-de-maria-fernanda-de-so-joo-cardoso",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-26T18:08:43+00:00"
-   }
-  ]
- },
- {
   "titulo": "Fugir da prisão no carro de Salazar e viajar no tempo num caixote do lixo: cinco livros ilustrados para miúdos e graúdos",
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
+   "salazar",
+   "cinco livros",
    "livros ilustrados",
-   "salazar viajar",
-   "fugir",
-   "caixote lixo"
+   "prisao carro"
   ],
   "fontes": [
    "CNN Portugal"
@@ -1179,9 +1176,9 @@
   "categoria": "sociedade",
   "palavras": [
    "medicamentos",
-   "proximidade",
-   "chega nove",
-   "mil doentes"
+   "nove mil",
+   "mil doentes",
+   "chega nove"
   ],
   "fontes": [
    "RTP"
@@ -1203,10 +1200,10 @@
   "resumo": "",
   "categoria": "governo",
   "palavras": [
-   "nao vamos",
-   "ilusoes",
-   "moderadas",
-   "rejeita populismo"
+   "rejeita",
+   "montenegro promete",
+   "respostas moderadas",
+   "vender ilusoes"
   ],
   "fontes": [
    "Diário de Notícias"
@@ -1224,14 +1221,14 @@
   ]
  },
  {
-  "titulo": "Amazon em negociações com Meta e OpenAI para acesso de agentes de IA ao site",
-  "resumo": "A Amazon estabeleceu uma parceria com o agente de IA Instinct que permite que o Instict se conecte ao agente de compras da Amazon.",
-  "categoria": "economia",
+  "titulo": "2026: os grandes casos de um ano em que ninguém mandou sozinho",
+  "resumo": "Da tempestade Kristin ao Orçamento de Estado, passando pelo caso Luís Neves, pelo caos nos exames e pela revolta da habitação. Doze meses de crises, confrontos e maiorias parlamentares de geometria variável.",
+  "categoria": "politica",
   "palavras": [
-   "amazon",
-   "ia",
-   "agentes",
-   "site"
+   "ninguem",
+   "sozinho",
+   "grandes",
+   "mandou"
   ],
   "fontes": [
    "Jornal Económico"
@@ -1241,10 +1238,10 @@
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Amazon em negociações com Meta e OpenAI para acesso de agentes de IA ao site",
-    "link": "https://jornaleconomico.sapo.pt/noticias/amazon-em-negociacoes-com-meta-e-openai-para-acesso-de-agentes-de-ia-ao-site/",
+    "titulo": "2026: os grandes casos de um ano em que ninguém mandou sozinho",
+    "link": "https://jornaleconomico.sapo.pt/noticias/2026-os-grandes-casos-de-um-ano-em-que-ninguem-mandou-sozinho/",
     "fonte": "Jornal Económico",
-    "data": "2026-12-26T15:48:04+00:00"
+    "data": "2026-12-26T17:00:00+00:00"
    }
   ]
  },
@@ -1254,9 +1251,9 @@
   "categoria": "sociedade",
   "palavras": [
    "sindicatos",
-   "servicos minimos",
    "caso",
-   "confirmam cancelamento"
+   "minimos",
+   "cancelamento"
   ],
   "fontes": [
    "Expresso"
@@ -1280,7 +1277,8 @@
   "palavras": [
    "partidos",
    "mensagem primeiro-ministro",
-   "primeiro-ministro reacoes"
+   "primeiro-ministro reacoes",
+   "respostas solucoes"
   ],
   "fontes": [
    "RTP"
@@ -1303,8 +1301,8 @@
   "categoria": "economia",
   "palavras": [
    "turismo cruzeiros",
+   "cresce madeira",
    "madeira apesar",
-   "cruzeiros cresce",
    "apesar quebra"
   ],
   "fontes": [
@@ -1323,27 +1321,27 @@
   ]
  },
  {
-  "titulo": "Desacatos num café da Reboleira acabam com homem baleado",
+  "titulo": "Póvoa de Varzim. \"A água batia na canela dele\": brasileira relata como amigo foi arrastado por onda forte",
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "cafe reboleira",
-   "acabam homem",
-   "homem baleado",
-   "desacatos"
+   "relata",
+   "canela",
+   "onda",
+   "arrastado"
   ],
   "fontes": [
-   "CNN Portugal"
+   "Diário de Notícias"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Desacatos num café da Reboleira acabam com homem baleado",
-    "link": "https://cnnportugal.iol.pt/homem-baleado/policia/desacatos-num-cafe-da-reboleira-acabam-com-homem-baleado/20261226/6b2f78e60cf2c0fc744bb092",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-26T08:17:04+00:00"
+    "titulo": "Póvoa de Varzim. \"A água batia na canela dele\": brasileira relata como amigo foi arrastado por onda forte",
+    "link": "https://dnbrasil.dn.pt/pvoa-do-varzim-a-gua-batia-na-canela-dele-brasileira-relata-como-amigo-foi-arrastado-por-onda-forte",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-26T18:42:25+00:00"
    }
   ]
  },
@@ -1354,8 +1352,8 @@
   "palavras": [
    "arte",
    "81",
-   "caso continua",
-   "minutos caso"
+   "roubo",
+   "continua resolver"
   ],
   "fontes": [
    "CNN Portugal"
@@ -1377,10 +1375,10 @@
   "resumo": "Acordada a venda da posição minoritária da TAP, Governo prepara saída total do capital.",
   "categoria": "economia",
   "palavras": [
-   "tap",
    "venda",
-   "negocios",
-   "estado ren"
+   "tap",
+   "ren lego",
+   "marcaram"
   ],
   "fontes": [
    "Jornal de Negócios"
@@ -1402,10 +1400,10 @@
   "resumo": "",
   "categoria": "governo",
   "palavras": [
-   "ignorar",
-   "ilibam",
-   "acusacao",
-   "relacao pt"
+   "socrates ataca",
+   "pt",
+   "governo relacao",
+   "ataca acusacao"
   ],
   "fontes": [
    "CNN Portugal"
@@ -1427,10 +1425,10 @@
   "resumo": "Medida faz parte do Plano Nacional de Integração lançado às vésperas do Natal pelo Governo português. Incentivo, por exemplo, pode variar de acordo com as contribuições feitas à Segurança Social.",
   "categoria": "sociedade",
   "palavras": [
-   "incentivos financeiros",
-   "paises origem",
-   "retornarem paises",
-   "financeiros imigrantes"
+   "financeiros",
+   "imigrantes retornarem",
+   "dara incentivos",
+   "retornarem paises"
   ],
   "fontes": [
    "Público"
@@ -1452,10 +1450,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "restaurante",
+   "japones",
    "azevedo traz",
-   "lucas",
-   "premio marrocos"
+   "restaurante",
+   "chef brasileiro"
   ],
   "fontes": [
    "Diário de Notícias"
@@ -1478,9 +1476,9 @@
   "categoria": "economia",
   "palavras": [
    "je",
-   "oe2027 gere",
    "costa silva",
-   "existe"
+   "gere existe",
+   "exclusivo"
   ],
   "fontes": [
    "Jornal Económico"
@@ -1502,10 +1500,10 @@
   "resumo": "Travagem na contratação de jovens, reestruturações e despedimentos associados à inteligência artificial são sinais de uma transformação que poderá ganhar força no próximo ano.",
   "categoria": "economia",
   "palavras": [
-   "emprego mudancas",
-   "ia sente",
+   "sente emprego",
    "acelerar 2027",
-   "sente emprego"
+   "mudancas acelerar",
+   "emprego mudancas"
   ],
   "fontes": [
    "Público"
@@ -1529,8 +1527,8 @@
   "palavras": [
    "park",
    "linkin",
-   "in rio",
-   "sala"
+   "temos falar",
+   "in rio"
   ],
   "fontes": [
    "Expresso"
@@ -1552,10 +1550,10 @@
   "resumo": "",
   "categoria": "politica",
   "palavras": [
-   "be questiona",
-   "tutela alegados",
-   "ipo porto",
-   "questiona tutela"
+   "pagamentos",
+   "questiona tutela",
+   "ipo",
+   "tutela alegados"
   ],
   "fontes": [
    "Notícias ao Minuto"
@@ -1577,10 +1575,10 @@
   "resumo": "Um mosaico com cerca de 150 metros quadrados foi descoberto no Ginásio Real de Mieza, no norte da Grécia, onde Aristóteles terá ensinado Alexandre, o Grande. A obra, datada do século IV a.C., representa um jardim paradisíaco com flores e figuras mitológicas. O Ministério grego da Cultura considera o achado um dos mais importantes do período clássico.",
   "categoria": "sociedade",
   "palavras": [
-   "alexandre",
-   "mosaico",
    "aristoteles",
-   "mieza"
+   "mieza",
+   "mosaico",
+   "alexandre"
   ],
   "fontes": [
    "RTP"
@@ -1602,10 +1600,10 @@
   "resumo": "Alguém desafina a tocar trombone à janela e faz um pintarroxo guinchar, uma lagartixa cair de um terceiro andar, uma criança chorar e um escritor inspirar-se.",
   "categoria": "sociedade",
   "palavras": [
+   "ali",
    "acola",
-   "aqui ali",
-   "pequena aqui",
-   "letra pequena"
+   "letra",
+   "pequena"
   ],
   "fontes": [
    "Público"
@@ -1628,9 +1626,9 @@
   "categoria": "sociedade",
   "palavras": [
    "afluencia",
+   "urgencias sobe",
    "tempos espera",
-   "derrapar tempos",
-   "natal faz"
+   "derrapar"
   ],
   "fontes": [
    "Público"
@@ -1652,10 +1650,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "caros poupar",
-   "casa alimentacao",
+   "caros",
    "alimentacao transportes",
-   "poupar 2027"
+   "casa alimentacao",
+   "poupar"
   ],
   "fontes": [
    "CNN Portugal"
@@ -1677,10 +1675,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
+   "viver ca",
+   "escolheu",
    "visto",
-   "escolheu viver",
-   "pensam imigrantes",
-   "ca"
+   "pensam imigrantes"
   ],
   "fontes": [
    "CNN Portugal"
@@ -1702,10 +1700,10 @@
   "resumo": "Gigante dos chips tinha tudo para continuar a liderar a euforia da inteligência artificial. E assim foi até novembro, quando os casos extraconjugais do CEO levaram a uma derrocada da “big tech” em bolsa.",
   "categoria": "economia",
   "palavras": [
-   "queda estrela",
-   "crise",
-   "dotcom",
-   "ascensao queda"
+   "desde crise",
+   "ascensao queda",
+   "crise dotcom",
+   "estrela nvidia"
   ],
   "fontes": [
    "Jornal de Negócios"
@@ -1728,9 +1726,9 @@
   "categoria": "sociedade",
   "palavras": [
    "escola",
-   "diferenca desempenho",
-   "medir faz",
-   "sistema informacao"
+   "desempenho",
+   "informacao medir",
+   "diferenca"
   ],
   "fontes": [
    "Público"
@@ -1753,9 +1751,9 @@
   "categoria": "economia",
   "palavras": [
    "humanos",
-   "elon musk",
+   "defende superinteligencia",
    "superinteligencia superar",
-   "musk defende"
+   "elon musk"
   ],
   "fontes": [
    "Jornal Económico"
@@ -1777,10 +1775,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "obrigadas",
    "meia acesso",
-   "gravidas",
-   "hora"
+   "gravidas obrigadas",
+   "obrigadas viajar",
+   "urgencias algarve"
   ],
   "fontes": [
    "CNN Portugal"
@@ -1802,10 +1800,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "menos 13",
-   "mortos lar",
-   "13 mortos",
-   "santa catarina"
+   "faz menos",
+   "idosos santa",
+   "incendio faz",
+   "catarina"
   ],
   "fontes": [
    "CNN Portugal"
@@ -1828,9 +1826,9 @@
   "categoria": "sociedade",
   "palavras": [
    "expresso transatlantico",
-   "melhores",
-   "albuns",
-   "tropico paranoia"
+   "tropico",
+   "paranoia expresso",
+   "melhores"
   ],
   "fontes": [
    "Expresso"
@@ -1853,8 +1851,8 @@
   "categoria": "sociedade",
   "palavras": [
    "autismo",
+   "assistencia",
    "azul",
-   "kit",
    "pre-hospitalar"
   ],
   "fontes": [
@@ -1873,27 +1871,27 @@
   ]
  },
  {
-  "titulo": "Rede de espaços verdes de Sintra terá 22,8 milhões de euros e um novo parque no Algueirão",
-  "resumo": "Autarquia de Sintra espera que as primeiras empreitadas da Rede Verde Sintrense, que ligará espaços naturais no concelho, se iniciem em 2027 com intervenções em Rio de Mouro e São João das Lampas.",
+  "titulo": "Nota do Global Media Group pelo falecimento de Maria Fernanda de São João Cardoso",
+  "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "espacos",
-   "sintra",
-   "rede",
-   "22 milhoes"
+   "fernanda joao",
+   "nota",
+   "group falecimento",
+   "joao cardoso"
   ],
   "fontes": [
-   "Público"
+   "Diário de Notícias"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Rede de espaços verdes de Sintra terá 22,8 milhões de euros e um novo parque no Algueirão",
-    "link": "https://www.publico.pt/2026/12/26/local/noticia/rede-espacos-verdes-sintra-tera-228-milhoes-euros-novo-parque-algueirao-2199057",
-    "fonte": "Público",
-    "data": "2026-12-26T16:15:00+00:00"
+    "titulo": "Nota do Global Media Group pelo falecimento de Maria Fernanda de São João Cardoso",
+    "link": "https://www.dn.pt/sociedade/nota-do-global-media-group-pelo-falecimento-de-maria-fernanda-de-so-joo-cardoso",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-26T18:08:43+00:00"
    }
   ]
  },
@@ -1902,10 +1900,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
+   "historicos ciencia",
    "resolver 2026",
-   "2026 tres",
    "desvendar",
-   "ciencia ajudou"
+   "2026 tres"
   ],
   "fontes": [
    "CNN Portugal"
@@ -1928,9 +1926,9 @@
   "categoria": "economia",
   "palavras": [
    "depositos",
-   "clientes",
+   "online",
    "juros",
-   "online"
+   "clientes"
   ],
   "fontes": [
    "Público"
@@ -1952,10 +1950,10 @@
   "resumo": "",
   "categoria": "politica",
   "palavras": [
-   "respostas familias",
-   "jpp",
    "critica montenegro",
-   "ficar"
+   "ficar",
+   "jpp critica",
+   "aquem"
   ],
   "fontes": [
    "Notícias ao Minuto"
@@ -1977,10 +1975,10 @@
   "resumo": "Numa altura em que o mundo assiste a vários conflitos, da Europa ao Médio Oriente, o pontífice dedicou a oração do Ângelus aos cristãos que sofrem perseguições e violência em várias partes do mundo",
   "categoria": "sociedade",
   "palavras": [
-   "xiv critica",
-   "leao",
    "clamam",
-   "desejam"
+   "critica hipocrisia",
+   "desejam",
+   "guerra"
   ],
   "fontes": [
    "Expresso"
@@ -2002,10 +2000,10 @@
   "resumo": "Jorge Pinto considerou, contudo, que Luís Montenegro parece ter “finalmente percebido que as coisas não estão bem para os portugueses\".",
   "categoria": "politica",
   "palavras": [
-   "pm pouco",
-   "educacao saude",
-   "mensagem curtinha",
-   "pouco educacao"
+   "pm",
+   "livre",
+   "curtinha",
+   "educacao"
   ],
   "fontes": [
    "Jornal Económico"
@@ -2027,9 +2025,10 @@
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "custo",
-   "momento",
-   "muitas"
+   "credito habitacao",
+   "momento viver",
+   "custo vida",
+   "neste momento"
   ],
   "fontes": [
    "CNN Portugal"
@@ -2051,10 +2050,10 @@
   "resumo": "O melhor deste ano? Para Ricardo Araújo Pereira a mobilização da sociedade civil no auxílio às vítimas da tempestade Kristin. O pior? Para Pedro Mexia foi o Golfo e o caos. E o mais surpreendente? Para João Miguel Tavares aconteceu com Nicolás Maduro. Está reunido o Programa Cujo Nome Estamos Legalmente Impedidos de Dizer, nesta noite de Natal com Renata Cambra",
   "categoria": "sociedade",
   "palavras": [
+   "tenda",
    "mesa",
    "cambra",
-   "renata",
-   "tenda"
+   "renata"
   ],
   "fontes": [
    "Expresso"
@@ -2077,9 +2076,9 @@
   "categoria": "economia",
   "palavras": [
    "estes",
-   "cinco artigos",
    "artigos lidos",
-   "lidos je"
+   "cinco artigos",
+   "je 2026"
   ],
   "fontes": [
    "Jornal Económico"
@@ -2101,9 +2100,10 @@
   "resumo": "O vice-presidente social-democrata reagia desta forma à mensagem de Natal do primeiro-ministro Luís Montenegro.",
   "categoria": "politica",
   "palavras": [
-   "ligacao realidade",
-   "revelou",
-   "psd montenegro"
+   "psd montenegro",
+   "montenegro revelou",
+   "realidade",
+   "revelou ligacao"
   ],
   "fontes": [
    "Jornal Económico"
@@ -2127,8 +2127,7 @@
   "palavras": [
    "chefe",
    "macau avisa",
-   "reprimida severidade",
-   "subversao reprimida"
+   "severidade"
   ],
   "fontes": [
    "Público"
@@ -2146,27 +2145,27 @@
   ]
  },
  {
-  "titulo": "2026: os grandes casos de um ano em que ninguém mandou sozinho",
-  "resumo": "Da tempestade Kristin ao Orçamento de Estado, passando pelo caso Luís Neves, pelo caos nos exames e pela revolta da habitação. Doze meses de crises, confrontos e maiorias parlamentares de geometria variável.",
-  "categoria": "politica",
+  "titulo": "Rede de espaços verdes de Sintra terá 22,8 milhões de euros e um novo parque no Algueirão",
+  "resumo": "Autarquia de Sintra espera que as primeiras empreitadas da Rede Verde Sintrense, que ligará espaços naturais no concelho, se iniciem em 2027 com intervenções em Rio de Mouro e São João das Lampas.",
+  "categoria": "sociedade",
   "palavras": [
-   "sozinho",
-   "ninguem mandou",
-   "2026 grandes",
-   "casos ninguem"
+   "espacos",
+   "sintra",
+   "rede",
+   "euros parque"
   ],
   "fontes": [
-   "Jornal Económico"
+   "Público"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "2026: os grandes casos de um ano em que ninguém mandou sozinho",
-    "link": "https://jornaleconomico.sapo.pt/noticias/2026-os-grandes-casos-de-um-ano-em-que-ninguem-mandou-sozinho/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-26T17:00:00+00:00"
+    "titulo": "Rede de espaços verdes de Sintra terá 22,8 milhões de euros e um novo parque no Algueirão",
+    "link": "https://www.publico.pt/2026/12/26/local/noticia/rede-espacos-verdes-sintra-tera-228-milhoes-euros-novo-parque-algueirao-2199057",
+    "fonte": "Público",
+    "data": "2026-12-26T16:15:00+00:00"
    }
   ]
  },
@@ -2176,8 +2175,8 @@
   "categoria": "politica",
   "palavras": [
    "antonio",
-   "forca politica",
    "venceu radicalismo",
+   "jose seguro",
    "politica moderacao"
   ],
   "fontes": [
@@ -2200,10 +2199,10 @@
   "resumo": "A inclusão e o sentido de pertença na comunidade são pontos-chave do movimento que faz de cada passeio um (re)encontro com a vida.",
   "categoria": "sociedade",
   "palavras": [
-   "pedalar idade",
-   "cabelos",
    "triciclo",
-   "vento"
+   "pedalar idade",
+   "direito vento",
+   "vento cabelos"
   ],
   "fontes": [
    "Público"
@@ -2227,8 +2226,8 @@
   "palavras": [
    "pessoal",
    "sistema",
-   "startup",
-   "fechado"
+   "circuito",
+   "cria"
   ],
   "fontes": [
    "Jornal Económico"
@@ -2250,10 +2249,10 @@
   "resumo": "Em fevereiro, prestes a celebrar 25 anos de carreira, os Anjos viajaram no podcast da BLITZ aos tempos de adolescência, relembrando Nélson Rosado com prazer e saudade as amizades e as aventuras vividas no Parque de Campismo de Ferragudo, no Algarve",
   "categoria": "sociedade",
   "palavras": [
-   "havia cerveja",
-   "parque campismo",
-   "tuborg bebi",
-   "dito 2026"
+   "deitar",
+   "dito 2026",
+   "bebi",
+   "miudos havia"
   ],
   "fontes": [
    "Expresso"
@@ -2275,9 +2274,9 @@
   "resumo": "Líder do Chega considera que o primeiro-ministro não consegue perceber os portugueses e aproveita para lembrar algumas propostas do seu partido",
   "categoria": "governo",
   "palavras": [
-   "junta-se criticas",
-   "governo ventura",
-   "ventura junta-se",
+   "junta-se",
+   "palavras",
+   "redondas mostram",
    "fracasso governo"
   ],
   "fontes": [
@@ -2302,8 +2301,8 @@
   "palavras": [
    "serra",
    "sintra",
-   "natureza futuro",
-   "desbravar bom"
+   "natureza",
+   "plantar"
   ],
   "fontes": [
    "Público"
@@ -2325,10 +2324,10 @@
   "resumo": "Ryan Gosling entra no universo “Star Wars” em maio, “Shrek” regressa em julho e os Vingadores voltam em dezembro. Pelo meio, há cinema português, de João Maia a Nuno Markl, e novos filmes de Robert Eggers e Greta Gerwig. Consulte o calendário de estreias, mês a mês",
   "categoria": "sociedade",
   "palavras": [
-   "shrek",
-   "wars",
    "filmes",
-   "2027 ver"
+   "wars",
+   "shrek",
+   "60"
   ],
   "fontes": [
    "Expresso"
@@ -2342,6 +2341,31 @@
     "link": "https://expresso.pt/cultura/cartaz_cinema/2026-12-26-estreias-de-cinema-em-2027-os-filmes-e-as-datas-em-portugal-320ae624",
     "fonte": "Expresso",
     "data": "2026-12-26T21:38:03+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Desacatos num café da Reboleira acabam com homem baleado",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "cafe",
+   "acabam homem",
+   "reboleira",
+   "homem baleado"
+  ],
+  "fontes": [
+   "CNN Portugal"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Desacatos num café da Reboleira acabam com homem baleado",
+    "link": "https://cnnportugal.iol.pt/homem-baleado/policia/desacatos-num-cafe-da-reboleira-acabam-com-homem-baleado/20261226/6b2f78e60cf2c0fc744bb092",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-26T08:17:04+00:00"
    }
   ]
  },
@@ -2375,10 +2399,10 @@
   "resumo": "",
   "categoria": "politica",
   "palavras": [
-   "montenegro pouco",
    "dito pequenino",
+   "pouco dito",
    "pequenino reacoes",
-   "pouco dito"
+   "montenegro pouco"
   ],
   "fontes": [
    "Notícias ao Minuto"

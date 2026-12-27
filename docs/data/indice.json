@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T15:01+00:00",
+ "atualizado": "2026-12-27T18:01+00:00",
  "hoje": "2026-12-27",
  "dias": [
   "2026-11-27",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 11,
+  "https://www.dn.pt/feed": 13,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -55,36 +55,38 @@
    "antigas": 0,
    "sem_categoria": 5,
    "aceites": 5,
-   "mais_recente": "2026-12-27T14:05+00:00",
+   "mais_recente": "2026-12-27T16:52+00:00",
    "motivos": {
-    "outro país": 4,
-    "secção do jornal": 1
+    "sem palavras de nenhuma categoria": 1,
+    "secção do jornal": 2,
+    "outro país": 1,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Depois de matar chefe militar do Hezbollah, Israel continuou a bombardear o Líbano",
+     "titulo": "Será por isto que a comida sabe pior nos aviões?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/sera-comida-sabe-pior-avioes-2199534"
+    },
+    {
+     "titulo": "Inundações no Paraguai provocam 28 mortos e mais de 50 mil deslocados",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/12/27/video/paraguai-20261227-143102"
+    },
+    {
+     "titulo": "Governador do banco central de Israel abandona cargo ao fim de oito anos",
      "motivo": "outro país: israel",
-     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/matar-chefe-militar-hezbollah-israel-continuou-bombardear-libano-2199532"
+     "link": "https://www.publico.pt/2026/12/27/economia/noticia/governador-banco-central-israel-abandona-cargo-fim-oito-anos-2199541"
     },
     {
-     "titulo": "Os brasileiros gostam de viver no Brasil? Cada vez menos, segundo uma sondagem",
-     "motivo": "outro país: brasil",
-     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/brasileiros-gostam-viver-brasil-menos-segundo-sondagem-2199529"
+     "titulo": "FC Porto empresta Prpic ao Levante com opção de compra",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/27/desporto/noticia/fc-porto-empresta-prpic-levante-opcao-compra-2199539"
     },
     {
-     "titulo": "Cuba: Trump enfrenta resistência do Congresso e não convence nem alguns republicanos",
-     "motivo": "secção do jornal: eua",
-     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/cuba-trump-enfrenta-resistencia-congresso-nao-convence-republicanos-2199526"
-    },
-    {
-     "titulo": "Mais de 50 mil pessoas retiradas e 28 mortos devido a inundações no Paraguai",
-     "motivo": "outro país: paraguai",
-     "link": "https://www.publico.pt/2026/12/27/azul/noticia/50-mil-pessoas-retiradas-28-mortos-devido-inundacoes-paraguai-2199523"
-    },
-    {
-     "titulo": "Governo da Venezuela entrega 3355 casas a afectados pelo duplo sismo de Junho",
-     "motivo": "outro país: venezuela",
-     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/governo-venezuela-entrega-3355-casas-afectados-duplo-sismo-junho-2199521"
+     "titulo": "Quando o comboio deixou de chegar: memórias e segredos da estação de Barca d’Alva",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/27/local/podcast/comboio-deixou-chegar-memorias-segredos-estacao-barca-dalva-2199536"
     }
    ]
   },
@@ -94,37 +96,37 @@
    "antigas": 0,
    "sem_categoria": 24,
    "aceites": 26,
-   "mais_recente": "2026-12-27T13:30+00:00",
+   "mais_recente": "2026-12-27T17:30+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 10,
-    "secção do jornal": 11,
-    "outro país": 3
+    "outro país": 4,
+    "secção do jornal": 10,
+    "sem palavras de nenhuma categoria": 10
    },
    "exemplos_fora": [
     {
-     "titulo": "Dito em 2026: “Era miudinha e a minha mãe levou-me a uma senhora para me virar o bucho. Umas rezas, azeite e voltei a comer”",
+     "titulo": "“A União Europeia recebeu e teve de pagar €2,8 mil milhões de energia russa”: previsões e alertas de Nuno Rogeiro para o novo ano",
+     "motivo": "outro país: russa",
+     "link": "https://expresso.pt/podcasts/leste-oeste-de-nuno-rogeiro/2026-12-27-a-uniao-europeia-recebeu-e-teve-de-pagar-28-mil-milhoes-de-energia-russa-previsoes-e-alertas-de-nuno-rogeiro-para-o-novo-ano-eea95c01"
+    },
+    {
+     "titulo": "StravaLeaks: corridas de guarda-costas de Putin revelam deslocações privadas do Presidente russo",
+     "motivo": "secção do jornal: russia",
+     "link": "https://expresso.pt/russia/2026-12-27-corridas-de-guarda-costas-de-putin-no-strava-revelam-deslocacoes-privadas-do-presidente-russo-e8a50f29"
+    },
+    {
+     "titulo": "Caricom oferece mediação para aliviar pressão dos Estados Unidos sobre Cuba",
+     "motivo": "outro país: estados unidos",
+     "link": "https://expresso.pt/america-central-caraibas/cuba/2026-12-27-comunidade-das-caraibas-oferece-mediacao-para-aliviar-pressao-dos-estados-unidos-em-cuba-1dbb248b"
+    },
+    {
+     "titulo": "Relatório secreto conclui que Força Aérea norte-americana não estava preparada para a guerra contra o Irão",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/conflito/2026-12-27-guerra-do-irao-relatorio-secreto-conclui-que-forca-aerea-dos-eua-nao-estava-preparada-e4a23ac9"
+    },
+    {
+     "titulo": "Dito em 2026: “Chego a Inglaterra, vou a uma hamburgueria e peço o que pedia cá. Olham para mim: ‘que faz aqui alguém que não sabe inglês?’”",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/podcast/posto-emissor/2026-12-27-dito-em-2026-era-miudinha-e-a-minha-mae-levou-me-a-uma-senhora-para-me-virar-o-bucho.-umas-rezas-azeite-e-voltei-a-comer-483cabef"
-    },
-    {
-     "titulo": "Os melhores álbuns de 2026: a megalomania dos Fontaines D.C. em “Dopamine Chamber”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/musica/discos/2026-12-27-os-melhores-albuns-de-2026-a-megalomania-dos-fontaines-d.c.-em-dopamine-chamber-a50ad058"
-    },
-    {
-     "titulo": "Trump pondera atacar Cuba e enfrenta resistência no Congresso",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-27-trump-pondera-atacar-cuba-e-enfrenta-resistencia-no-congresso-222a23fc"
-    },
-    {
-     "titulo": "Mais de 50 mil pessoas retiradas e 28 mortos devido a inundações no Paraguai",
-     "motivo": "outro país: paraguai",
-     "link": "https://expresso.pt/america-latina/2026-12-27-mais-de-50-mil-pessoas-retiradas-e-28-mortos-devido-a-inundacoes-no-paraguai-e00f35fa"
-    },
-    {
-     "titulo": "Calor extremo associado ao El Niño causa 13 mortos em três dias na Bolívia",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-27-calor-extremo-associado-ao-el-nino-causa-13-mortos-em-tres-dias-na-bolivia-b9eb7fe3"
+     "link": "https://expresso.pt/blitz/podcast/posto-emissor/2026-12-27-dito-em-2026-chego-a-inglaterra-vou-a-uma-hamburgueria-e-peco-o-que-pedia-ca.-olham-para-mim-que-faz-aqui-alguem-que-nao-sabe-ingles--b0d2c7ea"
     }
    ]
   },
@@ -147,9 +149,9 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 24,
+   "antigas": 27,
    "sem_categoria": 1,
-   "aceites": 25,
+   "aceites": 22,
    "mais_recente": "2026-12-27T13:54+00:00",
    "motivos": {
     "outro país": 1
@@ -174,14 +176,29 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 15,
-   "mais_recente": "2026-12-27T14:54+00:00",
+   "sem_categoria": 6,
+   "aceites": 14,
+   "mais_recente": "2026-12-27T17:00+00:00",
    "motivos": {
     "secção do jornal": 4,
-    "outro país": 1
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Finlândia confirma violação do espaço aéreo por míssil de cruzeiro russo",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/finlandia-confirma-violacao-do-espaco-aereo-por-missil-de-cruzeiro-russo"
+    },
+    {
+     "titulo": "Vodafone do Reino Unido confirma ciberataque a serviços digitais",
+     "motivo": "outro país: reino unido",
+     "link": "https://www.jornaldenegocios.pt/empresas/telecomunicacoes/detalhe/vodafone-do-reino-unido-confirma-ciberataque-a-servicos-digitais"
+    },
+    {
+     "titulo": "Nem democratas, nem republicanos. Trump enfrenta contestação sobre possível ataque a Cuba",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/nem-democratas-nem-republicanos-trump-enfrenta-contestacao-sobre-possivel-ataque-a-cuba"
+    },
     {
      "titulo": "Pelo menos 100 manifestantes detidos em protestos violentos em Telavive",
      "motivo": "secção do jornal: mundo",
@@ -191,21 +208,6 @@
      "titulo": "Zelensky alerta para ataque russo de grande escala até ao final do ano",
      "motivo": "secção do jornal: ucrania",
      "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/zelensky-alerta-para-ataque-russo-de-grande-escala-ate-ao-final-do-ano"
-    },
-    {
-     "titulo": "Filhos do Sado: conversas à volta da caldeirada",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.jornaldenegocios.pt/weekend/gastronomia/detalhe/filhos-do-sado-conversas-a-volta-da-caldeirada"
-    },
-    {
-     "titulo": "Rússia confirma retoma das hostilidades com ataque a Kiev após trégua",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/russia-confirma-retoma-das-hostilidades-com-ataque-a-kiev-apos-tregua"
-    },
-    {
-     "titulo": "Boxing Day passa para segunda-feira e fecha Londres, Dublin e as bolsas da Commonwealth",
-     "motivo": "outro país: londres",
-     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/boxing-day-passa-para-segunda-feira-e-fecha-londres-dublin-e-as-bolsas-da-commonwealth"
     }
    ]
   },
@@ -213,71 +215,77 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-27T14:49+00:00",
+   "sem_categoria": 6,
+   "aceites": 4,
+   "mais_recente": "2026-12-27T17:38+00:00",
    "motivos": {
-    "outro país": 3,
-    "secção do jornal": 2
+    "secção do jornal": 2,
+    "outro país": 4
    },
    "exemplos_fora": [
     {
-     "titulo": "Empresas de pagamento chinesas sofrem ciberataques apoiados pela IA",
-     "motivo": "outro país: chinesas",
-     "link": "https://jornaleconomico.sapo.pt/noticias/empresas-de-pagamento-chinesas-sofrem-ciberataques-apoiados-pela-ia/"
-    },
-    {
-     "titulo": "Rússia anuncia tomada de três cidades em Donetsk e Zaporijia",
+     "titulo": "Finlândia confirma que míssil de cruzeiro russo violou o espaço aéreo finlandês",
      "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/russia-anuncia-tomada-de-tres-cidades-em-donetsk-e-zaporijia/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/finlandia-confirma-que-missil-de-cruzeiro-russo-violou-o-espaco-aereo-finlandes/"
     },
     {
-     "titulo": "Israel anuncia ataque contra alto responsável militar do Hezbollah no Líbano",
-     "motivo": "outro país: israel",
-     "link": "https://jornaleconomico.sapo.pt/noticias/israel-anuncia-ataque-contra-alto-responsavel-militar-do-hezbollah-no-libano/"
+     "titulo": "Derrota histórica de Trump e vitória inigualável de Lula. Como 2026 mudou o mapa político",
+     "motivo": "outro país: trump",
+     "link": "https://jornaleconomico.sapo.pt/noticias/derrota-historica-de-trump-e-vitoria-inigualavel-de-lula-como-2026-mudou-o-mapa-politico/"
     },
     {
-     "titulo": "Lucro das principais empresas industriais chinesas sobe 14,8% até novembro",
-     "motivo": "outro país: chinesas",
-     "link": "https://jornaleconomico.sapo.pt/noticias/lucro-das-principais-empresas-industriais-chinesas-sobe-148-ate-novembro/"
+     "titulo": "Revolut e Monzo representam 26% das reclamações de fraude no Reino Unido",
+     "motivo": "outro país: reino unido",
+     "link": "https://jornaleconomico.sapo.pt/noticias/revolut-e-monzo-representam-26-das-reclamacoes-de-fraude-no-reino-unido/"
     },
     {
-     "titulo": "Figura internacional do ano: Donald Trump, o homem que semeia incerteza",
+     "titulo": "Quatro navios em chamas após chocarem com minas no estreito de Ormuz",
      "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/figura-internacional-do-ano-donald-trump-o-homem-que-semeia-incerteza/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/quatro-navios-em-chamas-apos-chocarem-com-minas-no-estreito-de-ormuz/"
+    },
+    {
+     "titulo": "PR moçambicano distinguido como líder político africano do ano de 2026",
+     "motivo": "outro país: mocambicano",
+     "link": "https://jornaleconomico.sapo.pt/noticias/pr-mocambicano-distinguido-como-lider-politico-africano-do-ano-de-2026/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 11,
+   "recebidas": 13,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 7,
-   "mais_recente": "2026-12-27T14:30+00:00",
+   "sem_categoria": 7,
+   "aceites": 6,
+   "mais_recente": "2026-12-27T17:16+00:00",
    "motivos": {
-    "secção do jornal": 4
+    "endereço": 2,
+    "secção do jornal": 5
    },
    "exemplos_fora": [
     {
-     "titulo": "FC Porto empresta Dominik Prpic ao Levante com opção de compra de sete milhões de euros",
+     "titulo": "Solianov trocou as pistas de atletismo pelo campo de batalha e morreu aos 29 anos, vítima da Guerra na Ucrânia",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/solianov-trocou-as-pistas-de-atletismo-pelo-campo-de-batalha-e-morreu-aos-29-anos-vtima-da-guerra-na-ucrnia"
+    },
+    {
+     "titulo": "Moldávia e Polónia denunciam violação do seu espaço aéreo pela Rússia",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/moldvia-e-polnia-denunciam-violao-do-seu-espao-areo-pela-rssia"
+    },
+    {
+     "titulo": "Leonardo Jardim cotado para assumir seleção da Argélia",
      "motivo": "secção do jornal: desporto",
-     "link": "https://www.dn.pt/11x11/fc-porto-empresta-dominik-prpic-ao-levante-com-opo-de-compra-de-sete-milhes-de-euros"
+     "link": "https://www.dn.pt/11x11/leonardo-jardim-cotado-para-assumir-seleo-da-arglia"
     },
     {
-     "titulo": "Em imagens. Indonésia recorda vítimas do tsunami que matou 167 mil pessoas há 22 anos",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/em-imagens-indonsia-recorda-vtimas-do-tsunami-que-matou-167-mil-pessoas-h-22-anos"
+     "titulo": "Farioli não quer portistas distraídos com o dérbi de Lisboa e revela brutal aumento de cartões amarelos",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/farioli-no-quer-portistas-distrados-com-o-drbi-de-lisboa-e-revela-brutal-aumento-de-cartes-amarelos"
     },
     {
-     "titulo": "Centenas de tropas em Guantánamo, um navio de guerra na região: operação dos EUA em Cuba ganha força",
+     "titulo": "El Niño provoca mortes na América do Sul. Inundações no Paraguai fazem 28 vítimas e onda de calor mata 13 na Bolívia",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/centenas-de-tropas-em-guantnamo-um-navio-de-guerra-na-regio-operao-dos-eua-em-cuba-ganha-fora"
-    },
-    {
-     "titulo": "Rússia anuncia conquista de três cidades na Ucrânia após fim do cessar-fogo",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/rssia-anuncia-conquista-de-trs-cidades-na-ucrnia-aps-fim-do-cessar-fogo"
+     "link": "https://www.dn.pt/internacional/el-nio-provoca-mortes-na-amrica-do-sul-inundaes-no-paraguai-fazem-28-vtimas-e-onda-de-calor-mata-13-na-bolvia"
     }
    ]
   },
@@ -292,9 +300,9 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 688,
+   "antigas": 689,
    "sem_categoria": 2,
-   "aceites": 10,
+   "aceites": 9,
    "mais_recente": "2026-12-27T11:59+00:00",
    "motivos": {
     "outro país": 2
@@ -316,38 +324,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 40,
-   "aceites": 10,
-   "mais_recente": "2026-12-27T14:44+00:00",
+   "sem_categoria": 42,
+   "aceites": 8,
+   "mais_recente": "2026-12-27T17:42+00:00",
    "motivos": {
-    "outro país": 23,
-    "sem palavras de nenhuma categoria": 17
+    "outro país": 26,
+    "sem palavras de nenhuma categoria": 16
    },
    "exemplos_fora": [
     {
-     "titulo": "Pode Trump ordenar um ataque a Cuba sem autorização do Congresso?",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/geral/20271227/pode-trump-ordenar-um-ataque-a-cuba-sem-autorizacao-do-congresso/20271227/6b31245d0cf29f111c0f838c"
+     "titulo": "Fomos à procura de Kang Wei, o marido de Alice Huang e arquiteto de um esquema de contrabando de chips da Nvidia para a China",
+     "motivo": "outro país: china",
+     "link": "https://cnnportugal.iol.pt/videos/fomos-a-procura-de-kang-wei-o-marido-de-alice-huang-e-arquiteto-de-um-esquema-de-contrabando-de-chips-da-nvidia-para-a-china/6b314c990cf29f111c0f83bb"
     },
     {
-     "titulo": "Comboio evacuado na Dinamarca devido a possível ameaça terrorista",
-     "motivo": "outro país: dinamarca",
-     "link": "https://cnnportugal.iol.pt/geral/20271227/comboio-evacuado-na-dinamarca-devido-a-possivel-ameaca-terrorista/20271227/6b3122310cf22114c912c71c"
+     "titulo": "Ucrânia ataca pela primeira vez território russo com um míssil balístico de fabrico próprio, diz Zelensky",
+     "motivo": "outro país: russo",
+     "link": "https://cnnportugal.iol.pt/ucrania/russia/ucrania-ataca-pela-primeira-vez-territorio-russo-com-um-missil-balistico-de-fabrico-proprio-diz-zelensky/20271227/6b314ce70cf22114c912c74a"
     },
     {
-     "titulo": "\"Nas últimas décadas, esta é a primeira vez que há uma clara ameaça dos EUA a Cuba\"",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/nas-ultimas-decadas-esta-e-a-primeira-vez-que-ha-uma-clara-ameaca-dos-eua-a-cuba/6b3107bf0cf2c0fc744bb223"
+     "titulo": "Ucrânia: \"No que diz respeito à participação norte-americana, o pior está sempre ainda por acontecer\"",
+     "motivo": "outro país: americana",
+     "link": "https://cnnportugal.iol.pt/videos/ucrania-no-que-diz-respeito-a-participacao-norte-americana-o-pior-esta-sempre-ainda-por-acontecer/6b3148690cf22114c912c747"
     },
     {
-     "titulo": "\"O público americano está cansado de guerra\": o que pode travar uma intervenção dos EUA em Cuba",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/o-publico-americano-esta-cansado-de-guerra-o-que-pode-travar-uma-intervencao-dos-eua-em-cuba/6b3108960cf29f111c0f836f"
+     "titulo": "Morreu Carlos Brandão Lucas, realizador e antigo jornalista, aos 83 anos",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/carlos-brandao-lucas/morte-carlos-brandao-lucas/morreu-carlos-brandao-lucas-realizador-e-antigo-jornalista-aos-83-anos/20271227/6b3148b50cf29f111c0f83b7"
     },
     {
-     "titulo": "Mais de 200 mulheres já se inscreveram para obter carta de condução de motociclos no Irão",
-     "motivo": "outro país: irao",
-     "link": "https://cnnportugal.iol.pt/carta-de-motociclos/mulheres-no-irao/mais-de-200-mulheres-ja-se-inscreveram-para-obter-carta-de-conducao-de-motociclos-no-irao/20271227/6b311d200cf29f111c0f8386"
+     "titulo": "Nem as guerras o param: o restaurante mais antigo do mundo trabalha sem parar há mais de 300 anos de seguida",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/restaurantes/sobrino-de-botin/nem-as-guerras-o-param-o-restaurante-mais-antigo-do-mundo-trabalha-sem-parar-ha-mais-de-300-anos-de-seguida/20271227/6b2acec60cf29f111c0f7ce7"
     }
    ]
   }
