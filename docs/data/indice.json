@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T11:01+00:00",
+ "atualizado": "2026-12-27T12:02+00:00",
  "hoje": "2026-12-27",
  "dias": [
   "2026-11-27",
@@ -43,8 +43,8 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 3,
-  "https://www.noticiasaominuto.com/rss/politica": 700,
+  "https://www.dn.pt/feed": 5,
+  "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
@@ -137,10 +137,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 21,
+   "antigas": 20,
    "sem_categoria": 1,
-   "aceites": 28,
-   "mais_recente": "2026-12-26T20:30+00:00",
+   "aceites": 29,
+   "mais_recente": "2026-12-27T11:31+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -164,14 +164,19 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 15,
-   "mais_recente": "2026-12-27T10:31+00:00",
+   "sem_categoria": 6,
+   "aceites": 14,
+   "mais_recente": "2026-12-27T11:13+00:00",
    "motivos": {
-    "secção do jornal": 3,
+    "secção do jornal": 4,
     "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Pelo menos 100 manifestantes detidos em protestos violentos em Telavive",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/pelo-menos-100-manifestantes-detidos-em-protestos-violentos-em-telavive"
+    },
     {
      "titulo": "Zelensky alerta para ataque russo de grande escala até ao final do ano",
      "motivo": "secção do jornal: ucrania",
@@ -191,11 +196,6 @@
      "titulo": "Boxing Day passa para segunda-feira e fecha Londres, Dublin e as bolsas da Commonwealth",
      "motivo": "outro país: londres",
      "link": "https://www.jornaldenegocios.pt/mercados/detalhe/boxing-day-passa-para-segunda-feira-e-fecha-londres-dublin-e-as-bolsas-da-commonwealth"
-    },
-    {
-     "titulo": "China prevê caos se Trump promulgar restrições às exportações de semicondutores",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/china-preve-caos-se-trump-promulgar-restricoes-as-exportacoes-de-semicondutores"
     }
    ]
   },
@@ -205,12 +205,17 @@
    "antigas": 0,
    "sem_categoria": 5,
    "aceites": 5,
-   "mais_recente": "2026-12-27T10:38+00:00",
+   "mais_recente": "2026-12-27T11:33+00:00",
    "motivos": {
-    "outro país": 1,
-    "secção do jornal": 4
+    "outro país": 3,
+    "secção do jornal": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Israel anuncia ataque contra alto responsável militar do Hezbollah no Líbano",
+     "motivo": "outro país: israel",
+     "link": "https://jornaleconomico.sapo.pt/noticias/israel-anuncia-ataque-contra-alto-responsavel-militar-do-hezbollah-no-libano/"
+    },
     {
      "titulo": "Lucro das principais empresas industriais chinesas sobe 14,8% até novembro",
      "motivo": "outro país: chinesas",
@@ -218,7 +223,7 @@
     },
     {
      "titulo": "Figura internacional do ano: Donald Trump, o homem que semeia incerteza",
-     "motivo": "secção do jornal: mundo",
+     "motivo": "outro país: trump",
      "link": "https://jornaleconomico.sapo.pt/noticias/figura-internacional-do-ano-donald-trump-o-homem-que-semeia-incerteza/"
     },
     {
@@ -230,21 +235,16 @@
      "titulo": "Ucrânia: Zelensky alerta para ataque russo de grande escala até ao final do ano",
      "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/ucrania-zelensky-alerta-para-ataque-russo-de-grande-escala-ate-ao-final-do-ano/"
-    },
-    {
-     "titulo": "Cluster de Saúde pede mais 6 milhões de euros para resposta humanitária em Moçambique",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/cluster-de-saude-pede-mais-6-milhoes-de-euros-para-resposta-humanitaria-em-mocambique/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 3,
+   "recebidas": 5,
    "antigas": 0,
    "sem_categoria": 1,
-   "aceites": 2,
-   "mais_recente": "2026-12-27T10:37+00:00",
+   "aceites": 4,
+   "mais_recente": "2026-12-27T11:22+00:00",
    "motivos": {
     "secção do jornal": 1
    },
@@ -258,11 +258,11 @@
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 700,
-   "antigas": 689,
+   "recebidas": 490,
+   "antigas": 478,
    "sem_categoria": 0,
-   "aceites": 11,
-   "mais_recente": "2026-12-26T17:49+00:00"
+   "aceites": 12,
+   "mais_recente": "2026-12-27T12:00+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
@@ -270,7 +270,7 @@
    "antigas": 687,
    "sem_categoria": 2,
    "aceites": 11,
-   "mais_recente": "2026-12-27T08:41+00:00",
+   "mais_recente": "2026-12-27T11:59+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -291,38 +291,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 35,
-   "aceites": 15,
-   "mais_recente": "2026-12-27T10:39+00:00",
+   "sem_categoria": 36,
+   "aceites": 14,
+   "mais_recente": "2026-12-27T11:42+00:00",
    "motivos": {
-    "outro país": 25,
-    "sem palavras de nenhuma categoria": 10
+    "sem palavras de nenhuma categoria": 13,
+    "outro país": 23
    },
    "exemplos_fora": [
     {
-     "titulo": "Japão em alerta para novos nevões após tempestade que cobriu Sapporo de neve",
-     "motivo": "outro país: japao",
-     "link": "https://cnnportugal.iol.pt/videos/japao-em-alerta-para-novos-nevoes-apos-tempestade-que-cobriu-sapporo-de-neve/6b30d5f00cf22114c912c6af"
-    },
-    {
-     "titulo": "\"A situação está muito tensa em Beirute\": Líbano teme o regresso da guerra",
-     "motivo": "outro país: libano",
-     "link": "https://cnnportugal.iol.pt/videos/a-situacao-esta-muito-tensa-em-beirute-libano-teme-o-regresso-da-guerra/6b30d7910cf22114c912c6b0"
-    },
-    {
-     "titulo": "O Psicólogo Responde: porque é que adio constantemente coisas que sei que tenho de fazer?",
+     "titulo": "A luz vai ficar mais cara em janeiro. O que pode fazer para pagar menos?",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/procrastinacao/adiar-tarefas/antonio-gomes-o-psicologo-responde-porque-e-que-adio-constantemente-coisas-que-sei-que-tenho-de-fazer/20271227/6b2c2c360cf22114c912c2c8"
+     "link": "https://cnnportugal.iol.pt/videos/a-luz-vai-ficar-mais-cara-em-janeiro-o-que-pode-fazer-para-pagar-menos/6b30f2d50cf29f111c0f8363"
     },
     {
-     "titulo": "Ruas transformadas em rios e casas inundadas: duas crianças morrem devido ao mau tempo no Peru",
+     "titulo": "\"Portugal não faz mau vinho\": então porque é que ainda temos medo de escolher uma garrafa?",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/ruas-transformadas-em-rios-e-casas-inundadas-duas-criancas-morrem-devido-ao-mau-tempo-no-peru/6b30d5960cf22114c912c6ae"
+     "link": "https://cnnportugal.iol.pt/videos/portugal-nao-faz-mau-vinho-entao-porque-e-que-ainda-temos-medo-de-escolher-uma-garrafa/6b30d9150cf22114c912c6b1"
     },
     {
-     "titulo": "Kiev utiliza míssil balístico FP-7 em ataque contra a Rússia",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/missil-fp-7/missil-balistico/kiev-utiliza-missil-balistico-fp-7-em-ataque-contra-a-russia/20271227/6b30e0620cf22114c912c6ba"
+     "titulo": "Putin reafirma que quer a paz na Ucrânia: \"Quanto antes, melhor\"",
+     "motivo": "outro país: putin",
+     "link": "https://cnnportugal.iol.pt/guerra/vladimir-putin/putin-reafirma-que-quer-a-paz-na-ucrania-quanto-antes-melhor/20271227/6b30f1c80cf2c0fc744bb218"
+    },
+    {
+     "titulo": "Dorme com o telemóvel no quarto? Pode estar a prejudicar o seu sono sem sequer lhe tocar",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/telemovel-no-quarto/sono-melhor/dorme-com-o-telemovel-no-quarto-pode-estar-a-prejudicar-o-seu-sono-sem-sequer-lhe-tocar/20271227/6b29a7490cf2c0fc744ba91b"
+    },
+    {
+     "titulo": "\"Netanyahu está com um problema gravíssimo\": o receio de acabar na prisão e \"ser julgado pelas acusações que recaem sobre ele\"",
+     "motivo": "outro país: netanyahu",
+     "link": "https://cnnportugal.iol.pt/videos/netanyahu-esta-com-um-problema-gravissimo-o-receio-de-acabar-na-prisao-e-ser-julgado-pelas-acusacoes-que-recaem-sobre-ele/6b30e5590cf294b9345ef40f"
     }
    ]
   }
