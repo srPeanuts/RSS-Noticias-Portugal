@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T18:01+00:00",
+ "atualizado": "2026-12-27T22:01+00:00",
  "hoje": "2026-12-27",
  "dias": [
   "2026-11-27",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 13,
+  "https://www.dn.pt/feed": 12,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,40 +53,40 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-27T16:52+00:00",
+   "sem_categoria": 8,
+   "aceites": 2,
+   "mais_recente": "2026-12-27T21:10+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 1,
-    "secção do jornal": 2,
-    "outro país": 1,
-    "endereço": 1
+    "endereço": 2,
+    "outro país": 3,
+    "sem palavras de nenhuma categoria": 2,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Será por isto que a comida sabe pior nos aviões?",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/sera-comida-sabe-pior-avioes-2199534"
-    },
-    {
-     "titulo": "Inundações no Paraguai provocam 28 mortos e mais de 50 mil deslocados",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/27/video/paraguai-20261227-143102"
-    },
-    {
-     "titulo": "Governador do banco central de Israel abandona cargo ao fim de oito anos",
-     "motivo": "outro país: israel",
-     "link": "https://www.publico.pt/2026/12/27/economia/noticia/governador-banco-central-israel-abandona-cargo-fim-oito-anos-2199541"
-    },
-    {
-     "titulo": "FC Porto empresta Prpic ao Levante com opção de compra",
+     "titulo": "Paulo Duarte deixa selecção da Guiné-Conacri por salários em atraso",
      "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/27/desporto/noticia/fc-porto-empresta-prpic-levante-opcao-compra-2199539"
+     "link": "https://www.publico.pt/2026/12/27/desporto/noticia/paulo-duarte-deixa-seleccao-guineconacri-salarios-atraso-2199563"
     },
     {
-     "titulo": "Quando o comboio deixou de chegar: memórias e segredos da estação de Barca d’Alva",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/27/local/podcast/comboio-deixou-chegar-memorias-segredos-estacao-barca-dalva-2199536"
+     "titulo": "Ministro da Defesa israelita acusa Netanayhu de dar ordem ilegal para atacar o Irão",
+     "motivo": "outro país: israelita",
+     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/ministro-defesa-israelita-acusa-netanayhu-dar-ordem-ilegal-atacar-irao-2199561"
+    },
+    {
+     "titulo": "Futebol: Donnarumma e uma ode à regularidade - sempre a falhar",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/27/desporto/noticia/futebol-donnarumma-ode-regularidade-falhar-2199549"
+    },
+    {
+     "titulo": "Estudantes venceram novamente: Radomir Saicic eleito Presidente da Sérvia",
+     "motivo": "outro país: servia",
+     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/estudantes-venceram-novamente-radomir-saicic-eleito-presidente-servia-2199560"
+    },
+    {
+     "titulo": "Pelo menos 21 pessoas morreram esmagadas à entrada de um concerto de Tiakola nos Camarões",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/menos-21-pessoas-morreram-esmagadas-entrada-concerto-tiakola-camaroes-2199558"
     }
    ]
   },
@@ -94,15 +94,20 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 24,
-   "aceites": 26,
-   "mais_recente": "2026-12-27T17:30+00:00",
+   "sem_categoria": 25,
+   "aceites": 25,
+   "mais_recente": "2026-12-27T20:21+00:00",
    "motivos": {
-    "outro país": 4,
+    "outro país": 5,
     "secção do jornal": 10,
     "sem palavras de nenhuma categoria": 10
    },
    "exemplos_fora": [
+    {
+     "titulo": "Sucata de Gaza, uma creche fechada e falta de médicos: o que andam os deputados a perguntar ao Governo",
+     "motivo": "outro país: gaza",
+     "link": "https://expresso.pt/parlamento/2026-12-27-sucata-de-gaza-uma-creche-fechada-e-falta-de-medicos-o-que-andam-os-deputados-a-perguntar-ao-governo-018b2202"
+    },
     {
      "titulo": "“A União Europeia recebeu e teve de pagar €2,8 mil milhões de energia russa”: previsões e alertas de Nuno Rogeiro para o novo ano",
      "motivo": "outro país: russa",
@@ -122,11 +127,6 @@
      "titulo": "Relatório secreto conclui que Força Aérea norte-americana não estava preparada para a guerra contra o Irão",
      "motivo": "secção do jornal: medio oriente",
      "link": "https://expresso.pt/medio-oriente/conflito/2026-12-27-guerra-do-irao-relatorio-secreto-conclui-que-forca-aerea-dos-eua-nao-estava-preparada-e4a23ac9"
-    },
-    {
-     "titulo": "Dito em 2026: “Chego a Inglaterra, vou a uma hamburgueria e peço o que pedia cá. Olham para mim: ‘que faz aqui alguém que não sabe inglês?’”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/podcast/posto-emissor/2026-12-27-dito-em-2026-chego-a-inglaterra-vou-a-uma-hamburgueria-e-peco-o-que-pedia-ca.-olham-para-mim-que-faz-aqui-alguem-que-nao-sabe-ingles--b0d2c7ea"
     }
    ]
   },
@@ -144,15 +144,15 @@
    "antigas": 45,
    "sem_categoria": 0,
    "aceites": 5,
-   "mais_recente": "2026-12-27T14:15+00:00"
+   "mais_recente": "2026-12-27T20:33+00:00"
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 27,
+   "antigas": 29,
    "sem_categoria": 1,
-   "aceites": 22,
-   "mais_recente": "2026-12-27T13:54+00:00",
+   "aceites": 20,
+   "mais_recente": "2026-12-27T20:33+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -172,57 +172,28 @@
    "aceites": 4,
    "mais_recente": "2026-12-27T14:20+00:00"
   },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 14,
-   "mais_recente": "2026-12-27T17:00+00:00",
-   "motivos": {
-    "secção do jornal": 4,
-    "outro país": 2
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Finlândia confirma violação do espaço aéreo por míssil de cruzeiro russo",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/finlandia-confirma-violacao-do-espaco-aereo-por-missil-de-cruzeiro-russo"
-    },
-    {
-     "titulo": "Vodafone do Reino Unido confirma ciberataque a serviços digitais",
-     "motivo": "outro país: reino unido",
-     "link": "https://www.jornaldenegocios.pt/empresas/telecomunicacoes/detalhe/vodafone-do-reino-unido-confirma-ciberataque-a-servicos-digitais"
-    },
-    {
-     "titulo": "Nem democratas, nem republicanos. Trump enfrenta contestação sobre possível ataque a Cuba",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/nem-democratas-nem-republicanos-trump-enfrenta-contestacao-sobre-possivel-ataque-a-cuba"
-    },
-    {
-     "titulo": "Pelo menos 100 manifestantes detidos em protestos violentos em Telavive",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/pelo-menos-100-manifestantes-detidos-em-protestos-violentos-em-telavive"
-    },
-    {
-     "titulo": "Zelensky alerta para ataque russo de grande escala até ao final do ano",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/zelensky-alerta-para-ataque-russo-de-grande-escala-ate-ao-final-do-ano"
-    }
-   ]
-  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 4,
-   "mais_recente": "2026-12-27T17:38+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-27T21:03+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "outro país": 4
+    "outro país": 3,
+    "secção do jornal": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Primeiro-ministro eslovaco em Moscovo para encontro com Putin",
+     "motivo": "outro país: putin",
+     "link": "https://jornaleconomico.sapo.pt/noticias/primeiro-ministro-eslovaco-em-moscovo-para-encontro-com-putin/"
+    },
+    {
+     "titulo": "Cuba: Concentradas na Florida unidades militares dos EUA que intervieram na Venezuela",
+     "motivo": "outro país: eua",
+     "link": "https://jornaleconomico.sapo.pt/noticias/cuba-concentradas-na-florida-unidades-militares-dos-eua-que-intervieram-na-venezuela/"
+    },
     {
      "titulo": "Finlândia confirma que míssil de cruzeiro russo violou o espaço aéreo finlandês",
      "motivo": "secção do jornal: mundo",
@@ -230,71 +201,56 @@
     },
     {
      "titulo": "Derrota histórica de Trump e vitória inigualável de Lula. Como 2026 mudou o mapa político",
-     "motivo": "outro país: trump",
+     "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/derrota-historica-de-trump-e-vitoria-inigualavel-de-lula-como-2026-mudou-o-mapa-politico/"
     },
     {
      "titulo": "Revolut e Monzo representam 26% das reclamações de fraude no Reino Unido",
      "motivo": "outro país: reino unido",
      "link": "https://jornaleconomico.sapo.pt/noticias/revolut-e-monzo-representam-26-das-reclamacoes-de-fraude-no-reino-unido/"
-    },
-    {
-     "titulo": "Quatro navios em chamas após chocarem com minas no estreito de Ormuz",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/quatro-navios-em-chamas-apos-chocarem-com-minas-no-estreito-de-ormuz/"
-    },
-    {
-     "titulo": "PR moçambicano distinguido como líder político africano do ano de 2026",
-     "motivo": "outro país: mocambicano",
-     "link": "https://jornaleconomico.sapo.pt/noticias/pr-mocambicano-distinguido-como-lider-politico-africano-do-ano-de-2026/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 13,
+   "recebidas": 12,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 6,
-   "mais_recente": "2026-12-27T17:16+00:00",
+   "sem_categoria": 4,
+   "aceites": 8,
+   "mais_recente": "2026-12-27T21:38+00:00",
    "motivos": {
-    "endereço": 2,
-    "secção do jornal": 5
+    "secção do jornal": 1,
+    "endereço": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Solianov trocou as pistas de atletismo pelo campo de batalha e morreu aos 29 anos, vítima da Guerra na Ucrânia",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/solianov-trocou-as-pistas-de-atletismo-pelo-campo-de-batalha-e-morreu-aos-29-anos-vtima-da-guerra-na-ucrnia"
-    },
-    {
-     "titulo": "Moldávia e Polónia denunciam violação do seu espaço aéreo pela Rússia",
+     "titulo": "Movimento estudantil declara vitória do seu candidato nas presidenciais da Sérvia",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/moldvia-e-polnia-denunciam-violao-do-seu-espao-areo-pela-rssia"
+     "link": "https://www.dn.pt/internacional/movimento-estudantil-declara-vitria-do-seu-candidato-nas-presidenciais-da-srvia"
     },
     {
-     "titulo": "Leonardo Jardim cotado para assumir seleção da Argélia",
-     "motivo": "secção do jornal: desporto",
-     "link": "https://www.dn.pt/11x11/leonardo-jardim-cotado-para-assumir-seleo-da-arglia"
-    },
-    {
-     "titulo": "Farioli não quer portistas distraídos com o dérbi de Lisboa e revela brutal aumento de cartões amarelos",
+     "titulo": "Manchester United vence e sai do lugares de descida (para já)",
      "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/farioli-no-quer-portistas-distrados-com-o-drbi-de-lisboa-e-revela-brutal-aumento-de-cartes-amarelos"
+     "link": "https://www.dn.pt/desporto/manchester-united-vence-e-sai-do-lugares-de-descida-para-j"
     },
     {
-     "titulo": "El Niño provoca mortes na América do Sul. Inundações no Paraguai fazem 28 vítimas e onda de calor mata 13 na Bolívia",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/el-nio-provoca-mortes-na-amrica-do-sul-inundaes-no-paraguai-fazem-28-vtimas-e-onda-de-calor-mata-13-na-bolvia"
+     "titulo": "Santa Clara goleia Estrela da Amadora",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/santa-clara-goleia-estrela-da-amadora"
+    },
+    {
+     "titulo": "Sem Ronaldo, Al-Nassr perde para a Champions asiática",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/sem-ronaldo-al-nassr-perde-para-a-champions-asitica"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 686,
+   "antigas": 688,
    "sem_categoria": 0,
-   "aceites": 14,
+   "aceites": 12,
    "mais_recente": "2026-12-27T14:35+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
@@ -324,40 +280,44 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 42,
-   "aceites": 8,
-   "mais_recente": "2026-12-27T17:42+00:00",
+   "sem_categoria": 40,
+   "aceites": 10,
+   "mais_recente": "2026-12-27T21:16+00:00",
    "motivos": {
     "outro país": 26,
-    "sem palavras de nenhuma categoria": 16
+    "sem palavras de nenhuma categoria": 14
    },
    "exemplos_fora": [
     {
-     "titulo": "Fomos à procura de Kang Wei, o marido de Alice Huang e arquiteto de um esquema de contrabando de chips da Nvidia para a China",
-     "motivo": "outro país: china",
-     "link": "https://cnnportugal.iol.pt/videos/fomos-a-procura-de-kang-wei-o-marido-de-alice-huang-e-arquiteto-de-um-esquema-de-contrabando-de-chips-da-nvidia-para-a-china/6b314c990cf29f111c0f83bb"
+     "titulo": "Radomir Saicic e a Lista dos Estudantes reclamam vitória nas presidenciais da Sérvia",
+     "motivo": "outro país: servia",
+     "link": "https://cnnportugal.iol.pt/radomir-saicic/presidenciais-na-servia/radomir-saicic-e-a-lista-dos-estudantes-reclamam-vitoria-nas-presidenciais-da-servia/20271227/6b31803a0cf2c0fc744bb2a0"
     },
     {
-     "titulo": "Ucrânia ataca pela primeira vez território russo com um míssil balístico de fabrico próprio, diz Zelensky",
-     "motivo": "outro país: russo",
-     "link": "https://cnnportugal.iol.pt/ucrania/russia/ucrania-ataca-pela-primeira-vez-territorio-russo-com-um-missil-balistico-de-fabrico-proprio-diz-zelensky/20271227/6b314ce70cf22114c912c74a"
-    },
-    {
-     "titulo": "Ucrânia: \"No que diz respeito à participação norte-americana, o pior está sempre ainda por acontecer\"",
-     "motivo": "outro país: americana",
-     "link": "https://cnnportugal.iol.pt/videos/ucrania-no-que-diz-respeito-a-participacao-norte-americana-o-pior-esta-sempre-ainda-por-acontecer/6b3148690cf22114c912c747"
-    },
-    {
-     "titulo": "Morreu Carlos Brandão Lucas, realizador e antigo jornalista, aos 83 anos",
+     "titulo": "\"A probabilidade de termos algum tipo de intervenção em Cuba é muito elevada\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/carlos-brandao-lucas/morte-carlos-brandao-lucas/morreu-carlos-brandao-lucas-realizador-e-antigo-jornalista-aos-83-anos/20271227/6b3148b50cf29f111c0f83b7"
+     "link": "https://cnnportugal.iol.pt/videos/a-probabilidade-de-termos-algum-tipo-de-intervencao-em-cuba-e-muito-elevada/6b3170880cf22114c912c76e"
     },
     {
-     "titulo": "Nem as guerras o param: o restaurante mais antigo do mundo trabalha sem parar há mais de 300 anos de seguida",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/restaurantes/sobrino-de-botin/nem-as-guerras-o-param-o-restaurante-mais-antigo-do-mundo-trabalha-sem-parar-ha-mais-de-300-anos-de-seguida/20271227/6b2acec60cf29f111c0f7ce7"
+     "titulo": "\"Trump e Xi pensam que quem ganhar a corrida da inteligência artificial será a nova grande potência do sistema internacional\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/trump-e-xi-pensam-que-quem-ganhar-a-corrida-da-inteligencia-artificial-sera-a-nova-grande-potencia-do-sistema-internacional/6b316e060cf294b9345ef4a9"
+    },
+    {
+     "titulo": "\"A Ucrânia definiu que o seu grande objetivo para 2027 é aguentar a parcela que controla no Donbas\"",
+     "motivo": "outro país: ucrania",
+     "link": "https://cnnportugal.iol.pt/videos/a-ucrania-definiu-que-o-seu-grande-objetivo-para-2027-e-aguentar-a-parcela-que-controla-no-donbas/6b31675f0cf29f111c0f83dc"
+    },
+    {
+     "titulo": "\"Estas tréguas pontuais não são uma total novidade\" na Ucrânia",
+     "motivo": "outro país: ucrania",
+     "link": "https://cnnportugal.iol.pt/videos/estas-treguas-pontuais-nao-sao-uma-total-novidade-na-ucrania/6b3166690cf29f111c0f83db"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
