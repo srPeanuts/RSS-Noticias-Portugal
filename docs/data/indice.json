@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-26T22:01+00:00",
- "hoje": "2026-12-26",
+ "atualizado": "2026-12-27T09:01+00:00",
+ "hoje": "2026-12-27",
  "dias": [
-  "2026-11-26",
   "2026-11-27",
   "2026-11-28",
   "2026-11-29",
@@ -32,7 +31,8 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-25",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-27"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 9,
+  "https://www.dn.pt/feed": 0,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,39 +53,33 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-26T21:00+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-27T07:00+00:00",
    "motivos": {
-    "outro país": 3,
-    "endereço": 1,
-    "secção do jornal": 1
+    "outro país": 2,
+    "sem palavras de nenhuma categoria": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Pelo menos 39 mortos em dois dias durante distribuição de alimentos na Nigéria",
-     "motivo": "outro país: nigeria",
-     "link": "https://www.publico.pt/2026/12/26/mundo/noticia/menos-39-mortos-dois-dias-durante-distribuicao-alimentos-nigeria-2199513"
+     "titulo": "Radomir Saicic tem vitória quase garantida e deve ser o próximo Presidente da Sérvia",
+     "motivo": "outro país: servia",
+     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/radomir-saicic-vitoria-quase-garantida-proximo-presidente-servia-2199498"
     },
     {
-     "titulo": "Dez anos de Guterres na ONU: um secretário-geral que ficou aquém",
-     "motivo": "outro país: onu",
-     "link": "https://www.publico.pt/2026/12/26/mundo/noticia/dez-anos-guterres-onu-secretariogeral-ficou-aquem-2199272"
+     "titulo": "Há futuro para a palavra do ano?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/27/culturaipsilon/ensaio/ha-futuro-palavra-ano-2199197"
     },
     {
-     "titulo": "Quatro petroleiros incendiados depois de colidirem com minas navais no estreito de Ormuz, diz o Irão",
-     "motivo": "outro país: irao",
-     "link": "https://www.publico.pt/2026/12/26/mundo/noticia/quatro-petroleiros-incendiados-colidirem-minas-navais-estreito-ormuz-irao-2199510"
+     "titulo": "O último secretário-geral?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/27/mundo/analise/ultimo-secretariogeral-2199494"
     },
     {
-     "titulo": "Johan Manzambi é um homem de esquerda. E de direita. E do centrão",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/26/desporto/noticia/johan-manzambi-homem-esquerda-direita-centrao-2199512"
-    },
-    {
-     "titulo": "Zelensky denuncia escalada militar “maníaca” da Rússia após cessar-fogo de Natal",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.publico.pt/2026/12/26/mundo/noticia/zelensky-denuncia-escalada-militar-maniaca-russia-apos-cessarfogo-natal-2199505"
+     "titulo": "Os “deslizes” da Rússia na Europa estão a aumentar",
+     "motivo": "outro país: russia",
+     "link": "https://www.publico.pt/2026/12/27/opiniao/editorial/deslizes-russia-europa-estao-aumentar-2199501"
     }
    ]
   },
@@ -93,39 +87,39 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 23,
-   "aceites": 27,
-   "mais_recente": "2026-12-26T20:56+00:00",
+   "sem_categoria": 22,
+   "aceites": 28,
+   "mais_recente": "2026-12-27T06:30+00:00",
    "motivos": {
-    "outro país": 4,
-    "secção do jornal": 9,
-    "sem palavras de nenhuma categoria": 10
+    "secção do jornal": 10,
+    "sem palavras de nenhuma categoria": 10,
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Polónia denuncia violação do seu espaço aéreo por drone russo",
+     "motivo": "secção do jornal: russia",
+     "link": "https://expresso.pt/russia/2026-12-26-polonia-denuncia-violacao-do-seu-espaco-aereo-por-drone-russo-3fb9437c"
+    },
+    {
+     "titulo": "Aviões de reabastecimento norte-americanos chegam à Florida, a menos de 150 quilómetros de Cuba",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/america-central-caraibas/cuba/2026-12-26-avioes-de-reabastecimento-norte-americanos-chegam-a-florida-a-menos-de-150-quilometros-de-cuba-4ef95a8f"
+    },
+    {
+     "titulo": "Israel anuncia ataque contra alto responsável militar do Hezbollah no Líbano",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/conflito/2026-12-26-israel-anuncia-ataque-contra-alto-responsavel-militar-do-hezbollah-no-libano-9d103195"
+    },
     {
      "titulo": "Sinal de GPS de mais de 2000 voos britânicos pirateado: Rússia é a principal suspeita",
      "motivo": "outro país: russia",
      "link": "https://expresso.pt/economia/transportes/aviacao/2026-12-26-sinal-de-gps-de-mais-de-2000-voos-britanicos-pirateado-russia-e-a-principal-suspeita-96d1fb0e"
     },
     {
-     "titulo": "Com Netanyahu a mobilizar a oposição, Eisenkot denuncia campanha de “mentiras” contra governo de Israel",
+     "titulo": "Netanyahu volta a mobilizar apoiantes contra Eisenkot: confrontos em Telavive deixam cinco polícias feridos",
      "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/2026-12-26-com-netanyahu-a-mobilizar-a-oposicao-eisenkot-denuncia-campanha-de-mentiras-contra-governo-de-israel-b3b99b04"
-    },
-    {
-     "titulo": "Descubra como transformar 22 dias de férias em mais de 60 dias de descanso em 2027",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/revista/fisga/2026-12-26-ferias-2027-como-combinar-feriados-e-pontes-para-aumentar-os-dias-de-descanso-2d9451c7"
-    },
-    {
-     "titulo": "Ucrânia: mais de 3 mil edifícios residenciais sem aquecimento em Kiev após ataques",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://expresso.pt/guerra-ucrania/2026-12-26-ucrania-mais-de-3-mil-edificios-residenciais-sem-aquecimento-em-kiev-apos-ataques-9755b55e"
-    },
-    {
-     "titulo": "Áurea: “Sempre fui uma menina muito tímida: cheguei à faculdade e a primeira aula foi de corpo e confiança. Coloquei-me no sítio certo”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/podcast/posto-emissor/2026-12-26-sempre-fui-uma-menina-muito-timida-cheguei-a-faculdade-e-a-primeira-aula-foi-de-corpo-e-confianca.-coloquei-me-no-sitio-certo-1ca42066"
+     "link": "https://expresso.pt/medio-oriente/2026-12-26-netanyahu-volta-a-mobilizar-apoiantes-contra-eisenkot-confrontos-em-telavive-deixam-cinco-policias-feridos-b3b99b04"
     }
    ]
   },
@@ -140,27 +134,17 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 46,
-   "sem_categoria": 1,
-   "aceites": 3,
-   "mais_recente": "2026-12-26T20:42+00:00",
-   "motivos": {
-    "outro país": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Trump não vai vetar lei que restringe exportações de semicondutores",
-     "motivo": "outro país: trump",
-     "link": "https://www.rtp.pt/noticias/economia/trump-nao-vai-vetar-lei-que-restringe-exportacoes-de-semicondutores_n1787663"
-    }
-   ]
+   "antigas": 45,
+   "sem_categoria": 0,
+   "aceites": 5,
+   "mais_recente": "2026-12-27T08:52+00:00"
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 18,
+   "antigas": 19,
    "sem_categoria": 1,
-   "aceites": 31,
+   "aceites": 30,
    "mais_recente": "2026-12-26T20:30+00:00",
    "motivos": {
     "outro país": 1
@@ -181,57 +165,22 @@
    "aceites": 3,
    "mais_recente": "2026-12-26T14:54+00:00"
   },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 15,
-   "mais_recente": "2026-12-26T19:07+00:00",
-   "motivos": {
-    "secção do jornal": 3,
-    "outro país": 2
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Zelensky alerta para ataque russo de grande escala até ao final do ano",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/zelensky-alerta-para-ataque-russo-de-grande-escala-ate-ao-final-do-ano"
-    },
-    {
-     "titulo": "Filhos do Sado: conversas à volta da caldeirada",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.jornaldenegocios.pt/weekend/gastronomia/detalhe/filhos-do-sado-conversas-a-volta-da-caldeirada"
-    },
-    {
-     "titulo": "Rússia confirma retoma das hostilidades com ataque a Kiev após trégua",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/russia-confirma-retoma-das-hostilidades-com-ataque-a-kiev-apos-tregua"
-    },
-    {
-     "titulo": "Boxing Day passa para segunda-feira e fecha Londres, Dublin e as bolsas da Commonwealth",
-     "motivo": "outro país: londres",
-     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/boxing-day-passa-para-segunda-feira-e-fecha-londres-dublin-e-as-bolsas-da-commonwealth"
-    },
-    {
-     "titulo": "China prevê caos se Trump promulgar restrições às exportações de semicondutores",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/china-preve-caos-se-trump-promulgar-restricoes-as-exportacoes-de-semicondutores"
-    }
-   ]
-  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
    "sem_categoria": 4,
    "aceites": 6,
-   "mais_recente": "2026-12-26T17:49+00:00",
+   "mais_recente": "2026-12-27T08:00+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "outro país": 2
+    "secção do jornal": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Figura internacional do ano: Donald Trump, o homem que semeia incerteza",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/figura-internacional-do-ano-donald-trump-o-homem-que-semeia-incerteza/"
+    },
     {
      "titulo": "China insta EUA a pôr fim às ameaças de intervenção militar contra Cuba",
      "motivo": "secção do jornal: mundo",
@@ -244,54 +193,18 @@
     },
     {
      "titulo": "Cluster de Saúde pede mais 6 milhões de euros para resposta humanitária em Moçambique",
-     "motivo": "outro país: mocambique",
+     "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/cluster-de-saude-pede-mais-6-milhoes-de-euros-para-resposta-humanitaria-em-mocambique/"
-    },
-    {
-     "titulo": "Irão: Quatro petroleiros atingidos por explosões nas águas do estreito de Ormuz",
-     "motivo": "outro país: irao",
-     "link": "https://jornaleconomico.sapo.pt/noticias/irao-quatro-petroleiros-atingidos-por-explosoes-nas-aguas-do-estreito-de-ormuz/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 9,
+   "recebidas": 0,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 3,
-   "mais_recente": "2026-12-26T21:06+00:00",
-   "motivos": {
-    "secção do jornal": 4,
-    "outro país": 2
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "ONG avisa que novas regras de imigração para estudantes afastam Reino Unido do resto da Europa",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/ong-avisa-que-novas-regras-de-imigrao-para-estudantes-afastam-reino-unido-do-resto-da-europa"
-    },
-    {
-     "titulo": "Zelensky alerta para ataque russo de grande escala até ao final do ano",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/zelensky-alerta-para-ataque-russo-de-grande-escala-at-ao-final-do-ano"
-    },
-    {
-     "titulo": "Universidades chinesas cortam nas ciências sociais para apostar na inteligência artificial",
-     "motivo": "outro país: chinesas",
-     "link": "https://www.dn.pt/internacional/universidades-chinesas-cortam-nas-cincias-sociais-para-apostar-na-inteligncia-artificial"
-    },
-    {
-     "titulo": "Póvoa do Varzim. \"A água batia na canela dele\": brasileira relata como amigo foi arrastado por onda forte",
-     "motivo": "outro país: brasileira",
-     "link": "https://dnbrasil.dn.pt/pvoa-do-varzim-a-gua-batia-na-canela-dele-brasileira-relata-como-amigo-foi-arrastado-por-onda-forte"
-    },
-    {
-     "titulo": "Navio de guerra dos EUA avistado ao largo da costa de Cuba",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/navio-de-guerra-dos-eua-avistado-ao-largo-da-costa-de-cuba"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 0,
+   "mais_recente": null
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
@@ -305,22 +218,17 @@
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
    "antigas": 688,
-   "sem_categoria": 2,
-   "aceites": 10,
-   "mais_recente": "2026-12-26T14:10+00:00",
+   "sem_categoria": 1,
+   "aceites": 11,
+   "mais_recente": "2026-12-27T08:41+00:00",
    "motivos": {
-    "outro país": 2
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Bolsa de Tóquio fecha com Nikkei a perder 0,61%",
-     "motivo": "outro país: toquio",
-     "link": "https://www.noticiasaominuto.com/economia/3104938/bolsa-de-toquio-fecha-com-nikkei-a-perder-0-61#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Taxa de desemprego no Japão atinge 2,5% em novembro",
-     "motivo": "outro país: japao",
-     "link": "https://www.noticiasaominuto.com/economia/3104911/taxa-de-desemprego-no-japao-atinge-2-5-em-novembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+     "titulo": "Ciberataque com IA atinge mais de 50 empresas de pagamento na China",
+     "motivo": "outro país: china",
+     "link": "https://www.noticiasaominuto.com/tech/3105302/ciberataque-com-ia-atinge-mais-de-50-empresas-de-pagamento-na-china#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -328,40 +236,44 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 30,
-   "aceites": 20,
-   "mais_recente": "2026-12-26T21:53+00:00",
+   "sem_categoria": 33,
+   "aceites": 17,
+   "mais_recente": "2026-12-27T08:51+00:00",
    "motivos": {
-    "outro país": 21,
-    "sem palavras de nenhuma categoria": 9
+    "sem palavras de nenhuma categoria": 8,
+    "outro país": 25
    },
    "exemplos_fora": [
     {
-     "titulo": "\"Os EUA invocaram o derrube de uma aeronave que se dirigia para Cuba em 1996 para agora acusarem Raúl Castro do alto dos seus 95 anos\"",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/os-eua-invocaram-o-derrube-de-uma-aeronave-que-se-dirigia-para-cuba-em-1996-para-agora-acusarem-raul-castro-do-alto-dos-seus-95-anos/6b3035d70cf294b9345ef3cb"
+     "titulo": "Gripe em alta: o que deve fazer se começar a sentir sintomas",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/gripe-em-alta-o-que-deve-fazer-se-comecar-a-sentir-sintomas/6b30c9d10cf2c0fc744bb1d3"
     },
     {
-     "titulo": "\"A sensação que fica é que os dois lados aceitaram estas tréguas para agradar aos EUA\"",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/a-sensacao-que-fica-e-que-os-dois-lados-aceitaram-estas-treguas-para-agradar-aos-eua/6b30132c0cf29f111c0f82c0"
+     "titulo": "Mais de 50 mil pessoas retiradas e 28 mortos devido a inundações no Paraguai",
+     "motivo": "outro país: paraguai",
+     "link": "https://cnnportugal.iol.pt/inundacoes-no-paraguai/cheias-no-paraguai/mais-de-50-mil-pessoas-retiradas-e-28-mortos-devido-a-inundacoes-no-paraguai/20271227/6b30d0070cf2c0fc744bb1da"
     },
     {
-     "titulo": "Ucrânia e Rússia \"têm neste momento objetivos um pouco diferentes\"",
-     "motivo": "outro país: russia",
-     "link": "https://cnnportugal.iol.pt/videos/ucrania-e-russia-tem-neste-momento-objetivos-um-pouco-diferentes/6b3011b60cf2c0fc744bb19b"
+     "titulo": "Português conduz seis quilómetros em contramão e adormece em plena autoestrada em Espanha",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/portugues-conduz-seis-quilometros-em-contramao-e-adormece-em-plena-autoestrada-em-espanha/6b30cae10cf22114c912c6a1"
     },
     {
-     "titulo": "Ataques russos deixam grande parte de Kiev sem água e eletricidade após o fim da trégua de Natal",
-     "motivo": "outro país: kiev",
-     "link": "https://cnnportugal.iol.pt/kiev/ataques-russos/ataques-russos-deixam-grande-parte-de-kiev-sem-agua-e-eletricidade-apos-o-fim-da-tregua-de-natal/20261226/6b3012660cf2c0fc744bb19d"
+     "titulo": "Taiwan pede \"racionalidade e contenção\" à China após operação marítima",
+     "motivo": "outro país: china",
+     "link": "https://cnnportugal.iol.pt/taiwan/china/taiwan-pede-racionalidade-e-contencao-a-china-apos-operacao-maritima/20271227/6b30cef50cf29f111c0f830b"
     },
     {
-     "titulo": "\"Ao aceitar o cessar-fogo\", a Rússia \"está a fazer um favor à administração americana\"",
-     "motivo": "outro país: americana",
-     "link": "https://cnnportugal.iol.pt/videos/ao-aceitar-o-cessar-fogo-a-russia-esta-a-fazer-um-favor-a-administracao-americana/6b3007b80cf294b9345ef39b"
+     "titulo": "Subtraíram \"vários milhões de yuan\": empresas de pagamento chinesas alvo de ciberataques apoiados pela IA",
+     "motivo": "outro país: chinesas",
+     "link": "https://cnnportugal.iol.pt/ciberataques-com-ia/empresas-de-pagamento/empresas-de-pagamento-chinesas-sofrem-ciberataques-apoiados-pela-ia/20271227/6b30cdf70cf22114c912c6ab"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
