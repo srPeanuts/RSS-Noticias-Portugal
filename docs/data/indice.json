@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T12:02+00:00",
+ "atualizado": "2026-12-27T15:01+00:00",
  "hoje": "2026-12-27",
  "dias": [
   "2026-11-27",
@@ -43,8 +43,8 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 5,
-  "https://www.noticiasaominuto.com/rss/politica": 490,
+  "https://www.dn.pt/feed": 11,
+  "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
@@ -53,14 +53,29 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-27T09:52+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-27T14:05+00:00",
    "motivos": {
-    "outro país": 2,
-    "sem palavras de nenhuma categoria": 1
+    "outro país": 4,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Depois de matar chefe militar do Hezbollah, Israel continuou a bombardear o Líbano",
+     "motivo": "outro país: israel",
+     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/matar-chefe-militar-hezbollah-israel-continuou-bombardear-libano-2199532"
+    },
+    {
+     "titulo": "Os brasileiros gostam de viver no Brasil? Cada vez menos, segundo uma sondagem",
+     "motivo": "outro país: brasil",
+     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/brasileiros-gostam-viver-brasil-menos-segundo-sondagem-2199529"
+    },
+    {
+     "titulo": "Cuba: Trump enfrenta resistência do Congresso e não convence nem alguns republicanos",
+     "motivo": "secção do jornal: eua",
+     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/cuba-trump-enfrenta-resistencia-congresso-nao-convence-republicanos-2199526"
+    },
     {
      "titulo": "Mais de 50 mil pessoas retiradas e 28 mortos devido a inundações no Paraguai",
      "motivo": "outro país: paraguai",
@@ -70,11 +85,6 @@
      "titulo": "Governo da Venezuela entrega 3355 casas a afectados pelo duplo sismo de Junho",
      "motivo": "outro país: venezuela",
      "link": "https://www.publico.pt/2026/12/27/mundo/noticia/governo-venezuela-entrega-3355-casas-afectados-duplo-sismo-junho-2199521"
-    },
-    {
-     "titulo": "A matemática ficou refém dos oráculos da inteligência artificial",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/27/ciencia/ensaio/matematica-ficou-refem-oraculos-inteligencia-artificial-2199127"
     }
    ]
   },
@@ -84,13 +94,23 @@
    "antigas": 0,
    "sem_categoria": 24,
    "aceites": 26,
-   "mais_recente": "2026-12-27T10:16+00:00",
+   "mais_recente": "2026-12-27T13:30+00:00",
    "motivos": {
-    "secção do jornal": 13,
-    "outro país": 3,
-    "sem palavras de nenhuma categoria": 8
+    "sem palavras de nenhuma categoria": 10,
+    "secção do jornal": 11,
+    "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Dito em 2026: “Era miudinha e a minha mãe levou-me a uma senhora para me virar o bucho. Umas rezas, azeite e voltei a comer”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/podcast/posto-emissor/2026-12-27-dito-em-2026-era-miudinha-e-a-minha-mae-levou-me-a-uma-senhora-para-me-virar-o-bucho.-umas-rezas-azeite-e-voltei-a-comer-483cabef"
+    },
+    {
+     "titulo": "Os melhores álbuns de 2026: a megalomania dos Fontaines D.C. em “Dopamine Chamber”",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/musica/discos/2026-12-27-os-melhores-albuns-de-2026-a-megalomania-dos-fontaines-d.c.-em-dopamine-chamber-a50ad058"
+    },
     {
      "titulo": "Trump pondera atacar Cuba e enfrenta resistência no Congresso",
      "motivo": "secção do jornal: internacional",
@@ -105,25 +125,15 @@
      "titulo": "Calor extremo associado ao El Niño causa 13 mortos em três dias na Bolívia",
      "motivo": "secção do jornal: internacional",
      "link": "https://expresso.pt/internacional/2026-12-27-calor-extremo-associado-ao-el-nino-causa-13-mortos-em-tres-dias-na-bolivia-b9eb7fe3"
-    },
-    {
-     "titulo": "Hezbollah confirma morte de chefe militar em ataque israelita",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/2026-12-27-hezbollah-confirma-morte-de-chefe-militar-em-ataque-israelita-42ca7431"
-    },
-    {
-     "titulo": "Cem detidos em Telavive após protesto convocado por Netanyahu contra Governo de Eisenkot",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/2026-12-27-cem-detidos-em-telavive-apos-protesto-convocado-por-netanyahu-contra-governo-de-eisenkot-03c89d72"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 47,
+   "antigas": 48,
    "sem_categoria": 0,
-   "aceites": 3,
+   "aceites": 2,
    "mais_recente": "2026-12-26T14:17+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
@@ -132,15 +142,15 @@
    "antigas": 45,
    "sem_categoria": 0,
    "aceites": 5,
-   "mais_recente": "2026-12-27T08:52+00:00"
+   "mais_recente": "2026-12-27T14:15+00:00"
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 20,
+   "antigas": 24,
    "sem_categoria": 1,
-   "aceites": 29,
-   "mais_recente": "2026-12-27T11:31+00:00",
+   "aceites": 25,
+   "mais_recente": "2026-12-27T13:54+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -155,21 +165,21 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 47,
+   "antigas": 46,
    "sem_categoria": 0,
-   "aceites": 3,
-   "mais_recente": "2026-12-26T14:54+00:00"
+   "aceites": 4,
+   "mais_recente": "2026-12-27T14:20+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 14,
-   "mais_recente": "2026-12-27T11:13+00:00",
+   "sem_categoria": 5,
+   "aceites": 15,
+   "mais_recente": "2026-12-27T14:54+00:00",
    "motivos": {
     "secção do jornal": 4,
-    "outro país": 2
+    "outro país": 1
    },
    "exemplos_fora": [
     {
@@ -205,12 +215,22 @@
    "antigas": 0,
    "sem_categoria": 5,
    "aceites": 5,
-   "mais_recente": "2026-12-27T11:33+00:00",
+   "mais_recente": "2026-12-27T14:49+00:00",
    "motivos": {
     "outro país": 3,
     "secção do jornal": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Empresas de pagamento chinesas sofrem ciberataques apoiados pela IA",
+     "motivo": "outro país: chinesas",
+     "link": "https://jornaleconomico.sapo.pt/noticias/empresas-de-pagamento-chinesas-sofrem-ciberataques-apoiados-pela-ia/"
+    },
+    {
+     "titulo": "Rússia anuncia tomada de três cidades em Donetsk e Zaporijia",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/russia-anuncia-tomada-de-tres-cidades-em-donetsk-e-zaporijia/"
+    },
     {
      "titulo": "Israel anuncia ataque contra alto responsável militar do Hezbollah no Líbano",
      "motivo": "outro país: israel",
@@ -223,53 +243,58 @@
     },
     {
      "titulo": "Figura internacional do ano: Donald Trump, o homem que semeia incerteza",
-     "motivo": "outro país: trump",
+     "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/figura-internacional-do-ano-donald-trump-o-homem-que-semeia-incerteza/"
-    },
-    {
-     "titulo": "China insta EUA a pôr fim às ameaças de intervenção militar contra Cuba",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/china-insta-eua-a-por-fim-as-ameacas-de-intervencao-militar-contra-cuba/"
-    },
-    {
-     "titulo": "Ucrânia: Zelensky alerta para ataque russo de grande escala até ao final do ano",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/ucrania-zelensky-alerta-para-ataque-russo-de-grande-escala-ate-ao-final-do-ano/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 5,
+   "recebidas": 11,
    "antigas": 0,
-   "sem_categoria": 1,
-   "aceites": 4,
-   "mais_recente": "2026-12-27T11:22+00:00",
+   "sem_categoria": 4,
+   "aceites": 7,
+   "mais_recente": "2026-12-27T14:30+00:00",
    "motivos": {
-    "secção do jornal": 1
+    "secção do jornal": 4
    },
    "exemplos_fora": [
     {
-     "titulo": "Hezbollah retira bloqueio a aeroporto após morte de chefe militar",
+     "titulo": "FC Porto empresta Dominik Prpic ao Levante com opção de compra de sete milhões de euros",
+     "motivo": "secção do jornal: desporto",
+     "link": "https://www.dn.pt/11x11/fc-porto-empresta-dominik-prpic-ao-levante-com-opo-de-compra-de-sete-milhes-de-euros"
+    },
+    {
+     "titulo": "Em imagens. Indonésia recorda vítimas do tsunami que matou 167 mil pessoas há 22 anos",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/hezbollah-retira-bloqueio-a-aeroporto-aps-morte-de-chefe-militar"
+     "link": "https://www.dn.pt/internacional/em-imagens-indonsia-recorda-vtimas-do-tsunami-que-matou-167-mil-pessoas-h-22-anos"
+    },
+    {
+     "titulo": "Centenas de tropas em Guantánamo, um navio de guerra na região: operação dos EUA em Cuba ganha força",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/centenas-de-tropas-em-guantnamo-um-navio-de-guerra-na-regio-operao-dos-eua-em-cuba-ganha-fora"
+    },
+    {
+     "titulo": "Rússia anuncia conquista de três cidades na Ucrânia após fim do cessar-fogo",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/rssia-anuncia-conquista-de-trs-cidades-na-ucrnia-aps-fim-do-cessar-fogo"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 478,
+   "recebidas": 700,
+   "antigas": 686,
    "sem_categoria": 0,
-   "aceites": 12,
-   "mais_recente": "2026-12-27T12:00+00:00"
+   "aceites": 14,
+   "mais_recente": "2026-12-27T14:35+00:00"
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 687,
+   "antigas": 688,
    "sem_categoria": 2,
-   "aceites": 11,
+   "aceites": 10,
    "mais_recente": "2026-12-27T11:59+00:00",
    "motivos": {
     "outro país": 2
@@ -291,38 +316,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 36,
-   "aceites": 14,
-   "mais_recente": "2026-12-27T11:42+00:00",
+   "sem_categoria": 40,
+   "aceites": 10,
+   "mais_recente": "2026-12-27T14:44+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 13,
-    "outro país": 23
+    "outro país": 23,
+    "sem palavras de nenhuma categoria": 17
    },
    "exemplos_fora": [
     {
-     "titulo": "A luz vai ficar mais cara em janeiro. O que pode fazer para pagar menos?",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/a-luz-vai-ficar-mais-cara-em-janeiro-o-que-pode-fazer-para-pagar-menos/6b30f2d50cf29f111c0f8363"
+     "titulo": "Pode Trump ordenar um ataque a Cuba sem autorização do Congresso?",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/geral/20271227/pode-trump-ordenar-um-ataque-a-cuba-sem-autorizacao-do-congresso/20271227/6b31245d0cf29f111c0f838c"
     },
     {
-     "titulo": "\"Portugal não faz mau vinho\": então porque é que ainda temos medo de escolher uma garrafa?",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/portugal-nao-faz-mau-vinho-entao-porque-e-que-ainda-temos-medo-de-escolher-uma-garrafa/6b30d9150cf22114c912c6b1"
+     "titulo": "Comboio evacuado na Dinamarca devido a possível ameaça terrorista",
+     "motivo": "outro país: dinamarca",
+     "link": "https://cnnportugal.iol.pt/geral/20271227/comboio-evacuado-na-dinamarca-devido-a-possivel-ameaca-terrorista/20271227/6b3122310cf22114c912c71c"
     },
     {
-     "titulo": "Putin reafirma que quer a paz na Ucrânia: \"Quanto antes, melhor\"",
-     "motivo": "outro país: putin",
-     "link": "https://cnnportugal.iol.pt/guerra/vladimir-putin/putin-reafirma-que-quer-a-paz-na-ucrania-quanto-antes-melhor/20271227/6b30f1c80cf2c0fc744bb218"
+     "titulo": "\"Nas últimas décadas, esta é a primeira vez que há uma clara ameaça dos EUA a Cuba\"",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/nas-ultimas-decadas-esta-e-a-primeira-vez-que-ha-uma-clara-ameaca-dos-eua-a-cuba/6b3107bf0cf2c0fc744bb223"
     },
     {
-     "titulo": "Dorme com o telemóvel no quarto? Pode estar a prejudicar o seu sono sem sequer lhe tocar",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/telemovel-no-quarto/sono-melhor/dorme-com-o-telemovel-no-quarto-pode-estar-a-prejudicar-o-seu-sono-sem-sequer-lhe-tocar/20271227/6b29a7490cf2c0fc744ba91b"
+     "titulo": "\"O público americano está cansado de guerra\": o que pode travar uma intervenção dos EUA em Cuba",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/o-publico-americano-esta-cansado-de-guerra-o-que-pode-travar-uma-intervencao-dos-eua-em-cuba/6b3108960cf29f111c0f836f"
     },
     {
-     "titulo": "\"Netanyahu está com um problema gravíssimo\": o receio de acabar na prisão e \"ser julgado pelas acusações que recaem sobre ele\"",
-     "motivo": "outro país: netanyahu",
-     "link": "https://cnnportugal.iol.pt/videos/netanyahu-esta-com-um-problema-gravissimo-o-receio-de-acabar-na-prisao-e-ser-julgado-pelas-acusacoes-que-recaem-sobre-ele/6b30e5590cf294b9345ef40f"
+     "titulo": "Mais de 200 mulheres já se inscreveram para obter carta de condução de motociclos no Irão",
+     "motivo": "outro país: irao",
+     "link": "https://cnnportugal.iol.pt/carta-de-motociclos/mulheres-no-irao/mais-de-200-mulheres-ja-se-inscreveram-para-obter-carta-de-conducao-de-motociclos-no-irao/20271227/6b311d200cf29f111c0f8386"
     }
    ]
   }
