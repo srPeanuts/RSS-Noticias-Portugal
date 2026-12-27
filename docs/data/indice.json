@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T10:01+00:00",
+ "atualizado": "2026-12-27T11:01+00:00",
  "hoje": "2026-12-27",
  "dias": [
   "2026-11-27",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
+  "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 1,
+  "https://www.dn.pt/feed": 3,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,33 +53,28 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-27T07:00+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-27T09:52+00:00",
    "motivos": {
     "outro país": 2,
-    "sem palavras de nenhuma categoria": 2
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Radomir Saicic tem vitória quase garantida e deve ser o próximo Presidente da Sérvia",
-     "motivo": "outro país: servia",
-     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/radomir-saicic-vitoria-quase-garantida-proximo-presidente-servia-2199498"
+     "titulo": "Mais de 50 mil pessoas retiradas e 28 mortos devido a inundações no Paraguai",
+     "motivo": "outro país: paraguai",
+     "link": "https://www.publico.pt/2026/12/27/azul/noticia/50-mil-pessoas-retiradas-28-mortos-devido-inundacoes-paraguai-2199523"
     },
     {
-     "titulo": "Há futuro para a palavra do ano?",
+     "titulo": "Governo da Venezuela entrega 3355 casas a afectados pelo duplo sismo de Junho",
+     "motivo": "outro país: venezuela",
+     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/governo-venezuela-entrega-3355-casas-afectados-duplo-sismo-junho-2199521"
+    },
+    {
+     "titulo": "A matemática ficou refém dos oráculos da inteligência artificial",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/27/culturaipsilon/ensaio/ha-futuro-palavra-ano-2199197"
-    },
-    {
-     "titulo": "O último secretário-geral?",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/27/mundo/analise/ultimo-secretariogeral-2199494"
-    },
-    {
-     "titulo": "Os “deslizes” da Rússia na Europa estão a aumentar",
-     "motivo": "outro país: russia",
-     "link": "https://www.publico.pt/2026/12/27/opiniao/editorial/deslizes-russia-europa-estao-aumentar-2199501"
+     "link": "https://www.publico.pt/2026/12/27/ciencia/ensaio/matematica-ficou-refem-oraculos-inteligencia-artificial-2199127"
     }
    ]
   },
@@ -87,15 +82,20 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 25,
-   "aceites": 25,
-   "mais_recente": "2026-12-27T08:58+00:00",
+   "sem_categoria": 24,
+   "aceites": 26,
+   "mais_recente": "2026-12-27T10:16+00:00",
    "motivos": {
-    "outro país": 3,
     "secção do jornal": 13,
-    "sem palavras de nenhuma categoria": 9
+    "outro país": 3,
+    "sem palavras de nenhuma categoria": 8
    },
    "exemplos_fora": [
+    {
+     "titulo": "Trump pondera atacar Cuba e enfrenta resistência no Congresso",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-27-trump-pondera-atacar-cuba-e-enfrenta-resistencia-no-congresso-222a23fc"
+    },
     {
      "titulo": "Mais de 50 mil pessoas retiradas e 28 mortos devido a inundações no Paraguai",
      "motivo": "outro país: paraguai",
@@ -115,11 +115,6 @@
      "titulo": "Cem detidos em Telavive após protesto convocado por Netanyahu contra Governo de Eisenkot",
      "motivo": "secção do jornal: medio oriente",
      "link": "https://expresso.pt/medio-oriente/2026-12-27-cem-detidos-em-telavive-apos-protesto-convocado-por-netanyahu-contra-governo-de-eisenkot-03c89d72"
-    },
-    {
-     "titulo": "Polónia denuncia violação do seu espaço aéreo por drone russo",
-     "motivo": "secção do jornal: russia",
-     "link": "https://expresso.pt/russia/2026-12-26-polonia-denuncia-violacao-do-seu-espaco-aereo-por-drone-russo-3fb9437c"
     }
    ]
   },
@@ -165,17 +160,62 @@
    "aceites": 3,
    "mais_recente": "2026-12-26T14:54+00:00"
   },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "recebidas": 20,
+   "antigas": 0,
+   "sem_categoria": 5,
+   "aceites": 15,
+   "mais_recente": "2026-12-27T10:31+00:00",
+   "motivos": {
+    "secção do jornal": 3,
+    "outro país": 2
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Zelensky alerta para ataque russo de grande escala até ao final do ano",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/zelensky-alerta-para-ataque-russo-de-grande-escala-ate-ao-final-do-ano"
+    },
+    {
+     "titulo": "Filhos do Sado: conversas à volta da caldeirada",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.jornaldenegocios.pt/weekend/gastronomia/detalhe/filhos-do-sado-conversas-a-volta-da-caldeirada"
+    },
+    {
+     "titulo": "Rússia confirma retoma das hostilidades com ataque a Kiev após trégua",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/russia-confirma-retoma-das-hostilidades-com-ataque-a-kiev-apos-tregua"
+    },
+    {
+     "titulo": "Boxing Day passa para segunda-feira e fecha Londres, Dublin e as bolsas da Commonwealth",
+     "motivo": "outro país: londres",
+     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/boxing-day-passa-para-segunda-feira-e-fecha-londres-dublin-e-as-bolsas-da-commonwealth"
+    },
+    {
+     "titulo": "China prevê caos se Trump promulgar restrições às exportações de semicondutores",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/china-preve-caos-se-trump-promulgar-restricoes-as-exportacoes-de-semicondutores"
+    }
+   ]
+  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-27T08:00+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-27T10:38+00:00",
    "motivos": {
+    "outro país": 1,
     "secção do jornal": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Lucro das principais empresas industriais chinesas sobe 14,8% até novembro",
+     "motivo": "outro país: chinesas",
+     "link": "https://jornaleconomico.sapo.pt/noticias/lucro-das-principais-empresas-industriais-chinesas-sobe-148-ate-novembro/"
+    },
     {
      "titulo": "Figura internacional do ano: Donald Trump, o homem que semeia incerteza",
      "motivo": "secção do jornal: mundo",
@@ -200,11 +240,21 @@
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 1,
+   "recebidas": 3,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 1,
-   "mais_recente": "2026-12-27T09:00+00:00"
+   "sem_categoria": 1,
+   "aceites": 2,
+   "mais_recente": "2026-12-27T10:37+00:00",
+   "motivos": {
+    "secção do jornal": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Hezbollah retira bloqueio a aeroporto após morte de chefe militar",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/hezbollah-retira-bloqueio-a-aeroporto-aps-morte-de-chefe-militar"
+    }
+   ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
@@ -243,42 +293,38 @@
    "antigas": 0,
    "sem_categoria": 35,
    "aceites": 15,
-   "mais_recente": "2026-12-27T09:54+00:00",
+   "mais_recente": "2026-12-27T10:39+00:00",
    "motivos": {
-    "outro país": 27,
-    "sem palavras de nenhuma categoria": 8
+    "outro país": 25,
+    "sem palavras de nenhuma categoria": 10
    },
    "exemplos_fora": [
+    {
+     "titulo": "Japão em alerta para novos nevões após tempestade que cobriu Sapporo de neve",
+     "motivo": "outro país: japao",
+     "link": "https://cnnportugal.iol.pt/videos/japao-em-alerta-para-novos-nevoes-apos-tempestade-que-cobriu-sapporo-de-neve/6b30d5f00cf22114c912c6af"
+    },
+    {
+     "titulo": "\"A situação está muito tensa em Beirute\": Líbano teme o regresso da guerra",
+     "motivo": "outro país: libano",
+     "link": "https://cnnportugal.iol.pt/videos/a-situacao-esta-muito-tensa-em-beirute-libano-teme-o-regresso-da-guerra/6b30d7910cf22114c912c6b0"
+    },
+    {
+     "titulo": "O Psicólogo Responde: porque é que adio constantemente coisas que sei que tenho de fazer?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/procrastinacao/adiar-tarefas/antonio-gomes-o-psicologo-responde-porque-e-que-adio-constantemente-coisas-que-sei-que-tenho-de-fazer/20271227/6b2c2c360cf22114c912c2c8"
+    },
+    {
+     "titulo": "Ruas transformadas em rios e casas inundadas: duas crianças morrem devido ao mau tempo no Peru",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/ruas-transformadas-em-rios-e-casas-inundadas-duas-criancas-morrem-devido-ao-mau-tempo-no-peru/6b30d5960cf22114c912c6ae"
+    },
     {
      "titulo": "Kiev utiliza míssil balístico FP-7 em ataque contra a Rússia",
      "motivo": "outro país: russia",
      "link": "https://cnnportugal.iol.pt/missil-fp-7/missil-balistico/kiev-utiliza-missil-balistico-fp-7-em-ataque-contra-a-russia/20271227/6b30e0620cf22114c912c6ba"
-    },
-    {
-     "titulo": "Mais de 30 mortos e 50 mil pessoas retiradas devido às inundações no Paraguai",
-     "motivo": "outro país: paraguai",
-     "link": "https://cnnportugal.iol.pt/videos/mais-de-30-mortos-e-50-mil-pessoas-retiradas-devido-as-inundacoes-no-paraguai/6b30d5c50cf29f111c0f830f"
-    },
-    {
-     "titulo": "Tragédia nos EUA: uma mulher e três crianças mortas na Florida. Duas crianças sobreviveram ao ataque",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/tragedia-nos-eua-uma-mulher-e-tres-criancas-mortas-na-florida-duas-criancas-sobreviveram-ao-ataque/6b30d6480cf294b9345ef408"
-    },
-    {
-     "titulo": "Passageiros de cruzeiro avistam USS Hershel ao largo de Cuba. EUA fazem demonstração de força enquanto Trump pondera ataque",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/cuba/donald-trump/passageiros-de-cruzeiro-avistam-uss-hershel-ao-largo-de-cuba-eua-fazem-demonstracao-de-forca-enquanto-trump-pondera-ataque/20271227/6b30dc7c0cf2c0fc744bb1e4"
-    },
-    {
-     "titulo": "O tempo muda nos próximos dias: o que esperar para a passagem de ano?",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/o-tempo-muda-nos-proximos-dias-o-que-esperar-para-a-passagem-de-ano/6b30d5140cf22114c912c6ad"
     }
    ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
