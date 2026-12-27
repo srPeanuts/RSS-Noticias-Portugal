@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T09:01+00:00",
+ "atualizado": "2026-12-27T10:01+00:00",
  "hoje": "2026-12-27",
  "dias": [
   "2026-11-27",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 0,
+  "https://www.dn.pt/feed": 1,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -87,39 +87,39 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 22,
-   "aceites": 28,
-   "mais_recente": "2026-12-27T06:30+00:00",
+   "sem_categoria": 25,
+   "aceites": 25,
+   "mais_recente": "2026-12-27T08:58+00:00",
    "motivos": {
-    "secção do jornal": 10,
-    "sem palavras de nenhuma categoria": 10,
-    "outro país": 2
+    "outro país": 3,
+    "secção do jornal": 13,
+    "sem palavras de nenhuma categoria": 9
    },
    "exemplos_fora": [
+    {
+     "titulo": "Mais de 50 mil pessoas retiradas e 28 mortos devido a inundações no Paraguai",
+     "motivo": "outro país: paraguai",
+     "link": "https://expresso.pt/america-latina/2026-12-27-mais-de-50-mil-pessoas-retiradas-e-28-mortos-devido-a-inundacoes-no-paraguai-e00f35fa"
+    },
+    {
+     "titulo": "Calor extremo associado ao El Niño causa 13 mortos em três dias na Bolívia",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-27-calor-extremo-associado-ao-el-nino-causa-13-mortos-em-tres-dias-na-bolivia-b9eb7fe3"
+    },
+    {
+     "titulo": "Hezbollah confirma morte de chefe militar em ataque israelita",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/2026-12-27-hezbollah-confirma-morte-de-chefe-militar-em-ataque-israelita-42ca7431"
+    },
+    {
+     "titulo": "Cem detidos em Telavive após protesto convocado por Netanyahu contra Governo de Eisenkot",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/2026-12-27-cem-detidos-em-telavive-apos-protesto-convocado-por-netanyahu-contra-governo-de-eisenkot-03c89d72"
+    },
     {
      "titulo": "Polónia denuncia violação do seu espaço aéreo por drone russo",
      "motivo": "secção do jornal: russia",
      "link": "https://expresso.pt/russia/2026-12-26-polonia-denuncia-violacao-do-seu-espaco-aereo-por-drone-russo-3fb9437c"
-    },
-    {
-     "titulo": "Aviões de reabastecimento norte-americanos chegam à Florida, a menos de 150 quilómetros de Cuba",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/america-central-caraibas/cuba/2026-12-26-avioes-de-reabastecimento-norte-americanos-chegam-a-florida-a-menos-de-150-quilometros-de-cuba-4ef95a8f"
-    },
-    {
-     "titulo": "Israel anuncia ataque contra alto responsável militar do Hezbollah no Líbano",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/conflito/2026-12-26-israel-anuncia-ataque-contra-alto-responsavel-militar-do-hezbollah-no-libano-9d103195"
-    },
-    {
-     "titulo": "Sinal de GPS de mais de 2000 voos britânicos pirateado: Rússia é a principal suspeita",
-     "motivo": "outro país: russia",
-     "link": "https://expresso.pt/economia/transportes/aviacao/2026-12-26-sinal-de-gps-de-mais-de-2000-voos-britanicos-pirateado-russia-e-a-principal-suspeita-96d1fb0e"
-    },
-    {
-     "titulo": "Netanyahu volta a mobilizar apoiantes contra Eisenkot: confrontos em Telavive deixam cinco polícias feridos",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/2026-12-26-netanyahu-volta-a-mobilizar-apoiantes-contra-eisenkot-confrontos-em-telavive-deixam-cinco-policias-feridos-b3b99b04"
     }
    ]
   },
@@ -142,9 +142,9 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 19,
+   "antigas": 21,
    "sem_categoria": 1,
-   "aceites": 30,
+   "aceites": 28,
    "mais_recente": "2026-12-26T20:30+00:00",
    "motivos": {
     "outro país": 1
@@ -200,11 +200,11 @@
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 0,
+   "recebidas": 1,
    "antigas": 0,
    "sem_categoria": 0,
-   "aceites": 0,
-   "mais_recente": null
+   "aceites": 1,
+   "mais_recente": "2026-12-27T09:00+00:00"
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
@@ -217,18 +217,23 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 688,
-   "sem_categoria": 1,
+   "antigas": 687,
+   "sem_categoria": 2,
    "aceites": 11,
    "mais_recente": "2026-12-27T08:41+00:00",
    "motivos": {
-    "outro país": 1
+    "outro país": 2
    },
    "exemplos_fora": [
     {
      "titulo": "Ciberataque com IA atinge mais de 50 empresas de pagamento na China",
      "motivo": "outro país: china",
      "link": "https://www.noticiasaominuto.com/tech/3105302/ciberataque-com-ia-atinge-mais-de-50-empresas-de-pagamento-na-china#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Lucro das principais empresas industriais chinesas sobe 14,8%",
+     "motivo": "outro país: chinesas",
+     "link": "https://www.noticiasaominuto.com/economia/3105283/lucro-das-principais-empresas-industriais-chinesas-sobe-14-8-ate-novembro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -236,38 +241,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 33,
-   "aceites": 17,
-   "mais_recente": "2026-12-27T08:51+00:00",
+   "sem_categoria": 35,
+   "aceites": 15,
+   "mais_recente": "2026-12-27T09:54+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 8,
-    "outro país": 25
+    "outro país": 27,
+    "sem palavras de nenhuma categoria": 8
    },
    "exemplos_fora": [
     {
-     "titulo": "Gripe em alta: o que deve fazer se começar a sentir sintomas",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/gripe-em-alta-o-que-deve-fazer-se-comecar-a-sentir-sintomas/6b30c9d10cf2c0fc744bb1d3"
+     "titulo": "Kiev utiliza míssil balístico FP-7 em ataque contra a Rússia",
+     "motivo": "outro país: russia",
+     "link": "https://cnnportugal.iol.pt/missil-fp-7/missil-balistico/kiev-utiliza-missil-balistico-fp-7-em-ataque-contra-a-russia/20271227/6b30e0620cf22114c912c6ba"
     },
     {
-     "titulo": "Mais de 50 mil pessoas retiradas e 28 mortos devido a inundações no Paraguai",
+     "titulo": "Mais de 30 mortos e 50 mil pessoas retiradas devido às inundações no Paraguai",
      "motivo": "outro país: paraguai",
-     "link": "https://cnnportugal.iol.pt/inundacoes-no-paraguai/cheias-no-paraguai/mais-de-50-mil-pessoas-retiradas-e-28-mortos-devido-a-inundacoes-no-paraguai/20271227/6b30d0070cf2c0fc744bb1da"
+     "link": "https://cnnportugal.iol.pt/videos/mais-de-30-mortos-e-50-mil-pessoas-retiradas-devido-as-inundacoes-no-paraguai/6b30d5c50cf29f111c0f830f"
     },
     {
-     "titulo": "Português conduz seis quilómetros em contramão e adormece em plena autoestrada em Espanha",
+     "titulo": "Tragédia nos EUA: uma mulher e três crianças mortas na Florida. Duas crianças sobreviveram ao ataque",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/tragedia-nos-eua-uma-mulher-e-tres-criancas-mortas-na-florida-duas-criancas-sobreviveram-ao-ataque/6b30d6480cf294b9345ef408"
+    },
+    {
+     "titulo": "Passageiros de cruzeiro avistam USS Hershel ao largo de Cuba. EUA fazem demonstração de força enquanto Trump pondera ataque",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/cuba/donald-trump/passageiros-de-cruzeiro-avistam-uss-hershel-ao-largo-de-cuba-eua-fazem-demonstracao-de-forca-enquanto-trump-pondera-ataque/20271227/6b30dc7c0cf2c0fc744bb1e4"
+    },
+    {
+     "titulo": "O tempo muda nos próximos dias: o que esperar para a passagem de ano?",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/portugues-conduz-seis-quilometros-em-contramao-e-adormece-em-plena-autoestrada-em-espanha/6b30cae10cf22114c912c6a1"
-    },
-    {
-     "titulo": "Taiwan pede \"racionalidade e contenção\" à China após operação marítima",
-     "motivo": "outro país: china",
-     "link": "https://cnnportugal.iol.pt/taiwan/china/taiwan-pede-racionalidade-e-contencao-a-china-apos-operacao-maritima/20271227/6b30cef50cf29f111c0f830b"
-    },
-    {
-     "titulo": "Subtraíram \"vários milhões de yuan\": empresas de pagamento chinesas alvo de ciberataques apoiados pela IA",
-     "motivo": "outro país: chinesas",
-     "link": "https://cnnportugal.iol.pt/ciberataques-com-ia/empresas-de-pagamento/empresas-de-pagamento-chinesas-sofrem-ciberataques-apoiados-pela-ia/20271227/6b30cdf70cf22114c912c6ab"
+     "link": "https://cnnportugal.iol.pt/videos/o-tempo-muda-nos-proximos-dias-o-que-esperar-para-a-passagem-de-ano/6b30d5140cf22114c912c6ad"
     }
    ]
   },
