@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-27T22:01+00:00",
- "hoje": "2026-12-27",
+ "atualizado": "2026-12-28T09:01+00:00",
+ "hoje": "2026-12-28",
  "dias": [
-  "2026-11-27",
   "2026-11-28",
   "2026-11-29",
   "2026-11-30",
@@ -32,7 +31,8 @@
   "2026-12-24",
   "2026-12-25",
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 12,
+  "https://www.dn.pt/feed": 10,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,40 +53,23 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 8,
-   "aceites": 2,
-   "mais_recente": "2026-12-27T21:10+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2026-12-28T07:15+00:00",
    "motivos": {
-    "endereço": 2,
-    "outro país": 3,
-    "sem palavras de nenhuma categoria": 2,
+    "sem palavras de nenhuma categoria": 1,
     "secção do jornal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Paulo Duarte deixa selecção da Guiné-Conacri por salários em atraso",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/27/desporto/noticia/paulo-duarte-deixa-seleccao-guineconacri-salarios-atraso-2199563"
-    },
-    {
-     "titulo": "Ministro da Defesa israelita acusa Netanayhu de dar ordem ilegal para atacar o Irão",
-     "motivo": "outro país: israelita",
-     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/ministro-defesa-israelita-acusa-netanayhu-dar-ordem-ilegal-atacar-irao-2199561"
-    },
-    {
-     "titulo": "Futebol: Donnarumma e uma ode à regularidade - sempre a falhar",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/27/desporto/noticia/futebol-donnarumma-ode-regularidade-falhar-2199549"
-    },
-    {
-     "titulo": "Estudantes venceram novamente: Radomir Saicic eleito Presidente da Sérvia",
-     "motivo": "outro país: servia",
-     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/estudantes-venceram-novamente-radomir-saicic-eleito-presidente-servia-2199560"
-    },
-    {
-     "titulo": "Pelo menos 21 pessoas morreram esmagadas à entrada de um concerto de Tiakola nos Camarões",
+     "titulo": "Gideon Rachman: “A Terceira Guerra Mundial pode começar com um erro de cálculo que leve a um conflito que ninguém quer”",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/27/mundo/noticia/menos-21-pessoas-morreram-esmagadas-entrada-concerto-tiakola-camaroes-2199558"
+     "link": "https://www.publico.pt/2026/12/28/mundo/entrevista/gideon-rachman-terceira-guerra-mundial-comecar-erro-calculo-leve-conflito-ninguem-quer-2199044"
+    },
+    {
+     "titulo": "O que podemos esperar de Donald Trump em 2027?",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/28/mundo/podcast/podemos-esperar-donald-trump-2027-2199399"
     }
    ]
   },
@@ -96,63 +79,88 @@
    "antigas": 0,
    "sem_categoria": 25,
    "aceites": 25,
-   "mais_recente": "2026-12-27T20:21+00:00",
+   "mais_recente": "2026-12-28T07:36+00:00",
    "motivos": {
-    "outro país": 5,
-    "secção do jornal": 10,
-    "sem palavras de nenhuma categoria": 10
+    "secção do jornal": 13,
+    "outro país": 6,
+    "sem palavras de nenhuma categoria": 6
    },
    "exemplos_fora": [
     {
-     "titulo": "Sucata de Gaza, uma creche fechada e falta de médicos: o que andam os deputados a perguntar ao Governo",
-     "motivo": "outro país: gaza",
-     "link": "https://expresso.pt/parlamento/2026-12-27-sucata-de-gaza-uma-creche-fechada-e-falta-de-medicos-o-que-andam-os-deputados-a-perguntar-ao-governo-018b2202"
+     "titulo": "EUA atacam Cuba, Trump ameaça com ofensiva \"muito mais poderosa\"",
+     "motivo": "secção do jornal: estados unidos",
+     "link": "https://expresso.pt/eua/2026-12-28-eua-atacam-cuba-trump-ameaca-com-ofensiva-muito-mais-poderosa-24116424"
     },
     {
-     "titulo": "“A União Europeia recebeu e teve de pagar €2,8 mil milhões de energia russa”: previsões e alertas de Nuno Rogeiro para o novo ano",
-     "motivo": "outro país: russa",
-     "link": "https://expresso.pt/podcasts/leste-oeste-de-nuno-rogeiro/2026-12-27-a-uniao-europeia-recebeu-e-teve-de-pagar-28-mil-milhoes-de-energia-russa-previsoes-e-alertas-de-nuno-rogeiro-para-o-novo-ano-eea95c01"
+     "titulo": "A figura e o acontecimento internacional de 2026 do Expresso",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://expresso.pt/podcasts/o-mundo-a-seus-pes/2026-12-28-a-figura-e-o-acontecimento-internacional-de-2026-do-expresso-161a34c6"
     },
     {
-     "titulo": "StravaLeaks: corridas de guarda-costas de Putin revelam deslocações privadas do Presidente russo",
-     "motivo": "secção do jornal: russia",
-     "link": "https://expresso.pt/russia/2026-12-27-corridas-de-guarda-costas-de-putin-no-strava-revelam-deslocacoes-privadas-do-presidente-russo-e8a50f29"
-    },
-    {
-     "titulo": "Caricom oferece mediação para aliviar pressão dos Estados Unidos sobre Cuba",
+     "titulo": "Ramos de Almeida: “Os Estados Unidos vão perceber que Cuba não é a Venezuela”",
      "motivo": "outro país: estados unidos",
-     "link": "https://expresso.pt/america-central-caraibas/cuba/2026-12-27-comunidade-das-caraibas-oferece-mediacao-para-aliviar-pressao-dos-estados-unidos-em-cuba-1dbb248b"
+     "link": "https://expresso.pt/podcasts/expresso-da-manha/2026-12-28-ramos-de-almeida-os-estados-unidos-vao-perceber-que-cuba-nao-e-a-venezuela-e856f051"
     },
     {
-     "titulo": "Relatório secreto conclui que Força Aérea norte-americana não estava preparada para a guerra contra o Irão",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/conflito/2026-12-27-guerra-do-irao-relatorio-secreto-conclui-que-forca-aerea-dos-eua-nao-estava-preparada-e4a23ac9"
+     "titulo": "Movimento estudantil declara vitória do seu candidato nas presidenciais da Sérvia",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-27-movimento-estudantil-declara-vitoria-do-seu-candidato-nas-presidenciais-da-servia-02fcd057"
+    },
+    {
+     "titulo": "Noruega detetou duas violações do seu espaço aéreo por aviões russos. Finlândia confirma míssil e Polónia denuncia drone",
+     "motivo": "secção do jornal: europa",
+     "link": "https://expresso.pt/europa/2026-12-27-noruega-detetou-duas-violacoes-do-seu-espaco-aereo-por-avioes-russos.-finlandia-confirma-missil-e-polonia-denuncia-drone-66aec111"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 48,
+   "antigas": 49,
    "sem_categoria": 0,
-   "aceites": 2,
+   "aceites": 1,
    "mais_recente": "2026-12-26T14:17+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 45,
-   "sem_categoria": 0,
-   "aceites": 5,
-   "mais_recente": "2026-12-27T20:33+00:00"
+   "antigas": 35,
+   "sem_categoria": 4,
+   "aceites": 11,
+   "mais_recente": "2026-12-28T08:47+00:00",
+   "motivos": {
+    "outro país": 4
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "China arrecada receita fiscal recorde após apertar fiscalização dos mais ricos",
+     "motivo": "outro país: china",
+     "link": "https://www.rtp.pt/noticias/economia/china-arrecada-receita-fiscal-recorde-apos-apertar-fiscalizacao-dos-mais-ricos_n1787991"
+    },
+    {
+     "titulo": "China reduz para pouco mais de quatro horas viagem de comboio entre Pequim e Xangai",
+     "motivo": "outro país: china",
+     "link": "https://www.rtp.pt/noticias/economia/china-reduz-para-pouco-mais-de-quatro-horas-viagem-de-comboio-entre-pequim-e-xangai_n1787984"
+    },
+    {
+     "titulo": "China conclui investigações sobre barreiras comerciais dos Estados Unidos",
+     "motivo": "outro país: estados unidos",
+     "link": "https://www.rtp.pt/noticias/economia/china-conclui-investigacoes-sobre-barreiras-comerciais-dos-estados-unidos_n1787966"
+    },
+    {
+     "titulo": "Trump considera Reserva Federal o \"maior e mais perigoso inimigo\" dos EUA",
+     "motivo": "outro país: eua",
+     "link": "https://www.rtp.pt/noticias/economia/trump-considera-reserva-federal-o-maior-e-mais-perigoso-inimigo-dos-eua_n1787963"
+    }
+   ]
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 29,
+   "antigas": 28,
    "sem_categoria": 1,
-   "aceites": 20,
-   "mais_recente": "2026-12-27T20:33+00:00",
+   "aceites": 21,
+   "mais_recente": "2026-12-28T07:02+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -167,10 +175,10 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 46,
+   "antigas": 44,
    "sem_categoria": 0,
-   "aceites": 4,
-   "mais_recente": "2026-12-27T14:20+00:00"
+   "aceites": 6,
+   "mais_recente": "2026-12-27T22:45+00:00"
   },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
@@ -178,80 +186,95 @@
    "antigas": 0,
    "sem_categoria": 5,
    "aceites": 5,
-   "mais_recente": "2026-12-27T21:03+00:00",
+   "mais_recente": "2026-12-28T09:00+00:00",
    "motivos": {
-    "outro país": 3,
-    "secção do jornal": 2
+    "secção do jornal": 1,
+    "outro país": 4
    },
    "exemplos_fora": [
     {
-     "titulo": "Primeiro-ministro eslovaco em Moscovo para encontro com Putin",
-     "motivo": "outro país: putin",
-     "link": "https://jornaleconomico.sapo.pt/noticias/primeiro-ministro-eslovaco-em-moscovo-para-encontro-com-putin/"
+     "titulo": "Estados Unidos lança ataque militar contra Cuba, afirma Trump",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/estados-unidos-lanca-ataque-militar-contra-cuba-afirma-trump/"
     },
     {
-     "titulo": "Cuba: Concentradas na Florida unidades militares dos EUA que intervieram na Venezuela",
+     "titulo": "China conclui investigações sobre barreiras comerciais dos Estados Unidos",
+     "motivo": "outro país: estados unidos",
+     "link": "https://jornaleconomico.sapo.pt/noticias/china-conclui-investigacoes-sobre-barreiras-comerciais-dos-estados-unidos/"
+    },
+    {
+     "titulo": "Trump recua e anuncia que não vai promulgar lei sobre exportações de semicondutores",
+     "motivo": "outro país: trump",
+     "link": "https://jornaleconomico.sapo.pt/noticias/trump-recua-e-anuncia-que-nao-vai-promulgar-lei-sobre-exportacoes-de-semicondutores/"
+    },
+    {
+     "titulo": "Trump considera Reserva Federal o “maior e mais perigoso inimigo” dos EUA",
      "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/cuba-concentradas-na-florida-unidades-militares-dos-eua-que-intervieram-na-venezuela/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/trump-considera-reserva-federal-o-maior-e-mais-perigoso-inimigo-dos-eua/"
     },
     {
-     "titulo": "Finlândia confirma que míssil de cruzeiro russo violou o espaço aéreo finlandês",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/finlandia-confirma-que-missil-de-cruzeiro-russo-violou-o-espaco-aereo-finlandes/"
-    },
-    {
-     "titulo": "Derrota histórica de Trump e vitória inigualável de Lula. Como 2026 mudou o mapa político",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/derrota-historica-de-trump-e-vitoria-inigualavel-de-lula-como-2026-mudou-o-mapa-politico/"
-    },
-    {
-     "titulo": "Revolut e Monzo representam 26% das reclamações de fraude no Reino Unido",
-     "motivo": "outro país: reino unido",
-     "link": "https://jornaleconomico.sapo.pt/noticias/revolut-e-monzo-representam-26-das-reclamacoes-de-fraude-no-reino-unido/"
+     "titulo": "Moçambique espera produção recorde de ouro em 2027",
+     "motivo": "outro país: mocambique",
+     "link": "https://jornaleconomico.sapo.pt/noticias/mocambique-espera-producao-recorde-de-ouro-em-2027/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 12,
+   "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 8,
-   "mais_recente": "2026-12-27T21:38+00:00",
+   "sem_categoria": 7,
+   "aceites": 3,
+   "mais_recente": "2026-12-28T08:40+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "endereço": 3
+    "secção do jornal": 6,
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Movimento estudantil declara vitória do seu candidato nas presidenciais da Sérvia",
+     "titulo": "Secretário-geral da ONU aponta invasão da Ucrânia como momento mais dramático do mandato",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/movimento-estudantil-declara-vitria-do-seu-candidato-nas-presidenciais-da-srvia"
+     "link": "https://www.dn.pt/internacional/secretrio-geral-da-onu-aponta-invaso-da-ucrnia-como-momento-mais-dramtico-do-mandato"
     },
     {
-     "titulo": "Manchester United vence e sai do lugares de descida (para já)",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/manchester-united-vence-e-sai-do-lugares-de-descida-para-j"
+     "titulo": "EUA lançam \"ataque de precisão\" contra Cuba, anuncia Trump",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/eua-lanam-ataque-de-preciso-contra-cuba-anuncia-trump"
     },
     {
-     "titulo": "Santa Clara goleia Estrela da Amadora",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/santa-clara-goleia-estrela-da-amadora"
+     "titulo": "Trump considera Reserva Federal o \"maior e mais perigoso inimigo\" dos Estados Unidos",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/trump-considera-reserva-federal-o-maior-e-mais-perigoso-inimigo-dos-estados-unidos"
     },
     {
-     "titulo": "Sem Ronaldo, Al-Nassr perde para a Champions asiática",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/sem-ronaldo-al-nassr-perde-para-a-champions-asitica"
+     "titulo": "China arrecada receita fiscal recorde após apertar fiscalização dos mais ricos",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/china-arrecada-receita-fiscal-recorde-aps-apertar-fiscalizao-dos-mais-ricos"
+    },
+    {
+     "titulo": "Trump recua e anuncia que não irá promulgar lei sobre exportações de semicondutores",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/trump-recua-e-anuncia-que-no-ir-promulgar-lei-sobre-exportaes-de-semicondutores"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 688,
-   "sem_categoria": 0,
-   "aceites": 12,
-   "mais_recente": "2026-12-27T14:35+00:00"
+   "antigas": 692,
+   "sem_categoria": 1,
+   "aceites": 7,
+   "mais_recente": "2026-12-27T23:45+00:00",
+   "motivos": {
+    "outro país": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "\"Lei já permitiria a Cuba operações contra EUA, 'preventivas' de ameaça\"",
+     "motivo": "outro país: eua",
+     "link": "https://www.noticiasaominuto.com/politica/3105486/lei-ja-permitiria-a-cuba-operacoes-contra-eua-preventivas-de-ameaca#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed"
+    }
+   ]
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
@@ -259,7 +282,7 @@
    "antigas": 689,
    "sem_categoria": 2,
    "aceites": 9,
-   "mais_recente": "2026-12-27T11:59+00:00",
+   "mais_recente": "2026-12-28T08:45+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -280,38 +303,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 40,
-   "aceites": 10,
-   "mais_recente": "2026-12-27T21:16+00:00",
+   "sem_categoria": 41,
+   "aceites": 9,
+   "mais_recente": "2026-12-28T08:38+00:00",
    "motivos": {
-    "outro país": 26,
-    "sem palavras de nenhuma categoria": 14
+    "outro país": 32,
+    "sem palavras de nenhuma categoria": 9
    },
    "exemplos_fora": [
     {
-     "titulo": "Radomir Saicic e a Lista dos Estudantes reclamam vitória nas presidenciais da Sérvia",
-     "motivo": "outro país: servia",
-     "link": "https://cnnportugal.iol.pt/radomir-saicic/presidenciais-na-servia/radomir-saicic-e-a-lista-dos-estudantes-reclamam-vitoria-nas-presidenciais-da-servia/20271227/6b31803a0cf2c0fc744bb2a0"
+     "titulo": "Pressão dos EUA sobre Cuba concretiza um \"fetiche antigo de uma grande parte do Partido Republicano\"",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/pressao-dos-eua-sobre-cuba-concretiza-um-fetiche-antigo-de-uma-grande-parte-do-partido-republicano/6b3219700cf294b9345ef4f8"
     },
     {
-     "titulo": "\"A probabilidade de termos algum tipo de intervenção em Cuba é muito elevada\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/a-probabilidade-de-termos-algum-tipo-de-intervencao-em-cuba-e-muito-elevada/6b3170880cf22114c912c76e"
+     "titulo": "Ataque dos EUA a Cuba: \"Este primeiro sinal poderá conduzir a uma negociação com o regime cubano\"",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/ataque-dos-eua-a-cuba-este-primeiro-sinal-podera-conduzir-a-uma-negociacao-com-o-regime-cubano/6b32191f0cf294b9345ef4f7"
     },
     {
-     "titulo": "\"Trump e Xi pensam que quem ganhar a corrida da inteligência artificial será a nova grande potência do sistema internacional\"",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/trump-e-xi-pensam-que-quem-ganhar-a-corrida-da-inteligencia-artificial-sera-a-nova-grande-potencia-do-sistema-internacional/6b316e060cf294b9345ef4a9"
+     "titulo": "Ataque dos EUA a Cuba terá servido para \"mascarar o mau desempenho na guerra do Irão\"",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/ataque-dos-eua-a-cuba-tera-servido-para-mascarar-o-mau-desempenho-na-guerra-do-irao/6b3216cf0cf294b9345ef4f4"
     },
     {
-     "titulo": "\"A Ucrânia definiu que o seu grande objetivo para 2027 é aguentar a parcela que controla no Donbas\"",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/a-ucrania-definiu-que-o-seu-grande-objetivo-para-2027-e-aguentar-a-parcela-que-controla-no-donbas/6b31675f0cf29f111c0f83dc"
+     "titulo": "Pelo menos um morto e vários desaparecidos após desabamento de edifício na Alemanha",
+     "motivo": "outro país: alemanha",
+     "link": "https://cnnportugal.iol.pt/alemanha/leverkusen/pelo-menos-11-desaparecidos-apos-desabamento-de-edificio-na-alemanha/20271228/6b32181f0cf22114c912c7bf"
     },
     {
-     "titulo": "\"Estas tréguas pontuais não são uma total novidade\" na Ucrânia",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/estas-treguas-pontuais-nao-sao-uma-total-novidade-na-ucrania/6b3166690cf29f111c0f83db"
+     "titulo": "Perspetivas para 2027. Vitória do PP em Espanha pode ter sido a primeira de várias viragens à direita na Europa",
+     "motivo": "outro país: espanha",
+     "link": "https://cnnportugal.iol.pt/eleicoes-na-europa/eleicoes-2027/perspetivas-para-2027-vitoria-do-pp-em-espanha-pode-ter-sido-a-primeira-de-varias-viragens-a-direita-na-europa/20271228/6b2ba1db0cf29f111c0f7da6"
     }
    ]
   },
