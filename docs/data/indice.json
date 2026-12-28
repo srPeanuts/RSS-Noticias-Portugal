@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T15:01+00:00",
+ "atualizado": "2026-12-28T18:01+00:00",
  "hoje": "2026-12-28",
  "dias": [
   "2026-11-28",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 15,
+  "https://www.dn.pt/feed": 16,
   "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,28 +53,33 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-28T12:46+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-28T17:14+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 2,
-    "secção do jornal": 1
+    "outro país": 3,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Vodafone sofre ciberataque no Reino Unido. Clientes em Portugal não foram afectados",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/28/enter/noticia/vodafone-sofre-ciberataque-reino-unido-clientes-portugal-nao-afectados-2199589"
+     "titulo": "Ataque dos EUA a Cuba pode ser o golpe final num turismo já a definhar",
+     "motivo": "outro país: eua",
+     "link": "https://www.publico.pt/2026/12/28/fugas/noticia/ataque-eua-cuba-golpe-final-turismo-ja-definhar-2199622"
     },
     {
-     "titulo": "Ciberataque deixa uma das maiores editoras científicas inacessível há quatro dias",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/28/ciencia/noticia/ciberataque-deixa-maiores-editoras-cientificas-inacessivel-ha-quatro-dias-2199586"
+     "titulo": "Guterres admite impotência da ONU perante violações da lei internacional",
+     "motivo": "outro país: onu",
+     "link": "https://www.publico.pt/2026/12/28/mundo/noticia/guterres-admite-impotencia-onu-violacoes-lei-internacional-2199623"
     },
     {
-     "titulo": "José Eduardo Martins: “Pedro Passos Coelho tirar votos ao Chega? Agora já não”",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/28/video/jose-eduardo-martins-pedro-passos-coelho-tirar-votos-chega-agora-ja-nao-20261223-110056"
+     "titulo": "Farioli com processo disciplinar por declarações após jogo com Estrela da Amadora",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/28/desporto/noticia/farioli-processo-disciplinar-declaracoes-apos-jogo-estrela-amadora-2199628"
+    },
+    {
+     "titulo": "Tanques da Guerra Fria, mísseis soviéticos e milícias populares: o que pode Cuba fazer contra os EUA?",
+     "motivo": "outro país: eua",
+     "link": "https://www.publico.pt/2026/12/28/mundo/noticia/tanques-guerra-fria-misseis-sovieticos-milicias-populares-cuba-eua-2199616"
     }
    ]
   },
@@ -84,13 +89,28 @@
    "antigas": 0,
    "sem_categoria": 23,
    "aceites": 27,
-   "mais_recente": "2026-12-28T13:32+00:00",
+   "mais_recente": "2026-12-28T17:09+00:00",
    "motivos": {
-    "secção do jornal": 9,
-    "outro país": 6,
-    "sem palavras de nenhuma categoria": 8
+    "sem palavras de nenhuma categoria": 6,
+    "outro país": 7,
+    "secção do jornal": 10
    },
    "exemplos_fora": [
+    {
+     "titulo": "Quatro meses depois do fim do PRR, menos de um terço dos investimentos está operacional",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/fundos-europeus/2026-12-28-quatro-meses-depois-do-fim-do-prr-menos-de-um-terco-dos-investimentos-esta-operacional-4118daa2"
+    },
+    {
+     "titulo": "“Ainda não acabámos”: Trump ameaça ir “até ao fim” em Cuba e dá pouco tempo para negociações",
+     "motivo": "outro país: trump",
+     "link": "https://expresso.pt/america-latina/2026-12-28-ainda-nao-acabamos-trump-ameaca-ir-ate-ao-fim-em-cuba-e-da-pouco-tempo-para-negociacoes-0a1f7aa9"
+    },
+    {
+     "titulo": "Governo português manifesta “preocupação” com ataque a Cuba, numa posição mais recuada do que Paris e Berlim",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-28-governo-portugues-manifesta-preocupacao-com-ataque-a-cuba-numa-posicao-mais-recuada-do-que-paris-e-berlim-96f6d90a"
+    },
     {
      "titulo": "Quem condena o ataque dos EUA a Cuba? Entre críticas, silêncios e reservas políticas",
      "motivo": "secção do jornal: internacional",
@@ -100,39 +120,24 @@
      "titulo": "\"Liberdade!\": cubanos em Miami saem à rua e celebram ataques dos EUA a Cuba",
      "motivo": "outro país: eua",
      "link": "https://expresso.pt/curtas/2026-12-28-video-liberdade-cubanos-em-miami-saem-a-rua-e-celebram-ataques-dos-eua-a-cuba-0d6412c9"
-    },
-    {
-     "titulo": "Vinhos subterrâneos: descobrir os espumantes da Bairrada em sete paragens",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/boa-cama-boa-mesa/vinhos-enoturismo/2026-12-28-vinhos-subterraneos-descobrir-os-espumantes-da-bairrada-em-sete-paragens-179e6e27"
-    },
-    {
-     "titulo": "A força do metal: a agenda de concertos e festivais ‘pesados’ em Portugal",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/blitz/2026-12-28-a-forca-do-metal-a-agenda-de-concertos-e-festivais-pesados-em-portugal-f366310e"
-    },
-    {
-     "titulo": "Explosão em edifício residencial na Alemanha provoca um morto e vários desaparecidos",
-     "motivo": "outro país: alemanha",
-     "link": "https://expresso.pt/alemanha/2026-12-28-explosao-em-edificio-residencial-na-alemanha-provoca-um-morto-e-varios-desaparecidos-43359270"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 50,
+   "antigas": 49,
    "sem_categoria": 0,
-   "aceites": 0,
-   "mais_recente": "2026-12-26T14:17+00:00"
+   "aceites": 1,
+   "mais_recente": "2026-12-28T17:45+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 31,
+   "antigas": 28,
    "sem_categoria": 4,
-   "aceites": 15,
-   "mais_recente": "2026-12-28T14:27+00:00",
+   "aceites": 18,
+   "mais_recente": "2026-12-28T17:45+00:00",
    "motivos": {
     "outro país": 4
    },
@@ -162,10 +167,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 24,
+   "antigas": 21,
    "sem_categoria": 0,
-   "aceites": 26,
-   "mais_recente": "2026-12-28T14:45+00:00"
+   "aceites": 29,
+   "mais_recente": "2026-12-28T17:45+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -179,18 +184,23 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 9,
-   "aceites": 11,
-   "mais_recente": "2026-12-28T14:41+00:00",
+   "sem_categoria": 5,
+   "aceites": 15,
+   "mais_recente": "2026-12-28T17:47+00:00",
    "motivos": {
-    "outro país": 4,
-    "secção do jornal": 5
+    "outro país": 3,
+    "secção do jornal": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Wall Street abre em baixa após ataque dos EUA a Cuba. Tecnológicas descem, mas Defesa sobe",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/receios-com-restricoes-aos-chips-arrastam-bolsas-asiaticas-para-o-vermelho"
+     "titulo": "Galp retoma produção na plataforma Bacalhau no Brasil",
+     "motivo": "outro país: brasil",
+     "link": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/galp-retoma-producao-na-plataforma-bacalhau-no-brasil"
+    },
+    {
+     "titulo": "Trump avisa Cuba que retaliar seria \"o mais insensato\" e ameaça com ataque \"devastador\"",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-avisa-cuba-que-retaliar-seria-o-mais-insensato-e-ameaca-com-ataque-devastador"
     },
     {
      "titulo": "Ataque dos EUA a Cuba, festa em Miami: porque estão cubanos a celebrar?",
@@ -206,11 +216,6 @@
      "titulo": "IMF – Inflação PCE nos EUA abranda, mas a subjacente sobe para 3,4%",
      "motivo": "outro país: eua",
      "link": "https://www.jornaldenegocios.pt/mercados/analise-tecnica/detalhe/imf-inflacao-pce-nos-eua-abranda-mas-a-subjacente-sobe-para-3-4"
-    },
-    {
-     "titulo": "\"A casa tremeu toda\": residente de Havana relata noite de explosões após ataque dos EUA",
-     "motivo": "secção do jornal: tv",
-     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/a-casa-tremeu-toda-residente-de-havana-relata-noite-de-explosoes-apos-ataque-dos-eua"
     }
    ]
   },
@@ -218,67 +223,56 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-28T14:56+00:00",
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2026-12-28T17:31+00:00",
    "motivos": {
-    "outro país": 2,
-    "secção do jornal": 1
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Trump diz que lançará mais ataques se Cuba retaliar",
+     "titulo": "“A Arte da Guerra”: “Trump quer resolver a guerra da Ucrânia… à custa da Ucrânia”",
      "motivo": "outro país: trump",
-     "link": "https://jornaleconomico.sapo.pt/noticias/trump-diz-que-ataques-a-cuba-foram-um-sucesso/"
-    },
-    {
-     "titulo": "Cuba: Air Europa segue recomendação europeia e cancela operação entre Madrid e Havana",
-     "motivo": "outro país: madrid",
-     "link": "https://jornaleconomico.sapo.pt/noticias/cuba-air-europa-segue-recomendacao-europeia-e-cancela-operacao-entre-madrid-e-havana/"
-    },
-    {
-     "titulo": "Cuba rompe relações diplomáticas com os EUA",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/cuba-rompe-relacoes-diplomaticas-com-os-eua/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-trump-quer-resolver-a-guerra-da-ucrania-a-custa-da-ucrania/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 15,
+   "recebidas": 16,
    "antigas": 0,
-   "sem_categoria": 9,
-   "aceites": 6,
-   "mais_recente": "2026-12-28T14:51+00:00",
+   "sem_categoria": 7,
+   "aceites": 9,
+   "mais_recente": "2026-12-28T17:40+00:00",
    "motivos": {
-    "secção do jornal": 6,
+    "secção do jornal": 4,
     "endereço": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Cuba declara \"rutura das relações diplomáticas com os EUA” após ataque americano. Portugal pede \"contenção\"",
+     "titulo": "Trump acusa Havana de ter programa de armamento e avisa para \"ataque devastador\" se Cuba retaliar",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/trump-diz-que-foram-usadas-32-bombas-de-preciso-em-cuba-portugal-apela-mxima-conteno-de-todos"
+    },
+    {
+     "titulo": "Ronaldo diz que golo 1000 é mais importante que uma Champions ou Bola de Ouro",
+     "motivo": "secção do jornal: desporto",
+     "link": "https://www.dn.pt/11x11/ronaldo-diz-que-golo-1000-mais-importante-que-uma-champions-ou-bola-de-ouro"
+    },
+    {
+     "titulo": "Feirense em reuniões para garantir continuidade e na Tavfer meia equipa acaba carreira",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/feirense-em-reunies-para-garantir-continuidade-e-na-tavfer-meia-equipa-acaba-carreira"
+    },
+    {
+     "titulo": "Andebol: Portugal vai ao Mundial sem Iturriza e com seis estreantes em fases finais",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/andebol-portugal-vai-ao-mundial-sem-iturriza-e-com-seis-estreantes-em-fases-finais"
     },
     {
      "titulo": "Rússia afasta cessar-fogo permanente \"independentemente das negociações\"",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/rssia-afasta-cessar-fogo-permanente-independentemente-das-negociaes"
-    },
-    {
-     "titulo": "Cinco federações unem-se contra \"alterações unilaterais\" à legislação sobre jogos e apostas online. Pedem reunião urgente ao Governo",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/cinco-federaes-unem-se-contra-nova-legislao-dos-jogos-e-apostas-online-e-pedem-reunio-urgente-ao-governo"
-    },
-    {
-     "titulo": "Marco Silva: Benfica \"não pode tropeçar\" num dérbi com \"características próprias\" que se prolongam para lá do jogo",
-     "motivo": "secção do jornal: desporto",
-     "link": "https://www.dn.pt/11x11/marco-silva-benfica-no-pode-tropear-num-drbi-com-caractersticas-prprias-que-se-prolongam-para-l-do-jogo"
-    },
-    {
-     "titulo": "Mundial de dardos tem pela primeira vez uma mulher nos oitavos de final",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/mundial-de-dardos-tem-pela-primeira-vez-uma-mulher-nos-oitavos-de-final"
     }
    ]
   },
@@ -288,7 +282,7 @@
    "antigas": 476,
    "sem_categoria": 2,
    "aceites": 12,
-   "mais_recente": "2026-12-28T14:44+00:00",
+   "mais_recente": "2026-12-28T17:43+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -308,39 +302,39 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 461,
-   "sem_categoria": 7,
-   "aceites": 22,
-   "mais_recente": "2026-12-28T14:51+00:00",
+   "antigas": 450,
+   "sem_categoria": 11,
+   "aceites": 29,
+   "mais_recente": "2026-12-28T17:57+00:00",
    "motivos": {
-    "outro país": 6,
+    "outro país": 10,
     "endereço": 1
    },
    "exemplos_fora": [
     {
+     "titulo": "EasyJet cancela 30 voos de e para Cabo Verde por greve",
+     "motivo": "outro país: cabo verde",
+     "link": "https://www.noticiasaominuto.com/economia/3105880/easyjet-cancela-30-voos-de-e-para-cabo-verde-por-greve#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Lufthansa para voos sobre Cuba: Tensão aumenta após ataque dos EUA",
+     "motivo": "outro país: eua",
+     "link": "https://www.noticiasaominuto.com/economia/3105844/lufthansa-para-voos-sobre-cuba-tensao-aumenta-apos-ataque-dos-eua#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Bolsa de Nova Iorque negoceia em baixa após ataques dos EUA a Cuba",
+     "motivo": "outro país: eua",
+     "link": "https://www.noticiasaominuto.com/mundo/3105791/bolsa-de-nova-iorque-negoceia-em-baixa-no-inicio-da-sessao-apos-ataques-dos-eua-a-cuba#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Funcionários do CFM em Angola iniciam greve por atrasos salariais",
+     "motivo": "outro país: angola",
+     "link": "https://www.noticiasaominuto.com/economia/3105787/funcionarios-do-cfm-em-angola-iniciam-greve-por-atrasos-salariais#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
      "titulo": "Cruzeiros perdem cerca de 3% em bolsa após ataque dos EUA a Cuba",
      "motivo": "outro país: eua",
      "link": "https://www.noticiasaominuto.com/economia/3105724/cuba-acoes-de-companhias-aereas-e-cruzeiros-caem-e-petroleo-sobe-apos-ataque#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "China arrecada receita fiscal recorde após apertar fiscalização dos mais ricos",
-     "motivo": "outro país: china",
-     "link": "https://www.noticiasaominuto.com/economia/3105578/china-arrecada-receita-fiscal-recorde-apos-apertar-fiscalizacao-dos-mais-ricos#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Macau: RNB cresce 5,7% em 2025, atinge 413,47 mil milhões de patacas",
-     "motivo": "outro país: macau",
-     "link": "https://www.noticiasaominuto.com/economia/3105603/macau-rnb-cresce-5-7-em-2025-atinge-413-47-mil-milhoes-de-patacas#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Governo quer restringir publicidade a apostas desportivas. O que propõe?",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.noticiasaominuto.com/desporto/3105567/perguntas-e-respostas-governo-quer-restringir-publicidade-a-apostas-desportivas#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Moçambique tem 106,5 milhões de euros em atrasos na dívida externa",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3105580/mocambique-tem-106-5-milhoes-de-euros-em-atrasos-na-divida-externa#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -348,39 +342,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 37,
-   "aceites": 13,
-   "mais_recente": "2026-12-28T14:30+00:00",
+   "sem_categoria": 40,
+   "aceites": 10,
+   "mais_recente": "2026-12-28T17:50+00:00",
    "motivos": {
-    "outro país": 22,
-    "sem palavras de nenhuma categoria": 11,
+    "outro país": 19,
+    "sem palavras de nenhuma categoria": 17,
     "título": 4
    },
    "exemplos_fora": [
     {
-     "titulo": "Ataque a Cuba: Trump quer \"negar à China e à Rússia uma porta de entrada na América Latina\"",
+     "titulo": "Trump quer a queda do regime de Havana e não exclui ir até ao fim: \"Cuba será livre\"",
      "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/ataque-a-cuba-trump-quer-negar-a-china-e-a-russia-uma-porta-de-entrada-na-america-latina/6b3263310cf22114c912c886"
+     "link": "https://cnnportugal.iol.pt/donald-trump/cuba/trump-quer-a-queda-do-regime-de-havana-e-nao-exclui-ir-ate-ao-fim-cuba-sera-livre/20271228/6b32a1740cf2c0fc744bb450"
     },
     {
-     "titulo": "Mais dois focos de gripe das aves confirmados e 110.000 animais infetados",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/gripe-das-aves/santarem/mais-dois-focos-de-gripe-das-aves-confirmados-e-110-000-animais-infetados/20271228/6b3272190cf29f111c0f8526"
+     "titulo": "Putin admite que míssil que violou espaço aéreo da Finlândia era russo e fala em \"falha técnica\"",
+     "motivo": "outro país: russo",
+     "link": "https://cnnportugal.iol.pt/putin/finlandia/putin-admite-que-missil-que-violou-espaco-aereo-da-finlandia-era-russo-e-fala-em-falha-tecnica/20271228/6b329d940cf2c0fc744bb442"
     },
     {
-     "titulo": "Marco Silva e a relação com Paulo Fonseca: \"É muito boa, mas se calhar vamos ter de falar menos\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/marco-silva-e-a-relacao-com-paulo-fonseca-e-muito-boa-mas-se-calhar-vamos-ter-de-falar-menos/6b326dc20cf29f111c0f8521"
+     "titulo": "Estas são as bombas de pequeno diâmetro que os EUA utilizaram para atacar Cuba",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/bombas-de-pequeno-diametro/ataque-a-cuba/estas-sao-as-bombas-de-pequeno-diametro-que-os-eua-utilizaram-para-atacar-cuba/20271228/6b329c200cf22114c912c907"
     },
     {
-     "titulo": "\"Temos uma guerra civil porque as pessoas não respeitam aquilo que são as regras mínimas\". MAI diz que números da sinistralidade são \"dramat",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/sinistralidade/acidentes/ministro-da-administracao-interna-diz-que-numeros-da-sinistralidade-sao-dramaticamente-elevados/20271228/6b326ba60cf29f111c0f851e"
+     "titulo": "Ao contrário do que aconteceu no Irão e na Venezuela, em Cuba \"não é muito claro o que é que a Casa Branca quer\"",
+     "motivo": "outro país: casa branca",
+     "link": "https://cnnportugal.iol.pt/videos/ao-contrario-do-que-aconteceu-no-irao-e-na-venezuela-em-cuba-nao-e-muito-claro-o-que-e-que-a-casa-branca-quer/6b3286b50cf22114c912c8e2"
     },
     {
-     "titulo": "Marco Silva e o reencontro com o Sporting: \"Foi uma temporada, mas deixou marcas positivas\"",
-     "motivo": "título: sporting",
-     "link": "https://cnnportugal.iol.pt/videos/marco-silva-e-o-reencontro-com-o-sporting-foi-uma-temporada-mas-deixou-marcas-positivas/6b326a470cf22114c912c895"
+     "titulo": "\"Cuba não era uma ameaça iminente. E até Trump o afirma\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/cuba-nao-era-uma-ameaca-iminente-e-ate-trump-o-afirma/6b32872d0cf2c0fc744bb411"
     }
    ]
   }
