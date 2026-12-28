@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T09:01+00:00",
+ "atualizado": "2026-12-28T10:01+00:00",
  "hoje": "2026-12-28",
  "dias": [
   "2026-11-28",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
+  "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 10,
+  "https://www.dn.pt/feed": 15,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,23 +53,38 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-28T07:15+00:00",
+   "sem_categoria": 6,
+   "aceites": 4,
+   "mais_recente": "2026-12-28T08:52+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 1,
-    "secção do jornal": 1
+    "secção do jornal": 2,
+    "outro país": 4
    },
    "exemplos_fora": [
     {
-     "titulo": "Gideon Rachman: “A Terceira Guerra Mundial pode começar com um erro de cálculo que leve a um conflito que ninguém quer”",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/28/mundo/entrevista/gideon-rachman-terceira-guerra-mundial-comecar-erro-calculo-leve-conflito-ninguem-quer-2199044"
+     "titulo": "José Eduardo Martins: “O problema não é Ventura. É que um quarto dos portugueses tenha desistido”",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2026/12/28/politica/podcast/jose-eduardo-martins-problema-nao-ventura-quarto-portugueses-desistido-2199210"
     },
     {
-     "titulo": "O que podemos esperar de Donald Trump em 2027?",
+     "titulo": "Brasileiros “apátridas” se espalham pela Europa com aperto no acesso à cidadania",
+     "motivo": "outro país: brasileiros",
+     "link": "https://www.publico.pt/2026/12/28/publico-brasil/noticia/brasileiros-apatridas-espalham-europa-aperto-acesso-cidadania-2199562"
+    },
+    {
+     "titulo": "O Coração Ainda Bate. O amor na livraria",
      "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/28/mundo/podcast/podemos-esperar-donald-trump-2027-2199399"
+     "link": "https://www.publico.pt/2026/12/28/impar/podcast/coracao-bate-amor-livraria-2199568"
+    },
+    {
+     "titulo": "Despertador: EUA iniciam ofensiva contra Cuba, senhorios impõem regras que ainda não são lei",
+     "motivo": "outro país: eua",
+     "link": "https://www.publico.pt/2026/12/28/newsletter/despertador"
+    },
+    {
+     "titulo": "EUA atacam Cuba, Trump acusa Havana de construir “ drones e mísseis”",
+     "motivo": "outro país: eua",
+     "link": "https://www.publico.pt/2026/12/28/mundo/noticia/eua-iniciam-ofensiva-cuba-trump-relata-ataques-instalacao-militar-estaleiro-naval-2199569"
     }
    ]
   },
@@ -79,37 +94,37 @@
    "antigas": 0,
    "sem_categoria": 25,
    "aceites": 25,
-   "mais_recente": "2026-12-28T07:36+00:00",
+   "mais_recente": "2026-12-28T09:00+00:00",
    "motivos": {
+    "sem palavras de nenhuma categoria": 7,
     "secção do jornal": 13,
-    "outro país": 6,
-    "sem palavras de nenhuma categoria": 6
+    "outro país": 5
    },
    "exemplos_fora": [
+    {
+     "titulo": "Melhores concertos de 2026: Nick Cave & The Bad Seeds no NOS Alive, uma luz tremenda na escuridão",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/musica/ao-vivo/2026-12-28-melhores-concertos-de-2026-nick-cave--the-bad-seeds-no-nos-alive-uma-luz-tremenda-na-escuridao-5fdc709f"
+    },
+    {
+     "titulo": "Todos os concertos marcados para 2027 em Portugal",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/blitz/agenda/2026-12-28-todos-os-concertos-marcados-para-2027-em-portugal-53436cea"
+    },
+    {
+     "titulo": "Palavras Cruzadas nº 1630",
+     "motivo": "secção do jornal: palavras cruzadas",
+     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-28-palavras-cruzadas-n-1630-5a67173c"
+    },
+    {
+     "titulo": "EUA atacam Cuba e Trump ameaça com ofensiva “muito mais poderosa” se Havana retaliar",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-28-trump-abre-nova-frente-de-conflito-em-cuba-com-ataque-de-precisao-ad969d6b"
+    },
     {
      "titulo": "EUA atacam Cuba, Trump ameaça com ofensiva \"muito mais poderosa\"",
      "motivo": "secção do jornal: estados unidos",
      "link": "https://expresso.pt/eua/2026-12-28-eua-atacam-cuba-trump-ameaca-com-ofensiva-muito-mais-poderosa-24116424"
-    },
-    {
-     "titulo": "A figura e o acontecimento internacional de 2026 do Expresso",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://expresso.pt/podcasts/o-mundo-a-seus-pes/2026-12-28-a-figura-e-o-acontecimento-internacional-de-2026-do-expresso-161a34c6"
-    },
-    {
-     "titulo": "Ramos de Almeida: “Os Estados Unidos vão perceber que Cuba não é a Venezuela”",
-     "motivo": "outro país: estados unidos",
-     "link": "https://expresso.pt/podcasts/expresso-da-manha/2026-12-28-ramos-de-almeida-os-estados-unidos-vao-perceber-que-cuba-nao-e-a-venezuela-e856f051"
-    },
-    {
-     "titulo": "Movimento estudantil declara vitória do seu candidato nas presidenciais da Sérvia",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-27-movimento-estudantil-declara-vitoria-do-seu-candidato-nas-presidenciais-da-servia-02fcd057"
-    },
-    {
-     "titulo": "Noruega detetou duas violações do seu espaço aéreo por aviões russos. Finlândia confirma míssil e Polónia denuncia drone",
-     "motivo": "secção do jornal: europa",
-     "link": "https://expresso.pt/europa/2026-12-27-noruega-detetou-duas-violacoes-do-seu-espaco-aereo-por-avioes-russos.-finlandia-confirma-missil-e-polonia-denuncia-drone-66aec111"
     }
    ]
   },
@@ -124,10 +139,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 35,
+   "antigas": 34,
    "sem_categoria": 4,
-   "aceites": 11,
-   "mais_recente": "2026-12-28T08:47+00:00",
+   "aceites": 12,
+   "mais_recente": "2026-12-28T09:09+00:00",
    "motivos": {
     "outro país": 4
    },
@@ -157,9 +172,9 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 28,
+   "antigas": 29,
    "sem_categoria": 1,
-   "aceites": 21,
+   "aceites": 20,
    "mais_recente": "2026-12-28T07:02+00:00",
    "motivos": {
     "outro país": 1
@@ -175,96 +190,120 @@
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 44,
+   "antigas": 45,
    "sem_categoria": 0,
-   "aceites": 6,
+   "aceites": 5,
    "mais_recente": "2026-12-27T22:45+00:00"
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "recebidas": 20,
+   "antigas": 0,
+   "sem_categoria": 4,
+   "aceites": 16,
+   "mais_recente": "2026-12-28T09:55+00:00",
+   "motivos": {
+    "outro país": 3,
+    "endereço": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Europa em alta ligeira. Ataque dos EUA a Cuba dá força ao dólar",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/receios-com-restricoes-aos-chips-arrastam-bolsas-asiaticas-para-o-vermelho"
+    },
+    {
+     "titulo": "Cartoon SA 28-12-2026",
+     "motivo": "endereço: /cartoon",
+     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-28-12-2026"
+    },
+    {
+     "titulo": "Trump recua e anuncia que não vai promulgar lei sobre exportações de semicondutores",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/trump-recua-e-anuncia-que-nao-vai-promulgar-lei-sobre-exportacoes-de-semicondutores"
+    },
+    {
+     "titulo": "Donald Trump proíbe envio de remessas dos Estados Unidos para a Somália",
+     "motivo": "outro país: estados unidos",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/donald-trump-proibe-envio-de-remessas-dos-estados-unidos-para-a-somalia"
+    }
+   ]
   },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-28T09:00+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-28T10:00+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 4
+    "secção do jornal": 2,
+    "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "“Explosões” e “estrondos”: Testemunha dos ataques americanos contra Cuba descreve cenas de “pânico”",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/explosoes-e-estrondos-testemunha-dos-ataques-americanos-contra-cuba-descreve-cenas-de-panico/"
+    },
+    {
+     "titulo": "Trump alerta que lei dos chips pode levar à terceira guerra mundial",
+     "motivo": "outro país: trump",
+     "link": "https://jornaleconomico.sapo.pt/noticias/trump-alerta-que-lei-dos-chips-pode-levar-a-terceira-guerra-mundial/"
+    },
     {
      "titulo": "Estados Unidos lança ataque militar contra Cuba, afirma Trump",
      "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/estados-unidos-lanca-ataque-militar-contra-cuba-afirma-trump/"
-    },
-    {
-     "titulo": "China conclui investigações sobre barreiras comerciais dos Estados Unidos",
-     "motivo": "outro país: estados unidos",
-     "link": "https://jornaleconomico.sapo.pt/noticias/china-conclui-investigacoes-sobre-barreiras-comerciais-dos-estados-unidos/"
-    },
-    {
-     "titulo": "Trump recua e anuncia que não vai promulgar lei sobre exportações de semicondutores",
-     "motivo": "outro país: trump",
-     "link": "https://jornaleconomico.sapo.pt/noticias/trump-recua-e-anuncia-que-nao-vai-promulgar-lei-sobre-exportacoes-de-semicondutores/"
-    },
-    {
-     "titulo": "Trump considera Reserva Federal o “maior e mais perigoso inimigo” dos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/trump-considera-reserva-federal-o-maior-e-mais-perigoso-inimigo-dos-eua/"
-    },
-    {
-     "titulo": "Moçambique espera produção recorde de ouro em 2027",
-     "motivo": "outro país: mocambique",
-     "link": "https://jornaleconomico.sapo.pt/noticias/mocambique-espera-producao-recorde-de-ouro-em-2027/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 10,
+   "recebidas": 15,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 3,
-   "mais_recente": "2026-12-28T08:40+00:00",
+   "sem_categoria": 10,
+   "aceites": 5,
+   "mais_recente": "2026-12-28T09:34+00:00",
    "motivos": {
-    "secção do jornal": 6,
+    "secção do jornal": 9,
     "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Secretário-geral da ONU aponta invasão da Ucrânia como momento mais dramático do mandato",
+     "titulo": "Taiwan lembra a Trump que Pequim \"nunca governou\" a ilha",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/secretrio-geral-da-onu-aponta-invaso-da-ucrnia-como-momento-mais-dramtico-do-mandato"
+     "link": "https://www.dn.pt/internacional/taiwan-lembra-a-trump-que-pequim-nunca-governou-a-ilha"
     },
     {
-     "titulo": "EUA lançam \"ataque de precisão\" contra Cuba, anuncia Trump",
+     "titulo": "Trump anuncia \"ataque de precisão\" contra Cuba. \"Pátria ou morte, venceremos\", reage Havana",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/eua-lanam-ataque-de-preciso-contra-cuba-anuncia-trump"
     },
     {
-     "titulo": "Trump considera Reserva Federal o \"maior e mais perigoso inimigo\" dos Estados Unidos",
+     "titulo": "Ex-primeira-ministra do Bangladesh impedida de entrar no país",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/trump-considera-reserva-federal-o-maior-e-mais-perigoso-inimigo-dos-estados-unidos"
+     "link": "https://www.dn.pt/internacional/ex-primeira-ministra-do-bangladesh-impedida-de-entrar-no-pas"
     },
     {
-     "titulo": "China arrecada receita fiscal recorde após apertar fiscalização dos mais ricos",
+     "titulo": "Pelo menos um morto e vários desaparecidos após desabamento de edifício na Alemanha",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/china-arrecada-receita-fiscal-recorde-aps-apertar-fiscalizao-dos-mais-ricos"
+     "link": "https://www.dn.pt/internacional/pelo-menos-11-desaparecidos-aps-desabamento-de-edifcio-na-alemanha"
     },
     {
-     "titulo": "Trump recua e anuncia que não irá promulgar lei sobre exportações de semicondutores",
+     "titulo": "Secretário-geral da ONU aponta invasão da Ucrânia como momento mais dramático do mandato",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/trump-recua-e-anuncia-que-no-ir-promulgar-lei-sobre-exportaes-de-semicondutores"
+     "link": "https://www.dn.pt/internacional/secretrio-geral-da-onu-aponta-invaso-da-ucrnia-como-momento-mais-dramtico-do-mandato"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 692,
+   "antigas": 690,
    "sem_categoria": 1,
-   "aceites": 7,
-   "mais_recente": "2026-12-27T23:45+00:00",
+   "aceites": 9,
+   "mais_recente": "2026-12-28T09:45+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -279,14 +318,29 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 689,
-   "sem_categoria": 2,
-   "aceites": 9,
-   "mais_recente": "2026-12-28T08:45+00:00",
+   "antigas": 684,
+   "sem_categoria": 5,
+   "aceites": 11,
+   "mais_recente": "2026-12-28T09:54+00:00",
    "motivos": {
-    "outro país": 2
+    "outro país": 5
    },
    "exemplos_fora": [
+    {
+     "titulo": "China arrecada receita fiscal recorde após apertar fiscalização dos mais ricos",
+     "motivo": "outro país: china",
+     "link": "https://www.noticiasaominuto.com/economia/3105578/china-arrecada-receita-fiscal-recorde-apos-apertar-fiscalizacao-dos-mais-ricos#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Macau: RNB cresce 5,7% em 2025, atinge 413,47 mil milhões de patacas",
+     "motivo": "outro país: macau",
+     "link": "https://www.noticiasaominuto.com/economia/3105603/macau-rnb-cresce-5-7-em-2025-atinge-413-47-mil-milhoes-de-patacas#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Moçambique tem 106,5 milhões de euros em atrasos na dívida externa",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3105580/mocambique-tem-106-5-milhoes-de-euros-em-atrasos-na-divida-externa#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Ciberataque com IA atinge mais de 50 empresas de pagamento na China",
      "motivo": "outro país: china",
@@ -303,14 +357,29 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 41,
-   "aceites": 9,
-   "mais_recente": "2026-12-28T08:38+00:00",
+   "sem_categoria": 38,
+   "aceites": 12,
+   "mais_recente": "2026-12-28T09:47+00:00",
    "motivos": {
-    "outro país": 32,
-    "sem palavras de nenhuma categoria": 9
+    "outro país": 31,
+    "sem palavras de nenhuma categoria": 7
    },
    "exemplos_fora": [
+    {
+     "titulo": "Cuba tem intenção de resistir aos EUA, mas \"não a possibilidade de o fazer\"",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/cuba-tem-intencao-de-resistir-aos-eua-mas-nao-a-possibilidade-de-o-fazer/6b3228d40cf294b9345ef50e"
+    },
+    {
+     "titulo": "Ataque dos EUA a Cuba: \"Isto é claramente um pretexto\" para pressionar o regime cubano",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/ataque-dos-eua-a-cuba-isto-e-claramente-um-pretexto-para-pressionar-o-regime-cubano/6b322a0e0cf22114c912c7db"
+    },
+    {
+     "titulo": "Perspetivas para 2027. Trump enfrenta minoria na Câmara dos Representantes e um Senado controlado pelos democratas",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/donald-trump/democratas/perspetivas-para-2027-trump-enfrenta-minoria-na-camara-dos-representantes-e-um-senado-controlado-pelos-democratas/20271228/6b2ba95d0cf2c0fc744bac6d"
+    },
     {
      "titulo": "Pressão dos EUA sobre Cuba concretiza um \"fetiche antigo de uma grande parte do Partido Republicano\"",
      "motivo": "outro país: eua",
@@ -320,27 +389,8 @@
      "titulo": "Ataque dos EUA a Cuba: \"Este primeiro sinal poderá conduzir a uma negociação com o regime cubano\"",
      "motivo": "outro país: eua",
      "link": "https://cnnportugal.iol.pt/videos/ataque-dos-eua-a-cuba-este-primeiro-sinal-podera-conduzir-a-uma-negociacao-com-o-regime-cubano/6b32191f0cf294b9345ef4f7"
-    },
-    {
-     "titulo": "Ataque dos EUA a Cuba terá servido para \"mascarar o mau desempenho na guerra do Irão\"",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/ataque-dos-eua-a-cuba-tera-servido-para-mascarar-o-mau-desempenho-na-guerra-do-irao/6b3216cf0cf294b9345ef4f4"
-    },
-    {
-     "titulo": "Pelo menos um morto e vários desaparecidos após desabamento de edifício na Alemanha",
-     "motivo": "outro país: alemanha",
-     "link": "https://cnnportugal.iol.pt/alemanha/leverkusen/pelo-menos-11-desaparecidos-apos-desabamento-de-edificio-na-alemanha/20271228/6b32181f0cf22114c912c7bf"
-    },
-    {
-     "titulo": "Perspetivas para 2027. Vitória do PP em Espanha pode ter sido a primeira de várias viragens à direita na Europa",
-     "motivo": "outro país: espanha",
-     "link": "https://cnnportugal.iol.pt/eleicoes-na-europa/eleicoes-2027/perspetivas-para-2027-vitoria-do-pp-em-espanha-pode-ter-sido-a-primeira-de-varias-viragens-a-direita-na-europa/20271228/6b2ba1db0cf29f111c0f7da6"
     }
    ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
