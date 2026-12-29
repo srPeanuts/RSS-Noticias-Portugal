@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T12:02+00:00",
+ "atualizado": "2026-12-29T15:01+00:00",
  "hoje": "2026-12-29",
  "dias": [
   "2026-11-29",
@@ -41,11 +41,11 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
+  "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 18,
-  "https://www.noticiasaominuto.com/rss/politica": 490,
-  "https://www.noticiasaominuto.com/rss/economia": 490,
+  "https://www.dn.pt/feed": 20,
+  "https://www.noticiasaominuto.com/rss/politica": 700,
+  "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
  "diagnostico": {
@@ -53,9 +53,41 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 10,
-   "mais_recente": "2026-12-29T11:44+00:00"
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-29T14:38+00:00",
+   "motivos": {
+    "secção do jornal": 2,
+    "sem palavras de nenhuma categoria": 1,
+    "outro país": 2
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Betty tem 100 anos e, ao longo da sua vida, abriu as portas de casa a 209 crianças",
+     "motivo": "secção do jornal: eua",
+     "link": "https://www.publico.pt/2026/12/29/impar/noticia/betty-100-anos-longo-vida-abriu-portas-casa-209-criancas-2199698"
+    },
+    {
+     "titulo": "Festas e romarias, comida e bebida: 12 dicas para o 2027 que aí vem",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/29/fugas/noticia/festas-romarias-comida-bebida-12-dicas-2027-ai-vem-2199676"
+    },
+    {
+     "titulo": "Contas recém-criadas na Polymarket apostaram no ataque a Cuba antes de Trump o anunciar",
+     "motivo": "outro país: trump",
+     "link": "https://www.publico.pt/2026/12/29/enter/noticia/contas-recemcriadas-polymarket-apostaram-ataque-cuba-trump-anunciar-2199701"
+    },
+    {
+     "titulo": "Parlamento chumba medidas de apoio aos cuidadores. Cristina cuida do filho e garante que o “amor não paga contas”",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/12/29/video/parlamento-chumba-medidas-apoio-cuidadores-cristina-cuida-filho-garante-amor-nao-paga-contas-20261223-135043"
+    },
+    {
+     "titulo": "Max , o cachorrinho que não é o animal de estimação do Papa Leão XIV",
+     "motivo": "outro país: papa",
+     "link": "https://www.publico.pt/2026/12/29/impar/noticia/max-cachorrinho-nao-animal-estimacao-papa-leao-xiv-2199699"
+    }
+   ]
   },
   "https://feeds.feedburner.com/expresso-geral": {
    "fonte": "Expresso",
@@ -63,37 +95,37 @@
    "antigas": 0,
    "sem_categoria": 23,
    "aceites": 27,
-   "mais_recente": "2026-12-29T11:00+00:00",
+   "mais_recente": "2026-12-29T14:36+00:00",
    "motivos": {
-    "secção do jornal": 12,
-    "sem palavras de nenhuma categoria": 4,
-    "outro país": 7
+    "sem palavras de nenhuma categoria": 5,
+    "outro país": 7,
+    "secção do jornal": 11
    },
    "exemplos_fora": [
     {
-     "titulo": "Há instituições do Estado que ainda utilizam sistemas informáticos de 2003",
-     "motivo": "secção do jornal: tecnologia",
-     "link": "https://expresso.pt/sociedade/tecnologia/2026-12-29-ha-instituicoes-do-estado-que-ainda-utilizam-sistemas-informaticos-de-2003-alerta-diretor-do-cibercrime-da-pj-97d18416"
-    },
-    {
-     "titulo": "Inimigo Público: Orçamento de Estado vai ser sucessivamente fiscalizado em operações STOP da PSP e GNR",
-     "motivo": "secção do jornal: inimigo publico",
-     "link": "https://expresso.pt/inimigo-publico/2026-12-29-inimigo-publico-orcamento-de-estado-vai-ser-sucessivamente-fiscalizado-em-operacoes-stop-da-psp-e-gnr-d74534d4"
-    },
-    {
-     "titulo": "Valor dos contratos de obras públicas em Portugal tem maior queda em mais de dez anos",
+     "titulo": "\"Por favor, parem a guerra. O mundo precisa de paz”: o apelo de Cristiano Ronaldo aos líderes mundiais",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/construcao/2026-12-29-valor-dos-contratos-de-obras-publicas-em-portugal-tem-maior-queda-em-mais-de-dez-anos-1b73b423"
+     "link": "https://expresso.pt/curtas/2026-12-29-video-por-favor-parem-a-guerra.-o-mundo-precisa-de-paz-o-apelo-de-cristiano-ronaldo-aos-lideres-mundiais-c28392ff"
     },
     {
-     "titulo": "Políticos, realeza, futebol e incêndios: estes foram os 20 artigos mais lidos de 2026",
-     "motivo": "secção do jornal: boa cama boa mesa",
-     "link": "https://expresso.pt/boa-cama-boa-mesa/2026-12-21-politicos-realeza-futebol-e-incendios-estes-foram-os-20-artigos-mais-lidos-de-2026-6bea44f7"
+     "titulo": "El Salvador e Haiti: dois países, duas eleições, dois rastos de sangue e violência",
+     "motivo": "outro país: haiti",
+     "link": "https://expresso.pt/america-latina/2026-12-29-el-salvador-e-haiti-dois-paises-duas-eleicoes-dois-rastos-de-sangue-e-violencia-78e3cf7b"
     },
     {
-     "titulo": "Português deportado dos EUA após condenação por dois crimes de agressão",
-     "motivo": "secção do jornal: estados unidos",
-     "link": "https://expresso.pt/eua/2026-12-29-portugues-deportado-dos-eua-apos-condenacao-por-dois-crimes-de-agressao-3421f72f"
+     "titulo": "Um míssil na Finlândia, um drone na Polónia: Tusk denuncia estratégia russa para dividir a NATO",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-29-um-missil-na-finlandia-um-drone-na-polonia-tusk-denuncia-estrategia-russa-para-dividir-a-nato-9a3e4b4f"
+    },
+    {
+     "titulo": "Quem é Jean-Noël Barrot, o diplomata francês que em 2026 entrou em Gaza",
+     "motivo": "outro país: gaza",
+     "link": "https://expresso.pt/revista/fisga/2026-12-29-quem-e-jean-noel-barrot-o-diplomata-frances-que-em-2026-entrou-em-gaza-e8c4940e"
+    },
+    {
+     "titulo": "“Deixem Cuba em paz”: Roger Waters, Tom Morello e Shirley Manson criticam ataque norte-americano",
+     "motivo": "outro país: americano",
+     "link": "https://expresso.pt/blitz/noticias/2026-12-29-deixem-cuba-em-paz-roger-waters-tom-morello-e-shirley-manson-criticam-ataque-norte-americano-cb95173d"
     }
    ]
   },
@@ -123,10 +155,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 17,
+   "antigas": 16,
    "sem_categoria": 11,
-   "aceites": 22,
-   "mais_recente": "2026-12-29T11:00+00:00",
+   "aceites": 23,
+   "mais_recente": "2026-12-29T12:42+00:00",
    "motivos": {
     "outro país": 11
    },
@@ -161,12 +193,13 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 14,
-   "sem_categoria": 3,
-   "aceites": 33,
-   "mais_recente": "2026-12-29T11:24+00:00",
+   "antigas": 12,
+   "sem_categoria": 2,
+   "aceites": 36,
+   "mais_recente": "2026-12-29T14:54+00:00",
    "motivos": {
-    "secção do jornal": 3
+    "secção do jornal": 1,
+    "outro país": 1
    },
    "exemplos_fora": [
     {
@@ -176,113 +209,144 @@
     },
     {
      "titulo": "O Essencial. Os Estados Unidos atacaram Cuba",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/o-essencial-os-estados-unidos-atacaram-cuba_n1788231"
-    },
-    {
-     "titulo": "Moçambique. Portugal condena \"extrema violência e intolerância religiosa\"",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/pais/mocambique-portugal-condena-extrema-violencia-e-intolerancia-religiosa_n1788214"
+     "motivo": "outro país: estados unidos",
+     "link": "https://www.rtp.pt/noticias/o-essencial/o-essencial-os-estados-unidos-atacaram-cuba_n1788231"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 44,
+   "antigas": 46,
    "sem_categoria": 0,
-   "aceites": 6,
+   "aceites": 4,
    "mais_recente": "2026-12-29T08:46+00:00"
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "recebidas": 20,
+   "antigas": 0,
+   "sem_categoria": 7,
+   "aceites": 13,
+   "mais_recente": "2026-12-29T14:41+00:00",
+   "motivos": {
+    "outro país": 5,
+    "secção do jornal": 2
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Wall Street morna com juros da dívida a subir e tensão com a China. IonQ dispara 15%",
+     "motivo": "outro país: china",
+     "link": "https://www.jornaldenegocios.pt/mercados/mercados-num-minuto/detalhe/asia-fecha-em-alta-com-impulso-das-tecnologicas"
+    },
+    {
+     "titulo": "Rei de Espanha propõe Feijóo como candidato a primeiro-ministro",
+     "motivo": "outro país: espanha",
+     "link": "https://www.jornaldenegocios.pt/economia/politica/detalhe/rei-de-espanha-propoe-feijoo-como-candidato-a-primeiro-ministro"
+    },
+    {
+     "titulo": "Um guia da “coruja” para a coexistência entre os EUA e a China",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/um-guia-da-coruja-para-a-coexistencia-entre-os-eua-e-a-china"
+    },
+    {
+     "titulo": "Quem é o presidente cubano Miguel Díaz-Canel, \"predileto\" de Raúl Castro e alvo de Trump",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/quem-e-o-presidente-cubano-miguel-diaz-canel-predileto-de-raul-castro-e-alvo-de-trump"
+    },
+    {
+     "titulo": "Imagens de satélite mostram porto de Havana antes e depois do ataque dos EUA",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/imagens-de-satelite-mostram-porto-de-havana-antes-e-depois-do-ataque-dos-eua"
+    }
+   ]
   },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-29T12:01+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-29T14:59+00:00",
    "motivos": {
-    "outro país": 3,
-    "secção do jornal": 2
+    "secção do jornal": 2,
+    "secção Mundo, sem ligação a Portugal": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "“Justificar o injustificável”: Carneiro critica argumentos de Trump para atacar Cuba",
-     "motivo": "outro país: trump",
-     "link": "https://jornaleconomico.sapo.pt/noticias/justificar-o-injustificavel-carneiro-critica-argumentos-de-trump-para-atacar-cuba/"
+     "titulo": "Rei de Espanha propõe Feijóo como candidato a primeiro-ministro",
+     "motivo": "secção do jornal: europa",
+     "link": "https://jornaleconomico.sapo.pt/noticias/rei-de-espanha-propoe-feijoo-como-candidato-a-primeiro-ministro/"
     },
     {
-     "titulo": "Kremlin diz que Trump não informou Putin sobre planos de ataque a Cuba",
+     "titulo": "Desemprego no Brasil cai para 5%, o nível mais baixo desde 2012",
      "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/kremlin-diz-que-trump-nao-informou-putin-sobre-planos-de-ataque-a-cuba/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/desemprego-no-brasil-cai-para-5-o-nivel-mais-baixo-desde-2012/"
     },
     {
-     "titulo": "Ataque a Cuba mostra à América Latina que não se pode confiar nos EUA, diz ex-assessor de Obama",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/ataque-a-cuba-mostra-a-america-latina-que-nao-se-pode-confiar-nos-eua-diz-ex-assessor-de-obama/"
-    },
-    {
-     "titulo": "Espanha torna-se polo de atração para fabricantes chineses de carros elétricos",
-     "motivo": "outro país: chineses",
-     "link": "https://jornaleconomico.sapo.pt/noticias/espanha-torna-se-polo-de-atracao-para-fabricantes-chineses-de-carros-eletricos/"
-    },
-    {
-     "titulo": "Relação de Cuba com EUA é marcada por dependência e tentativas de aproximação",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/relacao-de-cuba-com-eua-e-marcada-por-dependencia-e-tentativas-de-aproximacao/"
+     "titulo": "Saiba quem são os nomes mais influentes do regime de Cuba",
+     "motivo": "secção Mundo, sem ligação a Portugal",
+     "link": "https://jornaleconomico.sapo.pt/noticias/saiba-quem-sao-os-nomes-mais-influentes-do-regime-de-cuba/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 18,
-   "antigas": 1,
+   "recebidas": 20,
+   "antigas": 2,
    "sem_categoria": 6,
-   "aceites": 11,
-   "mais_recente": "2026-12-29T11:22+00:00",
+   "aceites": 12,
+   "mais_recente": "2026-12-29T14:39+00:00",
    "motivos": {
-    "secção do jornal": 5,
-    "sem palavras de nenhuma categoria": 1
+    "secção do jornal": 3,
+    "outro país": 1,
+    "sem palavras de nenhuma categoria": 1,
+    "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Ameaça russa. Finlândia compra sistema de radar antidrones por 80 milhões de euros",
+     "titulo": "Cuba. Raúl Castro terá dado instruções à família para ser morto caso os EUA tentem capturá-lo",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/ameaa-russa-finlndia-compra-sistema-de-radar-antidrones-por-80-milhes-de-euros"
+     "link": "https://www.dn.pt/internacional/cuba-ral-castro-ter-dado-instrues-famlia-para-ser-morto-caso-os-eua-tentem-captur-lo"
     },
     {
-     "titulo": "Mike Waltz defende ataque a Cuba e avisa que EUA não permitirão “Houthis das Caraíbas”",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/mike-waltz-defende-ataque-a-cuba-e-avisa-que-eua-no-permitiro-houthis-das-carabas"
+     "titulo": "Iniciativa Liberal condena \"ataque ilegal\" dos EUA a Cuba mas critica quem aproveita para \"branquear\" regime",
+     "motivo": "outro país: eua",
+     "link": "https://www.dn.pt/pol%C3%ADtica/iniciativa-liberal-condena-ataque-ilegal-dos-eua-a-cuba-mas-critica-quem-aproveita-para-branquear-regime"
     },
     {
-     "titulo": "MNE chinês defende relações mais construtivas com a Europa e sem preconceitos com os EUA",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/mne-chins-defende-relaes-mais-construtivas-com-a-europa-e-sem-preconceitos-com-os-eua"
+     "titulo": "Organizar Volta a Portugal em Bicicleta e ter repórter à conversa na Casa Branca",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.dn.pt/media-geral/organizar-volta-a-portugal-em-bicicleta-e-ter-reprter-conversa-na-casa-branca"
     },
     {
-     "titulo": "De protetorado a inimigo: a difícil relação entre Washington e Havana",
+     "titulo": "Reino Unido demarca-se de ataque dos EUA a Cuba: \"Não vimos provas que o justifiquem\"",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/de-protetorado-a-inimigo-a-difcil-relao-entre-washington-e-havana"
+     "link": "https://www.dn.pt/internacional/reino-unido-demarca-se-de-ataque-dos-eua-a-cuba-no-vimos-provas-que-o-justifiquem"
     },
     {
-     "titulo": "Moscovo e Kiev acordam troca de 1400 prisioneiros de guerra. Ataques russos causam sete mortos antes da trégua de Ano Novo",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/moscovo-e-kiev-acordam-troca-de-1400-prisioneiros-de-guerra-ataques-russos-causam-sete-mortos-antes-da-trgua-de-ano-novo"
+     "titulo": "Fórmula 1 no Algarve supera expectativas e esgota primeiras fases de venda",
+     "motivo": "título: formula 1",
+     "link": "http://dinheirovivo.dn.pt/economia/frmula-1-no-algarve-supera-expectativas-e-esgota-primeiras-fases-de-venda"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 472,
-   "sem_categoria": 2,
-   "aceites": 16,
-   "mais_recente": "2026-12-29T11:33+00:00",
+   "recebidas": 700,
+   "antigas": 682,
+   "sem_categoria": 3,
+   "aceites": 15,
+   "mais_recente": "2026-12-29T14:11+00:00",
    "motivos": {
-    "outro país": 2
+    "outro país": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "Mariana Leitão chama \"ataque ilegal\" a bombardeamentos dos EUA em Cuba",
+     "motivo": "outro país: eua",
+     "link": "https://www.noticiasaominuto.com/mundo/3106266/mariana-leitao-chama-ataque-ilegal-a-bombardeamentos-dos-eua-em-cuba#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Livre condena ataque \"ilegítimo, ilegal e imoral\" dos Estados Unidos",
      "motivo": "outro país: estados unidos",
@@ -297,16 +361,26 @@
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 434,
-   "sem_categoria": 11,
-   "aceites": 45,
-   "mais_recente": "2026-12-29T11:51+00:00",
+   "recebidas": 700,
+   "antigas": 638,
+   "sem_categoria": 13,
+   "aceites": 49,
+   "mais_recente": "2026-12-29T14:46+00:00",
    "motivos": {
-    "outro país": 10,
+    "outro país": 12,
     "endereço": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Desemprego no Brasil atinge 5%, nível mais baixo desde 2012",
+     "motivo": "outro país: brasil",
+     "link": "https://www.noticiasaominuto.com/economia/3106272/desemprego-no-brasil-atinge-5-nivel-mais-baixo-desde-2012#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Operações de pagamentos em Cabo Verde crescem 19,5% no Natal",
+     "motivo": "outro país: cabo verde",
+     "link": "https://www.noticiasaominuto.com/economia/3106244/operacoes-de-pagamentos-em-cabo-verde-crescem-19-5-no-natal#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Wall Street recua com ataques dos EUA a Cuba e queda de tecnológicas",
      "motivo": "outro país: eua",
@@ -321,16 +395,6 @@
      "titulo": "Euro cai e mantém-se nos 1,06 dólares após ataque dos EUA a Cuba",
      "motivo": "outro país: eua",
      "link": "https://www.noticiasaominuto.com/economia/3105910/euro-cai-e-mantem-se-nos-1-06-dolares-apos-ataque-dos-eua-a-cuba#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "EasyJet cancela 30 voos de e para Cabo Verde por greve",
-     "motivo": "outro país: cabo verde",
-     "link": "https://www.noticiasaominuto.com/economia/3105880/easyjet-cancela-30-voos-de-e-para-cabo-verde-por-greve#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Bolsa de Nova Iorque negoceia em baixa após ataques dos EUA a Cuba",
-     "motivo": "outro país: eua",
-     "link": "https://www.noticiasaominuto.com/mundo/3105791/bolsa-de-nova-iorque-negoceia-em-baixa-no-inicio-da-sessao-apos-ataques-dos-eua-a-cuba#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -338,45 +402,41 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 34,
-   "aceites": 16,
-   "mais_recente": "2026-12-29T11:35+00:00",
+   "sem_categoria": 31,
+   "aceites": 19,
+   "mais_recente": "2026-12-29T14:42+00:00",
    "motivos": {
-    "outro país": 17,
-    "sem palavras de nenhuma categoria": 16,
-    "título": 1
+    "título": 3,
+    "outro país": 15,
+    "sem palavras de nenhuma categoria": 13
    },
    "exemplos_fora": [
     {
-     "titulo": "Cidade russa vai atribuir prémios monetários a funcionários que se casem e tenham filhos",
-     "motivo": "outro país: russa",
-     "link": "https://cnnportugal.iol.pt/novorossiysk/premios-por-casamento/cidade-russa-vai-atribuir-premios-monetarios-a-funcionarios-que-se-casem-e-tenham-filhos/20271229/6b3399ea0cf26fcef58ba05c"
+     "titulo": "Quem pode ser o herói improvável do Benfica-Sporting? \"Aposto no Palhinha\"",
+     "motivo": "título: benfica",
+     "link": "https://cnnportugal.iol.pt/videos/quem-pode-ser-o-heroi-improvavel-do-benfica-sporting-aposto-no-palhinha/6b33c6f90cf2c49bb0c8f673"
     },
     {
-     "titulo": "Trump: \"Vamos ver o que acontece. E se o que acontecer não nos agradar, ainda não acabámos\"",
+     "titulo": "\"O FC Porto nem tem melhor plantel do que Benfica e Sporting mas é uma equipa hipercombativa\"",
+     "motivo": "título: benfica",
+     "link": "https://cnnportugal.iol.pt/videos/o-fc-porto-nem-tem-melhor-plantel-do-que-benfica-e-sporting-mas-e-uma-equipa-hipercombativa/6b33c40c0cf2bb75e800ef79"
+    },
+    {
+     "titulo": "Ao atacar Cuba, Trump está também a enviar uma mensagem à China sobre Taiwan?",
      "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/trump-vamos-ver-o-que-acontece-e-se-o-que-acontecer-nao-nos-agradar-ainda-nao-acabamos/6b3391ae0cf2176bbb412fc2"
+     "link": "https://cnnportugal.iol.pt/donald-trump/cuba/ao-atacar-cuba-trump-esta-tambem-a-enviar-uma-mensagem-a-china-sobre-taiwan/20271229/6b33c3450cf26fcef58ba0c4"
     },
     {
-     "titulo": "Vaticano apresenta Max, o cachorro de \"toda a família pontifícia\"",
-     "motivo": "outro país: vaticano",
-     "link": "https://cnnportugal.iol.pt/max-vaticano/papa-leao-xiv/vaticano-apresenta-max-o-cachorro-de-toda-a-familia-pontificia/20271229/6b3393690cf26fcef58ba042"
+     "titulo": "Marco Silva ou Paulo Fonseca, quem está mais preparado para o dérbi?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/marco-silva-ou-paulo-fonseca-quem-esta-mais-preparado-para-o-derbi/6b33c2430cf2c49bb0c8f661"
     },
     {
-     "titulo": "Árvores caídas e falhas de energia: ciclone já fez quatro mortes nos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/arvores-caidas-e-falhas-de-energia-ciclone-ja-fez-quatro-mortes-nos-eua/6b3391710cf2176bbb412fc1"
-    },
-    {
-     "titulo": "Perspetivas para 2027. Próximo líder da ONU enfrentará pressão para reformas e cortes orçamentais",
-     "motivo": "outro país: onu",
-     "link": "https://cnnportugal.iol.pt/proximo-secretario-geral/onu-2027/perspetivas-para-2027-proximo-lider-da-onu-enfrentara-pressao-para-reformas-e-cortes-orcamentais/20271229/6b2186a40cf294b9345ee02f"
+     "titulo": "Rei de Espanha propõe Feijóo como candidato a primeiro-ministro",
+     "motivo": "outro país: espanha",
+     "link": "https://cnnportugal.iol.pt/alberto-nunez-feijoo/felipe-vi/rei-de-espanha-propoe-feijoo-como-candidato-a-primeiro-ministro/20271229/6b33be0f0cf2c49bb0c8f65b"
     }
    ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
