@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T09:01+00:00",
+ "atualizado": "2026-12-29T10:01+00:00",
  "hoje": "2026-12-29",
  "dias": [
   "2026-11-29",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 5,
+  "https://www.dn.pt/feed": 8,
   "https://www.noticiasaominuto.com/rss/politica": 490,
   "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -55,14 +55,24 @@
    "antigas": 0,
    "sem_categoria": 5,
    "aceites": 5,
-   "mais_recente": "2026-12-29T08:15+00:00",
+   "mais_recente": "2026-12-29T09:21+00:00",
    "motivos": {
-    "outro país": 2,
-    "secção do jornal": 1,
     "endereço": 1,
-    "sem palavras de nenhuma categoria": 1
+    "título": 1,
+    "outro país": 2,
+    "secção do jornal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Patrice Evra defende tirar braçadeira a Bruno Fernandes no United: “Não acho que seja líder”",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2026/12/29/desporto/noticia/patrice-evra-defende-tirar-bracadeira-bruno-fernandes-united-nao-acho-lider-2199677"
+    },
+    {
+     "titulo": "Despertador: ONU reúne-se para discutir Cuba, Benfica-Sporting no último clássico do ano",
+     "motivo": "título: benfica",
+     "link": "https://www.publico.pt/2026/12/29/newsletter/despertador"
+    },
     {
      "titulo": "Brasil vê Europa como parceiro preferencial na produção de terras raras",
      "motivo": "outro país: brasil",
@@ -77,16 +87,6 @@
      "titulo": "Os “heróis” e os “vilões” da política internacional em 2026 do podcast Diplomatas",
      "motivo": "secção do jornal: podcast",
      "link": "https://www.publico.pt/2026/12/29/mundo/noticia/herois-viloes-politica-internacional-2026-podcast-diplomatas-2198570"
-    },
-    {
-     "titulo": "O Benfica-Sporting e uma terça-feira de cinzas",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2026/12/29/desporto/noticia/benficasporting-tercafeira-cinzas-2199631"
-    },
-    {
-     "titulo": "Primeira unidade pública para dependência do jogo já acompanha 70 pessoas e vai ter reforços",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/29/sociedade/noticia/primeira-unidade-publica-dependencia-jogo-ja-acompanha-70-pessoas-vai-reforcos-2199603"
     }
    ]
   },
@@ -96,13 +96,23 @@
    "antigas": 0,
    "sem_categoria": 23,
    "aceites": 27,
-   "mais_recente": "2026-12-29T08:08+00:00",
+   "mais_recente": "2026-12-29T09:37+00:00",
    "motivos": {
-    "secção do jornal": 10,
-    "sem palavras de nenhuma categoria": 5,
-    "outro país": 8
+    "secção do jornal": 11,
+    "outro país": 8,
+    "sem palavras de nenhuma categoria": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Português deportado dos EUA após condenação por dois crimes de agressão",
+     "motivo": "secção do jornal: estados unidos",
+     "link": "https://expresso.pt/eua/2026-12-29-portugues-deportado-dos-eua-apos-condenacao-por-dois-crimes-de-agressao-3421f72f"
+    },
+    {
+     "titulo": "Ação militar chinesa contra Taiwan: a profecia sobre 2027 vai ficar por concretizar?",
+     "motivo": "outro país: chinesa",
+     "link": "https://expresso.pt/china/2026-12-29-acao-militar-chinesa-contra-taiwan-a-profecia-sobre-2027-vai-ficar-por-concretizar--091e021a"
+    },
     {
      "titulo": "Moscovo e Kiev anunciam acordo para troca de mais 1400 prisioneiros de guerra",
      "motivo": "secção do jornal: ucrania",
@@ -117,30 +127,25 @@
      "titulo": "Miguel Raimundo: “Não é só o óvulo de uma mulher de 40 anos que aumenta o risco de aborto. Os espermatozoides de um homem de 45 anos também ",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/podcasts/o-prazer-e-todo-meu/2026-12-29-nao-e-so-o-ovulo-de-uma-mulher-de-40-anos-que-aumenta-o-risco-de-aborto.-os-espermatozoides-de-um-homem-de-45-anos-tambem-tem-esse-impacto-1bc0897e"
-    },
-    {
-     "titulo": "“Tenho alguns alunos muito apáticos, não dizem nada, mas quando conseguimos chegar até eles percebemos a radicalização. Repetem muito a fras",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/geracao-e/2026-12-29-alguns-alunos-sao-muito-apaticos-nao-dizem-nada-mas-quando-chegamos-ate-eles-percebemos-a-radicalizacao.-repetem-muito-eu-vi-no-tiktok-e2ee448d"
-    },
-    {
-     "titulo": "\"Antes de soar a explosão, sentia-se uma espécie de zumbido\": a noite do ataque a Havana contada por uma mãe",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-29-antes-de-soar-a-explosao-sentia-se-uma-especie-de-zumbido-a-noite-do-ataque-a-havana-contada-por-uma-mae-5eb7ef57"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 46,
-   "sem_categoria": 1,
+   "antigas": 45,
+   "sem_categoria": 2,
    "aceites": 3,
-   "mais_recente": "2026-12-28T22:49+00:00",
+   "mais_recente": "2026-12-29T09:11+00:00",
    "motivos": {
-    "outro país": 1
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "\"Falha técnica\". Rússia assume entrada de míssil de cruzeiro no espaço aéreo finlandês",
+     "motivo": "outro país: russia",
+     "link": "https://www.rtp.pt/noticias/mundo/falha-tecnica-russia-assume-entrada-de-missil-de-cruzeiro-no-espaco-aereo-finlandes_n1788310"
+    },
     {
      "titulo": "O Essencial. Os Estados Unidos atacaram Cuba",
      "motivo": "outro país: estados unidos",
@@ -189,10 +194,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 16,
+   "antigas": 15,
    "sem_categoria": 2,
-   "aceites": 32,
-   "mais_recente": "2026-12-29T08:49+00:00",
+   "aceites": 33,
+   "mais_recente": "2026-12-29T09:06+00:00",
    "motivos": {
     "secção do jornal": 1,
     "outro país": 1
@@ -218,52 +223,23 @@
    "aceites": 6,
    "mais_recente": "2026-12-29T08:46+00:00"
   },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 16,
-   "mais_recente": "2026-12-29T08:39+00:00",
-   "motivos": {
-    "secção do jornal": 1,
-    "endereço": 1,
-    "outro país": 2
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Conselho de Segurança da ONU reúne-se de urgência",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/conselho-de-seguranca-da-onu-reune-se-de-urgencia"
-    },
-    {
-     "titulo": "Cartoon SA 29-12-2026",
-     "motivo": "endereço: /cartoon",
-     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-29-12-2026"
-    },
-    {
-     "titulo": "MNE chinês promete parceria \"mais construtiva\" com Bruxelas em 2027",
-     "motivo": "outro país: chines",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/mne-chines-promete-parceria-mais-construtiva-com-bruxelas-em-2027"
-    },
-    {
-     "titulo": "Ataque a Cuba e restrição de venda de chips à China colocam Wall Street no vermelho",
-     "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/ataque-a-cuba-e-restricao-de-venda-de-chips-a-china-colocam-wall-street-no-vermelho"
-    }
-   ]
-  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
    "sem_categoria": 3,
    "aceites": 7,
-   "mais_recente": "2026-12-29T08:53+00:00",
+   "mais_recente": "2026-12-29T09:47+00:00",
    "motivos": {
-    "outro país": 3
+    "secção do jornal": 1,
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Relação de Cuba com EUA é marcada por dependência e tentativas de aproximação",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/relacao-de-cuba-com-eua-e-marcada-por-dependencia-e-tentativas-de-aproximacao/"
+    },
     {
      "titulo": "China apela à superação de preconceitos nas relações com EUA após ano “histórico”",
      "motivo": "outro país: eua",
@@ -273,26 +249,26 @@
      "titulo": "Bolsas asiáticas sobem apesar de perdas em Wall Street após ataque dos EUA",
      "motivo": "outro país: eua",
      "link": "https://jornaleconomico.sapo.pt/noticias/bolsas-asiaticas-sobem-apesar-de-perdas-em-wall-street-apos-ataque-dos-eua/"
-    },
-    {
-     "titulo": "Empresa chinesa vende veículos elétricos no Brasil com apoio de centro ligado a Macau",
-     "motivo": "outro país: chinesa",
-     "link": "https://jornaleconomico.sapo.pt/noticias/empresa-chinesa-vende-veiculos-eletricos-no-brasil-com-apoio-de-centro-ligado-a-macau/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 5,
+   "recebidas": 8,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 2,
-   "mais_recente": "2026-12-29T08:31+00:00",
+   "sem_categoria": 4,
+   "aceites": 4,
+   "mais_recente": "2026-12-29T09:20+00:00",
    "motivos": {
-    "secção do jornal": 2,
+    "secção do jornal": 3,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "MNE chinês defende relações mais construtivas com a Europa e sem preconceitos com os EUA",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/mne-chins-defende-relaes-mais-construtivas-com-a-europa-e-sem-preconceitos-com-os-eua"
+    },
     {
      "titulo": "De protetorado a inimigo: a difícil relação entre Washington e Havana",
      "motivo": "secção do jornal: internacional",
@@ -313,10 +289,10 @@
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 475,
+   "antigas": 474,
    "sem_categoria": 2,
-   "aceites": 13,
-   "mais_recente": "2026-12-28T19:19+00:00",
+   "aceites": 14,
+   "mais_recente": "2026-12-29T09:52+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -336,10 +312,10 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 490,
-   "antigas": 440,
+   "antigas": 438,
    "sem_categoria": 11,
-   "aceites": 39,
-   "mais_recente": "2026-12-29T08:59+00:00",
+   "aceites": 41,
+   "mais_recente": "2026-12-29T09:27+00:00",
    "motivos": {
     "outro país": 10,
     "endereço": 1
@@ -376,15 +352,25 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 39,
-   "aceites": 11,
-   "mais_recente": "2026-12-29T08:54+00:00",
+   "sem_categoria": 38,
+   "aceites": 12,
+   "mais_recente": "2026-12-29T09:44+00:00",
    "motivos": {
-    "outro país": 16,
+    "outro país": 15,
     "sem palavras de nenhuma categoria": 21,
     "título": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "\"Este Conselho de Segurança deixou de fazer sentido no mundo atual, no século XXI. A própria estrutura da ONU está falida\"",
+     "motivo": "outro país: onu",
+     "link": "https://cnnportugal.iol.pt/videos/este-conselho-de-seguranca-deixou-de-fazer-sentido-no-mundo-atual-no-seculo-xxi-a-propria-estrutura-da-onu-esta-falida/6b337f9e0cf2bb75e800ee98"
+    },
+    {
+     "titulo": "Portugal registou mais de 63 mil novos casos de cancro em 2023",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/cancro-em-portugal/casos-de-cancro/portugal-registou-mais-de-63-mil-novos-casos-de-cancro-em-2023/20271229/6b3379820cf2c49bb0c8f585"
+    },
     {
      "titulo": "Coreia do Norte roubou um valor recorde de 6993 milhões de dólares em criptoativos em 2026, segundo Seul.",
      "motivo": "outro país: coreia",
@@ -399,18 +385,12 @@
      "titulo": "\"Pára com essa loucura, meu. Deixa de ser um 'bully'\"",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://cnnportugal.iol.pt/videos/para-com-essa-loucura-meu-deixa-de-ser-um-bully/6b336a6f0cf2bb75e800ee7c"
-    },
-    {
-     "titulo": "Díaz-Canel: \"Que ninguém duvide que responderemos com força e que estamos prepararados para fazê-lo\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/diaz-canel-que-ninguem-duvide-que-responderemos-com-forca-e-que-estamos-prepararados-para-faze-lo/6b336a660cf2bb75e800ee7b"
-    },
-    {
-     "titulo": "No local dos ataques em Havana: \"É possível ver os danos causados na zona atingida pelas bombas, mas o maior prejuízo foi nas relações entre",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/no-local-dos-ataques-em-havana-e-possivel-ver-os-danos-causados-na-zona-atingida-pelas-bombas-mas-o-maior-prejuizo-foi-nas-relacoes-entre-os-eua-e-cuba/6b336a050cf2c49bb0c8f564"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
