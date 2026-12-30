@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-29T22:01+00:00",
- "hoje": "2026-12-29",
+ "atualizado": "2026-12-30T09:01+00:00",
+ "hoje": "2026-12-30",
  "dias": [
-  "2026-11-29",
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
@@ -32,7 +31,8 @@
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 14,
+  "https://www.dn.pt/feed": 7,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,28 +53,33 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-29T21:30+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-30T08:07+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "outro país": 1
+    "outro país": 3,
+    "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Marco Rubio, um “jogador perfeito”, aposta tudo em Cuba para chegar à Casa Branca",
-     "motivo": "secção do jornal: eua",
-     "link": "https://www.publico.pt/2026/12/29/mundo/noticia/marco-rubio-jogador-perfeito-aposta-cuba-chegar-casa-branca-2199753"
+     "titulo": "Oito mortos em desabamento de prédio na Alemanha, polícia suspeita de explosão deliberada",
+     "motivo": "outro país: alemanha",
+     "link": "https://www.publico.pt/2026/12/30/mundo/noticia/oito-mortos-desabamento-predio-alemanha-policia-suspeita-explosao-deliberada-2199776"
     },
     {
-     "titulo": "EUA investigam puxadores de portas de 3,7 milhões de modelos Tesla",
-     "motivo": "secção do jornal: motores",
-     "link": "https://www.publico.pt/2026/12/29/enter/noticia/eua-investigam-puxadores-portas-37-milhoes-modelos-tesla-2199725"
+     "titulo": "Governo aciona Lei de Reciprocidade contra União Europeia por restrições ao agro brasileiro",
+     "motivo": "outro país: brasileiro",
+     "link": "https://www.publico.pt/2026/12/30/publico-brasil/noticia/governo-aciona-lei-reciprocidade-uniao-europeia-restricoes-agro-brasileiro-2199774"
     },
     {
-     "titulo": "Drones mostrados por Trump parecem ser “sistemas básicos”",
-     "motivo": "outro país: trump",
-     "link": "https://www.publico.pt/2026/12/29/mundo/noticia/drones-mostrados-trump-parecem-sistemas-basicos-2199757"
+     "titulo": "Derby Benfica-Sporting: polícia ferido por petardo no transporte de adeptos; PSP detém duas pessoas",
+     "motivo": "título: benfica",
+     "link": "https://www.publico.pt/2026/12/30/sociedade/noticia/derby-benficasporting-policia-ferido-petardo-transporte-adeptos-psp-detem-duas-pessoas-2199773"
+    },
+    {
+     "titulo": "É possível criticar a ditadura cubana e condenar o ataque americano",
+     "motivo": "outro país: americano",
+     "link": "https://www.publico.pt/2026/12/30/publico-brasil/opiniao/possivel-criticar-ditadura-cubana-condenar-ataque-americano-2199763"
     }
    ]
   },
@@ -82,49 +87,49 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 17,
-   "aceites": 33,
-   "mais_recente": "2026-12-29T21:00+00:00",
+   "sem_categoria": 19,
+   "aceites": 31,
+   "mais_recente": "2026-12-30T08:51+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 5,
-    "secção do jornal": 7,
-    "outro país": 5
+    "sem palavras de nenhuma categoria": 7,
+    "secção do jornal": 9,
+    "outro país": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Vinhos: Com 2026 a acabar, que 2027 nos traga bom senso - já não peço mais nada",
+     "titulo": "Pirata informático rouba código de modelos avançados de IA da Google",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/vinhos/2026-12-29-vinhos-com-2026-a-acabar-que-2027-nos-traga-bom-senso---ja-nao-peco-mais-nada-836e6b7e"
+     "link": "https://expresso.pt/ia-inteligencia-artificial/2026-12-30-pirata-informatico-rouba-codigo-de-modelos-avancados-de-ia-da-google-1e3c85f3"
     },
     {
-     "titulo": "Do laboratório à presidência da Sérvia: a improvável ascensão de Radomir Saičić",
-     "motivo": "secção do jornal: europa",
-     "link": "https://expresso.pt/europa/2026-12-29-do-laboratorio-a-presidencia-da-servia-a-improvavel-ascensao-de-radomir-saicic-6023cade"
+     "titulo": "Ataques atingem petroleiros na Arábia Saudita e no estreito de Ormuz",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/conflito/2026-12-30-ataques-atingem-petroleiros-na-arabia-saudita-e-no-estreito-de-ormuz-055e7794"
     },
     {
-     "titulo": "Japão anuncia execução do autor do massacre de Sagamihara",
-     "motivo": "outro país: japao",
-     "link": "https://expresso.pt/japao/2026-12-29-japao-anuncia-execucao-do-autor-do-massacre-de-sagamihara-f763cfd2"
+     "titulo": "“Entre a espada e a parede”, poucos governos latino-americanos criticam ataque de Trump a Cuba",
+     "motivo": "outro país: trump",
+     "link": "https://expresso.pt/america-latina/2026-12-30-entre-a-espada-e-a-parede-poucos-governos-latino-americanos-criticam-ataque-de-trump-a-cuba-ce9884b1"
     },
     {
-     "titulo": "Seguro condena \"bárbaro ataque terrorista\" contra cristãos em Moçambique",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-29-seguro-condena-barbaro-ataque-terrorista-contra-cristaos-em-mocambique-16ee3d85"
+     "titulo": "Palavras Cruzadas nº 1632",
+     "motivo": "secção do jornal: palavras cruzadas",
+     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-30-palavras-cruzadas-n-1632-227c64d6"
     },
     {
-     "titulo": "Vítor Matos, Chef do Ano 2026: \"O mercado da restauração em Portugal está em regressão\"",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://expresso.pt/boa-cama-boa-mesa/restaurantes-gastronomia/2026-12-28-vitor-matos-chef-do-ano-2026-o-mercado-da-restauracao-em-portugal-esta-em-regressao-8776fd59"
+     "titulo": "Televisão: “Orgulho e Preconceito”, uma série que explica Jane Austen à Geração Z",
+     "motivo": "secção do jornal: televisao",
+     "link": "https://expresso.pt/televisao/2026-12-30-televisao-orgulho-e-preconceito-uma-serie-que-explica-jane-austen-a-geracao-z-c2157505"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 43,
+   "antigas": 42,
    "sem_categoria": 2,
-   "aceites": 5,
-   "mais_recente": "2026-12-29T20:42+00:00",
+   "aceites": 6,
+   "mais_recente": "2026-12-29T22:32+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -137,45 +142,45 @@
     {
      "titulo": "O Essencial. Os Estados Unidos atacaram Cuba",
      "motivo": "outro país: estados unidos",
-     "link": "https://www.rtp.pt/noticias/mundo/o-essencial-os-estados-unidos-atacaram-cuba_n1788231"
+     "link": "https://www.rtp.pt/noticias/o-essencial/o-essencial-os-estados-unidos-atacaram-cuba_n1788231"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 8,
-   "sem_categoria": 11,
+   "antigas": 6,
+   "sem_categoria": 13,
    "aceites": 31,
-   "mais_recente": "2026-12-29T20:24+00:00",
+   "mais_recente": "2026-12-30T08:20+00:00",
    "motivos": {
-    "outro país": 11
+    "outro país": 13
    },
    "exemplos_fora": [
     {
-     "titulo": "Bolsas asiáticas sobem apesar de perdas em Wall Street após ataque dos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://www.rtp.pt/noticias/economia/bolsas-asiaticas-sobem-apesar-de-perdas-em-wall-street-apos-ataque-dos-eua_n1788301"
+     "titulo": "Moçambique concessiona terminal de cargas perigosas para quase um milhão de toneladas/ano",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.rtp.pt/noticias/economia/mocambique-concessiona-terminal-de-cargas-perigosas-para-quase-um-milhao-de-toneladasano_n1788520"
     },
     {
-     "titulo": "Taiwan aprova 94% dos pedidos de trabalho de graduados de Macau e Hong Kong",
+     "titulo": "Taiwan deverá crescer 13,6% em 2026 graças à procura de tecnologia de IA",
      "motivo": "outro país: taiwan",
-     "link": "https://www.rtp.pt/noticias/economia/taiwan-aprova-94-dos-pedidos-de-trabalho-de-graduados-de-macau-e-hong-kong_n1788283"
+     "link": "https://www.rtp.pt/noticias/economia/taiwan-devera-crescer-13-6-em-2026-gracas-a-procura-de-tecnologia-de-ia_n1788517"
     },
     {
-     "titulo": "Reconhecimento facial reduz para 20 segundos controlo na ponte Hong Kong-Zhuhai-Macau",
-     "motivo": "outro país: hong kong",
-     "link": "https://www.rtp.pt/noticias/economia/reconhecimento-facial-reduz-para-20-segundos-controlo-na-ponte-hong-kong-zhuhai-macau_n1788282"
-    },
-    {
-     "titulo": "China alarga serviços de emissão online de autorizações de viagem para Macau",
+     "titulo": "Remessas entre China e Macau atingem 8,7 milhões de euros nas primeiras semanas",
      "motivo": "outro país: china",
-     "link": "https://www.rtp.pt/noticias/economia/china-alarga-servicos-de-emissao-online-de-autorizacoes-de-viagem-para-macau_n1788280"
+     "link": "https://www.rtp.pt/noticias/economia/remessas-entre-china-e-macau-atingem-8-7-milhoes-de-euros-nas-primeiras-semanas_n1788499"
     },
     {
-     "titulo": "China apela à superação de preconceitos nas relações com EUA após ano \"histórico\"",
+     "titulo": "Operadoras de casino de Macau investiram três mil mihões de euros fora do jogo",
+     "motivo": "outro país: macau",
+     "link": "https://www.rtp.pt/noticias/economia/operadoras-de-casino-de-macau-investiram-tres-mil-mihoes-de-euros-fora-do-jogo_n1788498"
+    },
+    {
+     "titulo": "Chinesa Moore Threads apresenta novo `chip` de IA face às restrições tecnológicas dos EUA",
      "motivo": "outro país: eua",
-     "link": "https://www.rtp.pt/noticias/economia/china-apela-a-superacao-de-preconceitos-nas-relacoes-com-eua-apos-ano-historico_n1788277"
+     "link": "https://www.rtp.pt/noticias/economia/chinesa-moore-threads-apresenta-novo-chip-de-ia-face-as-restricoes-tecnologicas-dos-eua_n1788495"
     }
    ]
   },
@@ -185,7 +190,7 @@
    "antigas": 7,
    "sem_categoria": 2,
    "aceites": 41,
-   "mais_recente": "2026-12-29T20:36+00:00",
+   "mais_recente": "2026-12-30T08:36+00:00",
    "motivos": {
     "secção do jornal": 1,
     "outro país": 1
@@ -199,44 +204,59 @@
     {
      "titulo": "O Essencial. Os Estados Unidos atacaram Cuba",
      "motivo": "outro país: estados unidos",
-     "link": "https://www.rtp.pt/noticias/mundo/o-essencial-os-estados-unidos-atacaram-cuba_n1788231"
+     "link": "https://www.rtp.pt/noticias/o-essencial/o-essencial-os-estados-unidos-atacaram-cuba_n1788231"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 44,
-   "sem_categoria": 0,
-   "aceites": 6,
-   "mais_recente": "2026-12-29T21:13+00:00"
+   "antigas": 45,
+   "sem_categoria": 1,
+   "aceites": 4,
+   "mais_recente": "2026-12-30T08:15+00:00",
+   "motivos": {
+    "outro país": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "China autoriza estreia de \"Duna 3\" após polémica envolvendo Dalai Lama",
+     "motivo": "outro país: china",
+     "link": "https://www.rtp.pt/noticias/cultura/china-autoriza-estreia-de-duna-3-apos-polemica-envolvendo-dalai-lama_n1788521"
+    }
+   ]
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-29T21:30+00:00",
+   "sem_categoria": 4,
+   "aceites": 16,
+   "mais_recente": "2026-12-30T08:55+00:00",
    "motivos": {
     "outro país": 2,
-    "secção do jornal": 1
+    "endereço": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "EUA recusam ter à porta \"houthis das Caraíbas\" e defendem ataque a Cuba",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/eua-recusam-ter-a-porta-houthis-das-caraibas-e-defendem-ataque-a-cuba"
+     "titulo": "Espanha apresenta formalmente candidatura para acolher gigafábrica de IA",
+     "motivo": "outro país: espanha",
+     "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/espanha-apresenta-formalmente-candidatura-para-acolher-gigafabrica-de-ia"
     },
     {
-     "titulo": "Debate de investidura de Feijóo como primeiro-ministro marcado para 12 e 13 de janeiro",
-     "motivo": "secção do jornal: europa",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/detalhe/debate-de-investidura-de-feijoo-como-primeiro-ministro-marcado-para-12-e-13-de-janeiro"
+     "titulo": "Cartoon SA 30-12-2026",
+     "motivo": "endereço: /cartoon",
+     "link": "https://www.jornaldenegocios.pt/opiniao/cartoon-sa/detalhe/cartoon-sa-30-12-2026"
     },
     {
-     "titulo": "EUA vão inspecionar 3,7 milhões de veículos da Tesla devido a falhas nas portas",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/eua-vao-inspecionar-3-7-milhoes-de-veiculos-da-tesla-devido-a-falhas-nas-portas"
+     "titulo": "Benfica vence dérbi com Sporting e mantém-se a três pontos do FC Porto",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.jornaldenegocios.pt/empresas/desporto/detalhe/benfica-vence-derbi-com-sporting-e-mantem-se-a-tres-pontos-do-fc-porto"
+    },
+    {
+     "titulo": "Senadores democratas escrevem a Trump exigindo fim de ação militar em Cuba",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/senadores-democratas-escrevem-a-trump-exigindo-fim-de-acao-militar-em-cuba"
     }
    ]
   },
@@ -244,67 +264,55 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-29T21:57+00:00",
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2026-12-30T08:49+00:00",
    "motivos": {
-    "outro país": 3
+    "outro país": 4
    },
    "exemplos_fora": [
     {
-     "titulo": "EUA vão inspecionar 3,7 milhões de veículos da Tesla devido a falhas nas portas",
+     "titulo": "Ataque dos EUA aumenta incerteza para 2027 mas mercados têm reação contida",
      "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/eua-vao-inspecionar-37-milhoes-de-veiculos-da-tesla-devido-a-falhas-nas-portas/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/ataque-dos-eua-aumenta-incerteza-para-2027-mas-mercados-tem-reacao-contida/"
     },
     {
-     "titulo": "EUA aliviam restrições a voos sobre Cuba mas perturbações persistem",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/eua-aliviam-restricoes-a-voos-sobre-cuba-mas-perturbacoes-persistem/"
+     "titulo": "Espanha já apresentou formalmente candidatura para acolher gigafábrica de IA",
+     "motivo": "outro país: espanha",
+     "link": "https://jornaleconomico.sapo.pt/noticias/espanha-ja-apresentou-formalmente-candidatura-para-acolher-gigafabrica-de-ia/"
     },
     {
-     "titulo": "Gigantes de IA ouvidas no Congresso dos EUA em 09 de fevereiro",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/gigantes-de-ia-ouvidas-no-congresso-dos-eua-em-09-de-fevereiro/"
+     "titulo": "Conselho de Segurança da ONU termina reunião sem tomar medidas",
+     "motivo": "outro país: onu",
+     "link": "https://jornaleconomico.sapo.pt/noticias/conselho-de-seguranca-da-onu-termina-reuniao-sem-tomar-medidas/"
+    },
+    {
+     "titulo": "Taiwan deverá crescer 13,6% em 2026 graças à procura de tecnologia de IA",
+     "motivo": "outro país: taiwan",
+     "link": "https://jornaleconomico.sapo.pt/noticias/taiwan-devera-crescer-136-em-2026-gracas-a-procura-de-tecnologia-de-ia/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 14,
+   "recebidas": 7,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 7,
-   "mais_recente": "2026-12-29T21:42+00:00",
+   "sem_categoria": 2,
+   "aceites": 5,
+   "mais_recente": "2026-12-30T08:42+00:00",
    "motivos": {
-    "secção do jornal": 5,
-    "endereço": 1,
-    "outro país": 1
+    "secção do jornal": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "Cinco pessoas foram mortas em ataques russos a Zaporíjia esta manhã",
+     "titulo": "Pentágono alerta para avanços chineses na preparação de ataque a Taiwan",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/cinco-pessoas-foram-mortas-em-ataques-russos-a-zaporjia-esta-manh"
+     "link": "https://www.dn.pt/internacional/pentgono-alerta-para-avanos-chineses-na-preparao-de-ataque-a-taiwan"
     },
     {
-     "titulo": "Tensão e bastonadas antes do dérbi. Dois adeptos detidos e um polícia ferido após o rebentamento de petardos",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/tenso-e-bastonadas-antes-do-drbi-dois-adeptos-detidos-e-um-polcia-ferido-aps-o-rebentamento-de-petardos"
-    },
-    {
-     "titulo": "Caso do desastre ambiental \"Prestige\" encerrado 25 anos depois",
+     "titulo": "Cuba: EUA aconselham cidadãos na ilha a permanecer em casa",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/caso-do-desastre-ambiental-prestige-encerrado-25-anos-depois"
-    },
-    {
-     "titulo": "Cuba acusa EUA de colocar em causa segurança regional e internacional",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/cuba-acusa-eua-de-colocar-em-causa-segurana-regional-e-internacional"
-    },
-    {
-     "titulo": "Um Castro para a transição em Cuba: Raulito, o 'Caranguejo', ou o vice-primeiro-ministro Óscar?",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/um-castro-para-a-transio-em-cuba-raulito-o-caranguejo-ou-o-vice-primeiro-ministro-scar"
+     "link": "https://www.dn.pt/internacional/cuba-eua-aconselham-cidados-na-ilha-a-permanecer-em-casa"
     }
    ]
   },
@@ -312,11 +320,11 @@
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
    "antigas": 678,
-   "sem_categoria": 3,
-   "aceites": 19,
-   "mais_recente": "2026-12-29T18:45+00:00",
+   "sem_categoria": 2,
+   "aceites": 20,
+   "mais_recente": "2026-12-30T08:17+00:00",
    "motivos": {
-    "outro país": 3
+    "outro país": 2
    },
    "exemplos_fora": [
     {
@@ -328,21 +336,16 @@
      "titulo": "Livre condena ataque \"ilegítimo, ilegal e imoral\" dos Estados Unidos",
      "motivo": "outro país: estados unidos",
      "link": "https://www.noticiasaominuto.com/pais/3105609/cuba-livre-condena-ataque-ilegitimo-ilegal-e-imoral-dos-estados-unidos#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "\"Lei já permitiria a Cuba operações contra EUA, 'preventivas' de ameaça\"",
-     "motivo": "outro país: eua",
-     "link": "https://www.noticiasaominuto.com/politica/3105486/lei-ja-permitiria-a-cuba-operacoes-contra-eua-preventivas-de-ameaca#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 625,
+   "antigas": 620,
    "sem_categoria": 14,
-   "aceites": 61,
-   "mais_recente": "2026-12-29T21:57+00:00",
+   "aceites": 66,
+   "mais_recente": "2026-12-30T08:49+00:00",
    "motivos": {
     "outro país": 13,
     "endereço": 1
@@ -379,39 +382,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 40,
-   "aceites": 10,
-   "mais_recente": "2026-12-29T21:00+00:00",
+   "sem_categoria": 39,
+   "aceites": 11,
+   "mais_recente": "2026-12-30T08:54+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 13,
-    "outro país": 15,
-    "título": 12
+    "outro país": 10,
+    "sem palavras de nenhuma categoria": 20,
+    "título": 9
    },
    "exemplos_fora": [
     {
-     "titulo": "Do samba à Sapucaí, há Portugal nos bastidores do maior Carnaval do mundo",
+     "titulo": "Sites da Assembleia Nacional francesa e das eleições legislativas foram pirateados",
+     "motivo": "outro país: francesa",
+     "link": "https://cnnportugal.iol.pt/franca/ciberataque/sites-da-assembleia-nacional-francesa-e-das-eleicoes-legislativas-foram-pirateados/20261230/6b34c0bc0cf2bb75e800f081"
+    },
+    {
+     "titulo": "Resoluções de Ano Novo funcionam mais vezes do que se imagina",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/carnaval-do-rio/carnaval-2027/do-samba-a-sapucai-ha-portugal-nos-bastidores-do-maior-carnaval-do-mundo/20261229/6b3402bc0cf2176bbb4130ed"
+     "link": "https://cnnportugal.iol.pt/geral/20261230/resolucoes-de-ano-novo-funcionam-mais-vezes-do-que-se-imagina-segundo-estudo/20261230/6b34c0110cf2c49bb0c8f75c"
     },
     {
-     "titulo": "Diddy vê pena reduzida e poderá sair em liberdade já em 2028",
+     "titulo": "Seul acusa Coreia do Norte de ter roubado 6,6 MME em criptomoedas em 2026",
+     "motivo": "outro país: coreia",
+     "link": "https://cnnportugal.iol.pt/coreia-do-norte/criptomoedas/seul-acusa-coreia-do-norte-de-ter-roubado-6-6-mme-em-criptomoedas-em-2026/20261230/6b34bf850cf2bb75e800f07f"
+    },
+    {
+     "titulo": "Zero diz que Volta permitiu poupança de 11,6 ME ao Estado e 2,4 ME às autarquias",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/diddy/sean-combs/diddy-ve-pena-reduzida-e-podera-sair-em-liberdade-ja-em-2028/20261229/6b341f4c0cf26fcef58ba17f"
+     "link": "https://cnnportugal.iol.pt/volta/reciclagem/zero-diz-que-volta-permitiu-poupanca-de-11-6-me-ao-estado-e-2-4-me-as-autarquias/20261230/6b34bf1c0cf2bb75e800f07e"
     },
     {
-     "titulo": "Euromilhões: veja se acertou na chave desta terça-feira",
+     "titulo": "Morreu Philomena Lee, cuja busca pelo filho dado em adoção inspirou o filme \"Philomena\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/euromilhoes/chave-euromilhoes/euromilhoes-veja-se-acertou-na-chave-desta-terca-feira/20261229/6b34169f0cf2bb75e800f029"
-    },
-    {
-     "titulo": "Rússia e China têm 18 instalações de serviços secretos em Cuba, dizem EUA",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/espionagem-em-cuba/servicos-secretos/russia-e-china-tem-18-instalacoes-de-servicos-secretos-em-cuba-dizem-eua/20261229/6b34132e0cf2176bbb413107"
-    },
-    {
-     "titulo": "Sessão acesa no Conselho de Segurança da ONU: maioria dos países condena ataque dos EUA a Cuba",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/ataque-a-cuba/eua-cuba/maioria-da-onu-rejeita-ataque-a-cuba-e-pede-fim-do-embargo-mas-sessao-acaba-sem-votacao/20261229/6b3410f60cf2c49bb0c8f70a"
+     "link": "https://cnnportugal.iol.pt/philomena-lee/irlanda/morreu-philomena-lee-cuja-busca-pelo-filho-dado-em-adocao-inspirou-o-filme-philomena/20261230/6b34bd250cf26fcef58ba1d0"
     }
    ]
   }
