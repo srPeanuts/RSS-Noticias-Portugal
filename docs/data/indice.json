@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T11:01+00:00",
+ "atualizado": "2026-12-30T12:02+00:00",
  "hoje": "2026-12-30",
  "dias": [
   "2026-11-30",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
+  "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 22,
+  "https://www.dn.pt/feed": 26,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,39 +53,40 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-30T10:48+00:00",
+   "sem_categoria": 6,
+   "aceites": 4,
+   "mais_recente": "2026-12-30T11:54+00:00",
    "motivos": {
-    "outro país": 1,
-    "secção do jornal": 3,
-    "sem palavras de nenhuma categoria": 1
+    "sem palavras de nenhuma categoria": 2,
+    "outro país": 2,
+    "secção do jornal": 1,
+    "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "“Uma verdadeira sauna”: onda de calor extremo põe Brasil em alerta máximo",
-     "motivo": "outro país: brasil",
-     "link": "https://www.publico.pt/2026/12/30/azul/noticia/verdadeira-sauna-onda-calor-extremo-poe-brasil-alerta-maximo-2199732"
-    },
-    {
-     "titulo": "Comboio de tempestades ameaça estado da Califórnia na passagem de ano",
-     "motivo": "secção do jornal: eua",
-     "link": "https://www.publico.pt/2026/12/30/azul/noticia/comboio-tempestades-ameaca-estado-california-passagem-ano-2199779"
-    },
-    {
-     "titulo": "Morreu Philomena Lee, activista irlandesa pelos direitos das pessoas adoptadas",
+     "titulo": "Biblioteca de Arte da Gulbenkian disponibiliza espólio de Helena Almeida",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/30/impar/noticia/morreu-philomena-lee-activista-irlandesa-direitos-pessoas-adoptadas-2199778"
+     "link": "https://www.publico.pt/2026/12/30/culturaipsilon/noticia/biblioteca-arte-gulbenkian-disponibiliza-espolio-helena-almeida-2199783"
     },
     {
-     "titulo": "Ana Garcia Martins, A Pipoca Mais Doce: “Estou cada vez mais azeda, mais amarga”",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/30/impar/podcast/pipoca-doce-lembraste-ana-garcia-martins-quer-sumir-redes-2199188"
+     "titulo": "Media israelitas dizem que Netanyahu se recusa a ceder residência a Eisenkot",
+     "motivo": "outro país: netanyahu",
+     "link": "https://www.publico.pt/2026/12/30/mundo/noticia/media-israelitas-netanyahu-recusa-ceder-residencia-eisenkot-2199786"
     },
     {
-     "titulo": "Ana Garcia Martins, como é que te lembraste disso? A Pipoca Mais Doce quer sumir das redes",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/30/video/lembraste-ana-garcia-martins-historia-pipoca-mais-doce-20261223-180847"
+     "titulo": "Trump recebeu elogios dos aliados ideológicos, mas o ataque a Cuba não convence toda a gente",
+     "motivo": "secção do jornal: eua",
+     "link": "https://www.publico.pt/2026/12/30/mundo/noticia/trump-recebeu-elogios-aliados-ideologicos-ataque-cuba-nao-convence-gente-2199791"
+    },
+    {
+     "titulo": "De Cristiano Ronaldo a Taylor Swift: as celebridades que se casaram em 2026",
+     "motivo": "título: taylor swift",
+     "link": "https://www.publico.pt/2026/12/30/impar/noticia/cristiano-ronaldo-taylor-swift-celebridades-casaram-2026-2199106"
+    },
+    {
+     "titulo": "Caso do desastre ambiental do petroleiro Prestige encerrado 24 anos depois",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/30/azul/noticia/caso-desastre-ambiental-petroleiro-prestige-encerrado-24-anos-2199787"
     }
    ]
   },
@@ -93,11 +94,11 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 20,
-   "aceites": 30,
-   "mais_recente": "2026-12-30T10:30+00:00",
+   "sem_categoria": 19,
+   "aceites": 31,
+   "mais_recente": "2026-12-30T11:25+00:00",
    "motivos": {
-    "secção do jornal": 9,
+    "secção do jornal": 8,
     "outro país": 4,
     "sem palavras de nenhuma categoria": 7
    },
@@ -164,7 +165,7 @@
    "antigas": 4,
    "sem_categoria": 13,
    "aceites": 33,
-   "mais_recente": "2026-12-30T10:47+00:00",
+   "mais_recente": "2026-12-30T11:09+00:00",
    "motivos": {
     "outro país": 13
    },
@@ -199,9 +200,9 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 7,
+   "antigas": 9,
    "sem_categoria": 2,
-   "aceites": 41,
+   "aceites": 39,
    "mais_recente": "2026-12-30T10:45+00:00",
    "motivos": {
     "secção do jornal": 1,
@@ -238,53 +239,87 @@
     }
    ]
   },
-  "https://jornaleconomico.sapo.pt/feed": {
-   "fonte": "Jornal Económico",
-   "recebidas": 10,
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-30T10:55+00:00",
+   "sem_categoria": 3,
+   "aceites": 17,
+   "mais_recente": "2026-12-30T11:57+00:00",
    "motivos": {
-    "outro país": 3,
+    "outro país": 2,
     "secção do jornal": 1
    },
    "exemplos_fora": [
     {
+     "titulo": "Suspeita de infiltração chinesa no Ministério dos Negócios Estrangeiros fez cair secretário de Estado",
+     "motivo": "outro país: chinesa",
+     "link": "https://www.jornaldenegocios.pt/economia/politica/detalhe/suspeita-de-infiltracao-chinesa-no-ministerio-dos-negocios-estrangeiros-fez-cair-secretario-de-estado"
+    },
+    {
+     "titulo": "Avaliação das casas a baixar e os temas quentes de 2027. Veja o programa Negócios desta quarta-feira",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.jornaldenegocios.pt/multimedia/negocios-tv/detalhe/avaliacao-das-casas-a-baixar-e-os-temas-quentes-de-2027-veja-o-programa-negocios-desta-quarta-feira"
+    },
+    {
+     "titulo": "Francisco Seixas da Costa: \"Dificilmente a UE tira vantagem de um Trump enfraquecido\"",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/francisco-seixas-da-costa-dificilmente-a-ue-tira-vantagem-de-um-trump-enfraquecido"
+    }
+   ]
+  },
+  "https://jornaleconomico.sapo.pt/feed": {
+   "fonte": "Jornal Económico",
+   "recebidas": 10,
+   "antigas": 0,
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-30T11:52+00:00",
+   "motivos": {
+    "outro país": 2,
+    "título": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Cuba: Ataque dos EUA aumenta incerteza para 2027 mas mercados têm reação contida",
+     "motivo": "outro país: eua",
+     "link": "https://jornaleconomico.sapo.pt/noticias/cuba-ataque-dos-eua-aumenta-incerteza-para-2027-mas-mercados-tem-reacao-contida/"
+    },
+    {
+     "titulo": "Sporting CP, os pontos e os euros para 27/28",
+     "motivo": "título: sporting",
+     "link": "https://jornaleconomico.sapo.pt/noticias/sporting-cp-os-pontos-e-os-euros-para-27-28/"
+    },
+    {
      "titulo": "PALOP: do desafio de Angola à consolidação dos investimentos em Moçambique. Análise de Celso Filipe, diretor-adjunto do JE",
      "motivo": "outro país: angola",
      "link": "https://jornaleconomico.sapo.pt/noticias/palop-do-desafio-de-angola-a-consolidacao-dos-investimentos-em-mocambique-analise-de-celso-filipe-diretor-adjunto-do-je/"
-    },
-    {
-     "titulo": "Mesa de Trabalho: os desafios da legislação laboral na era da inteligência artificial",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://jornaleconomico.sapo.pt/noticias/mesa-de-trabalho-os-desafios-da-legislacao-laboral-na-era-da-inteligencia-artificial/"
-    },
-    {
-     "titulo": "Ataque dos EUA aumenta incerteza para 2027 mas mercados têm reação contida",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/ataque-dos-eua-aumenta-incerteza-para-2027-mas-mercados-tem-reacao-contida/"
-    },
-    {
-     "titulo": "Espanha já apresentou formalmente candidatura para acolher gigafábrica de IA",
-     "motivo": "outro país: espanha",
-     "link": "https://jornaleconomico.sapo.pt/noticias/espanha-ja-apresentou-formalmente-candidatura-para-acolher-gigafabrica-de-ia/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 22,
+   "recebidas": 26,
    "antigas": 0,
-   "sem_categoria": 11,
-   "aceites": 11,
-   "mais_recente": "2026-12-30T10:43+00:00",
+   "sem_categoria": 12,
+   "aceites": 14,
+   "mais_recente": "2026-12-30T11:30+00:00",
    "motivos": {
+    "secção do jornal": 9,
     "secção Mundo, sem ligação a Portugal": 1,
-    "secção do jornal": 8,
     "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Netanyahu recusa deixar residência oficial do primeiro-ministro até obras na sua casa ficarem concluídas",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/netanyahu-recusa-deixar-residncia-oficial-do-primeiro-ministro-at-obras-na-sua-casa-ficarem-concludas"
+    },
+    {
+     "titulo": "Rússia e Ucrânia trocam ataques a poucas horas de nova trégua",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/rssia-e-ucrnia-trocam-ataques-a-poucas-horas-de-nova-trgua"
+    },
     {
      "titulo": "Líder da IA da Meta apelida humanos de \"estúpidos\" e diz que tecnologia os vai substituir",
      "motivo": "secção Mundo, sem ligação a Portugal",
@@ -299,16 +334,6 @@
      "titulo": "Deportado pelos EUA português condenado por agressão e com “detenção por atentado ao pudor e exposição obscena”",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/deportado-pelos-eua-portugus-condenado-por-agresso-e-com-deteno-por-atentado-ao-pudor-e-exposio-obscena"
-    },
-    {
-     "titulo": "Alemanha investiga possível explosão criminosa após desabamento que matou oito pessoas",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/alemanha-investiga-possvel-exploso-criminosa-aps-desabamento-que-matou-oito-pessoas"
-    },
-    {
-     "titulo": "Rússia e Ucrânia trocam ataques a poucas horas de nova trégua",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/rssia-e-ucrnia-trocam-ataques-a-poucas-horas-de-nova-trgua"
     }
    ]
   },
@@ -338,14 +363,19 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 620,
-   "sem_categoria": 12,
-   "aceites": 68,
-   "mais_recente": "2026-12-30T10:40+00:00",
+   "antigas": 618,
+   "sem_categoria": 13,
+   "aceites": 69,
+   "mais_recente": "2026-12-30T11:31+00:00",
    "motivos": {
-    "outro país": 12
+    "outro país": 13
    },
    "exemplos_fora": [
+    {
+     "titulo": "Produção industrial em Angola caiu 9,55% em novembro, diz INE",
+     "motivo": "outro país: angola",
+     "link": "https://www.noticiasaominuto.com/economia/3106721/producao-industrial-em-angola-caiu-9-55-em-novembro-diz-ine#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Ataque dos EUA aumenta incerteza para 2027, mercados têm reação contida",
      "motivo": "outro país: eua",
@@ -365,11 +395,6 @@
      "titulo": "Desemprego no Brasil atinge 5%, nível mais baixo desde 2012",
      "motivo": "outro país: brasil",
      "link": "https://www.noticiasaominuto.com/economia/3106272/desemprego-no-brasil-atinge-5-nivel-mais-baixo-desde-2012#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Operações de pagamentos em Cabo Verde crescem 19,5% no Natal",
-     "motivo": "outro país: cabo verde",
-     "link": "https://www.noticiasaominuto.com/economia/3106244/operacoes-de-pagamentos-em-cabo-verde-crescem-19-5-no-natal#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -377,45 +402,41 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 38,
-   "aceites": 12,
-   "mais_recente": "2026-12-30T10:29+00:00",
+   "sem_categoria": 33,
+   "aceites": 17,
+   "mais_recente": "2026-12-30T11:53+00:00",
    "motivos": {
-    "outro país": 11,
-    "sem palavras de nenhuma categoria": 21,
+    "outro país": 10,
+    "sem palavras de nenhuma categoria": 17,
     "título": 6
    },
    "exemplos_fora": [
     {
-     "titulo": "\"Há uma narrativa para justificar esta ação\" e \"há uma estratégia de Donald Trump de uma dilomacia coerciva\"",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/ha-uma-narrativa-para-justificar-esta-acao-e-ha-uma-estrategia-de-donald-trump-de-uma-dilomacia-coerciva/6b34db840cf2176bbb4131c8"
+     "titulo": "Tugan Sokhiev: o maestro russo não quer ser responsabilizado pelas ações de Putin",
+     "motivo": "outro país: russo",
+     "link": "https://cnnportugal.iol.pt/guerra/ucrania/tugan-sokhiev-o-maestro-russo-nao-quer-ser-responsabilizado-pelas-acoes-de-putin/20261230/6b34e5e20cf2bb75e800f137"
     },
     {
-     "titulo": "Guarda-redes brasileiro desaparece no mar após acidente que matou o filho bebé, a mãe e a ama da criança",
-     "motivo": "outro país: brasileiro",
-     "link": "https://cnnportugal.iol.pt/diogenes-vinicius/guarda-redes-do-santos/guarda-redes-brasileiro-desaparece-no-mar-apos-acidente-que-matou-o-filho-bebe-a-mae-e-a-ama-da-crianca/20261230/6b34d45f0cf2bb75e800f0b7"
-    },
-    {
-     "titulo": "Há um jornal que avança que \"foram os serviços de informações israelitas que disseram aos EUA que o Irão estaria a fornecer meios, nomeadame",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/ha-um-jornal-que-avanca-que-foram-os-servicos-de-informacoes-israelitas-que-disseram-aos-eua-que-o-irao-estaria-a-fornecer-meios-nomeadamente-drones-para-um-eventual-ataque-a-florida/6b34cd1d0cf2bb75e800f0b0"
-    },
-    {
-     "titulo": "Conselho de Segurança da ONU está \"bloqueado\". \"As Nações Unidas precisam de uma reforma profunda\"",
-     "motivo": "outro país: onu",
-     "link": "https://cnnportugal.iol.pt/videos/conselho-de-seguranca-da-onu-esta-bloqueado-as-nacoes-unidas-precisam-de-uma-reforma-profunda/6b34c65a0cf2c49bb0c8f763"
-    },
-    {
-     "titulo": "\"É cada vez mais evidente que 2027 vai ser mais violento e cada vez mais conflituoso do que 2026\"",
+     "titulo": "Afinal, não vimos tudo: Elizabeth Holmes quer anular a condenação por fraude",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/e-cada-vez-mais-evidente-que-2027-vai-ser-mais-violento-e-cada-vez-mais-conflituoso-do-que-2026/6b34c6d60cf2c49bb0c8f765"
+     "link": "https://cnnportugal.iol.pt/elizabeth-holmes/theranos/afinal-nao-vimos-tudo-elizabeth-holmes-quer-anular-a-condenacao-por-fraude/20261230/6b34d5310cf2bb75e800f0c3"
+    },
+    {
+     "titulo": "Casos do dérbi: empurrão de Maxi a Palhinha podia ter sido sancionado?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/casos-do-derbi-empurrao-de-maxi-a-palhinha-podia-ter-sido-sancionado/6b34e4f80cf26fcef58ba269"
+    },
+    {
+     "titulo": "Casos do dérbi: há alguma infração no primeiro golo do Benfica?",
+     "motivo": "título: benfica",
+     "link": "https://cnnportugal.iol.pt/videos/casos-do-derbi-ha-alguma-infracao-no-primeiro-golo-do-benfica/6b34e4470cf2bb75e800f130"
+    },
+    {
+     "titulo": "Casos do dérbi: há corte com o braço de Alexander Bah?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/casos-do-derbi-ha-corte-com-o-braco-de-alexander-bah/6b34e3b30cf2c49bb0c8f812"
     }
    ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
