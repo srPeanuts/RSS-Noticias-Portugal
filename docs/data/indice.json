@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T10:01+00:00",
+ "atualizado": "2026-12-31T11:01+00:00",
  "hoje": "2026-12-31",
  "dias": [
   "2026-12-01",
@@ -43,9 +43,9 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 11,
+  "https://www.dn.pt/feed": 16,
   "https://www.noticiasaominuto.com/rss/politica": 700,
-  "https://www.noticiasaominuto.com/rss/economia": 490,
+  "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
  "diagnostico": {
@@ -55,7 +55,7 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 8,
-   "mais_recente": "2026-12-31T09:25+00:00",
+   "mais_recente": "2026-12-31T10:17+00:00",
    "motivos": {
     "secção do jornal": 2
    },
@@ -78,7 +78,7 @@
    "antigas": 0,
    "sem_categoria": 23,
    "aceites": 27,
-   "mais_recente": "2026-12-31T09:18+00:00",
+   "mais_recente": "2026-12-31T10:13+00:00",
    "motivos": {
     "secção do jornal": 9,
     "sem palavras de nenhuma categoria": 12,
@@ -134,9 +134,9 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 1,
+   "antigas": 3,
    "sem_categoria": 11,
-   "aceites": 38,
+   "aceites": 36,
    "mais_recente": "2026-12-31T08:40+00:00",
    "motivos": {
     "outro país": 11
@@ -172,9 +172,9 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 9,
+   "antigas": 10,
    "sem_categoria": 0,
-   "aceites": 41,
+   "aceites": 40,
    "mais_recente": "2026-12-31T09:55+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
@@ -204,15 +204,20 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 7,
-   "aceites": 3,
-   "mais_recente": "2026-12-31T10:00+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2026-12-31T11:00+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "secção Mundo, sem ligação a Portugal": 2,
-    "outro país": 4
+    "secção do jornal": 2,
+    "secção Mundo, sem ligação a Portugal": 1,
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Abel: o Libertador que nunca se cansa de conquistar o Brasil",
+     "motivo": "secção do jornal: desporto",
+     "link": "https://jornaleconomico.sapo.pt/noticias/abel-o-libertador-que-nunca-se-cansa-de-conquistar-o-brasil/"
+    },
     {
      "titulo": "2026: Um ano em armas que enterrou as promessas de paz",
      "motivo": "secção do jornal: mundo",
@@ -232,21 +237,16 @@
      "titulo": "Petróleo Brent volta a valorizar com possibilidade de novos ataques dos EUA ao Irão",
      "motivo": "outro país: eua",
      "link": "https://jornaleconomico.sapo.pt/noticias/petroleo-brent-volta-a-valorizar-com-possibilidade-de-novos-ataques-dos-eua-ao-irao/"
-    },
-    {
-     "titulo": "2027: O alinhamento “entre a realidade e as previsões não está garantido”. Veja “A Arte da Guerra”",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://jornaleconomico.sapo.pt/noticias/2027-o-alinhamento-entre-a-realidade-e-as-previsoes-nao-esta-garantido-veja-a-arte-da-guerra/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 11,
+   "recebidas": 16,
    "antigas": 1,
    "sem_categoria": 6,
-   "aceites": 4,
-   "mais_recente": "2026-12-31T09:55+00:00",
+   "aceites": 9,
+   "mais_recente": "2026-12-31T10:45+00:00",
    "motivos": {
     "secção do jornal": 3,
     "outro país": 2,
@@ -286,7 +286,7 @@
    "antigas": 679,
    "sem_categoria": 3,
    "aceites": 18,
-   "mais_recente": "2026-12-31T08:11+00:00",
+   "mais_recente": "2026-12-31T10:29+00:00",
    "motivos": {
     "outro país": 3
    },
@@ -310,11 +310,11 @@
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 490,
-   "antigas": 413,
+   "recebidas": 700,
+   "antigas": 623,
    "sem_categoria": 8,
    "aceites": 69,
-   "mais_recente": "2026-12-31T09:59+00:00",
+   "mais_recente": "2026-12-31T10:52+00:00",
    "motivos": {
     "outro país": 8
    },
@@ -350,38 +350,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 27,
-   "aceites": 23,
-   "mais_recente": "2026-12-31T09:53+00:00",
+   "sem_categoria": 30,
+   "aceites": 20,
+   "mais_recente": "2026-12-31T10:52+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 7,
-    "outro país": 20
+    "outro país": 22,
+    "sem palavras de nenhuma categoria": 8
    },
    "exemplos_fora": [
+    {
+     "titulo": "\"Há sinais claros\" que, quer Kiev quer Moscovo, \"estão dispostos a fazer uma coisa que irá surpreender muita gente\"",
+     "motivo": "outro país: moscovo",
+     "link": "https://cnnportugal.iol.pt/videos/ha-sinais-claros-que-quer-kiev-quer-moscovo-estao-dispostos-a-fazer-uma-coisa-que-ira-surpreender-muita-gente/6b36302b0cf2176bbb413433"
+    },
+    {
+     "titulo": "Inteligência Artificial. \"Vamos ter nos próximos 12 meses um escalar tremendo dos ataques\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/inteligencia-artificial-vamos-ter-nos-proximos-12-meses-um-escalar-tremendo-dos-ataques/6b362f050cf2176bbb413430"
+    },
+    {
+     "titulo": "\"O Irão começa diariamente a ganhar músculo\"",
+     "motivo": "outro país: irao",
+     "link": "https://cnnportugal.iol.pt/videos/o-irao-comeca-diariamente-a-ganhar-musculo/6b3623580cf2bb75e800f358"
+    },
+    {
+     "titulo": "Grupo de turistas encurralado numa gruta na Sibéria após derrocada",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/turistas-russos/turistas-retidos/grupo-de-turistas-encurralado-numa-gruta-na-siberia-apos-derrocada/20261231/6b3629b90cf2176bbb413426"
+    },
     {
      "titulo": "Duas mulheres encontradas inconscientes após acenderem lareira com carvão em Gaia",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://cnnportugal.iol.pt/monoxido-de-carbono/intoxicacao/duas-mulheres-encontradas-inconscientes-apos-acenderem-lareira-com-carvao-em-gaia/20261231/6b3626200cf2c49bb0c8fa17"
-    },
-    {
-     "titulo": "As imagens de drone que mostram como ficou o autocarro de turistas que caiu por uma encosta na Turquia",
-     "motivo": "outro país: turquia",
-     "link": "https://cnnportugal.iol.pt/videos/as-imagens-de-drone-que-mostram-como-ficou-o-autocarro-de-turistas-que-caiu-por-uma-encosta-na-turquia/6b3613560cf2176bbb41340b"
-    },
-    {
-     "titulo": "\"Nova relação com o Congresso\" obrigou Trump a ter \"mais cautela do ponto de vista jurídico\"",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/nova-relacao-com-o-congresso-obrigou-trump-a-ter-mais-cautela-do-ponto-de-vista-juridico/6b3621cc0cf26fcef58ba482"
-    },
-    {
-     "titulo": "Prepare os agasalhos: noite de passagem de ano vai ser \"muito fria\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/prepare-os-agasalhos-noite-de-passagem-de-ano-vai-ser-muito-fria/6b361d660cf2bb75e800f350"
-    },
-    {
-     "titulo": "Novo primeiro-ministro de Israel \"continua na mesma linha de Netanyahu\": há algo que \"não está pronto a negociar\"",
-     "motivo": "outro país: israel",
-     "link": "https://cnnportugal.iol.pt/videos/novo-primeiro-ministro-de-israel-continua-na-mesma-linha-de-netanyahu-ha-algo-que-nao-esta-pronto-a-negociar/6b3616e40cf2bb75e800f345"
     }
    ]
   },
