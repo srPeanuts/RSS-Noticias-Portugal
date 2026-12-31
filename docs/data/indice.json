@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T11:01+00:00",
+ "atualizado": "2026-12-31T12:02+00:00",
  "hoje": "2026-12-31",
  "dias": [
   "2026-12-01",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
+  "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 16,
+  "https://www.dn.pt/feed": 22,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,22 +53,28 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-31T10:17+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-31T11:30+00:00",
    "motivos": {
+    "sem palavras de nenhuma categoria": 1,
     "secção do jornal": 2
    },
    "exemplos_fora": [
     {
+     "titulo": "O postal de Natal de Jorge Paiva leva-nos de camelo até ao deserto do Sara",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2026/12/31/ciencia/noticia/postal-natal-jorge-paiva-levanos-camelo-ate-deserto-sara-2199874"
+    },
+    {
+     "titulo": "Enter TV 20: robôs humanóides e auriculares em forma de brinco",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/12/31/video/enter-tv-20-robos-humanoides-auriculares-forma-brinco-20261230-095358"
+    },
+    {
      "titulo": "Desanimação: não, não é mais provável que pessoas com olhos verdes sejam vegetarianas",
      "motivo": "secção do jornal: video",
      "link": "https://www.publico.pt/2026/12/31/video/desanimacao-nao-nao-provavel-pessoas-olhos-verdes-vegetarianas-20261230-111929"
-    },
-    {
-     "titulo": "Entre o veto e a fuga para a frente, Trump tentará contornar um Congresso democrata",
-     "motivo": "secção do jornal: eua",
-     "link": "https://www.publico.pt/2026/12/31/mundo/noticia/veto-fuga-frente-trump-tentara-contornar-congresso-democrata-2199881"
     }
    ]
   },
@@ -78,14 +84,19 @@
    "antigas": 0,
    "sem_categoria": 23,
    "aceites": 27,
-   "mais_recente": "2026-12-31T10:13+00:00",
+   "mais_recente": "2026-12-31T11:35+00:00",
    "motivos": {
-    "secção do jornal": 9,
-    "sem palavras de nenhuma categoria": 12,
+    "secção do jornal": 10,
+    "sem palavras de nenhuma categoria": 11,
     "endereço": 1,
     "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Trump está a ponderar uma nova série de ataques ao Irão, preço do petróleo sobe nos mercados",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/conflito/2026-12-31-trump-esta-a-ponderar-uma-nova-serie-de-ataques-ao-irao-avanca-o-new-york-times-b249f695"
+    },
     {
      "titulo": "Palavras Cruzadas nº 1633",
      "motivo": "secção do jornal: palavras cruzadas",
@@ -105,11 +116,6 @@
      "titulo": "2027: o que se espera é mais instabilidade, em Portugal e na Europa",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/podcasts/bloco-central/2026-12-31-2027-o-que-se-espera-e-mais-instabilidade-em-portugal-e-na-europa-8350984b"
-    },
-    {
-     "titulo": "Tiago Melo: “Às vezes temos a ideia de que as pessoas que estão no semáforo são coitadinhas. As pessoas estão ali a demonstrar a sua arte”",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://expresso.pt/podcasts/o-tal-podcast/2026-12-31-tiago-melo-as-vezes-temos-a-ideia-de-que-as-pessoas-que-estao-no-semaforo-sao-coitadinhas.-as-pessoas-estao-ali-a-demonstrar-a-sua-arte-2146c16c"
     }
    ]
   },
@@ -134,14 +140,19 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 3,
-   "sem_categoria": 11,
-   "aceites": 36,
-   "mais_recente": "2026-12-31T08:40+00:00",
+   "antigas": 0,
+   "sem_categoria": 12,
+   "aceites": 38,
+   "mais_recente": "2026-12-31T11:43+00:00",
    "motivos": {
-    "outro país": 11
+    "outro país": 12
    },
    "exemplos_fora": [
+    {
+     "titulo": "EUA travam veículos com tecnologia chinesa",
+     "motivo": "outro país: eua",
+     "link": "https://www.rtp.pt/noticias/economia/eua-travam-veiculos-com-tecnologia-chinesa_v1788750"
+    },
     {
      "titulo": "China prolonga por dois anos suspensão de tarifas adicionais sobre produtos canadianos",
      "motivo": "outro país: china",
@@ -161,11 +172,6 @@
      "titulo": "EUA impõem restrições durante 15 anos a veículos com tecnologia chinesa",
      "motivo": "outro país: eua",
      "link": "https://www.rtp.pt/noticias/economia/eua-impoem-restricoes-durante-15-anos-a-veiculos-com-tecnologia-chinesa_n1788699"
-    },
-    {
-     "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado a partir de 2027",
-     "motivo": "outro país: trump",
-     "link": "https://www.rtp.pt/noticias/economia/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado-a-partir-de-2027_n1788696"
     }
    ]
   },
@@ -175,7 +181,7 @@
    "antigas": 10,
    "sem_categoria": 0,
    "aceites": 40,
-   "mais_recente": "2026-12-31T09:55+00:00"
+   "mais_recente": "2026-12-31T11:29+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -200,19 +206,62 @@
     }
    ]
   },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "recebidas": 20,
+   "antigas": 0,
+   "sem_categoria": 6,
+   "aceites": 14,
+   "mais_recente": "2026-12-31T11:58+00:00",
+   "motivos": {
+    "outro país": 5,
+    "secção do jornal": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Trump pondera nova vaga de ataques de larga escala no Irão. Petróleo dispara quase 6%",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/mercados/materias-primas/petroleo/detalhe/trump-pondera-nova-vaga-de-ataques-de-larga-escala-no-irao-petroleo-dispara-quase-6"
+    },
+    {
+     "titulo": "Venezuela regulariza dívida a banco de desenvolvimento e espera ter financiamento em 2027",
+     "motivo": "outro país: venezuela",
+     "link": "https://www.jornaldenegocios.pt/mercados/detalhe/venezuela-regulariza-divida-a-banco-de-desenvolvimento-e-espera-ter-financiamento-em-2027"
+    },
+    {
+     "titulo": "Trump impõe tarifa de 15% sobre importações de cobre refinado a partir de 2027",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado-a-partir-de-2027"
+    },
+    {
+     "titulo": "China rejeita lei promulgada por Trump que restringe venda de veículos chineses",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/china-rejeita-lei-promulgada-por-trump-que-restringe-venda-de-veiculos-chineses"
+    },
+    {
+     "titulo": "Rússia e Ucrânia trocam ataques antes da segunda trégua do período natalício",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/russia-e-ucrania-trocam-ataques-antes-da-segunda-tregua-do-periodo-natalicio"
+    }
+   ]
+  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2026-12-31T11:00+00:00",
+   "sem_categoria": 3,
+   "aceites": 7,
+   "mais_recente": "2026-12-31T12:00+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "secção Mundo, sem ligação a Portugal": 1,
-    "outro país": 2
+    "outro país": 1,
+    "secção do jornal": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "EUA aplicam tarifas de 15% às importações de produtos de cobre refinado já a 1 de janeiro",
+     "motivo": "outro país: eua",
+     "link": "https://jornaleconomico.sapo.pt/noticias/eua-aplicam-tarifas-de-15-as-importacoes-de-produtos-de-cobre-refinado-ja-a-1-de-janeiro/"
+    },
     {
      "titulo": "Abel: o Libertador que nunca se cansa de conquistar o Brasil",
      "motivo": "secção do jornal: desporto",
@@ -222,37 +271,27 @@
      "titulo": "2026: Um ano em armas que enterrou as promessas de paz",
      "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/um-ano-em-armas-que-enterrou-as-promessas-de-paz/"
-    },
-    {
-     "titulo": "António Guterres encerra hoje década no comando das Nações Unidas",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://jornaleconomico.sapo.pt/noticias/antonio-guterres-encerra-hoje-decada-no-comando-das-nacoes-unidas/"
-    },
-    {
-     "titulo": "PIB de Cabo Verde cresceu 2,6% no terceiro trimestre",
-     "motivo": "outro país: cabo verde",
-     "link": "https://jornaleconomico.sapo.pt/noticias/pib-de-cabo-verde-cresceu-26-no-terceiro-trimestre/"
-    },
-    {
-     "titulo": "Petróleo Brent volta a valorizar com possibilidade de novos ataques dos EUA ao Irão",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/petroleo-brent-volta-a-valorizar-com-possibilidade-de-novos-ataques-dos-eua-ao-irao/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 16,
+   "recebidas": 22,
    "antigas": 1,
-   "sem_categoria": 6,
-   "aceites": 9,
-   "mais_recente": "2026-12-31T10:45+00:00",
+   "sem_categoria": 7,
+   "aceites": 14,
+   "mais_recente": "2026-12-31T11:33+00:00",
    "motivos": {
-    "secção do jornal": 3,
+    "secção do jornal": 4,
     "outro país": 2,
     "secção Mundo, sem ligação a Portugal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Avalanche pode ter soterrado pelo menos 60 pessoas na Índia",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/avalanche-pode-ter-soterrado-pelo-menos-60-pessoas-na-ndia"
+    },
     {
      "titulo": "Polémica marca Concerto de Ano Novo da Filarmónica de Viena após boicote ucraniano ao maestro russo Sokhiev",
      "motivo": "secção do jornal: internacional",
@@ -272,11 +311,6 @@
      "titulo": "Anthropic revela tentativa de ataque informático após roubo de código da Google",
      "motivo": "secção Mundo, sem ligação a Portugal",
      "link": "https://www.dn.pt/internacional/anthropic-revela-tentativa-de-ataque-informtico-aps-roubo-de-cdigo-da-google"
-    },
-    {
-     "titulo": "Lula define os 41 ministros do quarto mandato; veja quem assume cada pasta",
-     "motivo": "outro país: lula",
-     "link": "https://dnbrasil.dn.pt/politica-e-poder-dn-brasil/lula-define-os-41-ministros-do-quarto-mandato-veja-quem-assume-cada-pasta"
     }
    ]
   },
@@ -286,7 +320,7 @@
    "antigas": 679,
    "sem_categoria": 3,
    "aceites": 18,
-   "mais_recente": "2026-12-31T10:29+00:00",
+   "mais_recente": "2026-12-31T11:36+00:00",
    "motivos": {
     "outro país": 3
    },
@@ -311,14 +345,19 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 623,
-   "sem_categoria": 8,
-   "aceites": 69,
-   "mais_recente": "2026-12-31T10:52+00:00",
+   "antigas": 621,
+   "sem_categoria": 9,
+   "aceites": 70,
+   "mais_recente": "2026-12-31T11:40+00:00",
    "motivos": {
-    "outro país": 8
+    "outro país": 9
    },
    "exemplos_fora": [
+    {
+     "titulo": "Preço do Brent sobe 6% com receio de ataques de Washington a Teerão",
+     "motivo": "outro país: washington",
+     "link": "https://www.noticiasaominuto.com/economia/3107157/preco-do-brent-sobe-6-com-receio-de-ataques-de-washington-a-teerao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Brent cai 2,62% para 87,03 dólares após aumento das reservas nos EUA",
      "motivo": "outro país: eua",
@@ -338,11 +377,6 @@
      "titulo": "Ataque dos EUA aumenta incerteza para 2027, mercados têm reação contida",
      "motivo": "outro país: eua",
      "link": "https://www.noticiasaominuto.com/mundo/3106619/cuba-ataque-dos-eua-aumenta-incerteza-para-2027-mas-mercados-tem-reacao-contida#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Remessas entre China e Macau atingem 8,7 milhões de euros em duas semanas",
-     "motivo": "outro país: china",
-     "link": "https://www.noticiasaominuto.com/economia/3106643/remessas-entre-china-e-macau-atingem-8-7-milhoes-de-euros-em-duas-semanas#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -350,14 +384,19 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 30,
-   "aceites": 20,
-   "mais_recente": "2026-12-31T10:52+00:00",
+   "sem_categoria": 29,
+   "aceites": 21,
+   "mais_recente": "2026-12-31T11:56+00:00",
    "motivos": {
-    "outro país": 22,
-    "sem palavras de nenhuma categoria": 8
+    "sem palavras de nenhuma categoria": 8,
+    "outro país": 21
    },
    "exemplos_fora": [
+    {
+     "titulo": "Estes são os locais que não vai poder visitar em 2027",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/locais-encerrados-em-2027/atracoes-turisticas/estes-sao-os-locais-que-nao-vai-poder-visitar-em-2027/20261231/6b315cb30cf29f111c0f83d1"
+    },
     {
      "titulo": "\"Há sinais claros\" que, quer Kiev quer Moscovo, \"estão dispostos a fazer uma coisa que irá surpreender muita gente\"",
      "motivo": "outro país: moscovo",
@@ -377,17 +416,8 @@
      "titulo": "Grupo de turistas encurralado numa gruta na Sibéria após derrocada",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://cnnportugal.iol.pt/turistas-russos/turistas-retidos/grupo-de-turistas-encurralado-numa-gruta-na-siberia-apos-derrocada/20261231/6b3629b90cf2176bbb413426"
-    },
-    {
-     "titulo": "Duas mulheres encontradas inconscientes após acenderem lareira com carvão em Gaia",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/monoxido-de-carbono/intoxicacao/duas-mulheres-encontradas-inconscientes-apos-acenderem-lareira-com-carvao-em-gaia/20261231/6b3626200cf2c49bb0c8fa17"
     }
    ]
-  },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
