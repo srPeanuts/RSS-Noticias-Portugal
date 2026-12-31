@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T09:01+00:00",
+ "atualizado": "2026-12-31T10:01+00:00",
  "hoje": "2026-12-31",
  "dias": [
   "2026-12-01",
@@ -41,11 +41,11 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 5,
+  "https://www.dn.pt/feed": 11,
   "https://www.noticiasaominuto.com/rss/politica": 700,
-  "https://www.noticiasaominuto.com/rss/economia": 700,
+  "https://www.noticiasaominuto.com/rss/economia": 490,
   "https://cnnportugal.iol.pt/rss.xml": 50
  },
  "diagnostico": {
@@ -55,20 +55,20 @@
    "antigas": 0,
    "sem_categoria": 2,
    "aceites": 8,
-   "mais_recente": "2026-12-31T08:15+00:00",
+   "mais_recente": "2026-12-31T09:25+00:00",
    "motivos": {
     "secção do jornal": 2
    },
    "exemplos_fora": [
     {
+     "titulo": "Desanimação: não, não é mais provável que pessoas com olhos verdes sejam vegetarianas",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2026/12/31/video/desanimacao-nao-nao-provavel-pessoas-olhos-verdes-vegetarianas-20261230-111929"
+    },
+    {
      "titulo": "Entre o veto e a fuga para a frente, Trump tentará contornar um Congresso democrata",
      "motivo": "secção do jornal: eua",
      "link": "https://www.publico.pt/2026/12/31/mundo/noticia/veto-fuga-frente-trump-tentara-contornar-congresso-democrata-2199881"
-    },
-    {
-     "titulo": "Afinal, o que é que significa ser humano? A resposta do filósofo António Caeiro",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2026/12/31/culturaipsilon/podcast/significa-afinal-humano-2199891"
     }
    ]
   },
@@ -76,12 +76,12 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 25,
-   "aceites": 25,
-   "mais_recente": "2026-12-31T08:00+00:00",
+   "sem_categoria": 23,
+   "aceites": 27,
+   "mais_recente": "2026-12-31T09:18+00:00",
    "motivos": {
     "secção do jornal": 9,
-    "sem palavras de nenhuma categoria": 14,
+    "sem palavras de nenhuma categoria": 12,
     "endereço": 1,
     "outro país": 1
    },
@@ -116,23 +116,18 @@
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 43,
-   "sem_categoria": 2,
+   "antigas": 44,
+   "sem_categoria": 1,
    "aceites": 5,
    "mais_recente": "2026-12-30T21:01+00:00",
    "motivos": {
-    "secção do jornal": 2
+    "secção do jornal": 1
    },
    "exemplos_fora": [
     {
      "titulo": "Ataque a Cuba. EUA \"diariamente\" em contacto com Havana",
      "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/ataque-a-cuba-eua-diariamente-em-contacto-com-havana_n1788527"
-    },
-    {
-     "titulo": "\"Falha técnica\". Rússia assume entrada de míssil de cruzeiro no espaço aéreo finlandês",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/mundo/falha-tecnica-russia-assume-entrada-de-missil-de-cruzeiro-no-espaco-aereo-finlandes_n1788310"
+     "link": "https://www.rtp.pt/noticias/politica/ataque-a-cuba-eua-diariamente-em-contacto-com-havana_n1788527"
     }
    ]
   },
@@ -180,7 +175,7 @@
    "antigas": 9,
    "sem_categoria": 0,
    "aceites": 41,
-   "mais_recente": "2026-12-31T07:04+00:00"
+   "mais_recente": "2026-12-31T09:55+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -205,71 +200,74 @@
     }
    ]
   },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 18,
-   "mais_recente": "2026-12-31T00:01+00:00",
-   "motivos": {
-    "secção do jornal": 1,
-    "outro país": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Rússia e Ucrânia trocam ataques antes da segunda trégua do período natalício",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/russia-e-ucrania-trocam-ataques-antes-da-segunda-tregua-do-periodo-natalicio"
-    },
-    {
-     "titulo": "Trump notifica formalmente Congresso sobre ataque a Cuba",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-notifica-formalmente-congresso-sobre-ataque-a-cuba"
-    }
-   ]
-  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-31T09:00+00:00",
+   "sem_categoria": 7,
+   "aceites": 3,
+   "mais_recente": "2026-12-31T10:00+00:00",
    "motivos": {
-    "outro país": 3
+    "secção do jornal": 1,
+    "secção Mundo, sem ligação a Portugal": 2,
+    "outro país": 4
    },
    "exemplos_fora": [
     {
-     "titulo": "De Paris a Luanda: uma viagem às eleições mais decisivas de 2027. Análise de José Carlos Lourinho, editor-executivo do JE",
-     "motivo": "outro país: paris",
-     "link": "https://jornaleconomico.sapo.pt/noticias/de-paris-a-luanda-uma-viagem-as-eleicoes-mais-decisivas-de-2027-analise-de-jose-carlos-lourinho-editor-executivo-do-je/"
+     "titulo": "2026: Um ano em armas que enterrou as promessas de paz",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/um-ano-em-armas-que-enterrou-as-promessas-de-paz/"
     },
     {
-     "titulo": "China rejeita lei promulgada por Trump que restringe venda de veículos chineses",
-     "motivo": "outro país: trump",
-     "link": "https://jornaleconomico.sapo.pt/noticias/china-rejeita-lei-promulgada-por-trump-que-restringe-venda-de-veiculos-chineses/"
+     "titulo": "António Guterres encerra hoje década no comando das Nações Unidas",
+     "motivo": "secção Mundo, sem ligação a Portugal",
+     "link": "https://jornaleconomico.sapo.pt/noticias/antonio-guterres-encerra-hoje-decada-no-comando-das-nacoes-unidas/"
     },
     {
-     "titulo": "China prolonga por dois anos suspensão de tarifas adicionais sobre produtos canadianos",
-     "motivo": "outro país: china",
-     "link": "https://jornaleconomico.sapo.pt/noticias/china-prolonga-por-dois-anos-suspensao-de-tarifas-adicionais-sobre-produtos-canadianos/"
+     "titulo": "PIB de Cabo Verde cresceu 2,6% no terceiro trimestre",
+     "motivo": "outro país: cabo verde",
+     "link": "https://jornaleconomico.sapo.pt/noticias/pib-de-cabo-verde-cresceu-26-no-terceiro-trimestre/"
+    },
+    {
+     "titulo": "Petróleo Brent volta a valorizar com possibilidade de novos ataques dos EUA ao Irão",
+     "motivo": "outro país: eua",
+     "link": "https://jornaleconomico.sapo.pt/noticias/petroleo-brent-volta-a-valorizar-com-possibilidade-de-novos-ataques-dos-eua-ao-irao/"
+    },
+    {
+     "titulo": "2027: O alinhamento “entre a realidade e as previsões não está garantido”. Veja “A Arte da Guerra”",
+     "motivo": "secção Mundo, sem ligação a Portugal",
+     "link": "https://jornaleconomico.sapo.pt/noticias/2027-o-alinhamento-entre-a-realidade-e-as-previsoes-nao-esta-garantido-veja-a-arte-da-guerra/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 5,
-   "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 2,
-   "mais_recente": "2026-12-31T08:49+00:00",
+   "recebidas": 11,
+   "antigas": 1,
+   "sem_categoria": 6,
+   "aceites": 4,
+   "mais_recente": "2026-12-31T09:55+00:00",
    "motivos": {
-    "secção Mundo, sem ligação a Portugal": 1,
-    "outro país": 1,
-    "secção do jornal": 1
+    "secção do jornal": 3,
+    "outro país": 2,
+    "secção Mundo, sem ligação a Portugal": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Polémica marca Concerto de Ano Novo da Filarmónica de Viena após boicote ucraniano ao maestro russo Sokhiev",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/polmica-marca-concerto-de-ano-novo-da-filarmnica-de-viena-aps-boicote-ucraniano-ao-maestro-russo-sokhiev"
+    },
+    {
+     "titulo": "Xi e Putin querem reforço de relações em 2027 após ano de comércio bilateral recorde",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/xi-e-putin-querem-reforo-de-relaes-em-2027-aps-ano-de-comrcio-bilateral-recorde"
+    },
+    {
+     "titulo": "EUA pedem substituição acelerada de alguns sistemas de encriptação face à IA",
+     "motivo": "outro país: eua",
+     "link": "https://www.dn.pt/internacional/eua-pedem-substituio-acelerada-de-alguns-sistemas-de-encriptao-face-ia"
+    },
     {
      "titulo": "Anthropic revela tentativa de ataque informático após roubo de código da Google",
      "motivo": "secção Mundo, sem ligação a Portugal",
@@ -279,20 +277,15 @@
      "titulo": "Lula define os 41 ministros do quarto mandato; veja quem assume cada pasta",
      "motivo": "outro país: lula",
      "link": "https://dnbrasil.dn.pt/politica-e-poder-dn-brasil/lula-define-os-41-ministros-do-quarto-mandato-veja-quem-assume-cada-pasta"
-    },
-    {
-     "titulo": "Cuba. CIA diz que drones não tinham capacidade para atingir EUA",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/cuba-cia-diz-que-drones-no-tinham-capacidade-para-atingir-eua"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 678,
+   "antigas": 679,
    "sem_categoria": 3,
-   "aceites": 19,
+   "aceites": 18,
    "mais_recente": "2026-12-31T08:11+00:00",
    "motivos": {
     "outro país": 3
@@ -317,11 +310,11 @@
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
-   "recebidas": 700,
-   "antigas": 623,
+   "recebidas": 490,
+   "antigas": 413,
    "sem_categoria": 8,
    "aceites": 69,
-   "mais_recente": "2026-12-31T08:06+00:00",
+   "mais_recente": "2026-12-31T09:59+00:00",
    "motivos": {
     "outro país": 8
    },
@@ -357,40 +350,44 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 24,
-   "aceites": 26,
-   "mais_recente": "2026-12-31T08:53+00:00",
+   "sem_categoria": 27,
+   "aceites": 23,
+   "mais_recente": "2026-12-31T09:53+00:00",
    "motivos": {
-    "outro país": 19,
-    "sem palavras de nenhuma categoria": 5
+    "sem palavras de nenhuma categoria": 7,
+    "outro país": 20
    },
    "exemplos_fora": [
     {
-     "titulo": "Ataque com drones no Sudão mata operador de câmara da Al Jazeera",
-     "motivo": "outro país: sudao",
-     "link": "https://cnnportugal.iol.pt/al-jazeera/ataque-com-drones/ataque-com-drones-no-sudao-mata-operador-de-camara-da-al-jazeera/20261231/6b3616e40cf2bb75e800f344"
+     "titulo": "Duas mulheres encontradas inconscientes após acenderem lareira com carvão em Gaia",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/monoxido-de-carbono/intoxicacao/duas-mulheres-encontradas-inconscientes-apos-acenderem-lareira-com-carvao-em-gaia/20261231/6b3626200cf2c49bb0c8fa17"
     },
     {
-     "titulo": "EUA impõem restrições de 15 anos a carros com tecnologia chinesa",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/tecnologia-chinesa/carros-chineses/eua-impoem-restricoes-de-15-anos-a-carros-com-tecnologia-chinesa/20261231/6b3612170cf2c49bb0c8f9fe"
-    },
-    {
-     "titulo": "Autocarro de turistas cai por encosta na Turquia e faz 23 mortos",
+     "titulo": "As imagens de drone que mostram como ficou o autocarro de turistas que caiu por uma encosta na Turquia",
      "motivo": "outro país: turquia",
-     "link": "https://cnnportugal.iol.pt/acidente-na-turquia/autocarro-na-turquia/autocarro-de-turistas-cai-por-encosta-na-turquia-e-faz-23-mortos/20261231/6b360f6d0cf2c49bb0c8f9f3"
+     "link": "https://cnnportugal.iol.pt/videos/as-imagens-de-drone-que-mostram-como-ficou-o-autocarro-de-turistas-que-caiu-por-uma-encosta-na-turquia/6b3613560cf2176bbb41340b"
     },
     {
-     "titulo": "Na mais desafiante das eras, Guterres deixa a ONU com um legado \"menos visível do que muitos teriam desejado\"",
-     "motivo": "outro país: onu",
-     "link": "https://cnnportugal.iol.pt/antonio-guterres/nacoes-unidas/na-mais-desafiante-das-eras-guterres-deixa-a-onu-com-um-legado-menos-visivel-do-que-muitos-teriam-desejado/20271231/6b099880d34e08e17ee2ca84"
+     "titulo": "\"Nova relação com o Congresso\" obrigou Trump a ter \"mais cautela do ponto de vista jurídico\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/nova-relacao-com-o-congresso-obrigou-trump-a-ter-mais-cautela-do-ponto-de-vista-juridico/6b3621cc0cf26fcef58ba482"
     },
     {
-     "titulo": "Novo governo de Lula vai ter 41 ministros. Conheça os nomes que vão ocupar os ministérios mais importantes",
-     "motivo": "outro país: lula",
-     "link": "https://cnnportugal.iol.pt/governo-lula/brasil/novo-governo-de-lula-vai-ter-41-ministros-conheca-os-nomes-que-vao-ocupar-os-ministerios-mais-importantes/20261230/6b3594dd0cf2176bbb4133eb"
+     "titulo": "Prepare os agasalhos: noite de passagem de ano vai ser \"muito fria\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/prepare-os-agasalhos-noite-de-passagem-de-ano-vai-ser-muito-fria/6b361d660cf2bb75e800f350"
+    },
+    {
+     "titulo": "Novo primeiro-ministro de Israel \"continua na mesma linha de Netanyahu\": há algo que \"não está pronto a negociar\"",
+     "motivo": "outro país: israel",
+     "link": "https://cnnportugal.iol.pt/videos/novo-primeiro-ministro-de-israel-continua-na-mesma-linha-de-netanyahu-ha-algo-que-nao-esta-pronto-a-negociar/6b3616e40cf2bb75e800f345"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
