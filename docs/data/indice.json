@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T12:02+00:00",
+ "atualizado": "2026-12-31T15:01+00:00",
  "hoje": "2026-12-31",
  "dias": [
   "2026-12-01",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 22,
+  "https://www.dn.pt/feed": 23,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,28 +53,39 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-31T11:30+00:00",
+   "sem_categoria": 7,
+   "aceites": 3,
+   "mais_recente": "2026-12-31T13:50+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 1,
-    "secção do jornal": 2
+    "secção do jornal": 4,
+    "outro país": 2,
+    "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "O postal de Natal de Jorge Paiva leva-nos de camelo até ao deserto do Sara",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/31/ciencia/noticia/postal-natal-jorge-paiva-levanos-camelo-ate-deserto-sara-2199874"
+     "titulo": "TV: das estrelas Michelin às “tascas mais típicas”, Fábio Porchat quer comer Portugal",
+     "motivo": "secção do jornal: tv",
+     "link": "https://www.publico.pt/2026/12/31/fugas/noticia/tv-estrelas-michelin-tascas-tipicas-fabio-porchat-quer-comer-portugal-2199872"
     },
     {
-     "titulo": "Enter TV 20: robôs humanóides e auriculares em forma de brinco",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/31/video/enter-tv-20-robos-humanoides-auriculares-forma-brinco-20261230-095358"
+     "titulo": "Trump assina lei que proíbe carros chineses nos EUA até 2042, prorrogável por tempo indeterminado",
+     "motivo": "outro país: eua",
+     "link": "https://www.publico.pt/2026/12/31/economia/noticia/trump-assina-lei-proibe-carros-chineses-eua-ate-2042-prorrogavel-tempo-indeterminado-2199903"
     },
     {
-     "titulo": "Desanimação: não, não é mais provável que pessoas com olhos verdes sejam vegetarianas",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2026/12/31/video/desanimacao-nao-nao-provavel-pessoas-olhos-verdes-vegetarianas-20261230-111929"
+     "titulo": "Comida da sorte: um prato cheio de crenças que chega ao ápice na virada do ano",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.publico.pt/2026/12/31/publico-brasil/noticia/comida-sorte-prato-cheio-crencas-chega-apice-virada-ano-2199875"
+    },
+    {
+     "titulo": "Moscovo acusa Ucrânia de violar segundo período de cessar-fogo",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.publico.pt/2026/12/31/mundo/noticia/moscovo-acusa-ucrania-violar-segundo-periodo-cessarfogo-2199912"
+    },
+    {
+     "titulo": "Acidente de autocarro na Turquia faz 23 mortos e 25 feridos",
+     "motivo": "outro país: turquia",
+     "link": "https://www.publico.pt/2026/12/31/mundo/noticia/acidente-autocarro-turquia-faz-23-mortos-25-feridos-2199910"
     }
    ]
   },
@@ -82,40 +93,40 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 23,
-   "aceites": 27,
-   "mais_recente": "2026-12-31T11:35+00:00",
+   "sem_categoria": 27,
+   "aceites": 23,
+   "mais_recente": "2026-12-31T14:05+00:00",
    "motivos": {
-    "secção do jornal": 10,
-    "sem palavras de nenhuma categoria": 11,
-    "endereço": 1,
-    "outro país": 1
+    "secção do jornal": 13,
+    "sem palavras de nenhuma categoria": 12,
+    "outro país": 1,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Trump está a ponderar uma nova série de ataques ao Irão, preço do petróleo sobe nos mercados",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/conflito/2026-12-31-trump-esta-a-ponderar-uma-nova-serie-de-ataques-ao-irao-avanca-o-new-york-times-b249f695"
+     "titulo": "Durante 15 anos, está proibida a venda de carros chineses nos EUA: Pequim diz que “defenderá os seus interesses legítimos”",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-31-durante-15-anos-esta-proibida-a-venda-de-carros-chineses-nos-eua-pequim-diz-que-defendera-os-seus-interesses-legitimos-2bb9b7d7"
     },
     {
-     "titulo": "Palavras Cruzadas nº 1633",
-     "motivo": "secção do jornal: palavras cruzadas",
-     "link": "https://expresso.pt/jogos/palavras-cruzadas/2026-12-31-palavras-cruzadas-n-1633-957a2cab"
+     "titulo": "Previsões Inimigo Público: O que esperar de 2027?",
+     "motivo": "secção do jornal: inimigo publico",
+     "link": "https://expresso.pt/inimigo-publico/2026-12-31-previsoes-inimigo-publico-o-que-esperar-de-2027--593e3797"
     },
     {
-     "titulo": "Marta Ferreira: “Petróleo, vaselina e parafina são produtos com graus de pureza altíssimos, inertes e muito bem tolerados pela esmagadora ma",
+     "titulo": "Dito em 2026: “Quiseram assaltar-me no Bairro Alto. Mas convenci a malta de que era mais divertido pagar-lhes os copos e bebermos todos”",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/consulta-aberta/2026-12-31-petroleo-vaselina-e-parafina-sao-produtos-com-graus-de-pureza-altissimos-inertes-e-muito-bem-tolerados-pela-esmagadora-maioria-das-peles-0c0753a6"
+     "link": "https://expresso.pt/blitz/podcast/posto-emissor/2026-12-31-dito-em-2026-quiseram-assaltar-me-no-bairro-alto.-mas-convenci-a-malta-de-que-era-mais-divertido-pagar-lhes-os-copos-e-bebermos-todos-2dfa9d9f"
     },
     {
-     "titulo": "A lição da feijoada: há comidas que são melhores depois de amanhã",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/o-homem-que-comia-tudo/2026-12-31-a-licao-da-feijoada-ha-comidas-que-sao-melhores-depois-de-amanha-faeac5c9"
+     "titulo": "Já é 2027 em vários países: Austrália e Nova Zelândia celebram a chegada do novo ano com fogo de artifício",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://expresso.pt/internacional/2026-12-31-ja-e-2027-em-varios-paises-australia-e-nova-zelandia-celebram-a-chegada-do-novo-ano-com-fogo-de-artificio-2fb78eba"
     },
     {
-     "titulo": "2027: o que se espera é mais instabilidade, em Portugal e na Europa",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/podcasts/bloco-central/2026-12-31-2027-o-que-se-espera-e-mais-instabilidade-em-portugal-e-na-europa-8350984b"
+     "titulo": "Fenómeno natural raro pinta céus da Noruega com nuvens coloridas: veja as imagens",
+     "motivo": "outro país: noruega",
+     "link": "https://expresso.pt/curtas/2026-12-31-video-fenomeno-natural-raro-pinta-ceus-da-noruega-com-nuvens-coloridas-veja-as-imagens-7a2ff553"
     }
    ]
   },
@@ -133,7 +144,7 @@
     {
      "titulo": "Ataque a Cuba. EUA \"diariamente\" em contacto com Havana",
      "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/politica/ataque-a-cuba-eua-diariamente-em-contacto-com-havana_n1788527"
+     "link": "https://www.rtp.pt/noticias/mundo/ataque-a-cuba-eua-diariamente-em-contacto-com-havana_n1788527"
     }
    ]
   },
@@ -143,7 +154,7 @@
    "antigas": 0,
    "sem_categoria": 12,
    "aceites": 38,
-   "mais_recente": "2026-12-31T11:43+00:00",
+   "mais_recente": "2026-12-31T14:18+00:00",
    "motivos": {
     "outro país": 12
    },
@@ -178,10 +189,10 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 10,
+   "antigas": 9,
    "sem_categoria": 0,
-   "aceites": 40,
-   "mais_recente": "2026-12-31T11:29+00:00"
+   "aceites": 41,
+   "mais_recente": "2026-12-31T14:36+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -210,14 +221,19 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 14,
-   "mais_recente": "2026-12-31T11:58+00:00",
+   "sem_categoria": 5,
+   "aceites": 15,
+   "mais_recente": "2026-12-31T14:51+00:00",
    "motivos": {
-    "outro país": 5,
-    "secção do jornal": 1
+    "secção do jornal": 1,
+    "outro país": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Seguro agradece a Guterres e Governo lembra \"compromisso com a paz\" na liderança da ONU",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/seguro-agradece-a-guterres-e-governo-lembra-compromisso-com-a-paz-na-lideranca-da-onu"
+    },
     {
      "titulo": "Trump pondera nova vaga de ataques de larga escala no Irão. Petróleo dispara quase 6%",
      "motivo": "outro país: trump",
@@ -237,11 +253,6 @@
      "titulo": "China rejeita lei promulgada por Trump que restringe venda de veículos chineses",
      "motivo": "outro país: trump",
      "link": "https://www.jornaldenegocios.pt/economia/detalhe/china-rejeita-lei-promulgada-por-trump-que-restringe-venda-de-veiculos-chineses"
-    },
-    {
-     "titulo": "Rússia e Ucrânia trocam ataques antes da segunda trégua do período natalício",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://www.jornaldenegocios.pt/economia/europa/invasao-da-ucrania/detalhe/russia-e-ucrania-trocam-ataques-antes-da-segunda-tregua-do-periodo-natalicio"
     }
    ]
   },
@@ -249,80 +260,58 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 7,
-   "mais_recente": "2026-12-31T12:00+00:00",
-   "motivos": {
-    "outro país": 1,
-    "secção do jornal": 2
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "EUA aplicam tarifas de 15% às importações de produtos de cobre refinado já a 1 de janeiro",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/eua-aplicam-tarifas-de-15-as-importacoes-de-produtos-de-cobre-refinado-ja-a-1-de-janeiro/"
-    },
-    {
-     "titulo": "Abel: o Libertador que nunca se cansa de conquistar o Brasil",
-     "motivo": "secção do jornal: desporto",
-     "link": "https://jornaleconomico.sapo.pt/noticias/abel-o-libertador-que-nunca-se-cansa-de-conquistar-o-brasil/"
-    },
-    {
-     "titulo": "2026: Um ano em armas que enterrou as promessas de paz",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/um-ano-em-armas-que-enterrou-as-promessas-de-paz/"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 10,
+   "mais_recente": "2026-12-31T15:00+00:00"
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 22,
-   "antigas": 1,
-   "sem_categoria": 7,
-   "aceites": 14,
-   "mais_recente": "2026-12-31T11:33+00:00",
+   "recebidas": 23,
+   "antigas": 0,
+   "sem_categoria": 8,
+   "aceites": 15,
+   "mais_recente": "2026-12-31T14:57+00:00",
    "motivos": {
-    "secção do jornal": 4,
-    "outro país": 2,
-    "secção Mundo, sem ligação a Portugal": 1
+    "secção do jornal": 7,
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Avalanche pode ter soterrado pelo menos 60 pessoas na Índia",
+     "titulo": "Abel Ferreira eleito o melhor treinador das Américas",
+     "motivo": "secção do jornal: desporto",
+     "link": "https://www.dn.pt/11x11/abel-ferreira-eleito-o-melhor-treinador-das-amricas"
+    },
+    {
+     "titulo": "França. Sucessão de Macron: sobressalto republicano ou passeio de Le Pen?",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/avalanche-pode-ter-soterrado-pelo-menos-60-pessoas-na-ndia"
+     "link": "https://www.dn.pt/internacional/frana-sucesso-de-macron-sobressalto-republicano-ou-passeio-de-le-pen"
     },
     {
-     "titulo": "Polémica marca Concerto de Ano Novo da Filarmónica de Viena após boicote ucraniano ao maestro russo Sokhiev",
+     "titulo": "Último dia do ano marcado por troca de 350 prisioneiros de guerra entre Kiev e Moscovo e por segundo cessar-fogo",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/polmica-marca-concerto-de-ano-novo-da-filarmnica-de-viena-aps-boicote-ucraniano-ao-maestro-russo-sokhiev"
+     "link": "https://www.dn.pt/internacional/ltimo-dia-do-ano-marcado-por-troca-de-350-prisioneiros-de-guerra-entre-kiev-e-moscovo-e-por-segundo-cessar-fogo"
     },
     {
-     "titulo": "Xi e Putin querem reforço de relações em 2027 após ano de comércio bilateral recorde",
+     "titulo": "Felgueiras bate Estrela da Amadora e vai defrontar Sporting nos quartos de final da Taça de Portugal",
+     "motivo": "secção do jornal: desporto",
+     "link": "https://www.dn.pt/11x11/felgueiras-bate-estrela-da-amadora-e-vai-defrontar-sporting-nos-quartos-de-final-da-taa-de-portugal"
+    },
+    {
+     "titulo": "Número de mortos em avalanche na Índia pode ultrapassar os 60",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/xi-e-putin-querem-reforo-de-relaes-em-2027-aps-ano-de-comrcio-bilateral-recorde"
-    },
-    {
-     "titulo": "EUA pedem substituição acelerada de alguns sistemas de encriptação face à IA",
-     "motivo": "outro país: eua",
-     "link": "https://www.dn.pt/internacional/eua-pedem-substituio-acelerada-de-alguns-sistemas-de-encriptao-face-ia"
-    },
-    {
-     "titulo": "Anthropic revela tentativa de ataque informático após roubo de código da Google",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://www.dn.pt/internacional/anthropic-revela-tentativa-de-ataque-informtico-aps-roubo-de-cdigo-da-google"
+     "link": "https://www.dn.pt/internacional/nmero-de-mortos-em-avalanche-na-ndia-pode-ultrapassar-os-60"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 679,
-   "sem_categoria": 3,
-   "aceites": 18,
-   "mais_recente": "2026-12-31T11:36+00:00",
+   "antigas": 678,
+   "sem_categoria": 2,
+   "aceites": 20,
+   "mais_recente": "2026-12-31T14:08+00:00",
    "motivos": {
-    "outro país": 3
+    "outro país": 2
    },
    "exemplos_fora": [
     {
@@ -334,11 +323,6 @@
      "titulo": "CDS condena \"bárbaro assassinato\" de cristãos no norte de Moçambique",
      "motivo": "outro país: mocambique",
      "link": "https://www.noticiasaominuto.com/mundo/3106645/mocambiqueataque-cds-condena-barbaro-assassinato-de-cristaos-no-norte-de-mocambique#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Mariana Leitão chama \"ataque ilegal\" a bombardeamentos dos EUA em Cuba",
-     "motivo": "outro país: eua",
-     "link": "https://www.noticiasaominuto.com/mundo/3106266/mariana-leitao-chama-ataque-ilegal-a-bombardeamentos-dos-eua-em-cuba#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -346,13 +330,18 @@
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
    "antigas": 621,
-   "sem_categoria": 9,
-   "aceites": 70,
-   "mais_recente": "2026-12-31T11:40+00:00",
+   "sem_categoria": 8,
+   "aceites": 71,
+   "mais_recente": "2026-12-31T14:09+00:00",
    "motivos": {
-    "outro país": 9
+    "outro país": 8
    },
    "exemplos_fora": [
+    {
+     "titulo": "Moçambique emite mais 18,8 milhões de euros em Obrigações do Tesouro",
+     "motivo": "outro país: mocambique",
+     "link": "https://www.noticiasaominuto.com/economia/3107197/mocambique-emite-mais-18-8-milhoes-de-euros-em-obrigacoes-do-tesouro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Preço do Brent sobe 6% com receio de ataques de Washington a Teerão",
      "motivo": "outro país: washington",
@@ -372,11 +361,6 @@
      "titulo": "Produção industrial em Angola caiu 9,55% em novembro, diz INE",
      "motivo": "outro país: angola",
      "link": "https://www.noticiasaominuto.com/economia/3106721/producao-industrial-em-angola-caiu-9-55-em-novembro-diz-ine#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Ataque dos EUA aumenta incerteza para 2027, mercados têm reação contida",
-     "motivo": "outro país: eua",
-     "link": "https://www.noticiasaominuto.com/mundo/3106619/cuba-ataque-dos-eua-aumenta-incerteza-para-2027-mas-mercados-tem-reacao-contida#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -384,38 +368,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 29,
-   "aceites": 21,
-   "mais_recente": "2026-12-31T11:56+00:00",
+   "sem_categoria": 25,
+   "aceites": 25,
+   "mais_recente": "2026-12-31T13:52+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 8,
-    "outro país": 21
+    "outro país": 17,
+    "sem palavras de nenhuma categoria": 8
    },
    "exemplos_fora": [
+    {
+     "titulo": "2027 deverá ser o ano em que a guerra na Ucrânia termina. Mas está longe de ser um dado adquirido",
+     "motivo": "outro país: ucrania",
+     "link": "https://cnnportugal.iol.pt/guerra-na-ucrania/paz-na-ucrania/2027-devera-ser-o-ano-em-que-a-guerra-na-ucrania-termina-mas-esta-longe-de-ser-um-dado-adquirido/20261231/6b363cf30cf2c49bb0c8fa2f"
+    },
+    {
+     "titulo": "\"A Alemanha está a transformar-se no poder ordenador da Europa\"",
+     "motivo": "outro país: alemanha",
+     "link": "https://cnnportugal.iol.pt/videos/a-alemanha-esta-a-transformar-se-no-poder-ordenador-da-europa/6b3641090cf2176bbb413446"
+    },
+    {
+     "titulo": "Não é impressão sua. Em dezembro pode mesmo dormir pior e aquele copo de vinho é um dos motivos",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/alcool/consumo-de-alcool/nao-e-impressao-sua-em-dezembro-pode-mesmo-dormir-pior-e-aquele-copo-de-vinho-e-um-dos-motivos/20261231/6b0d5cc50cf294b9345ec3df"
+    },
+    {
+     "titulo": "O mundo ainda espera, mas a Nova Zelândia já celebra 2027. Eis as imagens dos festejos",
+     "motivo": "outro país: nova zelandia",
+     "link": "https://cnnportugal.iol.pt/videos/o-mundo-ainda-espera-mas-a-nova-zelandia-ja-celebra-2027-eis-as-imagens-dos-festejos/6b3642190cf2c49bb0c8fa40"
+    },
     {
      "titulo": "Estes são os locais que não vai poder visitar em 2027",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://cnnportugal.iol.pt/locais-encerrados-em-2027/atracoes-turisticas/estes-sao-os-locais-que-nao-vai-poder-visitar-em-2027/20261231/6b315cb30cf29f111c0f83d1"
-    },
-    {
-     "titulo": "\"Há sinais claros\" que, quer Kiev quer Moscovo, \"estão dispostos a fazer uma coisa que irá surpreender muita gente\"",
-     "motivo": "outro país: moscovo",
-     "link": "https://cnnportugal.iol.pt/videos/ha-sinais-claros-que-quer-kiev-quer-moscovo-estao-dispostos-a-fazer-uma-coisa-que-ira-surpreender-muita-gente/6b36302b0cf2176bbb413433"
-    },
-    {
-     "titulo": "Inteligência Artificial. \"Vamos ter nos próximos 12 meses um escalar tremendo dos ataques\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/inteligencia-artificial-vamos-ter-nos-proximos-12-meses-um-escalar-tremendo-dos-ataques/6b362f050cf2176bbb413430"
-    },
-    {
-     "titulo": "\"O Irão começa diariamente a ganhar músculo\"",
-     "motivo": "outro país: irao",
-     "link": "https://cnnportugal.iol.pt/videos/o-irao-comeca-diariamente-a-ganhar-musculo/6b3623580cf2bb75e800f358"
-    },
-    {
-     "titulo": "Grupo de turistas encurralado numa gruta na Sibéria após derrocada",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/turistas-russos/turistas-retidos/grupo-de-turistas-encurralado-numa-gruta-na-siberia-apos-derrocada/20261231/6b3629b90cf2176bbb413426"
     }
    ]
   }
