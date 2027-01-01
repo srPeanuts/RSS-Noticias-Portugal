@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T18:01+00:00",
+ "atualizado": "2027-01-01T22:01+00:00",
  "hoje": "2027-01-01",
  "dias": [
   "2026-12-02",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 18,
+  "https://www.dn.pt/feed": 15,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -55,37 +55,37 @@
    "antigas": 0,
    "sem_categoria": 6,
    "aceites": 4,
-   "mais_recente": "2027-01-01T16:36+00:00",
+   "mais_recente": "2027-01-01T21:30+00:00",
    "motivos": {
-    "endereço": 3,
-    "outro país": 2,
+    "secção do jornal": 1,
+    "outro país": 4,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Benfica nega ter escondido repetições de lance polémico no derby contra Sporting",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2027/01/01/desporto/noticia/benfica-nega-escondido-repeticoes-lance-polemico-derby-sporting-2199948"
+     "titulo": "“Sobre o essencial, Portugal pode e deve entender-se”, defende Seguro na mensagem de Ano Novo",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2027/01/01/video/essencial-portugal-entenderse-mensagem-ano-novo-seguro-20270101-205548"
     },
     {
-     "titulo": "Viktor Gyökeres, o brinquedo esquecido do Arsenal",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2027/01/01/desporto/noticia/viktor-gyokeres-brinquedo-esquecido-arsenal-2199885"
+     "titulo": "Supremo recusa pedido de governador da Califórnia para tirar 549 pessoas do corredor da morte",
+     "motivo": "outro país: california",
+     "link": "https://www.publico.pt/2027/01/01/mundo/noticia/supremo-recusa-pedido-governador-california-tirar-549-pessoas-corredor-morte-2199962"
     },
     {
-     "titulo": "Brasileiros trocam o calor do Verão pela neve da Europa no início de 2027",
-     "motivo": "outro país: brasileiros",
-     "link": "https://www.publico.pt/2027/01/01/publico-brasil/noticia/brasileiros-trocam-calor-verao-neve-europa-inicio-2027-2199941"
+     "titulo": "Trump tenta ressuscitar lei anti-comunista de 1954 para perseguir pessoas ligadas ao regime de Cuba",
+     "motivo": "outro país: trump",
+     "link": "https://www.publico.pt/2027/01/01/mundo/noticia/trump-tenta-ressuscitar-lei-anticomunista-1954-perseguir-pessoas-ligadas-regime-cuba-2199957"
     },
     {
-     "titulo": "Estou grávida outra vez!",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.publico.pt/2027/01/01/desporto/opiniao/gravida-2199950"
+     "titulo": "A razão de Damásio (1944-2026)",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2027/01/01/ciencia/noticia/razao-damasio-19442026-2199955"
     },
     {
-     "titulo": "Papa diz que culto ao poder não vai salvar o mundo",
-     "motivo": "outro país: papa",
-     "link": "https://www.publico.pt/2027/01/01/sociedade/noticia/papa-culto-nao-vai-salvar-mundo-2199949"
+     "titulo": "Tráfico humano do Reino Unido e rituais com crianças: mais alegações sobre Epstein surgem em novo relatório",
+     "motivo": "outro país: reino unido",
+     "link": "https://www.publico.pt/2027/01/01/mundo/noticia/trafico-humano-reino-unido-rituais-criancas-alegacoes-epstein-surgem-novo-relatorio-2199958"
     }
    ]
   },
@@ -93,15 +93,30 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 24,
-   "aceites": 26,
-   "mais_recente": "2027-01-01T16:53+00:00",
+   "sem_categoria": 25,
+   "aceites": 25,
+   "mais_recente": "2027-01-01T21:10+00:00",
    "motivos": {
-    "secção do jornal": 12,
-    "sem palavras de nenhuma categoria": 4,
-    "outro país": 8
+    "secção do jornal": 14,
+    "outro país": 8,
+    "sem palavras de nenhuma categoria": 3
    },
    "exemplos_fora": [
+    {
+     "titulo": "O regresso do Macartismo? Trump recupera lei da Guerra Fria e a esquerda norte-americana teme perseguição política",
+     "motivo": "secção do jornal: estados unidos",
+     "link": "https://expresso.pt/eua/2027-01-01-o-regresso-do-macartismo--trump-recupera-lei-da-guerra-fria-e-a-esquerda-norte-americana-teme-perseguicao-politica-8fe89d97"
+    },
+    {
+     "titulo": "Trump faz escalar conflito comercial com Canadá: os norte-americanos também poderão pagar a fatura",
+     "motivo": "outro país: trump",
+     "link": "https://expresso.pt/internacional/america-do-norte/2027-01-01-trump-faz-escalar-conflito-comercial-com-canada-os-norte-americanos-tambem-poderao-pagar-a-fatura-d4e46354"
+    },
+    {
+     "titulo": "Ataques israelitas causam 19 mortos em Gaza: é o número mais alto desde a mudança de Governo em Israel",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/2027-01-01-ataques-israelitas-causam-19-mortos-em-gaza-e-o-numero-mais-alto-desde-a-mudanca-de-governo-em-israel-740ce431"
+    },
     {
      "titulo": "Ano novo, a mesma falta de confiança: Ucrânia e Rússia acusam-se de violar a trégua e Zelensky denuncia “traição” de parceiros",
      "motivo": "secção do jornal: ucrania",
@@ -111,38 +126,23 @@
      "titulo": "Somos nós: Portugal visto do espaço na hora da chegada do ano novo (veja as imagens)",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/curtas/2027-01-01-video-somos-nos-portugal-visto-do-espaco-na-hora-da-chegada-do-ano-novo--veja-as-imagens--2baca3a6"
-    },
-    {
-     "titulo": "Papa faz apelo à proteção da vida e da liberdade religiosa em Moçambique",
-     "motivo": "outro país: mocambique",
-     "link": "https://expresso.pt/religiao/2027-01-01-papa-faz-apelo-a-protecao-da-vida-e-da-liberdade-religiosa-em-mocambique-bef92cf4"
-    },
-    {
-     "titulo": "É a primeira mulher a chefiar a ONU, mas se tudo correr bem (ou menos mal) só deve ficar dois meses no cargo: quem é Catherine Pollard?",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2027-01-01-e-a-primeira-mulher-a-chefiar-a-onu-mas-se-tudo-correr-bem--ou-menos-mal--so-deve-ficar-dois-meses-no-cargo-quem-e-catherine-pollard--4a6b6f49"
-    },
-    {
-     "titulo": "Portugal regressa ao Conselho de Segurança da ONU após uma década “turbulenta”: mandato de dois anos começa com um mês de presidência",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2027-01-01-portugal-regressa-ao-conselho-de-seguranca-da-onu-apos-uma-decada-turbulenta-mandato-de-dois-anos-comeca-com-um-mes-de-presidencia-72a2e243"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 47,
+   "antigas": 48,
    "sem_categoria": 0,
-   "aceites": 3,
+   "aceites": 2,
    "mais_recente": "2027-01-01T08:41+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 18,
+   "antigas": 22,
    "sem_categoria": 8,
-   "aceites": 24,
+   "aceites": 20,
    "mais_recente": "2027-01-01T17:56+00:00",
    "motivos": {
     "outro país": 8
@@ -178,17 +178,17 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 11,
+   "antigas": 16,
    "sem_categoria": 0,
-   "aceites": 39,
-   "mais_recente": "2027-01-01T17:51+00:00"
+   "aceites": 34,
+   "mais_recente": "2027-01-01T21:29+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 47,
+   "antigas": 48,
    "sem_categoria": 1,
-   "aceites": 2,
+   "aceites": 1,
    "mais_recente": "2027-01-01T14:29+00:00",
    "motivos": {
     "outro país": 1
@@ -205,13 +205,18 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 8,
-   "aceites": 12,
-   "mais_recente": "2027-01-01T17:30+00:00",
+   "sem_categoria": 9,
+   "aceites": 11,
+   "mais_recente": "2027-01-01T21:38+00:00",
    "motivos": {
-    "outro país": 8
+    "outro país": 9
    },
    "exemplos_fora": [
+    {
+     "titulo": "Havana reconhece fabrico de drones “defensivos” em instalações bombardeadas pelos EUA",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/havana-reconhece-fabrico-de-drones-defensivos-em-instalacoes-bombardeadas-pelos-eua"
+    },
     {
      "titulo": "Temas quentes para 2027 | Do Irão a Epstein, Trump terá de lidar com a força da onda azul no Congresso",
      "motivo": "outro país: trump",
@@ -231,11 +236,6 @@
      "titulo": "Exportações da Coreia do Sul atingem valor recorde em 2026 com impulso dos chips",
      "motivo": "outro país: coreia",
      "link": "https://www.jornaldenegocios.pt/empresas/detalhe/exportacoes-da-coreia-do-sul-atingem-valor-recorde-em-2026-com-impulso-dos-chips"
-    },
-    {
-     "titulo": "Trump não exclui novos ataques a Cuba. Havana admite dialogar",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-nao-exclui-novos-ataques-a-cuba-havana-admite-dialogar"
     }
    ]
   },
@@ -245,10 +245,10 @@
    "antigas": 0,
    "sem_categoria": 4,
    "aceites": 6,
-   "mais_recente": "2027-01-01T18:00+00:00",
+   "mais_recente": "2027-01-01T21:10+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "outro país": 2
+    "secção do jornal": 3,
+    "outro país": 1
    },
    "exemplos_fora": [
     {
@@ -258,7 +258,7 @@
     },
     {
      "titulo": "Papa pede respeito pela vida e pela liberdade religiosa em Moçambique",
-     "motivo": "outro país: mocambique",
+     "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/papa-pede-respeito-pela-vida-e-pela-liberdade-religiosa-em-mocambique/"
     },
     {
@@ -275,51 +275,50 @@
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 18,
-   "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 12,
-   "mais_recente": "2027-01-01T17:25+00:00",
+   "recebidas": 15,
+   "antigas": 4,
+   "sem_categoria": 5,
+   "aceites": 6,
+   "mais_recente": "2027-01-01T21:15+00:00",
    "motivos": {
-    "endereço": 3,
-    "secção do jornal": 2,
-    "outro país": 1
+    "secção do jornal": 4,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Paulo Fonseca atira-se à transmissão da Benfica TV. Encarnados repudiam insinuações",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/paulo-fonseca-atira-se-transmisso-da-benfica-tv-encarnados-repudiam-insinuaes"
+     "titulo": "Depressão Eric deixa 550 mil sem luz em França e traz chuva para Portugal",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/depresso-eric-deixa-550-mil-sem-luz-em-frana-e-traz-chuva-para-portugal"
     },
     {
-     "titulo": "Após uma noite a caminhar na neve, exército indiano chega a aldeia de Caxemira soterrada. Autoridades estimam mais de 65 mortos",
+     "titulo": "Ronaldo arranca 25.º ano da carreira em branco. Al Nassr perde com Al Hilal e vê rival fugir na liderança",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/ronaldo-arranca-25-ano-da-carreira-em-branco-al-nassr-perde-com-al-hilal-e-v-rival-fugir-na-liderana"
+    },
+    {
+     "titulo": "Após uma noite a caminhar na neve, exército indiano chega a aldeia de Caxemira soterrada. Autoridades estimam mais de 70 mortos",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/aps-uma-noite-a-caminhar-na-neve-exrcito-indiano-chega-a-aldeia-de-caxemira-soterrada-autoridades-estimam-mais-de-65-mortos"
     },
     {
-     "titulo": "Mais de 27 mil adeptos no primeiro treino do ano do FC Porto. Veja as imagens",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/mais-de-27-mil-adeptos-no-primeiro-treino-do-ano-do-fc-porto-veja-as-imagens"
+     "titulo": "Havana reconhece fabrico de drones “defensivos” em instalações bombardeadas pelos EUA",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/havana-reconhece-fabrico-de-drones-defensivos-em-instalaes-bombardeadas-pelos-eua"
     },
     {
-     "titulo": "Leonardo Jardim: “Um dia vou deixar o futebol e quero ser recordado como uma pessoa de trabalho”",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/leonardo-jardim-um-dia-vou-deixar-o-futebol-e-quero-ser-recordado-como-uma-pessoa-de-trabalho"
-    },
-    {
-     "titulo": "Papa alerta que culto ao poder não vai salvar o mundo",
-     "motivo": "outro país: papa",
-     "link": "https://www.dn.pt/sociedade/papa-alerta-que-culto-ao-poder-no-vai-salvar-o-mundo"
+     "titulo": "P&R. Defesa, orçamento e as eleições em França: o que está em jogo na presidência lituana da UE",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/pr-defesa-oramento-e-as-eleies-em-frana-o-que-est-em-jogo-na-presidncia-lituana-da-ue"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 683,
+   "antigas": 684,
    "sem_categoria": 1,
-   "aceites": 16,
-   "mais_recente": "2027-01-01T16:22+00:00",
+   "aceites": 15,
+   "mais_recente": "2027-01-01T20:56+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -334,14 +333,19 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 652,
+   "antigas": 659,
    "sem_categoria": 8,
-   "aceites": 40,
-   "mais_recente": "2027-01-01T17:24+00:00",
+   "aceites": 33,
+   "mais_recente": "2027-01-01T19:57+00:00",
    "motivos": {
     "outro país": 8
    },
    "exemplos_fora": [
+    {
+     "titulo": "CVsky começa a aplicar tarifa de 45€ nos voos interilhas em Cabo Verde",
+     "motivo": "outro país: cabo verde",
+     "link": "https://www.noticiasaominuto.com/economia/3107531/cvsky-aplica-tarifa-de-45-euros-nos-voos-interilhas-em-cabo-verde-a-partir-de-segunda-feira#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Combustíveis descem 1,48% em Cabo Verde, mas gás butano sobe",
      "motivo": "outro país: cabo verde",
@@ -361,11 +365,6 @@
      "titulo": "Washington aumenta tarifas sobre automóveis do Canadá de 25% para 35%",
      "motivo": "outro país: washington",
      "link": "https://www.noticiasaominuto.com/mundo/3107350/washington-aumenta-tarifas-sobre-automoveis-do-canada-de-25-para-35#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Pedidos de subsídio de desemprego nos EUA sobem para 188.000",
-     "motivo": "outro país: eua",
-     "link": "https://www.noticiasaominuto.com/economia/3107280/pedidos-de-subsidio-de-desemprego-nos-eua-sobem-para-188000#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -373,39 +372,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 27,
-   "aceites": 23,
-   "mais_recente": "2027-01-01T17:40+00:00",
+   "sem_categoria": 29,
+   "aceites": 21,
+   "mais_recente": "2027-01-01T21:47+00:00",
    "motivos": {
-    "outro país": 10,
-    "sem palavras de nenhuma categoria": 14,
-    "título": 3
+    "sem palavras de nenhuma categoria": 16,
+    "outro país": 11,
+    "título": 2
    },
    "exemplos_fora": [
     {
-     "titulo": "\"Vamos assistir a uma intensificação dos bombardeamentos\": o que esperar da guerra na Ucrânia após o fim do cessar-fogo",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/videos/vamos-assistir-a-uma-intensificacao-dos-bombardeamentos-o-que-esperar-da-guerra-na-ucrania-apos-o-fim-do-cessar-fogo/6b37d5aa0cf2c49bb0c8fbca"
-    },
-    {
-     "titulo": "Posição mais sólida no campo de batalha e ataques cada vez mais dolorosos: Ucrânia entra em 2027 mais forte no terreno, mas com um desafio d",
-     "motivo": "outro país: ucrania",
-     "link": "https://cnnportugal.iol.pt/ucrania-2027/guerra-na-ucrania/posicao-mais-solida-no-campo-de-batalha-e-ataques-cada-vez-mais-dolorosos-ucrania-entra-em-2027-mais-forte-no-terreno-mas-com-um-desafio-decisivo-pela-frente/20270101/6b37d8df0cf26fcef58ba642"
-    },
-    {
-     "titulo": "\"Um conflito entre Rússia, China e EUA seria algo incomportável\"",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/um-conflito-entre-russia-china-e-eua-seria-algo-incomportavel/6b37cf7d0cf26fcef58ba63c"
-    },
-    {
-     "titulo": "Sismo com magnitude 2,6 na escala de Richter registado perto da ilha do Faial",
+     "titulo": "Euromilhões: conheça a chave desta sexta-feira",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/sismo-faial/sismo-acores/sismo-com-magnitude-2-6-na-escala-de-richter-registado-perto-da-ilha-do-faial/20270101/6b37d11f0cf26fcef58ba63f"
+     "link": "https://cnnportugal.iol.pt/euromilhoes/chave-euromilhoes/euromilhoes-conheca-a-chave-desta-sexta-feira/20270101/6b380d3a0cf2c49bb0c8fc3f"
     },
     {
-     "titulo": "\"Cuba é uma pedra no sapato dos EUA há muito tempo\"",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/cuba-e-uma-pedra-no-sapato-dos-eua-ha-muito-tempo/6b37cb230cf26fcef58ba63b"
+     "titulo": "Congresso vai \"tentar desgastar\" Trump \"o máximo que puder\" e \"interferir na sua política\". O objetivo será \"enfraquecê-lo o mais possível\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/congresso-vai-tentar-desgastar-trump-o-maximo-que-puder-e-interferir-na-sua-politica-o-objetivo-sera-enfraquece-lo-o-mais-possivel/6b37fb790cf26fcef58ba686"
+    },
+    {
+     "titulo": "Donald Trump \"pode ficar ainda mais agressivo e imprudente nas suas ações\" nos próximos tempos",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/donald-trump-pode-ficar-ainda-mais-agressivo-e-imprudente-nas-suas-acoes-nos-proximos-tempos/6b37fbe50cf2176bbb41362a"
+    },
+    {
+     "titulo": "\"Uma guerra entre o congresso e a Casa Branca mais forte\" e um Trump \"a fazer-se de vítima\": o que esperar da política norte-americana em 20",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/uma-guerra-entre-o-congresso-e-a-casa-branca-mais-forte-e-um-trump-a-fazer-se-de-vitima-o-que-esperar-da-politica-norte-americana-em-2027/6b37f7420cf2bb75e800f53a"
+    },
+    {
+     "titulo": "Depressão Éric provoca dois feridos graves, rajadas de 177 km/h e deixa 550 mil sem luz em França",
+     "motivo": "outro país: franca",
+     "link": "https://cnnportugal.iol.pt/depressao-eric/550-mil-clientes/depressao-eric-provoca-dois-feridos-graves-rajadas-de-177-km-h-e-deixa-550-mil-sem-luz-em-franca/20270101/6b37fae50cf2bb75e800f53c"
     }
    ]
   }
