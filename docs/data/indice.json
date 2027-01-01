@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T10:01+00:00",
+ "atualizado": "2027-01-01T11:01+00:00",
  "hoje": "2027-01-01",
  "dias": [
   "2026-12-02",
@@ -55,13 +55,22 @@
    "antigas": 0,
    "sem_categoria": 5,
    "aceites": 5,
-   "mais_recente": "2027-01-01T09:30+00:00",
+   "mais_recente": "2027-01-01T10:29+00:00",
    "motivos": {
-    "outro país": 2,
-    "secção do jornal": 2,
-    "sem palavras de nenhuma categoria": 1
+    "secção do jornal": 3,
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "“Gostaria de falar com uma pessoa.” Na Califórnia, este pedido passou a ser um direito",
+     "motivo": "secção do jornal: eua",
+     "link": "https://www.publico.pt/2027/01/01/enter/noticia/gostaria-falar-pessoa-california-pedido-passou-direito-2199820"
+    },
+    {
+     "titulo": "Ucrânia acusa Rússia de matar seis civis durante cessar-fogo",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://www.publico.pt/2027/01/01/mundo/noticia/ucrania-acusa-russia-matar-seis-civis-durante-cessarfogo-2199934"
+    },
     {
      "titulo": "Pequim ameaça retaliar contra EUA por restrições a veículos ligados à China",
      "motivo": "outro país: eua",
@@ -76,16 +85,6 @@
      "titulo": "Para além do atum e da sardinha, brasileiros miram nas conservas “gourmet”",
      "motivo": "secção do jornal: gastronomia",
      "link": "https://www.publico.pt/2027/01/01/publico-brasil/noticia/alem-atum-sardinha-brasileiros-miram-conservas-gourmet-2199739"
-    },
-    {
-     "titulo": "Quem devemos ter debaixo de olho em 2027?",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2027/01/01/politica/podcast/devemos-debaixo-olho-2027-2199911"
-    },
-    {
-     "titulo": "Morreu António Damásio, um dos neurocientistas mais relevantes do mundo",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/31/ciencia/noticia/morreu-antonio-damasio-neurocientistas-relevantes-mundo-2199929"
     }
    ]
   },
@@ -93,15 +92,20 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 26,
-   "aceites": 24,
-   "mais_recente": "2027-01-01T08:34+00:00",
+   "sem_categoria": 25,
+   "aceites": 25,
+   "mais_recente": "2027-01-01T09:42+00:00",
    "motivos": {
-    "outro país": 5,
-    "sem palavras de nenhuma categoria": 9,
+    "outro país": 6,
+    "sem palavras de nenhuma categoria": 7,
     "secção do jornal": 12
    },
    "exemplos_fora": [
+    {
+     "titulo": "UE fecha hoje a porta ao gás natural liquefeito russo para limitar as receitas de Moscovo e reduzir a dependência energética",
+     "motivo": "outro país: russo",
+     "link": "https://expresso.pt/uniao-europeia/2027-01-01-ue-inicia-proibicao-de-importacoes-de-gas-natural-liquefeito-da-russia-2a811bf0"
+    },
     {
      "titulo": "Mais de 20 feridos em França após explosão durante festejos de Ano Novo",
      "motivo": "outro país: franca",
@@ -121,28 +125,23 @@
      "titulo": "2027: O ano em que Passos Coelho apresenta o programa de governo e Trump vai continuar a abanar o planeta Terra",
      "motivo": "outro país: trump",
      "link": "https://expresso.pt/podcasts/expresso-da-manha/2027-01-01-2027-o-ano-em-que-passos-coelho-apresenta-o-programa-de-governo-e-trump-vai-continuar-a-abanar-o-planeta-terra-33d16875"
-    },
-    {
-     "titulo": "Casa de Mateus revisitada: lembrar o emblemático solar barroco e as personagens que o habitaram",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/revista/culturas/2026-12-31-casa-de-mateus-revisitada-lembrar-o-emblematico-solar-barroco-e-as-personagens-que-o-habitaram-9343a080"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 46,
+   "antigas": 47,
    "sem_categoria": 0,
-   "aceites": 4,
+   "aceites": 3,
    "mais_recente": "2027-01-01T08:41+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 12,
+   "antigas": 14,
    "sem_categoria": 8,
-   "aceites": 30,
+   "aceites": 28,
    "mais_recente": "2027-01-01T09:19+00:00",
    "motivos": {
     "outro país": 8
@@ -181,7 +180,7 @@
    "antigas": 9,
    "sem_categoria": 0,
    "aceites": 41,
-   "mais_recente": "2027-01-01T09:16+00:00"
+   "mais_recente": "2027-01-01T10:42+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -205,9 +204,19 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 10,
-   "mais_recente": "2027-01-01T10:00+00:00"
+   "sem_categoria": 1,
+   "aceites": 9,
+   "mais_recente": "2027-01-01T10:49+00:00",
+   "motivos": {
+    "outro país": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "As “novas forças produtivas” da China e o desafio europeu em 2027",
+     "motivo": "outro país: china",
+     "link": "https://jornaleconomico.sapo.pt/noticias/as-novas-forcas-produtivas-da-china-e-o-desafio-europeu-em-2027/"
+    }
+   ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
@@ -253,12 +262,12 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 634,
-   "sem_categoria": 9,
-   "aceites": 57,
-   "mais_recente": "2027-01-01T09:31+00:00",
+   "antigas": 635,
+   "sem_categoria": 10,
+   "aceites": 55,
+   "mais_recente": "2027-01-01T10:09+00:00",
    "motivos": {
-    "outro país": 9
+    "outro país": 10
    },
    "exemplos_fora": [
     {
@@ -277,14 +286,14 @@
      "link": "https://www.noticiasaominuto.com/economia/3107390/casinos-em-macau-fecham-2026-com-sete-meses-consecutivos-de-quebras-nas-receitas#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     },
     {
+     "titulo": "Washington aumenta tarifas sobre automóveis do Canadá de 25% para 35%",
+     "motivo": "outro país: washington",
+     "link": "https://www.noticiasaominuto.com/mundo/3107350/washington-aumenta-tarifas-sobre-automoveis-do-canada-de-25-para-35#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
      "titulo": "Pedidos de subsídio de desemprego nos EUA sobem para 188.000",
      "motivo": "outro país: eua",
      "link": "https://www.noticiasaominuto.com/economia/3107280/pedidos-de-subsidio-de-desemprego-nos-eua-sobem-para-188000#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Moçambique emite mais 18,8 milhões de euros em Obrigações do Tesouro",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/economia/3107197/mocambique-emite-mais-18-8-milhoes-de-euros-em-obrigacoes-do-tesouro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -292,15 +301,30 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 28,
-   "aceites": 22,
-   "mais_recente": "2027-01-01T09:58+00:00",
+   "sem_categoria": 29,
+   "aceites": 21,
+   "mais_recente": "2027-01-01T10:49+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 12,
-    "outro país": 15,
-    "título": 1
+    "sem palavras de nenhuma categoria": 13,
+    "outro país": 14,
+    "título": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Morreram 21 pessoas nas estradas portuguesas durante a quadra festiva",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/acidentes-rodoviarios/mortes-nas-estradas/21-pessoas-morreram-nas-estradas-portuguesas-durante-a-quadra-festiva/20270101/6b3784b00cf2bb75e800f4d1"
+    },
+    {
+     "titulo": "Grécia proíbe menores de 15 anos de terem contas nas redes sociais. É o primeiro país da UE a fazê-lo",
+     "motivo": "outro país: grecia",
+     "link": "https://cnnportugal.iol.pt/grecia/proibicao-redes-sociais/grecia-proibe-menores-de-15-anos-de-terem-contas-nas-redes-sociais-e-o-primeiro-pais-da-ue-a-faze-lo/20270101/6b377d7b0cf2c49bb0c8fb8c"
+    },
+    {
+     "titulo": "Perspetivas para 2027. Fórmula 1 regressa e Rali Dakar parte de Portugal",
+     "motivo": "título: formula 1",
+     "link": "https://cnnportugal.iol.pt/desporto-em-portugal/formula-1-portugal/perspetivas-para-2027-formula-1-regressa-e-rali-dakar-parte-de-portugal/20270101/6b2bb48f0cf2c0fc744baca5"
+    },
     {
      "titulo": "Milhões de pessoas recebem 2027 em Copacabana",
      "motivo": "sem palavras de nenhuma categoria",
@@ -310,21 +334,6 @@
      "titulo": "China quer garantir que a Inteligência Artificial nunca escapa ao controlo humano nem manipula pessoas",
      "motivo": "outro país: china",
      "link": "https://cnnportugal.iol.pt/inteligencia-artificial/china/china-quer-garantir-que-a-inteligencia-artificial-nunca-escapa-ao-controlo-humano-nem-manipula-pessoas/20270101/6b376b650cf2176bbb4135a2"
-    },
-    {
-     "titulo": "Morreu Louie Pérez, fundador dos Los Lobos e músico por detrás do sucesso mundial \"La Bamba\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/louie-perez/los-lobos/morreu-louie-perez-fundador-dos-los-lobos-e-musico-por-detras-do-sucesso-mundial-la-bamba/20270101/6b3769d00cf2c49bb0c8fb85"
-    },
-    {
-     "titulo": "Pequim ameaça retaliar contra EUA por restrições a veículos ligados à China",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/china/estados-unidos/pequim-ameaca-retaliar-contra-eua-por-restricoes-a-veiculos-ligados-a-china/20270101/6b3767af0cf2c49bb0c8fb83"
-    },
-    {
-     "titulo": "Explosão durante festejos de Ano Novo em França faz mais de 20 feridos",
-     "motivo": "outro país: franca",
-     "link": "https://cnnportugal.iol.pt/explosao-em-montataire/explosao-em-franca/explosao-durante-festejos-de-ano-novo-em-franca-faz-mais-de-20-feridos/20270101/6b3763110cf2176bbb41359f"
     }
    ]
   },

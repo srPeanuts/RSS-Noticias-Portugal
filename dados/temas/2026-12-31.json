@@ -80,7 +80,7 @@
    "bpi",
    "acesso",
    "empresas",
-   "autorizado"
+   "nao autorizado"
   ],
   "fontes": [
    "CNN Portugal",
@@ -206,8 +206,8 @@
   "palavras": [
    "2030",
    "ministerio",
-   "superadas metas",
-   "economia superadas"
+   "metas",
+   "superadas"
   ],
   "fontes": [
    "Diário de Notícias",
@@ -312,65 +312,12 @@
   ]
  },
  {
-  "titulo": "Greves nos transportes públicos condicionam ou suspendem esta quinta-feira comboios e metros",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "comboios metros",
-   "greves",
-   "transportes",
-   "suspendem"
-  ],
-  "fontes": [
-   "CNN Portugal",
-   "Diário de Notícias",
-   "Jornal Económico",
-   "Notícias ao Minuto",
-   "RTP"
-  ],
-  "n_fontes": 5,
-  "n_artigos": 5,
-  "pontuacao": 20,
-  "artigos": [
-   {
-    "titulo": "Greves nos transportes públicos condicionam ou suspendem esta quinta-feira comboios e metros",
-    "link": "https://www.dn.pt/sociedade/greves-nos-transportes-pblicos-condicionam-ou-suspendem-esta-quinta-feira-comboios-e-metros",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-31T08:20:56+00:00"
-   },
-   {
-    "titulo": "Vai andar de transportes públicos hoje? Atenção: há greves a condicionar comboios e metros",
-    "link": "https://cnnportugal.iol.pt/greve-nos-transportes/greve-na-cp/vai-andar-de-transportes-publicos-hoje-atencao-ha-greves-a-condicionar-comboios-e-metros/20261231/6b360cbd0cf2c49bb0c8f9f0",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-31T08:05:13+00:00"
-   },
-   {
-    "titulo": "Greves nos transportes públicos condicionam ou suspendem hoje comboios e metros",
-    "link": "https://jornaleconomico.sapo.pt/noticias/greves-nos-transportes-publicos-condicionam-ou-suspendem-hoje-comboios-e-metros/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-31T08:04:54+00:00"
-   },
-   {
-    "titulo": "Greves nos transportes públicos condicionam ou suspendem comboios e metros",
-    "link": "https://www.rtp.pt/noticias/economia/greves-nos-transportes-publicos-condicionam-ou-suspendem-comboios-e-metros_n1788703",
-    "fonte": "RTP",
-    "data": "2026-12-31T06:58:16+00:00"
-   },
-   {
-    "titulo": "Greves nos transportes condicionam ou suspendem hoje comboios e metros",
-    "link": "https://www.noticiasaominuto.com/economia/3107042/greves-nos-transportes-publicos-condicionam-ou-suspendem-hoje-comboios-e-metros#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
-    "fonte": "Notícias ao Minuto",
-    "data": "2026-12-31T06:12:29+00:00"
-   }
-  ]
- },
- {
   "titulo": "Euribor avança a três meses para novo máximo desde 2024",
   "resumo": "",
   "categoria": "economia",
   "palavras": [
    "2024",
-   "tres meses",
+   "meses",
    "euribor",
    "maximo desde"
   ],
@@ -417,6 +364,59 @@
    }
   ],
   "rubrica": true
+ },
+ {
+  "titulo": "Greves nos transportes públicos condicionam ou suspendem esta quinta-feira comboios e metros",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "greves",
+   "comboios metros",
+   "transportes",
+   "suspendem"
+  ],
+  "fontes": [
+   "CNN Portugal",
+   "Diário de Notícias",
+   "Jornal Económico",
+   "Notícias ao Minuto",
+   "RTP"
+  ],
+  "n_fontes": 5,
+  "n_artigos": 5,
+  "pontuacao": 20,
+  "artigos": [
+   {
+    "titulo": "Greves nos transportes públicos condicionam ou suspendem esta quinta-feira comboios e metros",
+    "link": "https://www.dn.pt/sociedade/greves-nos-transportes-pblicos-condicionam-ou-suspendem-esta-quinta-feira-comboios-e-metros",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-31T08:20:56+00:00"
+   },
+   {
+    "titulo": "Vai andar de transportes públicos hoje? Atenção: há greves a condicionar comboios e metros",
+    "link": "https://cnnportugal.iol.pt/greve-nos-transportes/greve-na-cp/vai-andar-de-transportes-publicos-hoje-atencao-ha-greves-a-condicionar-comboios-e-metros/20261231/6b360cbd0cf2c49bb0c8f9f0",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-31T08:05:13+00:00"
+   },
+   {
+    "titulo": "Greves nos transportes públicos condicionam ou suspendem hoje comboios e metros",
+    "link": "https://jornaleconomico.sapo.pt/noticias/greves-nos-transportes-publicos-condicionam-ou-suspendem-hoje-comboios-e-metros/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-31T08:04:54+00:00"
+   },
+   {
+    "titulo": "Greves nos transportes públicos condicionam ou suspendem comboios e metros",
+    "link": "https://www.rtp.pt/noticias/economia/greves-nos-transportes-publicos-condicionam-ou-suspendem-comboios-e-metros_n1788703",
+    "fonte": "RTP",
+    "data": "2026-12-31T06:58:16+00:00"
+   },
+   {
+    "titulo": "Greves nos transportes condicionam ou suspendem hoje comboios e metros",
+    "link": "https://www.noticiasaominuto.com/economia/3107042/greves-nos-transportes-publicos-condicionam-ou-suspendem-hoje-comboios-e-metros#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-31T06:12:29+00:00"
+   }
+  ]
  },
  {
   "titulo": "Morreu o médico e neurocientista António Damásio",
@@ -481,10 +481,10 @@
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "resolucao",
-   "fundo",
+   "fundo resolucao",
    "milhoes",
-   "divida"
+   "divida",
+   "reembolso"
   ],
   "fontes": [
    "Expresso",
@@ -527,10 +527,10 @@
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "prejuizos milhoes",
+   "prejuizos",
    "revendedores",
    "milhoes euros",
-   "combustiveis alertam"
+   "euros subida"
   ],
   "fontes": [
    "CNN Portugal",
@@ -573,10 +573,10 @@
   "resumo": "",
   "categoria": "politica",
   "palavras": [
-   "isp unico",
+   "unico",
    "chega exige",
    "aumentar isp",
-   "explique"
+   "governo explique"
   ],
   "fontes": [
    "CNN Portugal",
@@ -619,10 +619,10 @@
   "resumo": "",
   "categoria": "politica",
   "palavras": [
-   "unidas",
-   "nacoes",
+   "nacoes unidas",
    "guterres",
-   "mandatos"
+   "ps mandatos",
+   "unidas motivo"
   ],
   "fontes": [
    "CNN Portugal",
@@ -722,9 +722,9 @@
   "categoria": "economia",
   "palavras": [
    "irs",
-   "salarios",
-   "pensoes",
-   "muda"
+   "salarios pensoes",
+   "muda",
+   "2027 salarios"
   ],
   "fontes": [
    "Diário de Notícias",
@@ -763,7 +763,7 @@
    "greve cp",
    "comboios",
    "cancelado",
-   "metade"
+   "metade longo"
   ],
   "fontes": [
    "CNN Portugal",
@@ -795,90 +795,12 @@
   ]
  },
  {
-  "titulo": "LVMH e herdeiro da Hermès põem fim a litígio de 14 mil milhões de euros",
-  "resumo": "",
-  "categoria": "economia",
-  "palavras": [
-   "lvmh",
-   "hermes",
-   "fim litigio",
-   "14"
-  ],
-  "fontes": [
-   "Jornal Económico",
-   "Jornal de Negócios",
-   "Notícias ao Minuto"
-  ],
-  "n_fontes": 3,
-  "n_artigos": 3,
-  "pontuacao": 12,
-  "artigos": [
-   {
-    "titulo": "LVMH e herdeiro da Hermès põem fim a litígio de 14 mil milhões de euros",
-    "link": "https://www.jornaldenegocios.pt/empresas/detalhe/lvmh-e-herdeiro-da-hermes-poem-fim-a-litigio-de-14-mil-milhoes-de-euros",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-31T09:49:16+00:00"
-   },
-   {
-    "titulo": "LVMH e herdeiro da Hermès põem fim a litígio de 14 mil milhões de euros",
-    "link": "https://jornaleconomico.sapo.pt/noticias/lvmh-e-herdeiro-da-hermes-poem-fim-a-litigio-de-14-mil-milhoes-de-euros/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-31T08:29:00+00:00"
-   },
-   {
-    "titulo": "LVMH e herdeiro da Hermès põem fim a litígio de 14 mil milhões de euros",
-    "link": "https://www.noticiasaominuto.com/economia/3107048/lvmh-e-herdeiro-da-hermes-poem-fim-a-litigio-de-14-mil-milhoes-de-euros#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
-    "fonte": "Notícias ao Minuto",
-    "data": "2026-12-31T06:32:19+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Sindicato alerta para “grave situação” de falta de anestesiologistas nas urgências em São José",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "grave situacao",
-   "sindicato",
-   "urgencias",
-   "anestesiologistas"
-  ],
-  "fontes": [
-   "CNN Portugal",
-   "Diário de Notícias",
-   "RTP"
-  ],
-  "n_fontes": 3,
-  "n_artigos": 3,
-  "pontuacao": 12,
-  "artigos": [
-   {
-    "titulo": "Sindicato alerta para \"grave situação\" de falta de anestesiologistas nas urgências em São José",
-    "link": "https://www.rtp.pt/noticias/pais/sindicato-alerta-para-grave-situacao-de-falta-de-anestesiologistas-nas-urgencias-em-sao-jose_n1788799",
-    "fonte": "RTP",
-    "data": "2026-12-31T19:42:27+00:00"
-   },
-   {
-    "titulo": "Sindicato alerta para “grave situação” de falta de anestesiologistas nas urgências em São José",
-    "link": "https://www.dn.pt/sociedade/sindicato-alerta-para-grave-situao-de-falta-de-anestesiologistas-nas-urgncias-em-so-jos",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-31T16:39:05+00:00"
-   },
-   {
-    "titulo": "53 anestesiologistas saíram desde 2022 e há noites sem especialistas nas urgências: sindicato alerta para \"grave situação\" em três hospitais de Lisboa",
-    "link": "https://cnnportugal.iol.pt/anestesiologistas/uls-de-sao-jose/53-anestesiologistas-sairam-desde-2022-e-ha-noites-sem-especialistas-nas-urgencias-sindicato-alerta-para-grave-situacao-em-tres-hospitais-de-lisboa/20261231/6b367fa50cf2bb75e800f41c",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-31T16:15:33+00:00"
-   }
-  ]
- },
- {
   "titulo": "Bons sinais? PCP e BE apontam \"derrota do pacote laboral\" e movimento",
   "resumo": "",
   "categoria": "politica",
   "palavras": [
-   "pcp",
    "be",
+   "pcp",
    "bons",
    "apontam"
   ],
@@ -912,13 +834,52 @@
   ]
  },
  {
+  "titulo": "Sindicato alerta para “grave situação” de falta de anestesiologistas nas urgências em São José",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "grave",
+   "situacao",
+   "urgencias",
+   "sindicato"
+  ],
+  "fontes": [
+   "CNN Portugal",
+   "Diário de Notícias",
+   "RTP"
+  ],
+  "n_fontes": 3,
+  "n_artigos": 3,
+  "pontuacao": 12,
+  "artigos": [
+   {
+    "titulo": "Sindicato alerta para \"grave situação\" de falta de anestesiologistas nas urgências em São José",
+    "link": "https://www.rtp.pt/noticias/pais/sindicato-alerta-para-grave-situacao-de-falta-de-anestesiologistas-nas-urgencias-em-sao-jose_n1788799",
+    "fonte": "RTP",
+    "data": "2026-12-31T19:42:27+00:00"
+   },
+   {
+    "titulo": "Sindicato alerta para “grave situação” de falta de anestesiologistas nas urgências em São José",
+    "link": "https://www.dn.pt/sociedade/sindicato-alerta-para-grave-situao-de-falta-de-anestesiologistas-nas-urgncias-em-so-jos",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-31T16:39:05+00:00"
+   },
+   {
+    "titulo": "53 anestesiologistas saíram desde 2022 e há noites sem especialistas nas urgências: sindicato alerta para \"grave situação\" em três hospitais de Lisboa",
+    "link": "https://cnnportugal.iol.pt/anestesiologistas/uls-de-sao-jose/53-anestesiologistas-sairam-desde-2022-e-ha-noites-sem-especialistas-nas-urgencias-sindicato-alerta-para-grave-situacao-em-tres-hospitais-de-lisboa/20261231/6b367fa50cf2bb75e800f41c",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-31T16:15:33+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "João Pinhão sucede a Joaquim Cadete na presidência da Parpública",
   "resumo": "Gestor era vice-presidente da holding que gere as participações do Estado, com o pelouro financeiro. Passou pela banca e por várias empresas públicas e sucede a Joaquim Cadete, cujo mandato termina no final do ano.",
   "categoria": "economia",
   "palavras": [
-   "joaquim cadete",
    "sucede joaquim",
-   "pinhao",
+   "cadete",
+   "parpublica",
    "joao"
   ],
   "fontes": [
@@ -951,14 +912,53 @@
   ]
  },
  {
+  "titulo": "LVMH e herdeiro da Hermès põem fim a litígio de 14 mil milhões de euros",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "lvmh",
+   "hermes",
+   "litigio 14",
+   "14 mil"
+  ],
+  "fontes": [
+   "Jornal Económico",
+   "Jornal de Negócios",
+   "Notícias ao Minuto"
+  ],
+  "n_fontes": 3,
+  "n_artigos": 3,
+  "pontuacao": 12,
+  "artigos": [
+   {
+    "titulo": "LVMH e herdeiro da Hermès põem fim a litígio de 14 mil milhões de euros",
+    "link": "https://www.jornaldenegocios.pt/empresas/detalhe/lvmh-e-herdeiro-da-hermes-poem-fim-a-litigio-de-14-mil-milhoes-de-euros",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-31T09:49:16+00:00"
+   },
+   {
+    "titulo": "LVMH e herdeiro da Hermès põem fim a litígio de 14 mil milhões de euros",
+    "link": "https://jornaleconomico.sapo.pt/noticias/lvmh-e-herdeiro-da-hermes-poem-fim-a-litigio-de-14-mil-milhoes-de-euros/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-31T08:29:00+00:00"
+   },
+   {
+    "titulo": "LVMH e herdeiro da Hermès põem fim a litígio de 14 mil milhões de euros",
+    "link": "https://www.noticiasaominuto.com/economia/3107048/lvmh-e-herdeiro-da-hermes-poem-fim-a-litigio-de-14-mil-milhoes-de-euros#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-31T06:32:19+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "Wall Street terminou a última sessão do ano em baixa. Brent dispara 7%",
   "resumo": "Wall Street terminou a última sessão do ano em baixa, com os principais índices a registar a quarta queda consecutiva, e encerrou 2026 com os ganhos anuais mais modestos desde 2022. O S&P 500 subiu 6,1% no ano, depois de ter atingido um máximo histórico em outubro, mas a guerra no Irão, as subidas de […]",
   "categoria": "economia",
   "palavras": [
-   "street",
-   "wall",
+   "wall street",
+   "baixa",
    "sessao",
-   "baixa"
+   "ultima"
   ],
   "fontes": [
    "Jornal Económico",
@@ -997,7 +997,7 @@
    "gucci",
    "vacas",
    "clientes",
-   "chamar loucos"
+   "cai bolsa"
   ],
   "fontes": [
    "Notícias ao Minuto",
@@ -1022,46 +1022,14 @@
   ]
  },
  {
-  "titulo": "Executivo quis \"garantir que o desconto de ISP poderá continuar em 2027\"",
+  "titulo": "Wall Street com saldo positivo num ano marcado pela guerra e pela IA",
   "resumo": "",
-  "categoria": "governo",
-  "palavras": [
-   "desconto",
-   "garantir",
-   "executivo",
-   "podera continuar"
-  ],
-  "fontes": [
-   "Jornal de Negócios",
-   "Notícias ao Minuto"
-  ],
-  "n_fontes": 2,
-  "n_artigos": 2,
-  "pontuacao": 8,
-  "artigos": [
-   {
-    "titulo": "Subida do ISP por um dia serve para garantir \"flexibilidade\" no desconto em 2027, diz Governo",
-    "link": "https://www.jornaldenegocios.pt/economia/impostos/detalhe/subida-do-isp-por-um-dia-serve-para-garantir-flexibilidade-no-desconto-em-2027-diz-governo",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-31T17:32:01+00:00"
-   },
-   {
-    "titulo": "Executivo quis \"garantir que o desconto de ISP poderá continuar em 2027\"",
-    "link": "https://www.noticiasaominuto.com/politica/3107230/psd-acusa-ps-de-alarmismo-e-diz-ser-falso-que-impostos-sobre-combustiveis-vao-aumentar#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
-    "fonte": "Notícias ao Minuto",
-    "data": "2026-12-31T14:08:27+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Wall Street tem ano mais fraco desde 2022. Nunca o S&P tinha fechado quatro últimos meses a cair",
-  "resumo": "O S&P 500 subiu 6,1% em 2026 depois de ter atingido um máximo histórico em outubro, mas a guerra no Irão, os juros da Fed e as dúvidas sobre a IA travaram as bolsas dos EUA. Os principais índices até fecharam no verde, mas com subidas abaixo dos pares europeus.",
   "categoria": "economia",
   "palavras": [
-   "street",
-   "wall",
+   "wall street",
    "guerra",
-   "ia"
+   "ia",
+   "saldo positivo"
   ],
   "fontes": [
    "Jornal de Negócios",
@@ -1093,8 +1061,8 @@
   "palavras": [
    "recessao",
    "economia",
-   "2027 perspetivas",
-   "entrara"
+   "entrara 2027",
+   "2027 perspetivas"
   ],
   "fontes": [
    "Notícias ao Minuto",
@@ -1119,17 +1087,17 @@
   ]
  },
  {
-  "titulo": "PSI fecha 2026 em terreno positivo",
-  "resumo": "As principais praças europeias despediram-se de 2026 em terreno misto, com o índice nacional e o alemão a registarem ligeiros ganhos.",
-  "categoria": "economia",
+  "titulo": "Executivo quis \"garantir que o desconto de ISP poderá continuar em 2027\"",
+  "resumo": "",
+  "categoria": "governo",
   "palavras": [
-   "psi fecha",
-   "2026 terreno",
-   "valorizacao",
-   "alta ligeira"
+   "desconto",
+   "garantir",
+   "executivo",
+   "isp podera"
   ],
   "fontes": [
-   "Jornal Económico",
+   "Jornal de Negócios",
    "Notícias ao Minuto"
   ],
   "n_fontes": 2,
@@ -1137,55 +1105,22 @@
   "pontuacao": 8,
   "artigos": [
    {
-    "titulo": "PSI fecha em alta ligeira com valorização anual de 19%",
-    "link": "https://www.noticiasaominuto.com/economia/3107234/psi-fecha-em-alta-ligeira-com-valorizacao-anual-de-19#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "titulo": "Subida do ISP por um dia serve para garantir \"flexibilidade\" no desconto em 2027, diz Governo",
+    "link": "https://www.jornaldenegocios.pt/economia/impostos/detalhe/subida-do-isp-por-um-dia-serve-para-garantir-flexibilidade-no-desconto-em-2027-diz-governo",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-31T17:32:01+00:00"
+   },
+   {
+    "titulo": "Executivo quis \"garantir que o desconto de ISP poderá continuar em 2027\"",
+    "link": "https://www.noticiasaominuto.com/politica/3107230/psd-acusa-ps-de-alarmismo-e-diz-ser-falso-que-impostos-sobre-combustiveis-vao-aumentar#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
     "fonte": "Notícias ao Minuto",
-    "data": "2026-12-31T14:09:38+00:00"
-   },
-   {
-    "titulo": "PSI fecha 2026 em terreno positivo",
-    "link": "https://jornaleconomico.sapo.pt/noticias/psi-fecha-2026-em-terreno-positivo/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-31T13:49:11+00:00"
-   }
-  ],
-  "rubrica": true
- },
- {
-  "titulo": "Governo agrava ISP no último dia de 2026 para ganhar flexibilidade para 2027",
-  "resumo": "O gasóleo e a gasolina não deverão aumentar esta sexta-feira, dia 1 de janeiro. O Governo decidiu baixar o Imposto sobre os Produtos Petrolíferos, apesar do agravamento da taxa de carbono já no primeiro dia de 2027.",
-  "categoria": "governo",
-  "palavras": [
-   "agrava",
-   "ganhar",
-   "isp",
-   "governo"
-  ],
-  "fontes": [
-   "Público",
-   "RTP"
-  ],
-  "n_fontes": 2,
-  "n_artigos": 2,
-  "pontuacao": 8,
-  "artigos": [
-   {
-    "titulo": "Governo agrava ISP por um dia para ganhar margem em 2027. PS acusa-o de “deslealdade”",
-    "link": "https://www.publico.pt/2026/12/31/politica/noticia/governo-agrava-isp-dia-ganhar-margem-2027-ps-acusao-deslealdade-2199914",
-    "fonte": "Público",
-    "data": "2026-12-31T13:50:03+00:00"
-   },
-   {
-    "titulo": "Governo agrava ISP no último dia de 2026 para ganhar flexibilidade para 2027",
-    "link": "https://www.rtp.pt/noticias/economia/governo-agrava-isp-no-ultimo-dia-de-2026-para-ganhar-flexibilidade-para-2027_n1788716",
-    "fonte": "RTP",
-    "data": "2026-12-31T07:34:48+00:00"
+    "data": "2026-12-31T14:08:27+00:00"
    }
   ]
  },
  {
-  "titulo": "Bolsas europeias mistas na última sessão de 2026",
-  "resumo": "",
+  "titulo": "Bolsas mistas numa sessão mais curta. Lisboa acima da linha de água",
+  "resumo": "A última sessão do ano, que vai terminar mais cedo, está a ser marcada pelo disparo no preço do petróleo.",
   "categoria": "economia",
   "palavras": [
    "mistas",
@@ -1217,17 +1152,49 @@
   "rubrica": true
  },
  {
-  "titulo": "Madeira prolonga apoios aos combustíveis até março de 2027",
+  "titulo": "PSI fecha em alta ligeira com valorização anual de 19%",
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "marco 2027",
-   "apoios",
-   "madeira",
-   "combustiveis marco"
+   "fecha",
+   "psi",
+   "2026 terreno",
+   "alta ligeira"
   ],
   "fontes": [
-   "Notícias ao Minuto",
+   "Jornal Económico",
+   "Notícias ao Minuto"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "PSI fecha em alta ligeira com valorização anual de 19%",
+    "link": "https://www.noticiasaominuto.com/economia/3107234/psi-fecha-em-alta-ligeira-com-valorizacao-anual-de-19#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-31T14:09:38+00:00"
+   },
+   {
+    "titulo": "PSI fecha 2026 em terreno positivo",
+    "link": "https://jornaleconomico.sapo.pt/noticias/psi-fecha-2026-em-terreno-positivo/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-31T13:49:11+00:00"
+   }
+  ],
+  "rubrica": true
+ },
+ {
+  "titulo": "Governo agrava ISP no último dia de 2026 para ganhar flexibilidade para 2027",
+  "resumo": "O gasóleo e a gasolina não deverão aumentar esta sexta-feira, dia 1 de janeiro. O Governo decidiu baixar o Imposto sobre os Produtos Petrolíferos, apesar do agravamento da taxa de carbono já no primeiro dia de 2027.",
+  "categoria": "governo",
+  "palavras": [
+   "governo agrava",
+   "agrava isp",
+   "ganhar"
+  ],
+  "fontes": [
+   "Público",
    "RTP"
   ],
   "n_fontes": 2,
@@ -1235,31 +1202,63 @@
   "pontuacao": 8,
   "artigos": [
    {
-    "titulo": "Madeira prolonga apoios para compensar aumento dos combustíveis até março de 2027",
-    "link": "https://www.rtp.pt/noticias/economia/madeira-prolonga-apoios-para-compensar-aumento-dos-combustiveis-ate-marco-de-2027_n1788756",
-    "fonte": "RTP",
-    "data": "2026-12-31T15:47:27+00:00"
+    "titulo": "Governo agrava ISP por um dia para ganhar margem em 2027. PS acusa-o de “deslealdade”",
+    "link": "https://www.publico.pt/2026/12/31/politica/noticia/governo-agrava-isp-dia-ganhar-margem-2027-ps-acusao-deslealdade-2199914",
+    "fonte": "Público",
+    "data": "2026-12-31T13:50:03+00:00"
    },
    {
-    "titulo": "Madeira prolonga apoios aos combustíveis até março de 2027",
-    "link": "https://www.noticiasaominuto.com/economia/3107177/madeira-prolonga-apoios-aos-combustiveis-ate-marco-de-2027#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
-    "fonte": "Notícias ao Minuto",
-    "data": "2026-12-31T12:07:35+00:00"
+    "titulo": "Governo agrava ISP no último dia de 2026 para ganhar flexibilidade para 2027",
+    "link": "https://www.rtp.pt/noticias/economia/governo-agrava-isp-no-ultimo-dia-de-2026-para-ganhar-flexibilidade-para-2027_n1788716",
+    "fonte": "RTP",
+    "data": "2026-12-31T07:34:48+00:00"
    }
   ]
  },
  {
-  "titulo": "Prestação Social Única arranca. “Nenhum município sabe quantos processos vai receber”",
-  "resumo": "De forma progressiva, apoio deverá chegar a cerca de 130 mil agregados. Face a receios de sobrecarga dos serviços municipais, tutela garante que reavaliará necessidade de transferir recursos.",
-  "categoria": "governo",
+  "titulo": "\"Recreios estão mais barulhentos\". Proibição de 'smartphones' até ao 9.º ano alargada a muitas escolas de secundário",
+  "resumo": "",
+  "categoria": "sociedade",
   "palavras": [
-   "unica",
-   "prestacao social",
-   "apoio",
-   "13 prestacoes"
+   "escolas",
+   "secundario",
+   "barulhentos proibicao",
+   "recreios"
   ],
   "fontes": [
-   "Diário de Notícias",
+   "CNN Portugal",
+   "Diário de Notícias"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "\"Recreios estão mais barulhentos\". Proibição de 'smartphones' até ao 9.º ano alargada a muitas escolas de secundário",
+    "link": "https://www.dn.pt/sociedade/recreios-esto-mais-barulhentos-proibio-de-smartphones-at-ao-9-ano-alargada-a-muitas-escolas-de-secundrio",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-31T10:45:34+00:00"
+   },
+   {
+    "titulo": "\"Os recreios estão mais barulhentos\". Proibição de telemóveis nas escolas chega também ao ensino secundário",
+    "link": "https://cnnportugal.iol.pt/proibicao-de-telemoveis/telemoveis-nas-escolas/os-recreios-estao-mais-barulhentos-proibicao-de-telemoveis-nas-escolas-chega-tambem-ao-ensino-secundario/20261231/6b362fb80cf2176bbb413431",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-31T10:34:31+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Avalanche soterra aldeia na Caxemira indiana e faz pelo menos 60 mortos",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "menos",
+   "avalanche",
+   "mortos",
+   "caxemira indiana"
+  ],
+  "fontes": [
+   "CNN Portugal",
    "Público"
   ],
   "n_fontes": 2,
@@ -1267,16 +1266,16 @@
   "pontuacao": 8,
   "artigos": [
    {
-    "titulo": "Como será a Prestação Social Única, o novo apoio que reúne 13 prestações sociais em Portugal",
-    "link": "https://www.dn.pt/economia/como-ser-a-prestao-social-nica-o-novo-apoio-que-rene-13-prestaes-sociais-em-portugal",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-31T11:30:19+00:00"
+    "titulo": "Avalanche soterra aldeia na Caxemira indiana e faz pelo menos 60 mortos",
+    "link": "https://cnnportugal.iol.pt/avalanche-na-caxemira/caxemira-indiana/avalanche-soterra-aldeia-na-caxemira-indiana-e-faz-pelo-menos-60-mortos/20261231/6b3656070cf2c49bb0c8fa61",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-31T13:16:37+00:00"
    },
    {
-    "titulo": "Prestação Social Única arranca. “Nenhum município sabe quantos processos vai receber”",
-    "link": "https://www.publico.pt/2026/12/31/sociedade/noticia/prestacao-social-unica-arranca-municipio-sabe-processos-vai-receber-2199892",
+    "titulo": "Avalanche na região dos Himalaias terá provocado pelo menos 65 mortos",
+    "link": "https://www.publico.pt/2026/12/31/azul/noticia/avalanche-regiao-himalaias-tera-provocado-cerca-60-mortos-2199907",
     "fonte": "Público",
-    "data": "2026-12-31T07:15:00+00:00"
+    "data": "2026-12-31T10:53:00+00:00"
    }
   ]
  },
@@ -1285,9 +1284,8 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
+   "segunda-feira",
    "servicos partir",
-   "partir segunda-feira",
-   "segunda-feira alertam",
    "stcp suprimir"
   ],
   "fontes": [
@@ -1309,6 +1307,38 @@
     "link": "https://www.dn.pt/local-geral/retirada-de-25-autocarros-do-porto-obriga-a-supresso-de-servios-a-partir-de-segunda-feira",
     "fonte": "Diário de Notícias",
     "data": "2026-12-31T15:53:16+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Madeira prolonga apoios aos combustíveis até março de 2027",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "marco 2027",
+   "madeira",
+   "apoios",
+   "combustiveis marco"
+  ],
+  "fontes": [
+   "Notícias ao Minuto",
+   "RTP"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "Madeira prolonga apoios para compensar aumento dos combustíveis até março de 2027",
+    "link": "https://www.rtp.pt/noticias/economia/madeira-prolonga-apoios-para-compensar-aumento-dos-combustiveis-ate-marco-de-2027_n1788756",
+    "fonte": "RTP",
+    "data": "2026-12-31T15:47:27+00:00"
+   },
+   {
+    "titulo": "Madeira prolonga apoios aos combustíveis até março de 2027",
+    "link": "https://www.noticiasaominuto.com/economia/3107177/madeira-prolonga-apoios-aos-combustiveis-ate-marco-de-2027#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-31T12:07:35+00:00"
    }
   ]
  },
@@ -1345,12 +1375,76 @@
   ]
  },
  {
+  "titulo": "CMVM confirma dispensa de OPA obrigatória sobre a Impresa após transferência de ações",
+  "resumo": "A decisão encerra, assim, o processo de verificação das condições impostas pelo regulador para a dispensa da OPA obrigatória.",
+  "categoria": "economia",
+  "palavras": [
+   "opa",
+   "acoes",
+   "transferencia",
+   "impresa"
+  ],
+  "fontes": [
+   "Jornal Económico",
+   "Jornal de Negócios"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "CMVM confirma dispensa de OPA obrigatória sobre a Impresa após transferência de ações",
+    "link": "https://jornaleconomico.sapo.pt/noticias/cmvm-confirma-dispensa-de-opa-obrigatoria-sobre-a-impresa-apos-transferencia-de-acoes/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-31T20:03:21+00:00"
+   },
+   {
+    "titulo": "Filhos de Balsemão dispensados de lançar OPA sobre a Impresa após transferência de ações",
+    "link": "https://www.jornaldenegocios.pt/empresas/media/detalhe/filhos-de-balsemao-dispensados-de-lancar-opa-sobre-a-impresa-apos-transferencia-de-acoes",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-31T15:19:56+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Prestação Social Única arranca. “Nenhum município sabe quantos processos vai receber”",
+  "resumo": "De forma progressiva, apoio deverá chegar a cerca de 130 mil agregados. Face a receios de sobrecarga dos serviços municipais, tutela garante que reavaliará necessidade de transferir recursos.",
+  "categoria": "governo",
+  "palavras": [
+   "prestacao social",
+   "unica",
+   "apoio",
+   "prestacoes sociais"
+  ],
+  "fontes": [
+   "Diário de Notícias",
+   "Público"
+  ],
+  "n_fontes": 2,
+  "n_artigos": 2,
+  "pontuacao": 8,
+  "artigos": [
+   {
+    "titulo": "Como será a Prestação Social Única, o novo apoio que reúne 13 prestações sociais em Portugal",
+    "link": "https://www.dn.pt/economia/como-ser-a-prestao-social-nica-o-novo-apoio-que-rene-13-prestaes-sociais-em-portugal",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-31T11:30:19+00:00"
+   },
+   {
+    "titulo": "Prestação Social Única arranca. “Nenhum município sabe quantos processos vai receber”",
+    "link": "https://www.publico.pt/2026/12/31/sociedade/noticia/prestacao-social-unica-arranca-municipio-sabe-processos-vai-receber-2199892",
+    "fonte": "Público",
+    "data": "2026-12-31T07:15:00+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "Huawei leva Presidência do Conselho de Ministros a tribunal para contestar restrições ao 5G",
   "resumo": "",
   "categoria": "governo",
   "palavras": [
    "huawei",
-   "tribunal",
+   "ministros tribunal",
    "presidencia conselho",
    "conselho ministros"
   ],
@@ -1377,46 +1471,14 @@
   ]
  },
  {
-  "titulo": "\"Recreios estão mais barulhentos\". Proibição de 'smartphones' até ao 9.º ano alargada a muitas escolas de secundário",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "recreios",
-   "secundario",
-   "proibicao",
-   "barulhentos"
-  ],
-  "fontes": [
-   "CNN Portugal",
-   "Diário de Notícias"
-  ],
-  "n_fontes": 2,
-  "n_artigos": 2,
-  "pontuacao": 8,
-  "artigos": [
-   {
-    "titulo": "\"Recreios estão mais barulhentos\". Proibição de 'smartphones' até ao 9.º ano alargada a muitas escolas de secundário",
-    "link": "https://www.dn.pt/sociedade/recreios-esto-mais-barulhentos-proibio-de-smartphones-at-ao-9-ano-alargada-a-muitas-escolas-de-secundrio",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-31T10:45:34+00:00"
-   },
-   {
-    "titulo": "\"Os recreios estão mais barulhentos\". Proibição de telemóveis nas escolas chega também ao ensino secundário",
-    "link": "https://cnnportugal.iol.pt/proibicao-de-telemoveis/telemoveis-nas-escolas/os-recreios-estao-mais-barulhentos-proibicao-de-telemoveis-nas-escolas-chega-tambem-ao-ensino-secundario/20261231/6b362fb80cf2176bbb413431",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-31T10:34:31+00:00"
-   }
-  ]
- },
- {
   "titulo": "Mais 10 médicos dirigentes subscrevem carta aberta à ministra contra demissão na ULS do Algarve",
   "resumo": "Um novo grupo de 10 médicos dirigentes de serviços dos hospitais de Faro, Portimão e Lagos subscreveram a carta aberta à ministra da Saúde, contestando a exoneração do presidente da ULS do Algarve, foi hoje anunciado.",
   "categoria": "sociedade",
   "palavras": [
-   "uls algarve",
-   "medicos dirigentes",
-   "presidente uls",
-   "exoneracao presidente"
+   "uls",
+   "dirigentes",
+   "medicos",
+   "algarve"
   ],
   "fontes": [
    "CNN Portugal",
@@ -1441,34 +1503,34 @@
   ]
  },
  {
-  "titulo": "Avalanche na região dos Himalaias terá provocado pelo menos 65 mortos",
-  "resumo": "Pelo menos 28 corpos foram recuperados numa aldeia isolada pela neve. As maiores quedas de neve em décadas estão a dificultar as operações de resgate na região da Caxemira indiana.",
-  "categoria": "sociedade",
+  "titulo": "Cibersegurança “nunca foi prioridade” em Portugal e ritmo de ataques vai aumentar",
+  "resumo": "Especialista lembra “décadas de falta de investimentos” nesta componente, numa altura em que os ciberataques se têm sucedido, a nível global mas também em Portugal, em que a Caixa Geral de Depósitos foi um exemplo recente.",
+  "categoria": "economia",
   "palavras": [
-   "menos",
-   "avalanche",
-   "mortos",
-   "indiana"
+   "ciberseguranca",
+   "ataques aumentar",
+   "prioridade",
+   "ritmo ataques"
   ],
   "fontes": [
-   "CNN Portugal",
-   "Público"
+   "Jornal Económico",
+   "Jornal de Negócios"
   ],
   "n_fontes": 2,
   "n_artigos": 2,
   "pontuacao": 8,
   "artigos": [
    {
-    "titulo": "Avalanche soterra aldeia na Caxemira indiana e faz pelo menos 60 mortos",
-    "link": "https://cnnportugal.iol.pt/avalanche-na-caxemira/caxemira-indiana/avalanche-soterra-aldeia-na-caxemira-indiana-e-faz-pelo-menos-60-mortos/20261231/6b3656070cf2c49bb0c8fa61",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-31T13:16:37+00:00"
+    "titulo": "Cibersegurança \"nunca foi prioridade\" em Portugal e ritmo de ataques vai aumentar",
+    "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/ciberseguranca-nunca-foi-prioridade-em-portugal-e-ritmo-de-ataques-vai-aumentar",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-31T09:41:06+00:00"
    },
    {
-    "titulo": "Avalanche na região dos Himalaias terá provocado pelo menos 65 mortos",
-    "link": "https://www.publico.pt/2026/12/31/azul/noticia/avalanche-regiao-himalaias-tera-provocado-cerca-60-mortos-2199907",
-    "fonte": "Público",
-    "data": "2026-12-31T10:53:00+00:00"
+    "titulo": "Cibersegurança “nunca foi prioridade” em Portugal e ritmo de ataques vai aumentar",
+    "link": "https://jornaleconomico.sapo.pt/noticias/ciberseguranca-nunca-foi-prioridade-em-portugal-e-ritmo-de-ataques-vai-aumentar/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-31T09:28:48+00:00"
    }
   ]
  },
@@ -1477,9 +1539,9 @@
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "porto 100",
    "metro",
    "precarios",
+   "porto 100",
    "garantir servicos"
   ],
   "fontes": [
@@ -1505,46 +1567,14 @@
   ]
  },
  {
-  "titulo": "Cibersegurança “nunca foi prioridade” em Portugal e ritmo de ataques vai aumentar",
-  "resumo": "Especialista lembra “décadas de falta de investimentos” nesta componente, numa altura em que os ciberataques se têm sucedido, a nível global mas também em Portugal, em que a Caixa Geral de Depósitos foi um exemplo recente.",
+  "titulo": "Grupo australiano Woolworths estima impacto de ciberataques em 570 milhões de euros",
+  "resumo": "O grupo australiano de supermercados Woolworths estimou hoje em cerca de mil milhões de dólares australianos (570 milhões de euros) o impacto dos ciberataques sofridos em dezembro, que provocaram perturbações nas operações e dificuldades em garantir o abastecimento.",
   "categoria": "economia",
   "palavras": [
-   "ciberseguranca",
-   "ataques aumentar",
-   "ritmo ataques",
-   "prioridade ritmo"
-  ],
-  "fontes": [
-   "Jornal Económico",
-   "Jornal de Negócios"
-  ],
-  "n_fontes": 2,
-  "n_artigos": 2,
-  "pontuacao": 8,
-  "artigos": [
-   {
-    "titulo": "Cibersegurança \"nunca foi prioridade\" em Portugal e ritmo de ataques vai aumentar",
-    "link": "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/ciberseguranca-nunca-foi-prioridade-em-portugal-e-ritmo-de-ataques-vai-aumentar",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-31T09:41:06+00:00"
-   },
-   {
-    "titulo": "Cibersegurança “nunca foi prioridade” em Portugal e ritmo de ataques vai aumentar",
-    "link": "https://jornaleconomico.sapo.pt/noticias/ciberseguranca-nunca-foi-prioridade-em-portugal-e-ritmo-de-ataques-vai-aumentar/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-31T09:28:48+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Grupo australiano de supermercados Woolworths estima impacto de ciberataques em 570 milhões de euros",
-  "resumo": "A empresa indicou, num comunicado, que as vendas diminuíram aproximadamente mil milhões de dólares australianos entre 8 e 30 de dezembro, dos quais 860 milhões (525 milhões de euros) corresponderam ao negócio de produtos alimentares na Austrália, 90 milhões (55 milhões de euros) à Nova Zelândia e outros 80 milhões (49 milhões de euros) à cadeia de grandes superfícies comerciais BIG W.",
-  "categoria": "economia",
-  "palavras": [
-   "impacto ciberataques",
-   "grupo australiano",
+   "australiano",
    "woolworths",
-   "570 milhoes"
+   "570",
+   "impacto ciberataques"
   ],
   "fontes": [
    "Jornal Económico",
@@ -1573,9 +1603,9 @@
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "dois cinco",
-   "descem dois",
    "sobem 10",
+   "descem dois",
+   "dois cinco",
    "juros divida"
   ],
   "fontes": [
@@ -1602,46 +1632,14 @@
   "rubrica": true
  },
  {
-  "titulo": "CMVM confirma dispensa de OPA obrigatória sobre a Impresa após transferência de ações",
-  "resumo": "A decisão encerra, assim, o processo de verificação das condições impostas pelo regulador para a dispensa da OPA obrigatória.",
-  "categoria": "economia",
-  "palavras": [
-   "opa",
-   "transferencia",
-   "impresa",
-   "acoes"
-  ],
-  "fontes": [
-   "Jornal Económico",
-   "Jornal de Negócios"
-  ],
-  "n_fontes": 2,
-  "n_artigos": 2,
-  "pontuacao": 8,
-  "artigos": [
-   {
-    "titulo": "CMVM confirma dispensa de OPA obrigatória sobre a Impresa após transferência de ações",
-    "link": "https://jornaleconomico.sapo.pt/noticias/cmvm-confirma-dispensa-de-opa-obrigatoria-sobre-a-impresa-apos-transferencia-de-acoes/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-31T20:03:21+00:00"
-   },
-   {
-    "titulo": "Filhos de Balsemão dispensados de lançar OPA sobre a Impresa após transferência de ações",
-    "link": "https://www.jornaldenegocios.pt/empresas/media/detalhe/filhos-de-balsemao-dispensados-de-lancar-opa-sobre-a-impresa-apos-transferencia-de-acoes",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-31T15:19:56+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Governo justifica subida do ISP por um dia com necessidade de manter descontos nos combustíveis em 2027",
+  "titulo": "Governo justifica que subida do ISP por um dia permite manter descontos nos combustíveis em 2027",
   "resumo": "",
   "categoria": "governo",
   "palavras": [
-   "manter descontos",
+   "descontos",
    "justifica",
-   "descontos combustiveis",
-   "combustiveis 2027"
+   "combustiveis 2027",
+   "manter"
   ],
   "fontes": [
    "CNN Portugal",
@@ -1672,8 +1670,8 @@
   "palavras": [
    "perspetivas 2027",
    "juros",
-   "execucao",
-   "pressionam"
+   "pressionam execucao",
+   "publica pressionam"
   ],
   "fontes": [
    "CNN Portugal"
@@ -1697,8 +1695,8 @@
   ]
  },
  {
-  "titulo": "A melhor música que ouvimos em 2026: a playlist de Lia Pereira",
-  "resumo": "Várias mãos cheias da música que, deste lado, animou, aconchegou e melhorou a vida em 2026. De Fontaines D.C. e Glockenwise, nomes cimeiros nas listas de melhores álbuns do ano para a BLITZ, a outros tesouros – Mitski, Julia Jacklin (que em 2027 regressa a Portugal), Ricardo Ribeiro ou Alabama Shakes –, eis 40 canções para fazer ‘rewind’ a 2026",
+  "titulo": "A melhor música que ouvimos em 2026: a playlist de Paulo André Cecílio",
+  "resumo": "Uma playlist que não olha a géneros: há metal, há punk, há eletrónica, há ‘ambient’, há grandes talentos internacionais e novos talentos nacionais. Fontaines D.C., Gorillaz, Mayhem, Dälek, Chat Pile, Glockenwise ou Mães Solteiras: 40 canções e artistas que definiram 2026 para entrar em 2027 com gosto",
   "categoria": "sociedade",
   "palavras": [
    "playlist",
@@ -1728,114 +1726,14 @@
   ]
  },
  {
-  "titulo": "Quer melhorar a saúde em 2027? Comece por estes três hábitos",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "saude 2027",
-   "comece estes",
-   "quer melhorar",
-   "2027 comece"
-  ],
-  "fontes": [
-   "CNN Portugal"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Quer melhorar a saúde em 2027? Comece por estes três hábitos",
-    "link": "https://cnnportugal.iol.pt/habitos-saudaveis/saude-em-2027/quer-melhorar-a-saude-em-2027-comece-por-estes-tres-habitos/20261231/6b3248310cf29f111c0f8488",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-31T16:00:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Ministra da Saúde anuncia mudanças nas urgências em 2027 durante uma visita ao Hospital Garcia de Orta",
-  "resumo": "",
-  "categoria": "governo",
-  "palavras": [
-   "visita",
-   "saude anuncia",
-   "anuncia mudancas",
-   "garcia orta"
-  ],
-  "fontes": [
-   "CNN Portugal"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Ministra da Saúde anuncia mudanças nas urgências em 2027 durante uma visita ao Hospital Garcia de Orta",
-    "link": "https://cnnportugal.iol.pt/videos/ministra-da-saude-anuncia-mudancas-nas-urgencias-em-2027-durante-uma-visita-ao-hospital-garcia-de-orta/6b36be7a0cf26fcef58ba5a9",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-31T22:12:32+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Mar e sol de Portugal ganham terreno ao gelo nórdico na corrida aos centros de dados de IA",
+  "titulo": "Da tempestade Kristin à crise nos combustíveis: estes foram os acontecimentos que marcaram o ano",
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "centros",
-   "ganham terreno",
-   "terreno gelo",
-   "corrida"
-  ],
-  "fontes": [
-   "Diário de Notícias"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Mar e sol de Portugal ganham terreno ao gelo nórdico na corrida aos centros de dados de IA",
-    "link": "https://www.dn.pt/economia/mar-e-sol-de-portugal-ganham-terreno-ao-gelo-nrdico-na-corrida-aos-centros-de-dados-de-ia",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-31T15:37:06+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Ciberataques no setor público: “Não são apenas um problema tecnológico mas também de quebra de confiança”, alerta especialista",
-  "resumo": "Susana Marrazes, diretora de Sistemas e Comunicações da Incentea, referiu ao Jornal Económico que estes ciberataques têm consequências muito significativas, sendo que o seu impacto \"vai bastante além dos custos associados à recuperação dos sistemas\".",
-  "categoria": "economia",
-  "palavras": [
-   "ciberataques",
-   "alerta especialista",
-   "confianca alerta",
-   "tecnologico"
-  ],
-  "fontes": [
-   "Jornal Económico"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Ciberataques no setor público: “Não são apenas um problema tecnológico mas também de quebra de confiança”, alerta especialista",
-    "link": "https://jornaleconomico.sapo.pt/noticias/ciberataques-no-setor-publico-nao-sao-apenas-um-problema-tecnologico-mas-tambem-de-quebra-de-confianca-alerta-especialista/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-31T16:25:55+00:00"
-   }
-  ]
- },
- {
-  "titulo": "\"Não se pode dizer que o Governo tratou o Parlamento com respeito\" ao subir o ISP por um dia sem aviso",
-  "resumo": "",
-  "categoria": "governo",
-  "palavras": [
-   "respeito subir",
-   "tratou parlamento",
-   "dizer governo",
-   "isp aviso"
+   "combustiveis estes",
+   "kristin crise",
+   "tempestade kristin",
+   "acontecimentos marcaram"
   ],
   "fontes": [
    "CNN Portugal"
@@ -1845,10 +1743,10 @@
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "\"Não se pode dizer que o Governo tratou o Parlamento com respeito\" ao subir o ISP por um dia sem aviso",
-    "link": "https://cnnportugal.iol.pt/videos/nao-se-pode-dizer-que-o-governo-tratou-o-parlamento-com-respeito-ao-subir-o-isp-por-um-dia-sem-aviso/6b369c180cf2bb75e800f44e",
+    "titulo": "Da tempestade Kristin à crise nos combustíveis: estes foram os acontecimentos que marcaram o ano",
+    "link": "https://cnnportugal.iol.pt/videos/da-tempestade-kristin-a-crise-nos-combustiveis-estes-foram-os-acontecimentos-que-marcaram-o-ano/6b36a80c0cf2bb75e800f45b",
     "fonte": "CNN Portugal",
-    "data": "2026-12-31T18:43:18+00:00"
+    "data": "2026-12-31T19:25:34+00:00"
    }
   ]
  },
@@ -1857,10 +1755,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "eventos",
+   "eventos aposta",
    "porto mudanca",
    "aposta porto",
-   "melhores espacos"
+   "seguranca melhores"
   ],
   "fontes": [
    "Diário de Notícias"
@@ -1878,14 +1776,39 @@
   ]
  },
  {
+  "titulo": "Rally Dakar regressa a Portugal 20 anos depois e promete dinamizar economia do Algarve e Baixo Alentejo",
+  "resumo": "Organizada em território nacional pelo Automóvel Club de Portugal (ACP), a prova arranca a 9 de janeiro e envolve seis concelhos: Portimão, Lagos, Ourique, Loulé, Almodôvar e Alcoutim.",
+  "categoria": "economia",
+  "palavras": [
+   "regressa 20",
+   "algarve baixo",
+   "baixo alentejo",
+   "dinamizar"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Rally Dakar regressa a Portugal 20 anos depois e promete dinamizar economia do Algarve e Baixo Alentejo",
+    "link": "https://jornaleconomico.sapo.pt/noticias/rally-dakar-regressa-a-portugal-20-anos-depois-e-promete-dinamizar-economia-do-algarve-e-baixo-alentejo/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-31T18:38:00+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "Recusa em fazer ligação ilegal de eletricidade terá motivado tentativa de homicídio. Três detidos",
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
    "ilegal",
    "fazer ligacao",
-   "eletricidade tera",
-   "motivado"
+   "motivado",
+   "tres detidos"
   ],
   "fontes": [
    "Diário de Notícias"
@@ -1903,14 +1826,39 @@
   ]
  },
  {
+  "titulo": "Orçamento do Estado para 2027 já foi publicado e entra em vigor esta sexta-feira",
+  "resumo": "O diploma saiu em Diário da República no último dia do ano e evita os duodécimos. Normas sobre IVA zero, mais-valias e touradas na RTP também entram em vigor, apesar de Seguro as querer enviar ao Tribunal Constitucional.",
+  "categoria": "economia",
+  "palavras": [
+   "vigor",
+   "estado 2027",
+   "2027 publicado",
+   "publicado entra"
+  ],
+  "fontes": [
+   "Jornal de Negócios"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Orçamento do Estado para 2027 já foi publicado e entra em vigor esta sexta-feira",
+    "link": "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/orcamento-do-estado-para-2027-ja-foi-publicado-e-entra-em-vigor-esta-sexta-feira",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-31T14:02:29+00:00"
+   }
+  ]
+ },
+ {
   "titulo": "Nova ferramenta de Inteligência Artificial ajuda a prevenir ataques cardíacos",
   "resumo": "Ferramenta criada pela Universidade de Oxford identifica sinais de inflamação nas artérias do coração através da análise de exames de rotina. Permite ainda distinguir pessoas com maior risco de sofrer enfarte, mesmo quando os exames convencionais não revelam esse mesmo risco",
   "categoria": "sociedade",
   "palavras": [
    "ferramenta",
    "ajuda prevenir",
-   "cardiacos",
-   "artificial ajuda"
+   "prevenir ataques",
+   "ataques cardiacos"
   ],
   "fontes": [
    "Expresso"
@@ -1928,64 +1876,14 @@
   ]
  },
  {
-  "titulo": "Autarquias pedem reforço de verbas na nova Lei das Finanças Locais",
-  "resumo": "",
-  "categoria": "politica",
-  "palavras": [
-   "lei financas",
-   "autarquias",
-   "pedem reforco",
-   "verbas"
-  ],
-  "fontes": [
-   "Notícias ao Minuto"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Autarquias pedem reforço de verbas na nova Lei das Finanças Locais",
-    "link": "https://www.noticiasaominuto.com/pais/3107099/autarquias-pedem-reforco-de-verbas-na-nova-lei-das-financas-locais#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
-    "fonte": "Notícias ao Minuto",
-    "data": "2026-12-31T10:22:10+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Os músicos que morreram em 2026: a homenagem a quem nos deixou este ano",
-  "resumo": "Nas últimas despedidas de 2026, recordamos os nomes da música que nos deixaram este ano. Cantores, músicos, agentes, jornalistas: uma homenagem às figuras do universo musical cuja vida chegou ao fim nos últimos 12 meses, para que nunca sejam esquecidos",
-  "categoria": "sociedade",
-  "palavras": [
-   "musicos",
-   "homenagem",
-   "morreram 2026",
-   "deixou"
-  ],
-  "fontes": [
-   "Expresso"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Os músicos que morreram em 2026: a homenagem a quem nos deixou este ano",
-    "link": "https://expresso.pt/blitz/noticias/2026-12-31-os-musicos-que-morreram-em-2026-a-homenagem-a-quem-nos-deixou-este-ano-4b26d76d",
-    "fonte": "Expresso",
-    "data": "2026-12-31T13:53:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Banco de Portugal prolonga até 2027 exceção às regras prudenciais das instituições de crédito menos significativas",
-  "resumo": "O Banco de Portugal esclarece que o regime continuará a aplicar-se também às sucursais localizadas em território nacional de instituições de crédito com sede em países terceiros. O novo aviso produz efeitos a partir de 1 de janeiro de 2027.",
+  "titulo": "Moderna: farmacêutica dominou ganhos no S&P 500 em 2026",
+  "resumo": "Os ganhos da Moderna, em 2026, no S&P 500, superam os 691%. Segue-se a Sandisk que disparou mais de 193%.",
   "categoria": "economia",
   "palavras": [
-   "instituicoes",
-   "credito",
-   "menos significativas",
-   "regras prudenciais"
+   "moderna",
+   "ganhos",
+   "500",
+   "farmaceutica"
   ],
   "fontes": [
    "Jornal Económico"
@@ -1995,35 +1893,163 @@
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Banco de Portugal prolonga até 2027 exceção às regras prudenciais das instituições de crédito menos significativas",
-    "link": "https://jornaleconomico.sapo.pt/noticias/banco-de-portugal-prolonga-ate-2027-excecao-as-regras-prudenciais-das-instituicoes-de-credito-menos-significativas/",
+    "titulo": "Moderna: farmacêutica dominou ganhos no S&P 500 em 2026",
+    "link": "https://jornaleconomico.sapo.pt/noticias/moderna-domina-ganhos-no-sp-500/",
     "fonte": "Jornal Económico",
-    "data": "2026-12-31T14:00:56+00:00"
+    "data": "2026-12-31T16:00:00+00:00"
    }
-  ]
+  ],
+  "rubrica": true
  },
  {
-  "titulo": "Prestação da casa sobe até 90 euros no início de 2026",
-  "resumo": "A Euribor agravou-se ao longo do ano penalizando as famílias que têm crédito com taxa de juro variável.",
-  "categoria": "economia",
+  "titulo": "Conheça a chave vencedora do último Eurodreams de 2026",
+  "resumo": "",
+  "categoria": "sociedade",
   "palavras": [
-   "sobe 90",
-   "prestacao casa",
-   "euros inicio",
-   "inicio 2026"
+   "chave vencedora",
+   "vencedora ultimo",
+   "eurodreams 2026",
+   "conheca"
   ],
   "fontes": [
-   "Jornal de Negócios"
+   "Diário de Notícias"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Prestação da casa sobe até 90 euros no início de 2026",
-    "link": "https://www.jornaldenegocios.pt/mercados/investidor-privado/detalhe/prestacao-da-casa-sobe-ate-90-euros-no-inicio-de-2026",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-31T16:07:15+00:00"
+    "titulo": "Conheça a chave vencedora do último Eurodreams de 2026",
+    "link": "https://www.dn.pt/sociedade/conhea-a-chave-vencedora-do-ltimo-eurodreams-de-2026",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-31T20:39:59+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Futuro dos pagamentos passa por um equilíbrio entre o digital e o fisíco",
+  "resumo": "A Payshop celebrou 25 anos, os quais contribuíram para a evolução da empresa, que foi alavancada pela sua rede de pontos de pagamento físicos, e pela maneira como olha para o futuro como digital, mas “não apenas digital”.",
+  "categoria": "economia",
+  "palavras": [
+   "futuro",
+   "digital",
+   "fisico",
+   "pagamentos passa"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Futuro dos pagamentos passa por um equilíbrio entre o digital e o fisíco",
+    "link": "https://jornaleconomico.sapo.pt/noticias/futuro-dos-pagamentos-passa-por-um-equilibrio-entre-o-digital-e-o-fisico/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-31T16:32:15+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Bolsa de Lisboa sobe 19% em 2026 e regista uma das maiores valorizações entre os principais mercados mundiais",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "principais mercados",
+   "regista maiores",
+   "lisboa sobe",
+   "maiores valorizacoes"
+  ],
+  "fontes": [
+   "Diário de Notícias"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Bolsa de Lisboa sobe 19% em 2026 e regista uma das maiores valorizações entre os principais mercados mundiais",
+    "link": "http://dinheirovivo.dn.pt/economia/bolsa-de-lisboa-sobe-19-em-2026-e-regista-uma-das-maiores-valorizaes-entre-os-principais-mercados-mundiais",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-31T14:57:49+00:00"
+   }
+  ],
+  "rubrica": true
+ },
+ {
+  "titulo": "Grupo terá bloqueado centenas de cofres com chaves de AL no Porto",
+  "resumo": "Protesto “contra a desregulação de alojamento temporário” colocou cola em cima dos números que são usados para marcar um código e abrir as caixas.",
+  "categoria": "sociedade",
+  "palavras": [
+   "bloqueado centenas",
+   "cofres chaves",
+   "centenas cofres",
+   "grupo tera"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Grupo terá bloqueado centenas de cofres com chaves de AL no Porto",
+    "link": "https://www.publico.pt/2026/12/31/sociedade/noticia/grupo-tera-bloqueado-centenas-cofres-chaves-al-porto-2199924",
+    "fonte": "Público",
+    "data": "2026-12-31T15:49:57+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "PSI resiste na maré vermelha europeia. Galp lidera ganhos",
+  "resumo": "A última negociação de 2026 não reflete otimismo por parte dos investidores. A Galp é o título que mais valoriza no PSI que vai resistindo à tendência negativa.",
+  "categoria": "economia",
+  "palavras": [
+   "galp",
+   "psi",
+   "vermelha europeia",
+   "lidera ganhos"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "PSI resiste na maré vermelha europeia. Galp lidera ganhos",
+    "link": "https://jornaleconomico.sapo.pt/noticias/psi-resiste-na-mare-vermelha-europeia-galp-lidera-ganhos/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-31T08:08:25+00:00"
+   }
+  ],
+  "rubrica": true
+ },
+ {
+  "titulo": "Portugal é dos maiores produtores de cobre da Europa mas não deverá ser afetado por novas tarifas de Trump",
+  "resumo": "Os EUA vão cobrar uma tarifa de 15% pelas importações de cobre refinado já a partir de 1 de janeiro de 2027. E em 2028, essa tarifa passa para 30%. Mas Portugal não deverá ser prejudicado.",
+  "categoria": "economia",
+  "palavras": [
+   "nao devera",
+   "cobre",
+   "maiores produtores",
+   "afetado tarifas"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Portugal é dos maiores produtores de cobre da Europa mas não deverá ser afetado por novas tarifas de Trump",
+    "link": "https://jornaleconomico.sapo.pt/noticias/portugal-e-dos-maiores-produtores-de-cobre-da-europa-mas-nao-devera-ser-afetado-por-novas-tarifas-de-trump/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-31T13:14:29+00:00"
    }
   ]
  },
@@ -2032,10 +2058,10 @@
   "resumo": "A chegada de um novo ano traz consigo novas expectativas, mas também muitas incertezas. Entre os desafios que se colocam à economia mundial e as mudanças previstas em Portugal, que impacto terá 2027 na vida dos portugueses? Saiba mais neste episódio do Economia Dia a Dia, podcast diário do Expresso",
   "categoria": "economia",
   "palavras": [
-   "2027 economia",
-   "reserva 2027",
    "economia carteira",
-   "mundial mudancas"
+   "reserva 2027",
+   "2027 economia",
+   "colocam economia"
   ],
   "fontes": [
    "Expresso"
@@ -2053,14 +2079,139 @@
   ]
  },
  {
-  "titulo": "Marinha portuguesa acompanhou 75 navios russos em 2026",
+  "titulo": "Ministra da Saúde anuncia mudanças nas urgências em 2027 durante uma visita ao Hospital Garcia de Orta",
+  "resumo": "",
+  "categoria": "governo",
+  "palavras": [
+   "2027 durante",
+   "visita hospital",
+   "urgencias 2027",
+   "durante visita"
+  ],
+  "fontes": [
+   "CNN Portugal"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Ministra da Saúde anuncia mudanças nas urgências em 2027 durante uma visita ao Hospital Garcia de Orta",
+    "link": "https://cnnportugal.iol.pt/videos/ministra-da-saude-anuncia-mudancas-nas-urgencias-em-2027-durante-uma-visita-ao-hospital-garcia-de-orta/6b36be7a0cf26fcef58ba5a9",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-31T22:12:32+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "EDP vai subir preços da luz em fevereiro (depois do aumento de janeiro)",
+  "resumo": "A empresa tem estado a contactar os clientes para avisar que o início do ano vai trazer dois aumentos da fatura da eletricidade.",
+  "categoria": "economia",
+  "palavras": [
+   "subir precos",
+   "precos luz",
+   "luz fevereiro",
+   "depois aumento"
+  ],
+  "fontes": [
+   "Jornal de Negócios"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "EDP vai subir preços da luz em fevereiro (depois do aumento de janeiro)",
+    "link": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/edp-vai-subir-precos-da-luz-em-fevereiro-depois-do-aumento-de-janeiro",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-31T18:21:39+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Fiscalização está nas estradas",
+  "resumo": "A fiscalização na estrada decorre em todo o país, com as autoridades a apelarem a comportamentos responsáveis. Acompanhámos, na cidade da Guarda, uma das operações da PSP.",
+  "categoria": "sociedade",
+  "palavras": [
+   "fiscalizacao",
+   "estradas",
+   "cidade guarda",
+   "comportamentos"
+  ],
+  "fontes": [
+   "RTP"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Fiscalização está nas estradas",
+    "link": "https://www.rtp.pt/noticias/pais/fiscalizacao-esta-nas-estradas_v1788777",
+    "fonte": "RTP",
+    "data": "2026-12-31T13:38:49+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Taça de Portugal: a festa do Felgueiras vista das bancadas",
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "75",
-   "navios",
-   "marinha",
-   "russos"
+   "bancadas",
+   "taca",
+   "festa felgueiras",
+   "vista"
+  ],
+  "fontes": [
+   "CNN Portugal"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Taça de Portugal: a festa do Felgueiras vista das bancadas",
+    "link": "https://cnnportugal.iol.pt/videos/taca-de-portugal-a-festa-do-felgueiras-vista-das-bancadas/6b3655150cf2c49bb0c8fa5f",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-31T13:13:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Bolsas ibéricas superam Estados Unidos e estão entre as melhores da Europa",
+  "resumo": "As bolsas portuguesa e espanhola só ficaram atrás dos Países Baixos. As três foram as únicas com subidas de dois dígitos entre as principais da Europa.",
+  "categoria": "economia",
+  "palavras": [
+   "europa",
+   "bolsas",
+   "unidos melhores",
+   "ibericas superam"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Bolsas ibéricas superam Estados Unidos e estão entre as melhores da Europa",
+    "link": "https://jornaleconomico.sapo.pt/noticias/bolsas-ibericas-superam-estados-unidos-e-estao-entre-as-melhores-da-europa/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-31T18:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Mar e sol de Portugal ganham terreno ao gelo nórdico na corrida aos centros de dados de IA",
+  "resumo": "",
+  "categoria": "economia",
+  "palavras": [
+   "terreno gelo",
+   "centros dados",
+   "dados ia",
+   "corrida centros"
   ],
   "fontes": [
    "Diário de Notícias"
@@ -2070,10 +2221,10 @@
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Marinha portuguesa acompanhou 75 navios russos em 2026",
-    "link": "https://www.dn.pt/sociedade/marinha-portuguesa-acompanhou-75-navios-russos-em-2026",
+    "titulo": "Mar e sol de Portugal ganham terreno ao gelo nórdico na corrida aos centros de dados de IA",
+    "link": "https://www.dn.pt/economia/mar-e-sol-de-portugal-ganham-terreno-ao-gelo-nrdico-na-corrida-aos-centros-de-dados-de-ia",
     "fonte": "Diário de Notícias",
-    "data": "2026-12-31T12:10:18+00:00"
+    "data": "2026-12-31T15:37:06+00:00"
    }
   ]
  },
@@ -2103,164 +2254,14 @@
   ]
  },
  {
-  "titulo": "Foi tudo mau? Não, 2026 teve algumas boas notícias para o clima",
-  "resumo": "Apesar dos impasses nas negociações climáticas, 2026 trouxe uma redução das emissões, avanços nas energias limpas e vitórias nos tribunais. Há razões para manter a esperança.",
-  "categoria": "sociedade",
-  "palavras": [
-   "teve",
-   "mau nao",
-   "boas",
-   "tudo mau"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Foi tudo mau? Não, 2026 teve algumas boas notícias para o clima",
-    "link": "https://www.publico.pt/2026/12/31/azul/noticia/mau-nao-2026-boas-noticias-clima-2199681",
-    "fonte": "Público",
-    "data": "2026-12-31T19:01:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Montenegro enaltece década “de trabalho incansável em prol do multilateralismo” de Guterres",
-  "resumo": "Primeiro-ministro dirigiu-se ao secretário-geral da ONU através de uma mensagem nas redes sociais: \"Portugal expressa o seu profundo reconhecimento pelo serviço e pelo legado de António Guterres\":",
-  "categoria": "governo",
-  "palavras": [
-   "multilateralismo guterres",
-   "decada",
-   "prol",
-   "trabalho incansavel"
-  ],
-  "fontes": [
-   "Jornal Económico"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Montenegro enaltece década “de trabalho incansável em prol do multilateralismo” de Guterres",
-    "link": "https://jornaleconomico.sapo.pt/noticias/montenegro-enaltece-decada-de-trabalho-incansavel-em-prol-do-multilateralismo-de-guterres/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-31T10:11:29+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Caçador detido por suspeitas de matar dois lobos em Bragança fica com Termo de Identidade e Residência",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "suspeitas",
-   "fica termo",
-   "identidade",
-   "matar"
-  ],
-  "fontes": [
-   "CNN Portugal"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Caçador detido por suspeitas de matar dois lobos em Bragança fica com Termo de Identidade e Residência",
-    "link": "https://cnnportugal.iol.pt/cacador-detido/lobos-ibericos/cacador-detido-por-suspeitas-de-matar-dois-lobos-em-braganca-fica-com-termo-de-identidade-e-residencia/20261231/6b368fc60cf2c49bb0c8faf5",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-31T17:24:22+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Greve do lixo em Lisboa: sindicatos denunciam \"serviços quase totais\" e reivindicam adesão de até 92%",
-  "resumo": "",
+  "titulo": "Pão vai ficar mais caro a partir de 1 de janeiro",
+  "resumo": "O pão vai ficar mais caro em 2027. O aumento do preço deve-se à subida dos custos de produção, dos combustíveis e da energia.",
   "categoria": "economia",
   "palavras": [
-   "lixo",
-   "lisboa sindicatos",
-   "denunciam",
-   "reivindicam"
-  ],
-  "fontes": [
-   "CNN Portugal"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Greve do lixo em Lisboa: sindicatos denunciam \"serviços quase totais\" e reivindicam adesão de até 92%",
-    "link": "https://cnnportugal.iol.pt/greve-em-lisboa/higiene-urbana/greve-do-lixo-em-lisboa-sindicatos-denunciam-servicos-quase-totais-e-reivindicam-adesao-de-ate-92/20261231/6b36ad350cf2176bbb413544",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-31T19:29:56+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Bolsas ibéricas superam Estados Unidos e estão entre as melhores da Europa",
-  "resumo": "As bolsas portuguesa e espanhola só ficaram atrás dos Países Baixos. As três foram as únicas com subidas de dois dígitos entre as principais da Europa.",
-  "categoria": "economia",
-  "palavras": [
-   "europa",
-   "bolsas",
-   "unidos melhores",
-   "superam estados"
-  ],
-  "fontes": [
-   "Jornal Económico"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Bolsas ibéricas superam Estados Unidos e estão entre as melhores da Europa",
-    "link": "https://jornaleconomico.sapo.pt/noticias/bolsas-ibericas-superam-estados-unidos-e-estao-entre-as-melhores-da-europa/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-31T18:00:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Portugal, uma \"voz para quem não a tem\" no novo Conselho de Segurança em 2027",
-  "resumo": "",
-  "categoria": "politica",
-  "palavras": [
-   "voz",
-   "seguranca 2027",
-   "conselho seguranca",
-   "nao conselho"
-  ],
-  "fontes": [
-   "Diário de Notícias"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Portugal, uma \"voz para quem não a tem\" no novo Conselho de Segurança em 2027",
-    "link": "https://www.dn.pt/pol%C3%ADtica/portugal-uma-voz-para-quem-no-a-tem-no-novo-conselho-de-segurana-em-2027",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-31T11:33:12+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Fim de apoio extra de 10 cêntimos no gasóleo agrícola traz \"aumento de custos incompreensível\"",
-  "resumo": "O Ministério da Agricultura confirma à RTP Antena 1 que o apoio chega ao fim, mas garante que vai continuar a \"avaliar de perto\" o setor. Confederações agrícolas alertam para o impacto por considerarem que o preço dos combustíveis continua alto.",
-  "categoria": "sociedade",
-  "palavras": [
-   "apoio",
-   "traz aumento",
-   "aumento custos",
-   "custos incompreensivel"
+   "ficar caro",
+   "pao",
+   "caro partir",
+   "partir janeiro"
   ],
   "fontes": [
    "RTP"
@@ -2270,59 +2271,10 @@
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Fim de apoio extra de 10 cêntimos no gasóleo agrícola traz \"aumento de custos incompreensível\"",
-    "link": "https://www.rtp.pt/noticias/pais/fim-de-apoio-extra-de-10-centimos-no-gasoleo-agricola-traz-aumento-de-custos-incompreensivel_n1788757",
+    "titulo": "Pão vai ficar mais caro a partir de 1 de janeiro",
+    "link": "https://www.rtp.pt/noticias/economia/pao-vai-ficar-mais-caro-a-partir-de-1-de-janeiro_v1788824",
     "fonte": "RTP",
-    "data": "2026-12-31T13:26:57+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Projeto promove a convivência entre gerações",
-  "resumo": "Há um projeto que promove a convivência entre gerações, para combater a solidão e facilitar o acesso a alojamento a estudantes e trabalhadores. É uma iniciativa Associação Une.Idades.",
-  "categoria": "sociedade",
-  "palavras": [
-   "geracoes",
-   "convivencia",
-   "projeto promove"
-  ],
-  "fontes": [
-   "RTP"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Projeto promove a convivência entre gerações",
-    "link": "https://www.rtp.pt/noticias/pais/projeto-promove-a-convivencia-entre-geracoes_v1788796",
-    "fonte": "RTP",
-    "data": "2026-12-31T14:36:48+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Grupo terá bloqueado centenas de cofres com chaves de AL no Porto",
-  "resumo": "Protesto “contra a desregulação de alojamento temporário” colocou cola em cima dos números que são usados para marcar um código e abrir as caixas.",
-  "categoria": "sociedade",
-  "palavras": [
-   "bloqueado centenas",
-   "cofres chaves",
-   "grupo tera",
-   "chaves al"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Grupo terá bloqueado centenas de cofres com chaves de AL no Porto",
-    "link": "https://www.publico.pt/2026/12/31/sociedade/noticia/grupo-tera-bloqueado-centenas-cofres-chaves-al-porto-2199924",
-    "fonte": "Público",
-    "data": "2026-12-31T15:49:57+00:00"
+    "data": "2026-12-31T20:48:50+00:00"
    }
   ]
  },
@@ -2331,10 +2283,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "desaparecer",
    "primeiro entrar",
-   "proximos 50",
-   "50 primeiro"
+   "50",
+   "proximos",
+   "risco desaparecer"
   ],
   "fontes": [
    "CNN Portugal"
@@ -2352,14 +2304,64 @@
   ]
  },
  {
-  "titulo": "Ondas podem chegar aos 10 metros: sete distritos do litoral de Portugal Continental sob aviso laranja devido à forte agitação marítima",
+  "titulo": "\"AD acha que portugueses têm sobras para casinos e jogos de azar\"",
   "resumo": "",
+  "categoria": "politica",
+  "palavras": [
+   "sobras casinos",
+   "azar",
+   "casinos jogos",
+   "ad acha"
+  ],
+  "fontes": [
+   "Notícias ao Minuto"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "\"AD acha que portugueses têm sobras para casinos e jogos de azar\"",
+    "link": "https://www.noticiasaominuto.com/politica/3107174/ad-acha-que-portugueses-tem-sobras-para-casinos-e-jogos-de-azar#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-31T12:11:47+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Nádia Martins, a rapariga que sonhou ter um bar de apoio comunitário",
+  "resumo": "É no Pica-Miolos que acontece todo um programa cultural paralelo na cidade de Leiria. Nádia abre as portas do bar a ensaios e espectáculos, e até a conversas sobre saúde mental.",
   "categoria": "sociedade",
   "palavras": [
-   "chegar 10",
-   "distritos litoral",
-   "forte agitacao",
-   "litoral continental"
+   "nadia",
+   "bar",
+   "rapariga sonhou",
+   "comunitario"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Nádia Martins, a rapariga que sonhou ter um bar de apoio comunitário",
+    "link": "https://www.publico.pt/2026/12/31/fugas/perfil/nadia-martins-rapariga-sonhou-bar-apoio-comunitario-2196974",
+    "fonte": "Público",
+    "data": "2026-12-31T12:22:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "\"Não se pode dizer que o Governo tratou o Parlamento com respeito\" ao subir o ISP por um dia sem aviso",
+  "resumo": "",
+  "categoria": "governo",
+  "palavras": [
+   "governo tratou",
+   "isp aviso",
+   "dizer governo",
+   "parlamento respeito"
   ],
   "fontes": [
    "CNN Portugal"
@@ -2369,35 +2371,10 @@
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Ondas podem chegar aos 10 metros: sete distritos do litoral de Portugal Continental sob aviso laranja devido à forte agitação marítima",
-    "link": "https://cnnportugal.iol.pt/aviso-laranja/agitacao-maritima/ondas-podem-chegar-aos-10-metros-sete-distritos-do-litoral-de-portugal-continental-sob-aviso-laranja-devido-a-forte-agitacao-maritima/20261231/6b3693750cf2bb75e800f43c",
+    "titulo": "\"Não se pode dizer que o Governo tratou o Parlamento com respeito\" ao subir o ISP por um dia sem aviso",
+    "link": "https://cnnportugal.iol.pt/videos/nao-se-pode-dizer-que-o-governo-tratou-o-parlamento-com-respeito-ao-subir-o-isp-por-um-dia-sem-aviso/6b369c180cf2bb75e800f44e",
     "fonte": "CNN Portugal",
-    "data": "2026-12-31T17:40:05+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Moedas diz que desconhece caso de idoso em risco de despejo",
-  "resumo": "A Câmara de Lisboa desconhece o caso de Carlos Caldeira. Trata-se do cego de 89 anos em risco de despejo.",
-  "categoria": "sociedade",
-  "palavras": [
-   "desconhece",
-   "risco despejo",
-   "caso",
-   "idoso"
-  ],
-  "fontes": [
-   "RTP"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Moedas diz que desconhece caso de idoso em risco de despejo",
-    "link": "https://www.rtp.pt/noticias/pais/moedas-diz-que-desconhece-caso-de-idoso-em-risco-de-despejo_v1788820",
-    "fonte": "RTP",
-    "data": "2026-12-31T20:42:48+00:00"
+    "data": "2026-12-31T18:43:18+00:00"
    }
   ]
  },
@@ -2407,8 +2384,8 @@
   "categoria": "economia",
   "palavras": [
    "banco central",
-   "prisao efetiva",
-   "financeiras licenca",
+   "encerra atividades",
+   "pena prisao",
    "central sao-tomense"
   ],
   "fontes": [
@@ -2427,62 +2404,12 @@
   ]
  },
  {
-  "titulo": "Muita energia e pouca tecnologia levou Lisboa a bater Europa e EUA. PSI ganha 19% em 2026",
-  "resumo": "A bolsa de Lisboa fechou o segundo ano consecutivo em alta com nove das 16 cotadas em terreno positivo. O ouro foi para a Nos e a prata para a Sonae, em ambos os casos graças ao desenvolvimento dos negócios. Em sentido contrário, os CTT foram fortemente castigados pela novas taxas aduaneiras sobre encomendas de baixo valor vindas de fora da União Europeia.",
-  "categoria": "economia",
-  "palavras": [
-   "pouca",
-   "europa eua",
-   "lisboa bater",
-   "tecnologia levou"
-  ],
-  "fontes": [
-   "Jornal de Negócios"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Muita energia e pouca tecnologia levou Lisboa a bater Europa e EUA. PSI ganha 19% em 2026",
-    "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/muita-energia-e-pouca-tecnologia-levou-lisboa-a-bater-europa-e-eua-psi-ganha-19-em-2026",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-31T13:20:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Rally Dakar regressa a Portugal 20 anos depois e promete dinamizar economia do Algarve e Baixo Alentejo",
-  "resumo": "Organizada em território nacional pelo Automóvel Club de Portugal (ACP), a prova arranca a 9 de janeiro e envolve seis concelhos: Portimão, Lagos, Ourique, Loulé, Almodôvar e Alcoutim.",
-  "categoria": "economia",
-  "palavras": [
-   "20 depois",
-   "dakar",
-   "rally",
-   "baixo"
-  ],
-  "fontes": [
-   "Jornal Económico"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Rally Dakar regressa a Portugal 20 anos depois e promete dinamizar economia do Algarve e Baixo Alentejo",
-    "link": "https://jornaleconomico.sapo.pt/noticias/rally-dakar-regressa-a-portugal-20-anos-depois-e-promete-dinamizar-economia-do-algarve-e-baixo-alentejo/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-31T18:38:00+00:00"
-   }
-  ]
- },
- {
   "titulo": "Ministra da Saúde promete profunda transformação dos serviços de urgência em todo o país",
   "resumo": "A ministra da Saúde garante que o próximo ano será marcado por uma profunda transformação dos serviços de urgência em todo o país.",
   "categoria": "governo",
   "palavras": [
+   "urgencia",
    "profunda transformacao",
-   "servicos urgencia",
    "transformacao servicos",
    "ministra saude"
   ],
@@ -2502,27 +2429,102 @@
   ]
  },
  {
-  "titulo": "BLITZ 2026. Concertos dos U2 no Estádio da Luz: porque pagamos mais do que na Suécia",
-  "resumo": "Neste final de ano, recordamos alguns dos maiores destaques últimos doze meses. Um bilhete de plateia em pé para ver os U2 em 2027 custa 190 euros em Lisboa e 139 euros em Estocolmo. Mas o rendimento líquido anual de um sueco é, em média, 82% superior ao português. Qual é a razão desta diferença? A BLITZ questionou a Live Nation Portugal, promotora dos concertos, e o Benfica, proprietário do Estádio da Luz, onde os dois espetáculos se realizam",
-  "categoria": "sociedade",
+  "titulo": "Proteção Civil pagou dívida superior a 72 mil euros aos bombeiros do Alentejo",
+  "resumo": "A Autoridade Nacional de Emergência e Proteção Civil (ANEPC) pagou, na terça-feira, a dívida superior a 72 mil euros às corporações de bombeiros do Alentejo, pelo apoio prestado na região Centro durante a depressão Kristin.",
+  "categoria": "economia",
   "palavras": [
-   "u2",
-   "blitz 2026",
-   "porque pagamos",
-   "2026 concertos"
+   "pagou",
+   "superior 72",
+   "divida superior",
+   "72 mil"
   ],
   "fontes": [
-   "Expresso"
+   "RTP"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "BLITZ 2026. Concertos dos U2 no Estádio da Luz: porque pagamos mais do que na Suécia",
-    "link": "https://expresso.pt/blitz/noticias/2026-12-31-blitz-2026.-concertos-dos-u2-no-estadio-da-luz-porque-pagamos-mais-do-que-na-suecia-5b9364de",
-    "fonte": "Expresso",
-    "data": "2026-12-31T09:00:00+00:00"
+    "titulo": "Proteção Civil pagou dívida superior a 72 mil euros aos bombeiros do Alentejo",
+    "link": "https://www.rtp.pt/noticias/economia/protecao-civil-pagou-divida-superior-a-72-mil-euros-aos-bombeiros-do-alentejo_n1788740",
+    "fonte": "RTP",
+    "data": "2026-12-31T11:30:08+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Prestação da casa sobe até 90 euros no início de 2026",
+  "resumo": "A Euribor agravou-se ao longo do ano penalizando as famílias que têm crédito com taxa de juro variável.",
+  "categoria": "economia",
+  "palavras": [
+   "sobe 90",
+   "euros inicio",
+   "90 euros",
+   "prestacao casa"
+  ],
+  "fontes": [
+   "Jornal de Negócios"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Prestação da casa sobe até 90 euros no início de 2026",
+    "link": "https://www.jornaldenegocios.pt/mercados/investidor-privado/detalhe/prestacao-da-casa-sobe-ate-90-euros-no-inicio-de-2026",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-31T16:07:15+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "2027 já chegou a vários países: veja as primeiras imagens da festa",
+  "resumo": "Drones e fogo-de-artifício, mesmo com chuva. Assim entram alguns países no Ano Novo.",
+  "categoria": "sociedade",
+  "palavras": [
+   "paises",
+   "imagens",
+   "chegou varios",
+   "2027 chegou"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "2027 já chegou a vários países: veja as primeiras imagens da festa",
+    "link": "https://www.publico.pt/2026/12/31/fotogaleria/ano-novo-416422",
+    "fonte": "Público",
+    "data": "2026-12-31T16:10:51+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "A democracia e a importância de que sirva os cidadãos: um ano de discursos de Seguro",
+  "resumo": "Ao longo do primeiro ano em Belém, o Presidente da República fez por incluir nos seus discursos a ideia de que os direitos constitucionais têm de se traduzir em respostas concretas.",
+  "categoria": "politica",
+  "palavras": [
+   "discursos",
+   "democracia importancia",
+   "importancia sirva",
+   "sirva cidadaos"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "A democracia e a importância de que sirva os cidadãos: um ano de discursos de Seguro",
+    "link": "https://www.publico.pt/2026/12/31/politica/noticia/democracia-importancia-sirva-cidadaos-ano-discursos-seguro-2199832",
+    "fonte": "Público",
+    "data": "2026-12-31T09:25:33+00:00"
    }
   ]
  },
@@ -2531,10 +2533,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "caio chao",
-   "fui abordado",
-   "abordado violentamente",
-   "assaltado"
+   "caio",
+   "manha lisboa",
+   "assaltado",
+   "proprietario"
   ],
   "fontes": [
    "CNN Portugal"
@@ -2552,53 +2554,27 @@
   ]
  },
  {
-  "titulo": "Moderna: farmacêutica dominou ganhos no S&P 500 em 2026",
-  "resumo": "Os ganhos da Moderna, em 2026, no S&P 500, superam os 691%. Segue-se a Sandisk que disparou mais de 193%.",
-  "categoria": "economia",
+  "titulo": "Nelson Furtado: “O tema mais impactante foi perceber a quantidade de privilégios que temos por sermos homens, só por isso”",
+  "resumo": "Bárbara Guimarães recebe os apresentadores do novo programa da SIC Mulher. Oiça aqui o novo episódio de ‘Irresistível’, já disponível.",
+  "categoria": "sociedade",
   "palavras": [
-   "moderna",
-   "ganhos",
-   "500",
-   "farmaceutica dominou"
+   "tema",
+   "nelson",
+   "temos",
+   "sermos"
   ],
   "fontes": [
-   "Jornal Económico"
+   "Expresso"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Moderna: farmacêutica dominou ganhos no S&P 500 em 2026",
-    "link": "https://jornaleconomico.sapo.pt/noticias/moderna-domina-ganhos-no-sp-500/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-31T16:00:00+00:00"
-   }
-  ],
-  "rubrica": true
- },
- {
-  "titulo": "Orçamento do Estado para 2027 já foi publicado e entra em vigor esta sexta-feira",
-  "resumo": "O diploma saiu em Diário da República no último dia do ano e evita os duodécimos. Normas sobre IVA zero, mais-valias e touradas na RTP também entram em vigor, apesar de Seguro as querer enviar ao Tribunal Constitucional.",
-  "categoria": "economia",
-  "palavras": [
-   "vigor",
-   "2027 publicado",
-   "estado 2027",
-   "publicado entra"
-  ],
-  "fontes": [
-   "Jornal de Negócios"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Orçamento do Estado para 2027 já foi publicado e entra em vigor esta sexta-feira",
-    "link": "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/orcamento-do-estado-para-2027-ja-foi-publicado-e-entra-em-vigor-esta-sexta-feira",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-31T14:02:29+00:00"
+    "titulo": "Nelson Furtado: “O tema mais impactante foi perceber a quantidade de privilégios que temos por sermos homens, só por isso”",
+    "link": "https://expresso.pt/podcasts/irresistivel/2026-12-31-nelson-furtado-o-tema-mais-impactante-foi-perceber-a-quantidade-de-privilegios-que-temos-por-sermos-homens-so-por-isso-158ed57f",
+    "fonte": "Expresso",
+    "data": "2026-12-31T09:00:00+00:00"
    }
   ]
  },
@@ -2608,9 +2584,9 @@
   "categoria": "economia",
   "palavras": [
    "avaliacao",
-   "ultimo pedir",
+   "pedir",
    "atencao ultimo",
-   "imi"
+   "imi 2027"
   ],
   "fontes": [
    "Jornal Económico"
@@ -2628,27 +2604,52 @@
   ]
  },
  {
-  "titulo": "Da tempestade Kristin à crise nos combustíveis: estes foram os acontecimentos que marcaram o ano",
-  "resumo": "",
-  "categoria": "economia",
+  "titulo": "Espumante é a bebida de eleição para a Passagem de Ano",
+  "resumo": "Fomos até à Região Vitivinícola da Bairrada que concentra o maior número de produtores certificados do país.",
+  "categoria": "sociedade",
   "palavras": [
-   "acontecimentos marcaram",
-   "combustiveis estes",
-   "estes acontecimentos",
-   "kristin"
+   "eleicao passagem",
+   "espumante",
+   "bebida eleicao",
+   "numero produtores"
   ],
   "fontes": [
-   "CNN Portugal"
+   "RTP"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Da tempestade Kristin à crise nos combustíveis: estes foram os acontecimentos que marcaram o ano",
-    "link": "https://cnnportugal.iol.pt/videos/da-tempestade-kristin-a-crise-nos-combustiveis-estes-foram-os-acontecimentos-que-marcaram-o-ano/6b36a80c0cf2bb75e800f45b",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-31T19:25:34+00:00"
+    "titulo": "Espumante é a bebida de eleição para a Passagem de Ano",
+    "link": "https://www.rtp.pt/noticias/pais/espumante-e-a-bebida-de-eleicao-para-a-passagem-de-ano_v1788795",
+    "fonte": "RTP",
+    "data": "2026-12-31T14:35:49+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Autarquias pedem reforço de verbas na nova Lei das Finanças Locais",
+  "resumo": "",
+  "categoria": "politica",
+  "palavras": [
+   "pedem reforco",
+   "autarquias",
+   "financas locais",
+   "verbas"
+  ],
+  "fontes": [
+   "Notícias ao Minuto"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Autarquias pedem reforço de verbas na nova Lei das Finanças Locais",
+    "link": "https://www.noticiasaominuto.com/pais/3107099/autarquias-pedem-reforco-de-verbas-na-nova-lei-das-financas-locais#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
+    "fonte": "Notícias ao Minuto",
+    "data": "2026-12-31T10:22:10+00:00"
    }
   ]
  },
@@ -2657,9 +2658,9 @@
   "resumo": "O anúncio da nova composição do Governo de transição foi feito pela presidência guineense que cita dois decretos de Horta Inta-a, divulgados pela comunicação social local consultada pela Lusa na internet.",
   "categoria": "governo",
   "palavras": [
-   "ministro",
-   "barros",
-   "luis camara",
+   "guine-bissau luis",
+   "nomeado",
+   "camara barros",
    "negocios estrangeiros"
   ],
   "fontes": [
@@ -2682,9 +2683,9 @@
   "resumo": "Doentes com tensão arterial alta podem não ter acesso, durante o mês de janeiro, ao medicamento que costumam utilizar para tratar a doença. A venda do Edarbi está suspensa, a partir de amanhã.",
   "categoria": "sociedade",
   "palavras": [
-   "tensao",
    "suspensa",
-   "arterial",
+   "tensao arterial",
+   "arterial alta",
    "venda"
   ],
   "fontes": [
@@ -2703,39 +2704,14 @@
   ]
  },
  {
-  "titulo": "Temas quentes para 2027 | Elétricos aceleram e apontam a mais de 100 mil vendas em 2027",
-  "resumo": "Caso o ritmo de crescimento se mantenha semelhante ao observado este ano, as matrículas poderão mesmo rondar os 120 mil veículos.",
-  "categoria": "economia",
-  "palavras": [
-   "vendas 2027",
-   "aceleram",
-   "100 mil",
-   "eletricos"
-  ],
-  "fontes": [
-   "Jornal de Negócios"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Temas quentes para 2027 | Elétricos aceleram e apontam a mais de 100 mil vendas em 2027",
-    "link": "https://www.jornaldenegocios.pt/economia/detalhe/temas-quentes-para-2027-eletricos-aceleram-e-apontam-a-mais-de-100-mil-vendas-em-2027",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-31T15:00:00+00:00"
-   }
-  ]
- },
- {
   "titulo": "Mercados encheram-se de clientes em compras de última hora para passagem de ano",
   "resumo": "Muitos portugueses preferem passar o Ano em casa, com família e amigos, mas isso não significa que a noite seja económica. Repetem-se as rabanadas e o bolo rei mas, e, em muitas mesas, o bacalhau dá lugar ao marisco.",
   "categoria": "sociedade",
   "palavras": [
    "compras ultima",
-   "hora",
    "encheram-se clientes",
-   "mercados encheram-se"
+   "mercados encheram-se",
+   "ultima hora"
   ],
   "fontes": [
    "RTP"
@@ -2758,9 +2734,9 @@
   "categoria": "economia",
   "palavras": [
    "personalidades",
-   "dez",
    "marcaram 2026",
-   "2026 primeiros-ministros"
+   "dez",
+   "falar durante"
   ],
   "fontes": [
    "Jornal Económico"
@@ -2778,52 +2754,26 @@
   ]
  },
  {
-  "titulo": "Dito em 2026: “A paciente entra na consulta e diz: ‘O doutor é dos Quatro e Meia? Não vim à cirurgia porque fui ver um concerto seu’”",
-  "resumo": "Os Quatro e Meia foram em fevereiro convidados no Posto Emissor. O grupo de Coimbra abordou o início de um novo ciclo, o passado ligado às tunas académicas e as profissões exercidas pelos seus elementos. Recorde aqui",
+  "titulo": "Moedas diz que desconhece caso de idoso em risco de despejo",
+  "resumo": "A Câmara de Lisboa desconhece o caso de Carlos Caldeira. Trata-se do cego de 89 anos em risco de despejo.",
   "categoria": "sociedade",
   "palavras": [
-   "meia",
-   "quatro",
-   "cirurgia",
-   "entra consulta"
+   "desconhece caso",
+   "risco despejo",
+   "moedas"
   ],
   "fontes": [
-   "Expresso"
+   "RTP"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Dito em 2026: “A paciente entra na consulta e diz: ‘O doutor é dos Quatro e Meia? Não vim à cirurgia porque fui ver um concerto seu’”",
-    "link": "https://expresso.pt/blitz/podcast/posto-emissor/2026-12-31-dito-em-2026-a-paciente-entra-na-consulta-e-diz-o-doutor-e-dos-quatro-e-meia--nao-vim-a-cirurgia-porque-fui-ver-um-concerto-seu-8922c8a1",
-    "fonte": "Expresso",
-    "data": "2026-12-31T10:00:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Cuba liberta activista detido no dia da operação militar dos EUA",
-  "resumo": "Manuel Cuesta Morúa tinha sido preso horas depois do ataque de Washington contra o porto de Havana e foi agora posto em prisão domiciliária.",
-  "categoria": "sociedade",
-  "palavras": [
-   "activista detido",
-   "liberta",
-   "cuba",
-   "militar eua"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Cuba liberta activista detido no dia da operação militar dos EUA",
-    "link": "https://www.publico.pt/2026/12/31/mundo/noticia/cuba-liberta-activista-detido-dia-operacao-militar-eua-2199927",
-    "fonte": "Público",
-    "data": "2026-12-31T18:29:53+00:00"
+    "titulo": "Moedas diz que desconhece caso de idoso em risco de despejo",
+    "link": "https://www.rtp.pt/noticias/pais/moedas-diz-que-desconhece-caso-de-idoso-em-risco-de-despejo_v1788820",
+    "fonte": "RTP",
+    "data": "2026-12-31T20:42:48+00:00"
    }
   ]
  },
@@ -2832,10 +2782,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "imprensa trabalhadores",
+   "batem",
+   "pobres",
    "alto",
-   "ai vem",
-   "revista imprensa"
+   "recorde"
   ],
   "fontes": [
    "Diário de Notícias"
@@ -2857,10 +2807,10 @@
   "resumo": "",
   "categoria": "governo",
   "palavras": [
-   "mostrar aprendeu",
-   "montenegro mostrar",
-   "antonio costa",
-   "aprendeu antonio"
+   "aprendeu",
+   "mostrar",
+   "costa",
+   "montenegro"
   ],
   "fontes": [
    "CNN Portugal"
@@ -2882,10 +2832,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "retrospectiva 2026",
    "nacionalidade fim",
    "lei nacionalidade",
-   "imigracao visto"
+   "fim brechas",
+   "retrospectiva"
   ],
   "fontes": [
    "Diário de Notícias"
@@ -2903,27 +2853,102 @@
   ]
  },
  {
-  "titulo": "TAP, Sonae e Tekever: estas empresas nacionais destacaram-se em 2026. Análise de Ricardo Santos Ferreira, diretor-adjunto do JE",
-  "resumo": "O maior negócio nacional do ano que agora finda pode ser também o negócio mais impactante em 2027. Importa também olhar para a forma como o Grupo Sonae está a mudar o seu portfólio e como a Tekever, rainha dos drones, vai continuar a ganhar preponderância no exigente contexto internacional. Ricardo Santos Ferreira, diretor-adjunto do JE, analisa as empresas em destaque.",
-  "categoria": "economia",
+  "titulo": "Socialistas pedem audição urgente sobre ausência de relatórios de homicídios em violência doméstica desde abril de 2025",
+  "resumo": "",
+  "categoria": "sociedade",
   "palavras": [
-   "tekever",
-   "sonae",
-   "negocio",
-   "destacaram-se 2026"
+   "desde abril",
+   "homicidios violencia",
+   "audicao",
+   "urgente ausencia"
   ],
   "fontes": [
-   "Jornal Económico"
+   "Diário de Notícias"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "TAP, Sonae e Tekever: estas empresas nacionais destacaram-se em 2026. Análise de Ricardo Santos Ferreira, diretor-adjunto do JE",
-    "link": "https://jornaleconomico.sapo.pt/noticias/tap-sonae-e-tekever-estas-empresas-nacionais-destacaram-se-em-2026-analise-de-ricardo-santos-ferreira-diretor-adjunto-do-je/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-31T12:00:00+00:00"
+    "titulo": "Socialistas pedem audição urgente sobre ausência de relatórios de homicídios em violência doméstica desde abril de 2025",
+    "link": "https://www.dn.pt/sociedade/socialistas-pedem-audio-urgente-sobre-ausncia-de-relatrios-de-homicdios-em-violncia-domstica-desde-abril-de-2025",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-31T13:27:12+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Passagem de ano 2026/2027: os concertos grátis que vai poder ver em todo o país no réveillon",
+  "resumo": "De norte a sul e até às ilhas, são muitos os concertos que poderá ver, de forma gratuita, na noite em que o mundo se despede de 2026. Preparámos um guia com aquilo que poderá ver em cada distrito, de Mizzy Miles aos The Gift, dos Xutos & Pontapés aos Quatro e Meia",
+  "categoria": "sociedade",
+  "palavras": [
+   "ver",
+   "concertos",
+   "gratis poder",
+   "passagem 2026"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Passagem de ano 2026/2027: os concertos grátis que vai poder ver em todo o país no réveillon",
+    "link": "https://expresso.pt/blitz/agenda/2026-12-31-passagem-de-ano-2026-2027-os-concertos-gratis-que-vai-poder-ver-em-todo-o-pais-no-reveillon-abe12085",
+    "fonte": "Expresso",
+    "data": "2026-12-31T00:57:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Dito em 2026: “A paciente entra na consulta e diz: ‘O doutor é dos Quatro e Meia? Não vim à cirurgia porque fui ver um concerto seu’”",
+  "resumo": "Os Quatro e Meia foram em fevereiro convidados no Posto Emissor. O grupo de Coimbra abordou o início de um novo ciclo, o passado ligado às tunas académicas e as profissões exercidas pelos seus elementos. Recorde aqui",
+  "categoria": "sociedade",
+  "palavras": [
+   "quatro meia",
+   "paciente entra",
+   "vim cirurgia",
+   "fui ver"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Dito em 2026: “A paciente entra na consulta e diz: ‘O doutor é dos Quatro e Meia? Não vim à cirurgia porque fui ver um concerto seu’”",
+    "link": "https://expresso.pt/blitz/podcast/posto-emissor/2026-12-31-dito-em-2026-a-paciente-entra-na-consulta-e-diz-o-doutor-e-dos-quatro-e-meia--nao-vim-a-cirurgia-porque-fui-ver-um-concerto-seu-8922c8a1",
+    "fonte": "Expresso",
+    "data": "2026-12-31T10:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Os músicos que morreram em 2026: a homenagem a quem nos deixou este ano",
+  "resumo": "Nas últimas despedidas de 2026, recordamos os nomes da música que nos deixaram este ano. Cantores, músicos, agentes, jornalistas: uma homenagem às figuras do universo musical cuja vida chegou ao fim nos últimos 12 meses, para que nunca sejam esquecidos",
+  "categoria": "sociedade",
+  "palavras": [
+   "musicos",
+   "homenagem",
+   "morreram 2026",
+   "deixou"
+  ],
+  "fontes": [
+   "Expresso"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Os músicos que morreram em 2026: a homenagem a quem nos deixou este ano",
+    "link": "https://expresso.pt/blitz/noticias/2026-12-31-os-musicos-que-morreram-em-2026-a-homenagem-a-quem-nos-deixou-este-ano-4b26d76d",
+    "fonte": "Expresso",
+    "data": "2026-12-31T13:53:00+00:00"
    }
   ]
  },
@@ -2932,10 +2957,10 @@
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "capitais",
+   "prisao branqueamento",
    "panama condenado",
    "presidente panama",
-   "10 prisao"
+   "condenado 10"
   ],
   "fontes": [
    "CNN Portugal"
@@ -2953,39 +2978,14 @@
   ]
  },
  {
-  "titulo": "Ele chegou a Portugal com cem euros e um sonho. Hoje publica novos autores em Aveiro",
-  "resumo": "Depois de um começo de dificuldades e planos frustrados, Éric Pereira fundou com a mulher Sheila uma editora de livros em Aveiro que aposta em obras coletivas e dá oportunidade a novos escritores.",
-  "categoria": "sociedade",
-  "palavras": [
-   "aveiro",
-   "publica autores",
-   "cem",
-   "ele chegou"
-  ],
-  "fontes": [
-   "Público"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Ele chegou a Portugal com cem euros e um sonho. Hoje publica novos autores em Aveiro",
-    "link": "https://www.publico.pt/2026/12/31/publico-brasil/noticia/chegou-portugal-cem-euros-sonho-hoje-publica-novos-autores-aveiro-2199809",
-    "fonte": "Público",
-    "data": "2026-12-31T08:15:19+00:00"
-   }
-  ]
- },
- {
   "titulo": "Évora, Amarante e Lisboa: estes destinos são obrigatórios em 2027",
   "resumo": "Em 2027, Évora é Capital Europeia da Cultura, mas há muito mais para descobrir no novo ano. Amarante e Lisboa vibram com novos projetos que conjugam a hotelaria com abordagens contemporâneas aos produtos e sabores nacionais. Para ver sábado (Horário indicativo: 11h35) na SIC Notícias",
   "categoria": "sociedade",
   "palavras": [
    "amarante lisboa",
    "evora",
-   "lisboa estes",
-   "obrigatorios 2027"
+   "estes destinos",
+   "lisboa estes"
   ],
   "fontes": [
    "Expresso"
@@ -3003,27 +3003,77 @@
   ]
  },
  {
-  "titulo": "Espumante é a bebida de eleição para a Passagem de Ano",
-  "resumo": "Fomos até à Região Vitivinícola da Bairrada que concentra o maior número de produtores certificados do país.",
-  "categoria": "sociedade",
+  "titulo": "TAP, Sonae e Tekever: estas empresas nacionais destacaram-se em 2026. Análise de Ricardo Santos Ferreira, diretor-adjunto do JE",
+  "resumo": "O maior negócio nacional do ano que agora finda pode ser também o negócio mais impactante em 2027. Importa também olhar para a forma como o Grupo Sonae está a mudar o seu portfólio e como a Tekever, rainha dos drones, vai continuar a ganhar preponderância no exigente contexto internacional. Ricardo Santos Ferreira, diretor-adjunto do JE, analisa as empresas em destaque.",
+  "categoria": "economia",
   "palavras": [
-   "eleicao passagem",
-   "bebida eleicao",
-   "espumante",
-   "regiao vitivinicola"
+   "tekever",
+   "sonae",
+   "2026 analise",
+   "analise ricardo"
   ],
   "fontes": [
-   "RTP"
+   "Jornal Económico"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Espumante é a bebida de eleição para a Passagem de Ano",
-    "link": "https://www.rtp.pt/noticias/pais/espumante-e-a-bebida-de-eleicao-para-a-passagem-de-ano_v1788795",
-    "fonte": "RTP",
-    "data": "2026-12-31T14:35:49+00:00"
+    "titulo": "TAP, Sonae e Tekever: estas empresas nacionais destacaram-se em 2026. Análise de Ricardo Santos Ferreira, diretor-adjunto do JE",
+    "link": "https://jornaleconomico.sapo.pt/noticias/tap-sonae-e-tekever-estas-empresas-nacionais-destacaram-se-em-2026-analise-de-ricardo-santos-ferreira-diretor-adjunto-do-je/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-31T12:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Banco de Portugal prolonga até 2027 exceção às regras prudenciais das instituições de crédito menos significativas",
+  "resumo": "O Banco de Portugal esclarece que o regime continuará a aplicar-se também às sucursais localizadas em território nacional de instituições de crédito com sede em países terceiros. O novo aviso produz efeitos a partir de 1 de janeiro de 2027.",
+  "categoria": "economia",
+  "palavras": [
+   "instituicoes",
+   "credito",
+   "regras prudenciais",
+   "menos significativas"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Banco de Portugal prolonga até 2027 exceção às regras prudenciais das instituições de crédito menos significativas",
+    "link": "https://jornaleconomico.sapo.pt/noticias/banco-de-portugal-prolonga-ate-2027-excecao-as-regras-prudenciais-das-instituicoes-de-credito-menos-significativas/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-31T14:00:56+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Ele chegou a Portugal com cem euros e um sonho. Hoje publica novos autores em Aveiro",
+  "resumo": "Depois de um começo de dificuldades e planos frustrados, Éric Pereira fundou com a mulher Sheila uma editora de livros em Aveiro que aposta em obras coletivas e dá oportunidade a novos escritores.",
+  "categoria": "sociedade",
+  "palavras": [
+   "aveiro",
+   "chegou cem",
+   "euros sonho",
+   "sonho publica"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Ele chegou a Portugal com cem euros e um sonho. Hoje publica novos autores em Aveiro",
+    "link": "https://www.publico.pt/2026/12/31/publico-brasil/noticia/chegou-portugal-cem-euros-sonho-hoje-publica-novos-autores-aveiro-2199809",
+    "fonte": "Público",
+    "data": "2026-12-31T08:15:19+00:00"
    }
   ]
  },
@@ -3032,10 +3082,10 @@
   "resumo": "A Anthropic conseguiu resistir a um ataque informático, afirmou na quarta-feira o seu diretor executivo, Dario Amodei, um dia depois de a Google ter anunciado o roubo de código de dois dos seus modelos de inteligência artificial (IA).",
   "categoria": "economia",
   "palavras": [
-   "google",
    "roubo codigo",
    "anthropic",
-   "informatico"
+   "google",
+   "ataque informatico"
   ],
   "fontes": [
    "RTP"
@@ -3053,39 +3103,14 @@
   ]
  },
  {
-  "titulo": "PSI resiste na maré vermelha europeia. Galp lidera ganhos",
-  "resumo": "A última negociação de 2026 não reflete otimismo por parte dos investidores. A Galp é o título que mais valoriza no PSI que vai resistindo à tendência negativa.",
-  "categoria": "economia",
-  "palavras": [
-   "galp",
-   "psi",
-   "lidera ganhos",
-   "resiste mare"
-  ],
-  "fontes": [
-   "Jornal Económico"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "PSI resiste na maré vermelha europeia. Galp lidera ganhos",
-    "link": "https://jornaleconomico.sapo.pt/noticias/psi-resiste-na-mare-vermelha-europeia-galp-lidera-ganhos/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-31T08:08:25+00:00"
-   }
-  ],
-  "rubrica": true
- },
- {
   "titulo": "'Mais um Dia/Garance'. Quando uma atriz domina um filme",
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
+   "domina filme",
    "garance atriz",
-   "domina",
-   "filme"
+   "atriz domina",
+   "filme garance"
   ],
   "fontes": [
    "Diário de Notícias"
@@ -3103,39 +3128,14 @@
   ]
  },
  {
-  "titulo": "Portugal é dos maiores produtores de cobre da Europa mas não deverá ser afetado por novas tarifas de Trump",
-  "resumo": "Os EUA vão cobrar uma tarifa de 15% pelas importações de cobre refinado já a partir de 1 de janeiro de 2027. E em 2028, essa tarifa passa para 30%. Mas Portugal não deverá ser prejudicado.",
-  "categoria": "economia",
-  "palavras": [
-   "nao devera",
-   "cobre",
-   "europa nao",
-   "tarifas trump"
-  ],
-  "fontes": [
-   "Jornal Económico"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Portugal é dos maiores produtores de cobre da Europa mas não deverá ser afetado por novas tarifas de Trump",
-    "link": "https://jornaleconomico.sapo.pt/noticias/portugal-e-dos-maiores-produtores-de-cobre-da-europa-mas-nao-devera-ser-afetado-por-novas-tarifas-de-trump/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-31T13:14:29+00:00"
-   }
-  ]
- },
- {
   "titulo": "Economia a caminho do terceiro ciclo de expansão mais longo desde o 25 de Abril",
   "resumo": "Dados mais recentes afastam uma recessão económica em 2027, ano que poderá marcar o terceiro mais longo período de crescimento da atividade. A expectativa é do Comité de Datação dos Ciclos Económicos da Fundação Francisco Manuel dos Santos, que alerta, porém, para que uma subida inesperada dos juros, conjugada com a queda dos preços das casas, pode travar o consumo.",
   "categoria": "economia",
   "palavras": [
    "terceiro",
-   "economia caminho",
-   "longo desde",
-   "desde 25"
+   "expansao longo",
+   "desde 25",
+   "ciclo expansao"
   ],
   "fontes": [
    "Jornal de Negócios"
@@ -3153,27 +3153,27 @@
   ]
  },
  {
-  "titulo": "Futuro dos pagamentos passa por um equilíbrio entre o digital e o fisíco",
-  "resumo": "A Payshop celebrou 25 anos, os quais contribuíram para a evolução da empresa, que foi alavancada pela sua rede de pontos de pagamento físicos, e pela maneira como olha para o futuro como digital, mas “não apenas digital”.",
-  "categoria": "economia",
+  "titulo": "Um coro de “gente comum” canta Lopes-Graça há oito décadas",
+  "resumo": "Num momento em que cantar em coro ganha novos adeptos, o Coro Lopes-Graça da Academia de Amadores de Música distingue-se por uma característica rara: há 80 anos que interpreta a obra do seu fundador.",
+  "categoria": "sociedade",
   "palavras": [
-   "digital",
-   "futuro",
-   "passa equilibrio",
-   "pagamentos passa"
+   "coro",
+   "lopes-graca",
+   "comum",
+   "gente"
   ],
   "fontes": [
-   "Jornal Económico"
+   "Público"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Futuro dos pagamentos passa por um equilíbrio entre o digital e o fisíco",
-    "link": "https://jornaleconomico.sapo.pt/noticias/futuro-dos-pagamentos-passa-por-um-equilibrio-entre-o-digital-e-o-fisico/",
-    "fonte": "Jornal Económico",
-    "data": "2026-12-31T16:32:15+00:00"
+    "titulo": "Um coro de “gente comum” canta Lopes-Graça há oito décadas",
+    "link": "https://www.publico.pt/2026/12/31/culturaipsilon/reportagem/coro-gente-comum-canta-lopesgraca-ha-oito-decadas-2199614",
+    "fonte": "Público",
+    "data": "2026-12-31T11:30:00+00:00"
    }
   ]
  },
@@ -3182,10 +3182,10 @@
   "resumo": "Da ciência do envelhecimento ao futuro do trabalho, passando pelos desafios da inclusão digital e pelo combate aos preconceitos associados à idade, há muito para descobrir sobre longevidade. Deixamos-lhe 12 sugestões de leitura, podcasts, filmes e séries para acompanhar ao longo do novo ano",
   "categoria": "economia",
   "palavras": [
-   "ler ouvir",
-   "aprender",
    "ver 2027",
-   "ouvir ver"
+   "ler",
+   "2027 aprender",
+   "aprender viver"
   ],
   "fontes": [
    "Expresso"
@@ -3203,64 +3203,14 @@
   ]
  },
  {
-  "titulo": "EDP vai subir preços da luz em fevereiro (depois do aumento de janeiro)",
-  "resumo": "A empresa tem estado a contactar os clientes para avisar que o início do ano vai trazer dois aumentos da fatura da eletricidade.",
-  "categoria": "economia",
-  "palavras": [
-   "edp",
-   "aumento janeiro",
-   "subir precos",
-   "luz fevereiro"
-  ],
-  "fontes": [
-   "Jornal de Negócios"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "EDP vai subir preços da luz em fevereiro (depois do aumento de janeiro)",
-    "link": "https://www.jornaldenegocios.pt/empresas/energia/detalhe/edp-vai-subir-precos-da-luz-em-fevereiro-depois-do-aumento-de-janeiro",
-    "fonte": "Jornal de Negócios",
-    "data": "2026-12-31T18:21:39+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Carlos Guimarães Pinto sobre as propostas de reformas de Passos Coelho: “Este projeto não vai entalar só o Governo, pode entalar também o Chega e o próprio PS”",
-  "resumo": "Cristina Rodrigues, Carlos Guimarães Pinto e Diogo Feio discutem o potencial impacto político do projeto de reformas de Pedro Passos Coelho e a necessidade (ou não) de uma revisão constitucional no país",
-  "categoria": "governo",
-  "palavras": [
-   "entalar",
-   "passos coelho",
-   "pinto",
-   "carlos guimaraes"
-  ],
-  "fontes": [
-   "Expresso"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Carlos Guimarães Pinto sobre as propostas de reformas de Passos Coelho: “Este projeto não vai entalar só o Governo, pode entalar também o Chega e o próprio PS”",
-    "link": "https://expresso.pt/podcasts/linhas-direitas/2026-12-31-proposta-de-reformas-de-passos-coelho-este-projeto-nao-vai-entalar-so-o-governo-pode-entalar-tambem-o-chega-e-o-proprio-ps-c5461306",
-    "fonte": "Expresso",
-    "data": "2026-12-31T11:15:00+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Conheça a chave vencedora do último Eurodreams de 2026",
+  "titulo": "Marinha portuguesa acompanhou 75 navios russos em 2026",
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "eurodreams 2026",
-   "chave",
-   "conheca",
-   "vencedora"
+   "marinha acompanhou",
+   "russos",
+   "75",
+   "navios"
   ],
   "fontes": [
    "Diário de Notícias"
@@ -3270,10 +3220,85 @@
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Conheça a chave vencedora do último Eurodreams de 2026",
-    "link": "https://www.dn.pt/sociedade/conhea-a-chave-vencedora-do-ltimo-eurodreams-de-2026",
+    "titulo": "Marinha portuguesa acompanhou 75 navios russos em 2026",
+    "link": "https://www.dn.pt/sociedade/marinha-portuguesa-acompanhou-75-navios-russos-em-2026",
     "fonte": "Diário de Notícias",
-    "data": "2026-12-31T20:39:59+00:00"
+    "data": "2026-12-31T12:10:18+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Cuba liberta activista detido no dia da operação militar dos EUA",
+  "resumo": "Manuel Cuesta Morúa tinha sido preso horas depois do ataque de Washington contra o porto de Havana e foi agora posto em prisão domiciliária.",
+  "categoria": "sociedade",
+  "palavras": [
+   "militar eua",
+   "cuba liberta",
+   "activista detido",
+   "operacao militar"
+  ],
+  "fontes": [
+   "Público"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Cuba liberta activista detido no dia da operação militar dos EUA",
+    "link": "https://www.publico.pt/2026/12/31/mundo/noticia/cuba-liberta-activista-detido-dia-operacao-militar-eua-2199927",
+    "fonte": "Público",
+    "data": "2026-12-31T18:29:53+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Quer melhorar a saúde em 2027? Comece por estes três hábitos",
+  "resumo": "",
+  "categoria": "sociedade",
+  "palavras": [
+   "tres habitos",
+   "saude 2027",
+   "estes tres",
+   "2027 comece"
+  ],
+  "fontes": [
+   "CNN Portugal"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Quer melhorar a saúde em 2027? Comece por estes três hábitos",
+    "link": "https://cnnportugal.iol.pt/habitos-saudaveis/saude-em-2027/quer-melhorar-a-saude-em-2027-comece-por-estes-tres-habitos/20261231/6b3248310cf29f111c0f8488",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-31T16:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Ciberataques no setor público: “Não são apenas um problema tecnológico mas também de quebra de confiança”, alerta especialista",
+  "resumo": "Susana Marrazes, diretora de Sistemas e Comunicações da Incentea, referiu ao Jornal Económico que estes ciberataques têm consequências muito significativas, sendo que o seu impacto \"vai bastante além dos custos associados à recuperação dos sistemas\".",
+  "categoria": "economia",
+  "palavras": [
+   "ciberataques",
+   "apenas",
+   "tecnologico",
+   "publico nao"
+  ],
+  "fontes": [
+   "Jornal Económico"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Ciberataques no setor público: “Não são apenas um problema tecnológico mas também de quebra de confiança”, alerta especialista",
+    "link": "https://jornaleconomico.sapo.pt/noticias/ciberataques-no-setor-publico-nao-sao-apenas-um-problema-tecnologico-mas-tambem-de-quebra-de-confianca-alerta-especialista/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-31T16:25:55+00:00"
    }
   ]
  },
@@ -3283,9 +3308,9 @@
   "categoria": "sociedade",
   "palavras": [
    "casa",
-   "favor",
    "artista",
-   "festival"
+   "favor",
+   "nove concertos"
   ],
   "fontes": [
    "Diário de Notícias"
@@ -3307,10 +3332,10 @@
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "2026 iuc",
-   "iuc pensoes",
+   "economia 2026",
    "pensoes combustiveis",
-   "leu economia"
+   "2026 iuc",
+   "iuc pensoes"
   ],
   "fontes": [
    "Notícias ao Minuto"
@@ -3334,8 +3359,8 @@
   "palavras": [
    "rock",
    "1991",
-   "guns",
-   "metallica red"
+   "tubaroes guns",
+   "ultimo grande"
   ],
   "fontes": [
    "Expresso"
@@ -3357,10 +3382,10 @@
   "resumo": "",
   "categoria": "politica",
   "palavras": [
+   "tendas",
+   "papeis chao",
    "seguro belem",
-   "chao atrelado",
-   "belem papeis",
-   "papeis chao"
+   "politica"
   ],
   "fontes": [
    "Notícias ao Minuto"
@@ -3383,9 +3408,9 @@
   "categoria": "governo",
   "palavras": [
    "riscos",
-   "agua acusa",
    "mina",
-   "academia agua"
+   "silencio",
+   "ministerios"
   ],
   "fontes": [
    "Público"
@@ -3403,39 +3428,39 @@
   ]
  },
  {
-  "titulo": "Passagem de ano 2026/2027: os concertos grátis que vai poder ver em todo o país no réveillon",
-  "resumo": "De norte a sul e até às ilhas, são muitos os concertos que poderá ver, de forma gratuita, na noite em que o mundo se despede de 2026. Preparámos um guia com aquilo que poderá ver em cada distrito, de Mizzy Miles aos The Gift, dos Xutos & Pontapés aos Quatro e Meia",
-  "categoria": "sociedade",
+  "titulo": "Montenegro enaltece década “de trabalho incansável em prol do multilateralismo” de Guterres",
+  "resumo": "Primeiro-ministro dirigiu-se ao secretário-geral da ONU através de uma mensagem nas redes sociais: \"Portugal expressa o seu profundo reconhecimento pelo serviço e pelo legado de António Guterres\":",
+  "categoria": "governo",
   "palavras": [
-   "ver",
-   "concertos",
-   "reveillon",
-   "2026 2027"
+   "decada",
+   "multilateralismo guterres",
+   "trabalho incansavel",
+   "montenegro enaltece"
   ],
   "fontes": [
-   "Expresso"
+   "Jornal Económico"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Passagem de ano 2026/2027: os concertos grátis que vai poder ver em todo o país no réveillon",
-    "link": "https://expresso.pt/blitz/agenda/2026-12-31-passagem-de-ano-2026-2027-os-concertos-gratis-que-vai-poder-ver-em-todo-o-pais-no-reveillon-abe12085",
-    "fonte": "Expresso",
-    "data": "2026-12-31T00:57:00+00:00"
+    "titulo": "Montenegro enaltece década “de trabalho incansável em prol do multilateralismo” de Guterres",
+    "link": "https://jornaleconomico.sapo.pt/noticias/montenegro-enaltece-decada-de-trabalho-incansavel-em-prol-do-multilateralismo-de-guterres/",
+    "fonte": "Jornal Económico",
+    "data": "2026-12-31T10:11:29+00:00"
    }
   ]
  },
  {
-  "titulo": "Taça de Portugal: a festa do Felgueiras vista das bancadas",
+  "titulo": "Caçador detido por suspeitas de matar dois lobos em Bragança fica com Termo de Identidade e Residência",
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "bancadas",
-   "festa felgueiras",
-   "taca",
-   "felgueiras vista"
+   "lobos braganca",
+   "fica termo",
+   "cacador detido",
+   "detido suspeitas"
   ],
   "fontes": [
    "CNN Portugal"
@@ -3445,72 +3470,46 @@
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Taça de Portugal: a festa do Felgueiras vista das bancadas",
-    "link": "https://cnnportugal.iol.pt/videos/taca-de-portugal-a-festa-do-felgueiras-vista-das-bancadas/6b3655150cf2c49bb0c8fa5f",
+    "titulo": "Caçador detido por suspeitas de matar dois lobos em Bragança fica com Termo de Identidade e Residência",
+    "link": "https://cnnportugal.iol.pt/cacador-detido/lobos-ibericos/cacador-detido-por-suspeitas-de-matar-dois-lobos-em-braganca-fica-com-termo-de-identidade-e-residencia/20261231/6b368fc60cf2c49bb0c8faf5",
     "fonte": "CNN Portugal",
-    "data": "2026-12-31T13:13:00+00:00"
+    "data": "2026-12-31T17:24:22+00:00"
    }
   ]
  },
  {
-  "titulo": "Pão vai ficar mais caro a partir de 1 de janeiro",
-  "resumo": "O pão vai ficar mais caro em 2027. O aumento do preço deve-se à subida dos custos de produção, dos combustíveis e da energia.",
-  "categoria": "economia",
-  "palavras": [
-   "ficar caro",
-   "pao ficar",
-   "caro partir",
-   "janeiro pao"
-  ],
-  "fontes": [
-   "RTP"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Pão vai ficar mais caro a partir de 1 de janeiro",
-    "link": "https://www.rtp.pt/noticias/economia/pao-vai-ficar-mais-caro-a-partir-de-1-de-janeiro_v1788824",
-    "fonte": "RTP",
-    "data": "2026-12-31T20:48:50+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Bolsa de Lisboa sobe 19% em 2026 e regista uma das maiores valorizações entre os principais mercados mundiais",
+  "titulo": "Greve do lixo em Lisboa: sindicatos denunciam \"serviços quase totais\" e reivindicam adesão de até 92%",
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "2026 regista",
-   "maiores valorizacoes",
-   "regista maiores",
-   "lisboa sobe"
+   "totais reivindicam",
+   "quase totais",
+   "denunciam",
+   "adesao 92"
   ],
   "fontes": [
-   "Diário de Notícias"
+   "CNN Portugal"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Bolsa de Lisboa sobe 19% em 2026 e regista uma das maiores valorizações entre os principais mercados mundiais",
-    "link": "http://dinheirovivo.dn.pt/economia/bolsa-de-lisboa-sobe-19-em-2026-e-regista-uma-das-maiores-valorizaes-entre-os-principais-mercados-mundiais",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-31T14:57:49+00:00"
+    "titulo": "Greve do lixo em Lisboa: sindicatos denunciam \"serviços quase totais\" e reivindicam adesão de até 92%",
+    "link": "https://cnnportugal.iol.pt/greve-em-lisboa/higiene-urbana/greve-do-lixo-em-lisboa-sindicatos-denunciam-servicos-quase-totais-e-reivindicam-adesao-de-ate-92/20261231/6b36ad350cf2176bbb413544",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-31T19:29:56+00:00"
    }
-  ],
-  "rubrica": true
+  ]
  },
  {
   "titulo": "ISP sobe hoje e desce amanhã. Setor alerta para prejuízo de milhões",
   "resumo": "",
   "categoria": "economia",
   "palavras": [
-   "sobe desce",
-   "setor alerta",
+   "isp sobe",
    "desce setor",
+   "setor alerta",
    "prejuizo"
   ],
   "fontes": [
@@ -3529,27 +3528,27 @@
   ]
  },
  {
-  "titulo": "Fiscalização está nas estradas",
-  "resumo": "A fiscalização na estrada decorre em todo o país, com as autoridades a apelarem a comportamentos responsáveis. Acompanhámos, na cidade da Guarda, uma das operações da PSP.",
-  "categoria": "sociedade",
+  "titulo": "Temas quentes para 2027 | Elétricos aceleram e apontam a mais de 100 mil vendas em 2027",
+  "resumo": "Caso o ritmo de crescimento se mantenha semelhante ao observado este ano, as matrículas poderão mesmo rondar os 120 mil veículos.",
+  "categoria": "economia",
   "palavras": [
-   "fiscalizacao",
-   "estradas",
-   "guarda",
-   "comportamentos responsaveis"
+   "aceleram",
+   "vendas 2027",
+   "2027 eletricos",
+   "apontam 100"
   ],
   "fontes": [
-   "RTP"
+   "Jornal de Negócios"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Fiscalização está nas estradas",
-    "link": "https://www.rtp.pt/noticias/pais/fiscalizacao-esta-nas-estradas_v1788777",
-    "fonte": "RTP",
-    "data": "2026-12-31T13:38:49+00:00"
+    "titulo": "Temas quentes para 2027 | Elétricos aceleram e apontam a mais de 100 mil vendas em 2027",
+    "link": "https://www.jornaldenegocios.pt/economia/detalhe/temas-quentes-para-2027-eletricos-aceleram-e-apontam-a-mais-de-100-mil-vendas-em-2027",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-31T15:00:00+00:00"
    }
   ]
  },
@@ -3559,9 +3558,9 @@
   "categoria": "economia",
   "palavras": [
    "precos",
+   "fortes aumentos",
    "traz fortes",
-   "ultimo traz",
-   "fortes aumentos"
+   "ultimo traz"
   ],
   "fontes": [
    "Jornal Económico"
@@ -3579,27 +3578,27 @@
   ]
  },
  {
-  "titulo": "Um coro de “gente comum” canta Lopes-Graça há oito décadas",
-  "resumo": "Num momento em que cantar em coro ganha novos adeptos, o Coro Lopes-Graça da Academia de Amadores de Música distingue-se por uma característica rara: há 80 anos que interpreta a obra do seu fundador.",
-  "categoria": "sociedade",
+  "titulo": "Portugal, uma \"voz para quem não a tem\" no novo Conselho de Segurança em 2027",
+  "resumo": "",
+  "categoria": "politica",
   "palavras": [
-   "coro",
-   "lopes-graca",
-   "canta",
-   "gente comum"
+   "conselho seguranca",
+   "seguranca 2027",
+   "voz nao",
+   "nao conselho"
   ],
   "fontes": [
-   "Público"
+   "Diário de Notícias"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Um coro de “gente comum” canta Lopes-Graça há oito décadas",
-    "link": "https://www.publico.pt/2026/12/31/culturaipsilon/reportagem/coro-gente-comum-canta-lopesgraca-ha-oito-decadas-2199614",
-    "fonte": "Público",
-    "data": "2026-12-31T11:30:00+00:00"
+    "titulo": "Portugal, uma \"voz para quem não a tem\" no novo Conselho de Segurança em 2027",
+    "link": "https://www.dn.pt/pol%C3%ADtica/portugal-uma-voz-para-quem-no-a-tem-no-novo-conselho-de-segurana-em-2027",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-31T11:33:12+00:00"
    }
   ]
  },
@@ -3610,7 +3609,7 @@
   "palavras": [
    "gasolina",
    "gasoleo",
-   "arranca descidas",
+   "descidas",
    "combustiveis arranca"
   ],
   "fontes": [
@@ -3633,10 +3632,10 @@
   "resumo": "Três pessoas morreram em acidentes rodoviários nas estradas portuguesas entre 28 e 30 de dezembro, anunciou hoje a GNR, enquanto a PSP dá conta de uma vítima mortal na sua área de intervenção nas últimas 72 horas.",
   "categoria": "sociedade",
   "palavras": [
-   "19 numero",
-   "estrada operacao",
+   "operacao natal",
+   "mortos estrada",
    "numero mortos",
-   "mortos estrada"
+   "19 numero"
   ],
   "fontes": [
    "RTP"
@@ -3658,10 +3657,10 @@
   "resumo": "Várias medidas prometidas para este ano ficaram por concretizar ou ainda não tiveram impacto. Ministra antecipa que “2027 será decisivo para consolidar as reformas iniciadas”.",
   "categoria": "sociedade",
   "palavras": [
-   "servicos regras",
-   "tarefeiros",
    "inem promessas",
-   "fusoes"
+   "promessas saude",
+   "fusoes",
+   "saude deixa"
   ],
   "fontes": [
    "Público"
@@ -3684,8 +3683,8 @@
   "categoria": "economia",
   "palavras": [
    "precos",
+   "saiba subidas",
    "familias saiba",
-   "deve contar",
    "altos familias"
   ],
   "fontes": [
@@ -3708,10 +3707,10 @@
   "resumo": "A avaliação dos serviços secretos norte-americanos, divulgada pela CNN e pela CBS News, contraria os alertas de Donald Trump sobre a ameaça militar cubana, que serviu de justificação para o ataque ao porto de Havana",
   "categoria": "sociedade",
   "palavras": [
-   "concluiu",
-   "nao podiam",
-   "nao negociacoes",
-   "atingir"
+   "cubanos",
+   "negociacoes washington",
+   "garante nao",
+   "podiam"
   ],
   "fontes": [
    "Expresso"
@@ -3733,9 +3732,9 @@
   "resumo": "Da eleição de António José Seguro ao chumbo do pacote laboral, passando pelas polémicas em torno de Luís Neves e pelas acampadas, foram estes alguns dos principais acontecimentos políticos do ano.",
   "categoria": "politica",
   "palavras": [
-   "principais acontecimentos",
    "politicos",
-   "nacionais 2026",
+   "principais acontecimentos",
+   "15 principais",
    "2026 revista"
   ],
   "fontes": [
@@ -3754,27 +3753,26 @@
   ]
  },
  {
-  "titulo": "Águeda investe num “parque da tempestade” para tornar o território mais resiliente",
-  "resumo": "Inspirado no conceito de “parque de tempestade”, o novo espaço verde abrangerá uma área superior a 33 hectares e será feito por fases. A primeira deverá avançar já em 2027.",
+  "titulo": "Projeto promove a convivência entre gerações",
+  "resumo": "Há um projeto que promove a convivência entre gerações, para combater a solidão e facilitar o acesso a alojamento a estudantes e trabalhadores. É uma iniciativa Associação Une.Idades.",
   "categoria": "sociedade",
   "palavras": [
-   "parque tempestade",
-   "territorio resiliente",
-   "investe",
-   "tornar"
+   "promove convivencia",
+   "geracoes",
+   "projeto promove"
   ],
   "fontes": [
-   "Público"
+   "RTP"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Águeda investe num “parque da tempestade” para tornar o território mais resiliente",
-    "link": "https://www.publico.pt/2026/12/31/local/noticia/agueda-investe-parque-tempestade-tornar-territorio-resiliente-2199860",
-    "fonte": "Público",
-    "data": "2026-12-31T10:59:00+00:00"
+    "titulo": "Projeto promove a convivência entre gerações",
+    "link": "https://www.rtp.pt/noticias/pais/projeto-promove-a-convivencia-entre-geracoes_v1788796",
+    "fonte": "RTP",
+    "data": "2026-12-31T14:36:48+00:00"
    }
   ]
  },
@@ -3783,10 +3781,10 @@
   "resumo": "",
   "categoria": "governo",
   "palavras": [
+   "centrado si",
+   "mostrou nao",
    "vive centrado",
-   "nao respeito",
-   "governo mostrou",
-   "proprio nao"
+   "nao respeito"
   ],
   "fontes": [
    "CNN Portugal"
@@ -3804,14 +3802,14 @@
   ]
  },
  {
-  "titulo": "Nádia Martins, a rapariga que sonhou ter um bar de apoio comunitário",
-  "resumo": "É no Pica-Miolos que acontece todo um programa cultural paralelo na cidade de Leiria. Nádia abre as portas do bar a ensaios e espectáculos, e até a conversas sobre saúde mental.",
+  "titulo": "Águeda investe num “parque da tempestade” para tornar o território mais resiliente",
+  "resumo": "Inspirado no conceito de “parque de tempestade”, o novo espaço verde abrangerá uma área superior a 33 hectares e será feito por fases. A primeira deverá avançar já em 2027.",
   "categoria": "sociedade",
   "palavras": [
-   "nadia",
-   "bar",
-   "martins",
-   "apoio comunitario"
+   "parque tempestade",
+   "tornar territorio",
+   "agueda",
+   "investe parque"
   ],
   "fontes": [
    "Público"
@@ -3821,10 +3819,10 @@
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Nádia Martins, a rapariga que sonhou ter um bar de apoio comunitário",
-    "link": "https://www.publico.pt/2026/12/31/fugas/perfil/nadia-martins-rapariga-sonhou-bar-apoio-comunitario-2196974",
+    "titulo": "Águeda investe num “parque da tempestade” para tornar o território mais resiliente",
+    "link": "https://www.publico.pt/2026/12/31/local/noticia/agueda-investe-parque-tempestade-tornar-territorio-resiliente-2199860",
     "fonte": "Público",
-    "data": "2026-12-31T12:22:00+00:00"
+    "data": "2026-12-31T10:59:00+00:00"
    }
   ]
  },
@@ -3835,8 +3833,8 @@
   "palavras": [
    "esperanca",
    "2027 manter",
-   "habitacao varias",
-   "cenario"
+   "fica marcado",
+   "mundial cenario"
   ],
   "fontes": [
    "RTP"
@@ -3854,39 +3852,14 @@
   ]
  },
  {
-  "titulo": "\"AD acha que portugueses têm sobras para casinos e jogos de azar\"",
-  "resumo": "",
-  "categoria": "politica",
-  "palavras": [
-   "azar",
-   "jogos",
-   "acha",
-   "ad"
-  ],
-  "fontes": [
-   "Notícias ao Minuto"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "\"AD acha que portugueses têm sobras para casinos e jogos de azar\"",
-    "link": "https://www.noticiasaominuto.com/politica/3107174/ad-acha-que-portugueses-tem-sobras-para-casinos-e-jogos-de-azar#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed",
-    "fonte": "Notícias ao Minuto",
-    "data": "2026-12-31T12:11:47+00:00"
-   }
-  ]
- },
- {
   "titulo": "Quatro mortes nas estradas registadas pela GNR e PSP nos últimos três dias",
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "ultimos tres",
    "registadas gnr",
+   "ultimos tres",
    "quatro mortes",
-   "mortes estradas"
+   "psp ultimos"
   ],
   "fontes": [
    "Diário de Notícias"
@@ -3904,27 +3877,27 @@
   ]
  },
  {
-  "titulo": "Dois homens roubam 30 mil euros de pastelaria em Lisboa",
-  "resumo": "",
-  "categoria": "sociedade",
+  "titulo": "Carlos Guimarães Pinto sobre as propostas de reformas de Passos Coelho: “Este projeto não vai entalar só o Governo, pode entalar também o Chega e o próprio PS”",
+  "resumo": "Cristina Rodrigues, Carlos Guimarães Pinto e Diogo Feio discutem o potencial impacto político do projeto de reformas de Pedro Passos Coelho e a necessidade (ou não) de uma revisão constitucional no país",
+  "categoria": "governo",
   "palavras": [
-   "dois homens",
-   "30 mil",
-   "euros pastelaria",
-   "pastelaria lisboa"
+   "entalar",
+   "passos",
+   "coelho",
+   "pinto"
   ],
   "fontes": [
-   "CNN Portugal"
+   "Expresso"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Dois homens roubam 30 mil euros de pastelaria em Lisboa",
-    "link": "https://cnnportugal.iol.pt/assalto-lisboa/assalto-a-pastelaria/dois-homens-roubam-30-mil-euros-de-pastelaria-em-lisboa/20261231/6b3620fb0cf26fcef58ba481",
-    "fonte": "CNN Portugal",
-    "data": "2026-12-31T09:30:55+00:00"
+    "titulo": "Carlos Guimarães Pinto sobre as propostas de reformas de Passos Coelho: “Este projeto não vai entalar só o Governo, pode entalar também o Chega e o próprio PS”",
+    "link": "https://expresso.pt/podcasts/linhas-direitas/2026-12-31-proposta-de-reformas-de-passos-coelho-este-projeto-nao-vai-entalar-so-o-governo-pode-entalar-tambem-o-chega-e-o-proprio-ps-c5461306",
+    "fonte": "Expresso",
+    "data": "2026-12-31T11:15:00+00:00"
    }
   ]
  },
@@ -3933,10 +3906,10 @@
   "resumo": "",
   "categoria": "politica",
   "palavras": [
+   "politico 2027",
    "incognitas politico",
-   "constitucional incognitas",
    "calendario revisao",
-   "politico 2027"
+   "constitucional incognitas"
   ],
   "fontes": [
    "Notícias ao Minuto"
@@ -3954,52 +3927,27 @@
   ]
  },
  {
-  "titulo": "Socialistas pedem audição urgente sobre ausência de relatórios de homicídios em violência doméstica desde abril de 2025",
+  "titulo": "Dois homens roubam 30 mil euros de pastelaria em Lisboa",
   "resumo": "",
   "categoria": "sociedade",
   "palavras": [
-   "domestica desde",
-   "violencia domestica",
-   "homicidios",
-   "desde abril"
+   "homens roubam",
+   "pastelaria lisboa",
+   "30 mil",
+   "dois homens"
   ],
   "fontes": [
-   "Diário de Notícias"
+   "CNN Portugal"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Socialistas pedem audição urgente sobre ausência de relatórios de homicídios em violência doméstica desde abril de 2025",
-    "link": "https://www.dn.pt/sociedade/socialistas-pedem-audio-urgente-sobre-ausncia-de-relatrios-de-homicdios-em-violncia-domstica-desde-abril-de-2025",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-31T13:27:12+00:00"
-   }
-  ]
- },
- {
-  "titulo": "Com agitação marítima que se aproxima, autoridades recomendam: “Não vá a banhos nem vire as costas ao mar”",
-  "resumo": "",
-  "categoria": "sociedade",
-  "palavras": [
-   "banhos",
-   "vire",
-   "maritima aproxima",
-   "autoridades recomendam"
-  ],
-  "fontes": [
-   "Diário de Notícias"
-  ],
-  "n_fontes": 1,
-  "n_artigos": 1,
-  "pontuacao": 4,
-  "artigos": [
-   {
-    "titulo": "Com agitação marítima que se aproxima, autoridades recomendam: “Não vá a banhos nem vire as costas ao mar”",
-    "link": "https://www.dn.pt/sociedade/com-agitao-martima-que-se-aproxima-autoridades-recomendam-no-v-a-banhos-nem-vire-as-costas-ao-mar",
-    "fonte": "Diário de Notícias",
-    "data": "2026-12-31T10:39:55+00:00"
+    "titulo": "Dois homens roubam 30 mil euros de pastelaria em Lisboa",
+    "link": "https://cnnportugal.iol.pt/assalto-lisboa/assalto-a-pastelaria/dois-homens-roubam-30-mil-euros-de-pastelaria-em-lisboa/20261231/6b3620fb0cf26fcef58ba481",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-31T09:30:55+00:00"
    }
   ]
  },
@@ -4008,10 +3956,10 @@
   "resumo": "A chegada do Ano Novo traz, tipicamente, um aumento generalizado dos preços. Este ano não será exceção e são vários os produtos que já têm um aumento de preço garantido. Mas não será só dinheiro a sair da carteira. No caso de muitos portugueses, 2027 também vai trazer mais rendimentos.",
   "categoria": "economia",
   "palavras": [
-   "saiba aumenta",
-   "comida luz",
    "aumenta 2027",
-   "casa comida"
+   "saiba aumenta",
+   "luz portagens",
+   "comida luz"
   ],
   "fontes": [
    "Jornal de Negócios"
@@ -4029,14 +3977,39 @@
   ]
  },
  {
-  "titulo": "A democracia e a importância de que sirva os cidadãos: um ano de discursos de Seguro",
-  "resumo": "Ao longo do primeiro ano em Belém, o Presidente da República fez por incluir nos seus discursos a ideia de que os direitos constitucionais têm de se traduzir em respostas concretas.",
-  "categoria": "politica",
+  "titulo": "Com agitação marítima que se aproxima, autoridades recomendam: “Não vá a banhos nem vire as costas ao mar”",
+  "resumo": "",
+  "categoria": "sociedade",
   "palavras": [
-   "discursos",
-   "importancia sirva",
-   "sirva cidadaos",
-   "democracia"
+   "maritima aproxima",
+   "recomendam",
+   "costas mar",
+   "nao va"
+  ],
+  "fontes": [
+   "Diário de Notícias"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Com agitação marítima que se aproxima, autoridades recomendam: “Não vá a banhos nem vire as costas ao mar”",
+    "link": "https://www.dn.pt/sociedade/com-agitao-martima-que-se-aproxima-autoridades-recomendam-no-v-a-banhos-nem-vire-as-costas-ao-mar",
+    "fonte": "Diário de Notícias",
+    "data": "2026-12-31T10:39:55+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Foi tudo mau? Não, 2026 teve algumas boas notícias para o clima",
+  "resumo": "Apesar dos impasses nas negociações climáticas, 2026 trouxe uma redução das emissões, avanços nas energias limpas e vitórias nos tribunais. Há razões para manter a esperança.",
+  "categoria": "sociedade",
+  "palavras": [
+   "tudo",
+   "boas",
+   "algumas",
+   "clima"
   ],
   "fontes": [
    "Público"
@@ -4046,10 +4019,10 @@
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "A democracia e a importância de que sirva os cidadãos: um ano de discursos de Seguro",
-    "link": "https://www.publico.pt/2026/12/31/politica/noticia/democracia-importancia-sirva-cidadaos-ano-discursos-seguro-2199832",
+    "titulo": "Foi tudo mau? Não, 2026 teve algumas boas notícias para o clima",
+    "link": "https://www.publico.pt/2026/12/31/azul/noticia/mau-nao-2026-boas-noticias-clima-2199681",
     "fonte": "Público",
-    "data": "2026-12-31T09:25:33+00:00"
+    "data": "2026-12-31T19:01:00+00:00"
    }
   ]
  },
@@ -4058,10 +4031,10 @@
   "resumo": "A Comissão Europeia estima que, sem o impulso do Plano de Recuperação e Resiliência, Portugal deverá apresentar no próximo ano a taxa de investimento público mais baixa dos 27 estados-membros.",
   "categoria": "economia",
   "palavras": [
-   "prr desafia",
-   "fim prr",
-   "desafia capacidade",
-   "mobilizar"
+   "capacidade",
+   "mobilizar",
+   "privados",
+   "desafia"
   ],
   "fontes": [
    "Jornal de Negócios"
@@ -4079,27 +4052,52 @@
   ]
  },
  {
-  "titulo": "2027 já chegou a vários países: veja as primeiras imagens da festa",
-  "resumo": "Drones e fogo-de-artifício, mesmo com chuva. Assim entram alguns países no Ano Novo.",
-  "categoria": "sociedade",
+  "titulo": "Muita energia e pouca tecnologia levou Lisboa a bater Europa e EUA. PSI ganha 19% em 2026",
+  "resumo": "A bolsa de Lisboa fechou o segundo ano consecutivo em alta com nove das 16 cotadas em terreno positivo. O ouro foi para a Nos e a prata para a Sonae, em ambos os casos graças ao desenvolvimento dos negócios. Em sentido contrário, os CTT foram fortemente castigados pela novas taxas aduaneiras sobre encomendas de baixo valor vindas de fora da União Europeia.",
+  "categoria": "economia",
   "palavras": [
-   "paises",
-   "2027 chegou",
-   "primeiras",
-   "chegou varios"
+   "tecnologia levou",
+   "ganha 19",
+   "bater europa",
+   "pouca"
   ],
   "fontes": [
-   "Público"
+   "Jornal de Negócios"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "2027 já chegou a vários países: veja as primeiras imagens da festa",
-    "link": "https://www.publico.pt/2026/12/31/fotogaleria/ano-novo-416422",
-    "fonte": "Público",
-    "data": "2026-12-31T16:10:51+00:00"
+    "titulo": "Muita energia e pouca tecnologia levou Lisboa a bater Europa e EUA. PSI ganha 19% em 2026",
+    "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/muita-energia-e-pouca-tecnologia-levou-lisboa-a-bater-europa-e-eua-psi-ganha-19-em-2026",
+    "fonte": "Jornal de Negócios",
+    "data": "2026-12-31T13:20:00+00:00"
+   }
+  ]
+ },
+ {
+  "titulo": "Fim de apoio extra de 10 cêntimos no gasóleo agrícola traz \"aumento de custos incompreensível\"",
+  "resumo": "O Ministério da Agricultura confirma à RTP Antena 1 que o apoio chega ao fim, mas garante que vai continuar a \"avaliar de perto\" o setor. Confederações agrícolas alertam para o impacto por considerarem que o preço dos combustíveis continua alto.",
+  "categoria": "sociedade",
+  "palavras": [
+   "apoio",
+   "custos incompreensivel",
+   "agricola",
+   "aumento custos"
+  ],
+  "fontes": [
+   "RTP"
+  ],
+  "n_fontes": 1,
+  "n_artigos": 1,
+  "pontuacao": 4,
+  "artigos": [
+   {
+    "titulo": "Fim de apoio extra de 10 cêntimos no gasóleo agrícola traz \"aumento de custos incompreensível\"",
+    "link": "https://www.rtp.pt/noticias/pais/fim-de-apoio-extra-de-10-centimos-no-gasoleo-agricola-traz-aumento-de-custos-incompreensivel_n1788757",
+    "fonte": "RTP",
+    "data": "2026-12-31T13:26:57+00:00"
    }
   ]
  },
@@ -4108,10 +4106,10 @@
   "resumo": "O Governo subiu por um dia o Imposto sobre os Produtos Petrolíferos (ISP), voltando a baixar na sexta-feira.",
   "categoria": "governo",
   "palavras": [
-   "combustiveis arranque",
    "flexibilidade ajustes",
    "ajustes isp",
-   "promete flexibilidade"
+   "governo promete",
+   "isp descida"
   ],
   "fontes": [
    "RTP"
@@ -4129,27 +4127,27 @@
   ]
  },
  {
-  "titulo": "Proteção Civil pagou dívida superior a 72 mil euros aos bombeiros do Alentejo",
-  "resumo": "A Autoridade Nacional de Emergência e Proteção Civil (ANEPC) pagou, na terça-feira, a dívida superior a 72 mil euros às corporações de bombeiros do Alentejo, pelo apoio prestado na região Centro durante a depressão Kristin.",
-  "categoria": "economia",
+  "titulo": "Ondas podem chegar aos 10 metros: sete distritos do litoral de Portugal Continental sob aviso laranja devido à forte agitação marítima",
+  "resumo": "",
+  "categoria": "sociedade",
   "palavras": [
-   "civil",
-   "protecao",
-   "bombeiros",
-   "divida superior"
+   "sete",
+   "litoral continental",
+   "chegar 10",
+   "ondas chegar"
   ],
   "fontes": [
-   "RTP"
+   "CNN Portugal"
   ],
   "n_fontes": 1,
   "n_artigos": 1,
   "pontuacao": 4,
   "artigos": [
    {
-    "titulo": "Proteção Civil pagou dívida superior a 72 mil euros aos bombeiros do Alentejo",
-    "link": "https://www.rtp.pt/noticias/economia/protecao-civil-pagou-divida-superior-a-72-mil-euros-aos-bombeiros-do-alentejo_n1788740",
-    "fonte": "RTP",
-    "data": "2026-12-31T11:30:08+00:00"
+    "titulo": "Ondas podem chegar aos 10 metros: sete distritos do litoral de Portugal Continental sob aviso laranja devido à forte agitação marítima",
+    "link": "https://cnnportugal.iol.pt/aviso-laranja/agitacao-maritima/ondas-podem-chegar-aos-10-metros-sete-distritos-do-litoral-de-portugal-continental-sob-aviso-laranja-devido-a-forte-agitacao-maritima/20261231/6b3693750cf2bb75e800f43c",
+    "fonte": "CNN Portugal",
+    "data": "2026-12-31T17:40:05+00:00"
    }
   ]
  },
@@ -4159,8 +4157,9 @@
   "categoria": "economia",
   "palavras": [
    "ipo",
-   "inquilina",
-   "fidelidade"
+   "2027 fidelidade",
+   "fidelidade avanca",
+   "inquilina"
   ],
   "fontes": [
    "Jornal de Negócios"
