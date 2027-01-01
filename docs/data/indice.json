@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T15:01+00:00",
+ "atualizado": "2027-01-01T18:01+00:00",
  "hoje": "2027-01-01",
  "dias": [
   "2026-12-02",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 19,
+  "https://www.dn.pt/feed": 18,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,33 +53,39 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2027-01-01T14:08+00:00",
+   "sem_categoria": 6,
+   "aceites": 4,
+   "mais_recente": "2027-01-01T16:36+00:00",
    "motivos": {
-    "secção do jornal": 3,
+    "endereço": 3,
+    "outro país": 2,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "BMW i3, o elétrico que bate recordes na autonomia e garante prazer de condução",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2027/01/01/video/bmw-i3-eletrico-bate-recordes-autonomia-garante-prazer-conducao-20261231-132919"
+     "titulo": "Benfica nega ter escondido repetições de lance polémico no derby contra Sporting",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2027/01/01/desporto/noticia/benfica-nega-escondido-repeticoes-lance-polemico-derby-sporting-2199948"
     },
     {
-     "titulo": "Condutores portugueses têm excesso de confiança e falta de percepção de risco",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2027/01/01/sociedade/noticia/condutores-portugueses-excesso-confianca-falta-percepcao-risco-2199939"
+     "titulo": "Viktor Gyökeres, o brinquedo esquecido do Arsenal",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2027/01/01/desporto/noticia/viktor-gyokeres-brinquedo-esquecido-arsenal-2199885"
     },
     {
-     "titulo": "Pelo menos 18 mortos nos primeiros ataques israelitas do ano em Gaza",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://www.publico.pt/2027/01/01/mundo/noticia/menos-15-mortos-ataques-israelitas-ano-gaza-2199938"
+     "titulo": "Brasileiros trocam o calor do Verão pela neve da Europa no início de 2027",
+     "motivo": "outro país: brasileiros",
+     "link": "https://www.publico.pt/2027/01/01/publico-brasil/noticia/brasileiros-trocam-calor-verao-neve-europa-inicio-2027-2199941"
     },
     {
-     "titulo": "O nosso Dune preferido é... David Lynch ou Star Wars ?",
-     "motivo": "secção do jornal: podcast",
-     "link": "https://www.publico.pt/2027/01/01/culturaipsilon/podcast/dune-preferido-david-lynch-star-wars-2199844"
+     "titulo": "Estou grávida outra vez!",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.publico.pt/2027/01/01/desporto/opiniao/gravida-2199950"
+    },
+    {
+     "titulo": "Papa diz que culto ao poder não vai salvar o mundo",
+     "motivo": "outro país: papa",
+     "link": "https://www.publico.pt/2027/01/01/sociedade/noticia/papa-culto-nao-vai-salvar-mundo-2199949"
     }
    ]
   },
@@ -87,15 +93,30 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 22,
-   "aceites": 28,
-   "mais_recente": "2027-01-01T13:58+00:00",
+   "sem_categoria": 24,
+   "aceites": 26,
+   "mais_recente": "2027-01-01T16:53+00:00",
    "motivos": {
     "secção do jornal": 12,
-    "outro país": 7,
-    "sem palavras de nenhuma categoria": 3
+    "sem palavras de nenhuma categoria": 4,
+    "outro país": 8
    },
    "exemplos_fora": [
+    {
+     "titulo": "Ano novo, a mesma falta de confiança: Ucrânia e Rússia acusam-se de violar a trégua e Zelensky denuncia “traição” de parceiros",
+     "motivo": "secção do jornal: ucrania",
+     "link": "https://expresso.pt/guerra-ucrania/2027-01-01-ano-novo-a-mesma-falta-de-confianca-ucrania-e-russia-acusam-se-de-violar-a-tregua-e-zelensky-denuncia-traicao-de-parceiros-a6b1034b"
+    },
+    {
+     "titulo": "Somos nós: Portugal visto do espaço na hora da chegada do ano novo (veja as imagens)",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/curtas/2027-01-01-video-somos-nos-portugal-visto-do-espaco-na-hora-da-chegada-do-ano-novo--veja-as-imagens--2baca3a6"
+    },
+    {
+     "titulo": "Papa faz apelo à proteção da vida e da liberdade religiosa em Moçambique",
+     "motivo": "outro país: mocambique",
+     "link": "https://expresso.pt/religiao/2027-01-01-papa-faz-apelo-a-protecao-da-vida-e-da-liberdade-religiosa-em-mocambique-bef92cf4"
+    },
     {
      "titulo": "É a primeira mulher a chefiar a ONU, mas se tudo correr bem (ou menos mal) só deve ficar dois meses no cargo: quem é Catherine Pollard?",
      "motivo": "secção do jornal: internacional",
@@ -105,21 +126,6 @@
      "titulo": "Portugal regressa ao Conselho de Segurança da ONU após uma década “turbulenta”: mandato de dois anos começa com um mês de presidência",
      "motivo": "secção do jornal: internacional",
      "link": "https://expresso.pt/internacional/2027-01-01-portugal-regressa-ao-conselho-de-seguranca-da-onu-apos-uma-decada-turbulenta-mandato-de-dois-anos-comeca-com-um-mes-de-presidencia-72a2e243"
-    },
-    {
-     "titulo": "De Lisboa a Sydney, assim se celebrou a chegada de 2027 pelo mundo",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2027-01-01-de-lisboa-a-sydney-assim-se-celebrou-a-chegada-de-2027-pelo-mundo-2fb78eba"
-    },
-    {
-     "titulo": "Cuba: Trump não exclui novos ataques, Raúl Castro afirma que o país pode \"ultrapassar todos os obstáculos\"",
-     "motivo": "outro país: trump",
-     "link": "https://expresso.pt/america-central-caraibas/cuba/2027-01-01-cuba-trump-nao-exclui-novos-ataques-raul-castro-afirma-que-o-pais-pode-ultrapassar-todos-os-obstaculos-a046b20f"
-    },
-    {
-     "titulo": "UE fecha hoje a porta ao gás natural liquefeito russo para limitar as receitas de Moscovo e reduzir a dependência energética",
-     "motivo": "outro país: russo",
-     "link": "https://expresso.pt/uniao-europeia/2027-01-01-ue-inicia-proibicao-de-importacoes-de-gas-natural-liquefeito-da-russia-2a811bf0"
     }
    ]
   },
@@ -134,10 +140,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 15,
+   "antigas": 18,
    "sem_categoria": 8,
-   "aceites": 27,
-   "mais_recente": "2027-01-01T09:19+00:00",
+   "aceites": 24,
+   "mais_recente": "2027-01-01T17:56+00:00",
    "motivos": {
     "outro país": 8
    },
@@ -172,17 +178,17 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 9,
+   "antigas": 11,
    "sem_categoria": 0,
-   "aceites": 41,
-   "mais_recente": "2027-01-01T14:16+00:00"
+   "aceites": 39,
+   "mais_recente": "2027-01-01T17:51+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 45,
+   "antigas": 47,
    "sem_categoria": 1,
-   "aceites": 4,
+   "aceites": 2,
    "mais_recente": "2027-01-01T14:29+00:00",
    "motivos": {
     "outro país": 1
@@ -199,13 +205,28 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 14,
-   "mais_recente": "2027-01-01T15:00+00:00",
+   "sem_categoria": 8,
+   "aceites": 12,
+   "mais_recente": "2027-01-01T17:30+00:00",
    "motivos": {
-    "outro país": 6
+    "outro país": 8
    },
    "exemplos_fora": [
+    {
+     "titulo": "Temas quentes para 2027 | Do Irão a Epstein, Trump terá de lidar com a força da onda azul no Congresso",
+     "motivo": "outro país: trump",
+     "link": "https://www.jornaldenegocios.pt/economia/detalhe/temas-quentes-para-2027-do-irao-a-epstein-trump-tera-de-lidar-com-a-forca-da-onda-azul-no-congresso"
+    },
+    {
+     "titulo": "Bolsa da Coreia do Sul chegou a duplicar de valor. Depois, o medo tomou conta dos investidores",
+     "motivo": "outro país: coreia",
+     "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/bolsa-da-coreia-do-sul-chegou-a-duplicar-de-valor-depois-o-medo-tomou-conta-dos-investidores"
+    },
+    {
+     "titulo": "BMW, Toyota e mais 3 marcas chamam para revisão 900 mil carros na China",
+     "motivo": "outro país: china",
+     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/bmw-toyota-e-mais-3-marcas-chamam-para-revisao-900-mil-carros-na-china"
+    },
     {
      "titulo": "Exportações da Coreia do Sul atingem valor recorde em 2026 com impulso dos chips",
      "motivo": "outro país: coreia",
@@ -215,21 +236,6 @@
      "titulo": "Trump não exclui novos ataques a Cuba. Havana admite dialogar",
      "motivo": "outro país: trump",
      "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/trump-nao-exclui-novos-ataques-a-cuba-havana-admite-dialogar"
-    },
-    {
-     "titulo": "Pequim ameaça retaliar contra EUA por restrições a veículos ligados à China",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/pequim-ameaca-retaliar-contra-eua-por-restricoes-a-veiculos-ligados-a-china"
-    },
-    {
-     "titulo": "Petróleo fecha 2026 a subir mais de 40%. Guerra no Irão foi o principal motor",
-     "motivo": "outro país: irao",
-     "link": "https://www.jornaldenegocios.pt/mercados/materias-primas/petroleo/detalhe/petroleo-fecha-2026-a-subir-mais-de-40-guerra-no-irao-foi-o-principal-motor"
-    },
-    {
-     "titulo": "UE inicia proibição de importações de gás natural liquefeito da Rússia",
-     "motivo": "outro país: russia",
-     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/ue-inicia-proibicao-de-importacoes-de-gas-natural-liquefeito-da-russia"
     }
    ]
   },
@@ -237,23 +243,59 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 0,
-   "aceites": 10,
-   "mais_recente": "2027-01-01T14:55+00:00"
+   "sem_categoria": 4,
+   "aceites": 6,
+   "mais_recente": "2027-01-01T18:00+00:00",
+   "motivos": {
+    "secção do jornal": 2,
+    "outro país": 2
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Passagem de ano em Angola com homicídios, afogamentos fatais e acidentes rodoviários",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/passagem-de-ano-em-angola-com-homicidios-afogamentos-fatais-e-acidentes-rodoviarios/"
+    },
+    {
+     "titulo": "Papa pede respeito pela vida e pela liberdade religiosa em Moçambique",
+     "motivo": "outro país: mocambique",
+     "link": "https://jornaleconomico.sapo.pt/noticias/papa-pede-respeito-pela-vida-e-pela-liberdade-religiosa-em-mocambique/"
+    },
+    {
+     "titulo": "Raúl Castro garante que Cuba vai ultrapassar obstáculos após ataques dos EUA",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/raul-castro-garante-que-cuba-vai-ultrapassar-obstaculos-apos-ataques-dos-eua/"
+    },
+    {
+     "titulo": "BMW, Toyota e mais 3 marcas chamam para revisão 900 mil carros na China",
+     "motivo": "outro país: china",
+     "link": "https://jornaleconomico.sapo.pt/noticias/bmw-toyota-e-mais-3-marcas-chamam-para-revisao-900-mil-carros-na-china/"
+    }
+   ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 19,
-   "antigas": 1,
-   "sem_categoria": 7,
-   "aceites": 11,
-   "mais_recente": "2027-01-01T14:48+00:00",
+   "recebidas": 18,
+   "antigas": 0,
+   "sem_categoria": 6,
+   "aceites": 12,
+   "mais_recente": "2027-01-01T17:25+00:00",
    "motivos": {
     "endereço": 3,
-    "outro país": 2,
-    "secção do jornal": 2
+    "secção do jornal": 2,
+    "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Paulo Fonseca atira-se à transmissão da Benfica TV. Encarnados repudiam insinuações",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/paulo-fonseca-atira-se-transmisso-da-benfica-tv-encarnados-repudiam-insinuaes"
+    },
+    {
+     "titulo": "Após uma noite a caminhar na neve, exército indiano chega a aldeia de Caxemira soterrada. Autoridades estimam mais de 65 mortos",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/aps-uma-noite-a-caminhar-na-neve-exrcito-indiano-chega-a-aldeia-de-caxemira-soterrada-autoridades-estimam-mais-de-65-mortos"
+    },
     {
      "titulo": "Mais de 27 mil adeptos no primeiro treino do ano do FC Porto. Veja as imagens",
      "motivo": "endereço: /desporto/",
@@ -268,26 +310,16 @@
      "titulo": "Papa alerta que culto ao poder não vai salvar o mundo",
      "motivo": "outro país: papa",
      "link": "https://www.dn.pt/sociedade/papa-alerta-que-culto-ao-poder-no-vai-salvar-o-mundo"
-    },
-    {
-     "titulo": "Pelo menos 20 feridos em explosão durante festejos de Ano Novo em França",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/pelo-menos-20-feridos-em-exploso-durante-festejos-de-ano-novo-em-frana"
-    },
-    {
-     "titulo": "Avançado croata Ivanovic regressa ao Benfica após empréstimo ao Lens",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/avanado-croata-ivanovic-regressa-ao-benfica-aps-emprstimo-ao-lens"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 681,
+   "antigas": 683,
    "sem_categoria": 1,
-   "aceites": 18,
-   "mais_recente": "2027-01-01T12:07+00:00",
+   "aceites": 16,
+   "mais_recente": "2027-01-01T16:22+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -302,10 +334,10 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 646,
+   "antigas": 652,
    "sem_categoria": 8,
-   "aceites": 46,
-   "mais_recente": "2027-01-01T13:43+00:00",
+   "aceites": 40,
+   "mais_recente": "2027-01-01T17:24+00:00",
    "motivos": {
     "outro país": 8
    },
@@ -341,39 +373,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 31,
-   "aceites": 19,
-   "mais_recente": "2027-01-01T15:00+00:00",
+   "sem_categoria": 27,
+   "aceites": 23,
+   "mais_recente": "2027-01-01T17:40+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 18,
-    "título": 3,
-    "outro país": 10
+    "outro país": 10,
+    "sem palavras de nenhuma categoria": 14,
+    "título": 3
    },
    "exemplos_fora": [
     {
-     "titulo": "Um par de buracos negros supermassivos muito próximos um do outro poderá colidir para formar um gigante cósmico",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/buracos-negros/buracos-negros-supermassivos/um-par-de-buracos-negros-supermassivos-muito-proximos-um-do-outro-podera-colidir-para-formar-um-gigante-cosmico/20270101/6b2c7361d34e442fdd39fe4c"
+     "titulo": "\"Vamos assistir a uma intensificação dos bombardeamentos\": o que esperar da guerra na Ucrânia após o fim do cessar-fogo",
+     "motivo": "outro país: ucrania",
+     "link": "https://cnnportugal.iol.pt/videos/vamos-assistir-a-uma-intensificacao-dos-bombardeamentos-o-que-esperar-da-guerra-na-ucrania-apos-o-fim-do-cessar-fogo/6b37d5aa0cf2c49bb0c8fbca"
     },
     {
-     "titulo": "Portugal bate recorde de consumo de eletricidade em 2026",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/consumo-de-eletricidade/recorde-de-consumo/portugal-bate-recorde-de-consumo-de-eletricidade-em-2026/20270101/6b37b3550cf2176bbb4135d4"
+     "titulo": "Posição mais sólida no campo de batalha e ataques cada vez mais dolorosos: Ucrânia entra em 2027 mais forte no terreno, mas com um desafio d",
+     "motivo": "outro país: ucrania",
+     "link": "https://cnnportugal.iol.pt/ucrania-2027/guerra-na-ucrania/posicao-mais-solida-no-campo-de-batalha-e-ataques-cada-vez-mais-dolorosos-ucrania-entra-em-2027-mais-forte-no-terreno-mas-com-um-desafio-decisivo-pela-frente/20270101/6b37d8df0cf26fcef58ba642"
     },
     {
-     "titulo": "\"Felicíssimo está a crescer, a nossa esperança é que continue a evoluir\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/felicissimo-esta-a-crescer-a-nossa-esperanca-e-que-continue-a-evoluir/6b37ad860cf2c49bb0c8fbb6"
+     "titulo": "\"Um conflito entre Rússia, China e EUA seria algo incomportável\"",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/um-conflito-entre-russia-china-e-eua-seria-algo-incomportavel/6b37cf7d0cf26fcef58ba63c"
     },
     {
-     "titulo": "\"Há outras competições que queremos ganhar. Se salvam a época? Troféus são sempre troféus\"",
+     "titulo": "Sismo com magnitude 2,6 na escala de Richter registado perto da ilha do Faial",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/ha-outras-competicoes-que-queremos-ganhar-se-salvam-a-epoca-trofeus-sao-sempre-trofeus/6b37ac580cf26fcef58ba62a"
+     "link": "https://cnnportugal.iol.pt/sismo-faial/sismo-acores/sismo-com-magnitude-2-6-na-escala-de-richter-registado-perto-da-ilha-do-faial/20270101/6b37d11f0cf26fcef58ba63f"
     },
     {
-     "titulo": "Fonseca volta ao dérbi: \"Muitos lances não são percetíveis porque há uma transmissão da BTV\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/fonseca-volta-ao-derbi-muitos-lances-nao-sao-percetiveis-porque-ha-uma-transmissao-da-btv/6b37ab260cf2c49bb0c8fbb5"
+     "titulo": "\"Cuba é uma pedra no sapato dos EUA há muito tempo\"",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/cuba-e-uma-pedra-no-sapato-dos-eua-ha-muito-tempo/6b37cb230cf26fcef58ba63b"
     }
    ]
   }
