@@ -1,8 +1,7 @@
 {
- "atualizado": "2026-12-31T22:01+00:00",
- "hoje": "2026-12-31",
+ "atualizado": "2027-01-01T09:01+00:00",
+ "hoje": "2027-01-01",
  "dias": [
-  "2026-12-01",
   "2026-12-02",
   "2026-12-03",
   "2026-12-04",
@@ -32,7 +31,8 @@
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 12,
+  "https://www.dn.pt/feed": 0,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,34 +53,39 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 4,
-   "aceites": 6,
-   "mais_recente": "2026-12-31T19:57+00:00",
+   "sem_categoria": 6,
+   "aceites": 4,
+   "mais_recente": "2027-01-01T08:42+00:00",
    "motivos": {
-    "secção do jornal": 1,
     "outro país": 2,
+    "secção do jornal": 3,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Aos 80 anos, Linda é uma das últimas no serviço de ambulância de Hebron, em New Hampshire",
-     "motivo": "secção do jornal: eua",
-     "link": "https://www.publico.pt/2026/12/31/impar/noticia/80-anos-linda-ultimas-servico-ambulancia-hebron-new-hampshire-2199863"
+     "titulo": "Pequim ameaça retaliar contra EUA por restrições a veículos ligados à China",
+     "motivo": "outro país: eua",
+     "link": "https://www.publico.pt/2027/01/01/economia/noticia/pequim-ameaca-retaliar-eua-restricoes-veiculos-ligados-china-2199932"
     },
     {
-     "titulo": "Nova tarifa de Trump sobre o cobre faz subir preços deste metal",
-     "motivo": "outro país: trump",
-     "link": "https://www.publico.pt/2026/12/31/economia/noticia/nova-tarifa-trump-cobre-faz-subir-precos-metal-2199926"
+     "titulo": "Explosão durante festejos de Ano Novo em França faz mais de 20 feridos",
+     "motivo": "outro país: franca",
+     "link": "https://www.publico.pt/2027/01/01/mundo/noticia/explosao-durante-festejos-ano-novo-franca-faz-20-feridos-2199931"
     },
     {
-     "titulo": "Um raro buraco abriu-se no gelo da Antárctida. O que aconteceu?",
+     "titulo": "Para além do atum e da sardinha, brasileiros miram nas conservas “gourmet”",
+     "motivo": "secção do jornal: gastronomia",
+     "link": "https://www.publico.pt/2027/01/01/publico-brasil/noticia/alem-atum-sardinha-brasileiros-miram-conservas-gourmet-2199739"
+    },
+    {
+     "titulo": "Quem devemos ter debaixo de olho em 2027?",
+     "motivo": "secção do jornal: podcast",
+     "link": "https://www.publico.pt/2027/01/01/politica/podcast/devemos-debaixo-olho-2027-2199911"
+    },
+    {
+     "titulo": "Morreu António Damásio, um dos neurocientistas mais relevantes do mundo",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2026/12/31/azul/noticia/raro-buraco-abriuse-gelo-antarctida-aconteceu-2199908"
-    },
-    {
-     "titulo": "Homem mata menina cigana de nove anos na Hungria",
-     "motivo": "outro país: hungria",
-     "link": "https://www.publico.pt/2026/12/31/mundo/noticia/homem-mata-menina-cigana-nove-anos-hungria-2199925"
+     "link": "https://www.publico.pt/2026/12/31/ciencia/noticia/morreu-antonio-damasio-neurocientistas-relevantes-mundo-2199929"
     }
    ]
   },
@@ -88,15 +93,30 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 27,
-   "aceites": 23,
-   "mais_recente": "2026-12-31T21:00+00:00",
+   "sem_categoria": 25,
+   "aceites": 25,
+   "mais_recente": "2027-01-01T08:07+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 8,
-    "secção do jornal": 16,
-    "outro país": 3
+    "sem palavras de nenhuma categoria": 9,
+    "secção do jornal": 12,
+    "outro país": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Tatiana Salem Levy: “Portugal tem problemas, mas comparado com o Brasil tem poucos. Ao mesmo tempo, estamos sempre a reclamar de tudo, a rec",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://expresso.pt/podcasts/a-minha-avo-portuguesa/2027-01-01-portugal-tem-problemas-mas-comparado-com-o-brasil-tem-poucos.-ao-mesmo-tempo-estamos-sempre-a-reclamar-de-tudo-a-reclamacao-e-um-prazer-025c068f"
+    },
+    {
+     "titulo": "António Damásio, 1944-2026: “devido aos desenvolvimentos sociais e políticos, gosto muito mais de Portugal hoje do que quando era jovem”",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://expresso.pt/podcasts/deixar-o-mundo-melhor/2027-01-01-antonio-damasio-1944-2026-devido-aos-desenvolvimentos-sociais-e-politicos-gosto-muito-mais-de-portugal-hoje-do-que-quando-era-jovem-2714124a"
+    },
+    {
+     "titulo": "2027: O ano em que Passos Coelho apresenta o programa de governo e Trump vai continuar a abanar o planeta Terra",
+     "motivo": "outro país: trump",
+     "link": "https://expresso.pt/podcasts/expresso-da-manha/2027-01-01-2027-o-ano-em-que-passos-coelho-apresenta-o-programa-de-governo-e-trump-vai-continuar-a-abanar-o-planeta-terra-33d16875"
+    },
     {
      "titulo": "Casa de Mateus revisitada: lembrar o emblemático solar barroco e as personagens que o habitaram",
      "motivo": "sem palavras de nenhuma categoria",
@@ -106,31 +126,16 @@
      "titulo": "E assim vai o mundo celebrando a entrada em 2027",
      "motivo": "secção do jornal: internacional",
      "link": "https://expresso.pt/internacional/2026-12-31-e-assim-vai-o-mundo-celebrando-a-entrada-em-2027-82a987cb"
-    },
-    {
-     "titulo": "Papa lamenta que mundo se deixe atrair pelo que é rico e apela para olhar para quem sofre",
-     "motivo": "outro país: papa",
-     "link": "https://expresso.pt/religiao/2026-12-31-papa-lamenta-que-mundo-se-deixe-atrair-pelo-que-e-rico-e-apela-para-olhar-para-quem-sofre-347e463b"
-    },
-    {
-     "titulo": "Guterres despede-se da ONU sem \"ilusões sobre o estado do mundo\"",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-31-guterres-despede-se-da-onu-sem-ilusoes-sobre-o-estado-do-mundo-6d5f2034"
-    },
-    {
-     "titulo": "Criança morre em ataque de drone russso em Kharkiv em mais uma violação da trégua acordada com a Rússia",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-31-crianca-morre-em-ataque-de-drone-russso-em-kharkiv-em-mais-uma-violacao-da-tregua-acordada-com-a-russia-6a7b2831"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 46,
+   "antigas": 45,
    "sem_categoria": 1,
-   "aceites": 3,
-   "mais_recente": "2026-12-30T21:01+00:00",
+   "aceites": 4,
+   "mais_recente": "2027-01-01T08:41+00:00",
    "motivos": {
     "secção do jornal": 1
    },
@@ -145,12 +150,12 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 2,
-   "sem_categoria": 12,
-   "aceites": 36,
+   "antigas": 14,
+   "sem_categoria": 6,
+   "aceites": 30,
    "mais_recente": "2026-12-31T20:48+00:00",
    "motivos": {
-    "outro país": 12
+    "outro país": 6
    },
    "exemplos_fora": [
     {
@@ -183,31 +188,26 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 12,
+   "antigas": 10,
    "sem_categoria": 0,
-   "aceites": 38,
-   "mais_recente": "2026-12-31T20:42+00:00"
+   "aceites": 40,
+   "mais_recente": "2027-01-01T08:03+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 42,
-   "sem_categoria": 2,
+   "antigas": 43,
+   "sem_categoria": 1,
    "aceites": 6,
    "mais_recente": "2026-12-31T05:58+00:00",
    "motivos": {
-    "outro país": 2
+    "outro país": 1
    },
    "exemplos_fora": [
     {
      "titulo": "Polémica marca Concerto de Ano Novo após boicote ucraniano ao maestro russo Sokhiev",
      "motivo": "outro país: russo",
      "link": "https://www.rtp.pt/noticias/cultura/polemica-marca-concerto-de-ano-novo-apos-boicote-ucraniano-ao-maestro-russo-sokhiev_n1788685"
-    },
-    {
-     "titulo": "China autoriza estreia de \"Duna 3\" após polémica envolvendo Dalai Lama",
-     "motivo": "outro país: china",
-     "link": "https://www.rtp.pt/noticias/cultura/china-autoriza-estreia-de-duna-3-apos-polemica-envolvendo-dalai-lama_n1788521"
     }
    ]
   },
@@ -217,7 +217,7 @@
    "antigas": 0,
    "sem_categoria": 3,
    "aceites": 17,
-   "mais_recente": "2026-12-31T21:18+00:00",
+   "mais_recente": "2026-12-31T23:49+00:00",
    "motivos": {
     "outro país": 2,
     "secção do jornal": 1
@@ -244,64 +244,17 @@
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2026-12-31T20:50+00:00",
-   "motivos": {
-    "outro país": 1,
-    "secção Mundo, sem ligação a Portugal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Pedidos de subsídio de desemprego nos EUA com ligeira subida mas perto de mínimos históricos",
-     "motivo": "outro país: eua",
-     "link": "https://jornaleconomico.sapo.pt/noticias/pedidos-de-subsidio-de-desemprego-nos-eua-com-ligeira-subida-mas-perto-de-minimos-historicos/"
-    },
-    {
-     "titulo": "Banco Central são-tomense encerra atividades financeiras sem licença e adverte com pena de prisão efetiva",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://jornaleconomico.sapo.pt/noticias/banco-central-sao-tomense-encerra-atividades-financeiras-sem-licenca-e-adverte-com-pena-de-prisao-efetiva/"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 10,
+   "mais_recente": "2027-01-01T08:09+00:00"
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 12,
+   "recebidas": 0,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 7,
-   "mais_recente": "2026-12-31T21:08+00:00",
-   "motivos": {
-    "secção do jornal": 4,
-    "secção Mundo, sem ligação a Portugal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Já é 2027 em vários países. Veja as imagens",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/nova-zelndia-e-austrlia-entre-os-pases-que-j-esto-em-2027-veja-as-imagens"
-    },
-    {
-     "titulo": "Governadora da Virgínia declara Estado de Emergência face à escalada de ciberataques",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/governadora-da-virgnia-declara-estado-de-emergncia-face-escalada-de-ciberataques"
-    },
-    {
-     "titulo": "Prevenção a ciberataques: vários bancos italianos suspendem serviços online e aplicações até 4 de janeiro",
-     "motivo": "secção Mundo, sem ligação a Portugal",
-     "link": "https://www.dn.pt/internacional/vrios-bancos-italianos-suspendem-servios-online-e-aplicaes-mveis-de-sexta-feira-a-4-de-janeiro"
-    },
-    {
-     "titulo": "A guerra na Ucrânia em 2026 em 7 números",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/a-guerra-na-ucrnia-em-2026-em-7-nmeros"
-    },
-    {
-     "titulo": "Kenny Alameda: “O meu pai disse-me: nunca tenhas apetite de champanhe com um rendimento de cerveja”",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/edicao-diaria/kenny-alameda-o-meu-pai-disse-me-nunca-tenhas-apetite-de-champanhe-com-um-rendimento-de-cerveja"
-    }
-   ]
+   "sem_categoria": 0,
+   "aceites": 0,
+   "mais_recente": null
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
@@ -309,7 +262,7 @@
    "antigas": 678,
    "sem_categoria": 3,
    "aceites": 19,
-   "mais_recente": "2026-12-31T17:34+00:00",
+   "mais_recente": "2027-01-01T08:40+00:00",
    "motivos": {
     "outro país": 3
    },
@@ -334,14 +287,24 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 631,
-   "sem_categoria": 8,
-   "aceites": 61,
-   "mais_recente": "2026-12-31T16:43+00:00",
+   "antigas": 632,
+   "sem_categoria": 10,
+   "aceites": 58,
+   "mais_recente": "2027-01-01T07:11+00:00",
    "motivos": {
-    "outro país": 8
+    "outro país": 10
    },
    "exemplos_fora": [
+    {
+     "titulo": "Proibição da UE de importar gás natural liquefeito da Rússia começa hoje",
+     "motivo": "outro país: russia",
+     "link": "https://www.noticiasaominuto.com/economia/3107405/proibicao-da-ue-de-importar-gas-natural-liquefeito-da-russia-entra-hoje#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
+    {
+     "titulo": "Casinos em Macau fecham 2026 com sete meses consecutivos de quebras",
+     "motivo": "outro país: macau",
+     "link": "https://www.noticiasaominuto.com/economia/3107390/casinos-em-macau-fecham-2026-com-sete-meses-consecutivos-de-quebras-nas-receitas#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Pedidos de subsídio de desemprego nos EUA sobem para 188.000",
      "motivo": "outro país: eua",
@@ -356,16 +319,6 @@
      "titulo": "Preço do Brent sobe 6% com receio de ataques de Washington a Teerão",
      "motivo": "outro país: washington",
      "link": "https://www.noticiasaominuto.com/economia/3107157/preco-do-brent-sobe-6-com-receio-de-ataques-de-washington-a-teerao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Brent cai 2,62% para 87,03 dólares após aumento das reservas nos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://www.noticiasaominuto.com/economia/3106966/cotacao-do-brent-cai-2-62-para-87-03-dolares-apos-aumento-das-reservas-nos-eua#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "PIB de Cabo Verde cresceu 2,6% no terceiro trimestre",
-     "motivo": "outro país: cabo verde",
-     "link": "https://www.noticiasaominuto.com/economia/3106727/pib-de-cabo-verde-cresceu-2-6-no-terceiro-trimestre#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -373,39 +326,39 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 24,
-   "aceites": 26,
-   "mais_recente": "2026-12-31T21:42+00:00",
+   "sem_categoria": 29,
+   "aceites": 21,
+   "mais_recente": "2027-01-01T08:54+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 9,
-    "outro país": 14,
+    "sem palavras de nenhuma categoria": 12,
+    "outro país": 16,
     "título": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Quase 500 navios russos passaram por águas sob responsabilidade portuguesa em 2026: Marinha realizou 33 missões de acompanhamento",
+     "titulo": "Morreu Louie Pérez, fundador dos Los Lobos e músico por detrás do sucesso mundial \"La Bamba\"",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/quase-500-navios-russos-passaram-por-aguas-sob-responsabilidade-portuguesa-em-2026-marinha-realizou-33-missoes-de-acompanhamento/6b36bf1b0cf26fcef58ba5aa"
+     "link": "https://cnnportugal.iol.pt/louie-perez/los-lobos/morreu-louie-perez-fundador-dos-los-lobos-e-musico-por-detras-do-sucesso-mundial-la-bamba/20270101/6b3769d00cf2c49bb0c8fb85"
     },
     {
-     "titulo": "Morreu António Damásio, um dos mais reconhecidos neurocientistas portugueses",
+     "titulo": "Pequim ameaça retaliar contra EUA por restrições a veículos ligados à China",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/china/estados-unidos/pequim-ameaca-retaliar-contra-eua-por-restricoes-a-veiculos-ligados-a-china/20270101/6b3767af0cf2c49bb0c8fb83"
+    },
+    {
+     "titulo": "Explosão durante festejos de Ano Novo em França faz mais de 20 feridos",
+     "motivo": "outro país: franca",
+     "link": "https://cnnportugal.iol.pt/explosao-em-montataire/explosao-em-franca/explosao-durante-festejos-de-ano-novo-em-franca-faz-mais-de-20-feridos/20270101/6b3763110cf2176bbb41359f"
+    },
+    {
+     "titulo": "\"A maternidade ou o casamento não são, por si só, formas de submissão. São-no quando apresentadas como o único destino legítimo de uma mulhe",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/antonio-damasio/morte-de-antonio-damasio/morreu-antonio-damasio-um-dos-mais-reconhecidos-neurocientistas-portugueses/20261231/6b36c3d50cf2176bbb41354d"
+     "link": "https://cnnportugal.iol.pt/karina-sainz-borgo/venezuela/a-maternidade-ou-o-casamento-nao-sao-por-si-so-formas-de-submissao-sao-no-quando-apresentadas-como-o-unico-destino-legitimo-de-uma-mulher/20270101/6b2156bd0cf2c0fc744b9d6e"
     },
     {
-     "titulo": "Espetáculos de luz, fogo de artifício e cerimónias tradicionais: foi assim que a Ásia entrou em 2027",
-     "motivo": "outro país: asia",
-     "link": "https://cnnportugal.iol.pt/videos/espetaculos-de-luz-fogo-de-artificio-e-cerimonias-tradicionais-foi-assim-que-a-asia-entrou-em-2027/6b36b49f0cf2c49bb0c8fb13"
-    },
-    {
-     "titulo": "Eurodreams: esta é a chave desta quinta-feira",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/eurodreams/chave-eurodreams/eurodreams-esta-e-a-chave-desta-quinta-feira/20261231/6b36bd320cf2c49bb0c8fb16"
-    },
-    {
-     "titulo": "\"Trump estará a ponderar uma ação no Irão\". No entanto, \"dentro da sua administração, há quem não concorde\"",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/trump-estara-a-ponderar-uma-acao-no-irao-no-entanto-dentro-da-sua-administracao-ha-quem-nao-concorde/6b36ab160cf2bb75e800f45e"
+     "titulo": "10 minutos de muito espetáculo: foi assim que Paris deu as boas-vindas a 2027",
+     "motivo": "outro país: paris",
+     "link": "https://cnnportugal.iol.pt/videos/10-minutos-de-muito-espetaculo-foi-assim-que-paris-deu-as-boas-vindas-a-2027/6b36e4630cf2bb75e800f485"
     }
    ]
   }
