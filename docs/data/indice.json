@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T09:01+00:00",
+ "atualizado": "2027-01-01T10:01+00:00",
  "hoje": "2027-01-01",
  "dias": [
   "2026-12-02",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 0,
+  "https://www.dn.pt/feed": 1,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,12 +53,12 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 4,
-   "mais_recente": "2027-01-01T08:42+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2027-01-01T09:30+00:00",
    "motivos": {
     "outro país": 2,
-    "secção do jornal": 3,
+    "secção do jornal": 2,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
@@ -93,15 +93,20 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 25,
-   "aceites": 25,
-   "mais_recente": "2027-01-01T08:07+00:00",
+   "sem_categoria": 26,
+   "aceites": 24,
+   "mais_recente": "2027-01-01T08:34+00:00",
    "motivos": {
+    "outro país": 5,
     "sem palavras de nenhuma categoria": 9,
-    "secção do jornal": 12,
-    "outro país": 4
+    "secção do jornal": 12
    },
    "exemplos_fora": [
+    {
+     "titulo": "Mais de 20 feridos em França após explosão durante festejos de Ano Novo",
+     "motivo": "outro país: franca",
+     "link": "https://expresso.pt/franca/2027-01-01-mais-de-20-feridos-em-franca-apos-explosao-durante-festejos-de-ano-novo-d676edb8"
+    },
     {
      "titulo": "Tatiana Salem Levy: “Portugal tem problemas, mas comparado com o Brasil tem poucos. Ao mesmo tempo, estamos sempre a reclamar de tudo, a rec",
      "motivo": "sem palavras de nenhuma categoria",
@@ -121,43 +126,38 @@
      "titulo": "Casa de Mateus revisitada: lembrar o emblemático solar barroco e as personagens que o habitaram",
      "motivo": "sem palavras de nenhuma categoria",
      "link": "https://expresso.pt/revista/culturas/2026-12-31-casa-de-mateus-revisitada-lembrar-o-emblematico-solar-barroco-e-as-personagens-que-o-habitaram-9343a080"
-    },
-    {
-     "titulo": "E assim vai o mundo celebrando a entrada em 2027",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://expresso.pt/internacional/2026-12-31-e-assim-vai-o-mundo-celebrando-a-entrada-em-2027-82a987cb"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 45,
-   "sem_categoria": 1,
+   "antigas": 46,
+   "sem_categoria": 0,
    "aceites": 4,
-   "mais_recente": "2027-01-01T08:41+00:00",
-   "motivos": {
-    "secção do jornal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Ataque a Cuba. EUA \"diariamente\" em contacto com Havana",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.rtp.pt/noticias/politica/ataque-a-cuba-eua-diariamente-em-contacto-com-havana_n1788527"
-    }
-   ]
+   "mais_recente": "2027-01-01T08:41+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 14,
-   "sem_categoria": 6,
+   "antigas": 12,
+   "sem_categoria": 8,
    "aceites": 30,
-   "mais_recente": "2026-12-31T20:48+00:00",
+   "mais_recente": "2027-01-01T09:19+00:00",
    "motivos": {
-    "outro país": 6
+    "outro país": 8
    },
    "exemplos_fora": [
+    {
+     "titulo": "Pequim ameaça retaliar contra EUA por restrições a veículos ligados à China",
+     "motivo": "outro país: eua",
+     "link": "https://www.rtp.pt/noticias/economia/pequim-ameaca-retaliar-contra-eua-por-restricoes-a-veiculos-ligados-a-china_n1788853"
+    },
+    {
+     "titulo": "China reduz para metade tarifas sobre azeite europeu",
+     "motivo": "outro país: china",
+     "link": "https://www.rtp.pt/noticias/economia/china-reduz-para-metade-tarifas-sobre-azeite-europeu_n1788839"
+    },
     {
      "titulo": "EUA travam veículos com tecnologia chinesa",
      "motivo": "outro país: eua",
@@ -172,26 +172,16 @@
      "titulo": "Atividade da indústria transformadora chinesa contrai-se pelo terceiro mês consecutivo",
      "motivo": "outro país: chinesa",
      "link": "https://www.rtp.pt/noticias/economia/atividade-da-industria-transformadora-chinesa-contrai-se-pelo-terceiro-mes-consecutivo_n1788705"
-    },
-    {
-     "titulo": "Xi e Putin querem reforço de relações em 2027 após ano de comércio bilateral recorde",
-     "motivo": "outro país: putin",
-     "link": "https://www.rtp.pt/noticias/economia/xi-e-putin-querem-reforco-de-relacoes-em-2027-apos-ano-de-comercio-bilateral-recorde_n1788701"
-    },
-    {
-     "titulo": "EUA impõem restrições durante 15 anos a veículos com tecnologia chinesa",
-     "motivo": "outro país: eua",
-     "link": "https://www.rtp.pt/noticias/economia/eua-impoem-restricoes-durante-15-anos-a-veiculos-com-tecnologia-chinesa_n1788699"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 10,
+   "antigas": 9,
    "sem_categoria": 0,
-   "aceites": 40,
-   "mais_recente": "2027-01-01T08:03+00:00"
+   "aceites": 41,
+   "mais_recente": "2027-01-01T09:16+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
@@ -211,60 +201,41 @@
     }
    ]
   },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 17,
-   "mais_recente": "2026-12-31T23:49+00:00",
-   "motivos": {
-    "outro país": 2,
-    "secção do jornal": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Juros altos, medo de França e concorrência da IA. Dívida custou mais em 2026",
-     "motivo": "outro país: franca",
-     "link": "https://www.jornaldenegocios.pt/mercados/obrigacoes/detalhe/juros-altos-medo-de-franca-e-concorrencia-da-ia-divida-custou-mais-em-2026"
-    },
-    {
-     "titulo": "Temas quentes para 2027 | Guerras no Médio Oriente e na Ucrânia sem fim à vista",
-     "motivo": "outro país: ucrania",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/temas-quentes-para-2027-guerras-no-medio-oriente-e-na-ucrania-sem-fim-a-vista"
-    },
-    {
-     "titulo": "Seguro agradece a Guterres e Governo lembra \"compromisso com a paz\" na liderança da ONU",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/seguro-agradece-a-guterres-e-governo-lembra-compromisso-com-a-paz-na-lideranca-da-onu"
-    }
-   ]
-  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
    "sem_categoria": 0,
    "aceites": 10,
-   "mais_recente": "2027-01-01T08:09+00:00"
+   "mais_recente": "2027-01-01T10:00+00:00"
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 0,
+   "recebidas": 1,
    "antigas": 0,
-   "sem_categoria": 0,
+   "sem_categoria": 1,
    "aceites": 0,
-   "mais_recente": null
+   "mais_recente": "2027-01-01T09:22+00:00",
+   "motivos": {
+    "sem palavras de nenhuma categoria": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Doce de leite, cachaça, goiabada e café: o que pode e o que não pode trazer do Brasil na mala para Portugal?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://dnbrasil.dn.pt/doce-de-leite-cachaa-goiabada-e-caf-o-que-pode-e-o-que-no-pode-trazer-do-brasil-na-mala-para-portugal"
+    }
+   ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 678,
-   "sem_categoria": 3,
+   "antigas": 679,
+   "sem_categoria": 2,
    "aceites": 19,
    "mais_recente": "2027-01-01T08:40+00:00",
    "motivos": {
-    "outro país": 3
+    "outro país": 2
    },
    "exemplos_fora": [
     {
@@ -276,25 +247,25 @@
      "titulo": "IL apresenta voto de condenação por \"massacre em igreja\" em Moçambique",
      "motivo": "outro país: mocambique",
      "link": "https://www.noticiasaominuto.com/politica/3106739/il-apresenta-voto-de-condenacao-por-massacre-em-igreja-em-mocambique#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "CDS condena \"bárbaro assassinato\" de cristãos no norte de Moçambique",
-     "motivo": "outro país: mocambique",
-     "link": "https://www.noticiasaominuto.com/mundo/3106645/mocambiqueataque-cds-condena-barbaro-assassinato-de-cristaos-no-norte-de-mocambique#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 632,
-   "sem_categoria": 10,
-   "aceites": 58,
-   "mais_recente": "2027-01-01T07:11+00:00",
+   "antigas": 634,
+   "sem_categoria": 9,
+   "aceites": 57,
+   "mais_recente": "2027-01-01T09:31+00:00",
    "motivos": {
-    "outro país": 10
+    "outro país": 9
    },
    "exemplos_fora": [
+    {
+     "titulo": "Combustíveis descem 1,48% em Cabo Verde, mas gás butano sobe",
+     "motivo": "outro país: cabo verde",
+     "link": "https://www.noticiasaominuto.com/economia/3107440/combustiveis-descem-1-48-em-cabo-verde-mas-gas-butano-sobe#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Proibição da UE de importar gás natural liquefeito da Rússia começa hoje",
      "motivo": "outro país: russia",
@@ -314,11 +285,6 @@
      "titulo": "Moçambique emite mais 18,8 milhões de euros em Obrigações do Tesouro",
      "motivo": "outro país: mocambique",
      "link": "https://www.noticiasaominuto.com/economia/3107197/mocambique-emite-mais-18-8-milhoes-de-euros-em-obrigacoes-do-tesouro#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Preço do Brent sobe 6% com receio de ataques de Washington a Teerão",
-     "motivo": "outro país: washington",
-     "link": "https://www.noticiasaominuto.com/economia/3107157/preco-do-brent-sobe-6-com-receio-de-ataques-de-washington-a-teerao#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -326,15 +292,25 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 29,
-   "aceites": 21,
-   "mais_recente": "2027-01-01T08:54+00:00",
+   "sem_categoria": 28,
+   "aceites": 22,
+   "mais_recente": "2027-01-01T09:58+00:00",
    "motivos": {
     "sem palavras de nenhuma categoria": 12,
-    "outro país": 16,
+    "outro país": 15,
     "título": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Milhões de pessoas recebem 2027 em Copacabana",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/milhoes-de-pessoas-recebem-2027-em-copacabana/6b3770ec0cf2c49bb0c8fb86"
+    },
+    {
+     "titulo": "China quer garantir que a Inteligência Artificial nunca escapa ao controlo humano nem manipula pessoas",
+     "motivo": "outro país: china",
+     "link": "https://cnnportugal.iol.pt/inteligencia-artificial/china/china-quer-garantir-que-a-inteligencia-artificial-nunca-escapa-ao-controlo-humano-nem-manipula-pessoas/20270101/6b376b650cf2176bbb4135a2"
+    },
     {
      "titulo": "Morreu Louie Pérez, fundador dos Los Lobos e músico por detrás do sucesso mundial \"La Bamba\"",
      "motivo": "sem palavras de nenhuma categoria",
@@ -349,18 +325,12 @@
      "titulo": "Explosão durante festejos de Ano Novo em França faz mais de 20 feridos",
      "motivo": "outro país: franca",
      "link": "https://cnnportugal.iol.pt/explosao-em-montataire/explosao-em-franca/explosao-durante-festejos-de-ano-novo-em-franca-faz-mais-de-20-feridos/20270101/6b3763110cf2176bbb41359f"
-    },
-    {
-     "titulo": "\"A maternidade ou o casamento não são, por si só, formas de submissão. São-no quando apresentadas como o único destino legítimo de uma mulhe",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/karina-sainz-borgo/venezuela/a-maternidade-ou-o-casamento-nao-sao-por-si-so-formas-de-submissao-sao-no-quando-apresentadas-como-o-unico-destino-legitimo-de-uma-mulher/20270101/6b2156bd0cf2c0fc744b9d6e"
-    },
-    {
-     "titulo": "10 minutos de muito espetáculo: foi assim que Paris deu as boas-vindas a 2027",
-     "motivo": "outro país: paris",
-     "link": "https://cnnportugal.iol.pt/videos/10-minutos-de-muito-espetaculo-foi-assim-que-paris-deu-as-boas-vindas-a-2027/6b36e4630cf2bb75e800f485"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
