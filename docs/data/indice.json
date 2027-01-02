@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T09:01+00:00",
+ "atualizado": "2027-01-02T10:01+00:00",
  "hoje": "2027-01-02",
  "dias": [
   "2026-12-03",
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 0,
+  "https://www.dn.pt/feed": 1,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,23 +53,39 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 2,
-   "aceites": 8,
-   "mais_recente": "2027-01-02T08:18+00:00",
+   "sem_categoria": 5,
+   "aceites": 5,
+   "mais_recente": "2027-01-02T09:54+00:00",
    "motivos": {
-    "outro país": 1,
-    "sem palavras de nenhuma categoria": 1
+    "secção do jornal": 2,
+    "sem palavras de nenhuma categoria": 1,
+    "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Xiaomi 18 Pro tem um segundo ecrã onde podemos criar as nossas próprias apps",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2027/01/02/video/xiaomi-18-pro-segundo-ecra-onde-podemos-correr-proprias-apps-20261231-095804"
+    },
+    {
+     "titulo": "Protagonismo para a Taça da Liga",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2027/01/02/newsletter/aquecimento"
+    },
+    {
+     "titulo": "Desanimação: não vou ficar sem casa por comer sal",
+     "motivo": "secção do jornal: video",
+     "link": "https://www.publico.pt/2027/01/02/video/desanimacao-nao-vou-ficar-casa-comer-sal-20261230-115118"
+    },
+    {
+     "titulo": "Doze figuras para seguir em 2027: de Marine Le Pen a Sam Altman e Luís Neves",
+     "motivo": "outro país: le pen",
+     "link": "https://www.publico.pt/2027/01/02/sociedade/noticia/doze-figuras-seguir-2027-marine-le-pen-sam-altman-luis-neves-2199003"
+    },
     {
      "titulo": "EUA e Israel atacam Irão e Trump avisa que “ofensiva vai durar muito tempo”",
      "motivo": "outro país: eua",
      "link": "https://www.publico.pt/2027/01/02/mundo/noticia/eua-israel-atacam-irao-trump-avisa-ofensiva-vai-durar-tempo-2199976"
-    },
-    {
-     "titulo": "Valor das gorjetas sobe, declarações ao fisco crescem ainda mais",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2027/01/02/economia/noticia/valor-gorjetas-sobe-declaracoes-fisco-crescem-2199956"
     }
    ]
   },
@@ -152,9 +168,9 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 18,
+   "antigas": 19,
    "sem_categoria": 0,
-   "aceites": 32,
+   "aceites": 31,
    "mais_recente": "2027-01-01T21:29+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
@@ -169,14 +185,24 @@
    "fonte": "Jornal de Negócios",
    "recebidas": 20,
    "antigas": 0,
-   "sem_categoria": 9,
-   "aceites": 11,
-   "mais_recente": "2027-01-02T09:00+00:00",
+   "sem_categoria": 8,
+   "aceites": 12,
+   "mais_recente": "2027-01-02T10:00+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 8
+    "secção do jornal": 2,
+    "outro país": 6
    },
    "exemplos_fora": [
+    {
+     "titulo": "Embaixada dos EUA em Riade atingida por drones",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/embaixada-dos-eua-em-riade-atingida-por-drones"
+    },
+    {
+     "titulo": "Marcas chinesas continuam a expandir-se nos EUA apesar das tensões comerciais",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/marcas-chinesas-continuam-a-expandir-se-nos-eua-apesar-das-tensoes-comerciais"
+    },
     {
      "titulo": "EUA prometem “força avassaladora” contra ameaça iraniana",
      "motivo": "secção do jornal: mundo",
@@ -191,16 +217,6 @@
      "titulo": "Havana reconhece fabrico de drones “defensivos” em instalações bombardeadas pelos EUA",
      "motivo": "outro país: eua",
      "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/havana-reconhece-fabrico-de-drones-defensivos-em-instalacoes-bombardeadas-pelos-eua"
-    },
-    {
-     "titulo": "Temas quentes para 2027 | Do Irão a Epstein, Trump terá de lidar com a força da onda azul no Congresso",
-     "motivo": "outro país: trump",
-     "link": "https://www.jornaldenegocios.pt/economia/detalhe/temas-quentes-para-2027-do-irao-a-epstein-trump-tera-de-lidar-com-a-forca-da-onda-azul-no-congresso"
-    },
-    {
-     "titulo": "Bolsa da Coreia do Sul chegou a duplicar de valor. Depois, o medo tomou conta dos investidores",
-     "motivo": "outro país: coreia",
-     "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/bolsa-da-coreia-do-sul-chegou-a-duplicar-de-valor-depois-o-medo-tomou-conta-dos-investidores"
     }
    ]
   },
@@ -240,11 +256,21 @@
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 0,
+   "recebidas": 1,
    "antigas": 0,
-   "sem_categoria": 0,
+   "sem_categoria": 1,
    "aceites": 0,
-   "mais_recente": null
+   "mais_recente": "2027-01-02T09:00+00:00",
+   "motivos": {
+    "sem palavras de nenhuma categoria": 1
+   },
+   "exemplos_fora": [
+    {
+     "titulo": "Pergunte ao Advogado. Posso pedir residência pela via sefardita?",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://dnbrasil.dn.pt/pergunte-ao-advogado/pergunte-ao-advogado-posso-pedir-residncia-pela-via-sefardita"
+    }
+   ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
@@ -267,14 +293,19 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 663,
-   "sem_categoria": 8,
+   "antigas": 662,
+   "sem_categoria": 9,
    "aceites": 29,
-   "mais_recente": "2027-01-02T01:00+00:00",
+   "mais_recente": "2027-01-02T09:56+00:00",
    "motivos": {
-    "outro país": 8
+    "outro país": 9
    },
    "exemplos_fora": [
+    {
+     "titulo": "Marcas chinesas continuam a expandir-se nos EUA apesar de tensões",
+     "motivo": "outro país: eua",
+     "link": "https://www.noticiasaominuto.com/mundo/3107630/marcas-chinesas-continuam-a-expandir-se-nos-eua-apesar-das-tensoes-comerciais-relatorio#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "CVsky começa a aplicar tarifa de 45€ nos voos interilhas em Cabo Verde",
      "motivo": "outro país: cabo verde",
@@ -294,11 +325,6 @@
      "titulo": "Casinos em Macau fecham 2026 com sete meses consecutivos de quebras",
      "motivo": "outro país: macau",
      "link": "https://www.noticiasaominuto.com/economia/3107390/casinos-em-macau-fecham-2026-com-sete-meses-consecutivos-de-quebras-nas-receitas#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Washington aumenta tarifas sobre automóveis do Canadá de 25% para 35%",
-     "motivo": "outro país: washington",
-     "link": "https://www.noticiasaominuto.com/mundo/3107350/washington-aumenta-tarifas-sobre-automoveis-do-canada-de-25-para-35#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -306,14 +332,29 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 37,
-   "aceites": 13,
-   "mais_recente": "2027-01-02T08:59+00:00",
+   "sem_categoria": 38,
+   "aceites": 12,
+   "mais_recente": "2027-01-02T09:50+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 12,
-    "outro país": 25
+    "outro país": 28,
+    "sem palavras de nenhuma categoria": 10
    },
    "exemplos_fora": [
+    {
+     "titulo": "\"Há uma grande probabilidade\" de Mojtaba Khamenei ter morrido no ataque ao Irão",
+     "motivo": "outro país: irao",
+     "link": "https://cnnportugal.iol.pt/videos/ha-uma-grande-probabilidade-de-mojtaba-khamenei-ter-morrido-no-ataque-ao-irao/6b38c0bd0cf2c49bb0c8fcc1"
+    },
+    {
+     "titulo": "Serviços de informação dos EUA reportam aumento de planos de Teerão para matar Trump",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/donald-trump/planos-de-assassinato/servicos-de-informacao-dos-eua-reportam-aumento-de-planos-de-teerao-para-matar-trump/20270102/6b38c54f0cf2c49bb0c8fcca"
+    },
+    {
+     "titulo": "\"Desde 1979 que a República Islâmica do Irão tem nas mãos sangue de milhares de pessoas\"",
+     "motivo": "outro país: irao",
+     "link": "https://cnnportugal.iol.pt/videos/desde-1979-que-a-republica-islamica-do-irao-tem-nas-maos-sangue-de-milhares-de-pessoas/6b38bc010cf2bb75e800f5f3"
+    },
     {
      "titulo": "Porque é que o ataque dos EUA e Israel ao Irão \"é um problema\" para os bolsos dos portugueses",
      "motivo": "sem palavras de nenhuma categoria",
@@ -323,21 +364,6 @@
      "titulo": "EUA e Israel atacam Irão \"numa escala muito maior do que vimos em fevereiro\"",
      "motivo": "outro país: eua",
      "link": "https://cnnportugal.iol.pt/videos/eua-e-israel-atacam-irao-numa-escala-muito-maior-do-que-vimos-em-fevereiro/6b38b7190cf2bb75e800f5ef"
-    },
-    {
-     "titulo": "Arábia Saudita suspende voos após ataque ao Irão",
-     "motivo": "outro país: irao",
-     "link": "https://cnnportugal.iol.pt/videos/arabia-saudita-suspende-voos-apos-ataque-ao-irao/6b38b2520cf2bb75e800f5e8"
-    },
-    {
-     "titulo": "IDF explica \"campanha conjunta e coordenada\" contra programa nuclear do Irão",
-     "motivo": "outro país: irao",
-     "link": "https://cnnportugal.iol.pt/videos/idf-explica-campanha-conjunta-e-coordenada-contra-programa-nuclear-do-irao/6b38b0fc0cf2bb75e800f5e6"
-    },
-    {
-     "titulo": "Eisenkot sobre ataque ao Irão: \"Pode ser um esforço prolongado\"",
-     "motivo": "outro país: irao",
-     "link": "https://cnnportugal.iol.pt/videos/eisenkot-sobre-ataque-ao-irao-pode-ser-um-esforco-prolongado/6b38b0e50cf2c49bb0c8fcb4"
     }
    ]
   }
