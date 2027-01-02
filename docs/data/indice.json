@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T12:02+00:00",
+ "atualizado": "2027-01-02T15:01+00:00",
  "hoje": "2027-01-02",
  "dias": [
   "2026-12-03",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 4,
+  "https://www.dn.pt/feed": 11,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -55,36 +55,37 @@
    "antigas": 0,
    "sem_categoria": 6,
    "aceites": 4,
-   "mais_recente": "2027-01-02T11:30+00:00",
+   "mais_recente": "2027-01-02T14:12+00:00",
    "motivos": {
-    "secção do jornal": 4,
-    "sem palavras de nenhuma categoria": 2
+    "secção do jornal": 3,
+    "sem palavras de nenhuma categoria": 2,
+    "outro país": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Planos de assassinato, pulverização de fentanil em cidades, armas nucleares: os argumentos de Trump para o ataque",
+     "motivo": "secção do jornal: eua",
+     "link": "https://www.publico.pt/2027/01/02/mundo/noticia/planos-assassinato-pulverizacao-fentanil-cidades-armas-nucleares-argumentos-trump-ataque-2199994"
+    },
+    {
+     "titulo": "Quase um terço de Portugal é floresta, mostra a primeira conta dos ecossistemas do INE",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://www.publico.pt/2027/01/02/azul/noticia/quase-terco-portugal-floresta-mostra-primeira-conta-ecossistemas-ine-2199803"
+    },
+    {
+     "titulo": "UE e maioria dos países apelam ao diálogo mas não condenam os ataques contra o Irão",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://www.publico.pt/2027/01/02/mundo/noticia/ue-maioria-paises-apela-dialogo-nao-condena-ataques-irao-2199993"
+    },
+    {
+     "titulo": "EUA lançam “mãe de todas as bombas” no Irão: o que é e por que razão foi usada na ilha de Farsi?",
+     "motivo": "outro país: eua",
+     "link": "https://www.publico.pt/2027/01/02/mundo/noticia/eua-lancam-mae-bombas-irao-ilha-farsi-2199982"
+    },
     {
      "titulo": "Enter TV 21: da antevisão do BMW iX4 ao teste à Samsung Music Studio 7",
      "motivo": "secção do jornal: video",
      "link": "https://www.publico.pt/2027/01/02/video/enter-tv-21-antevisao-bmw-ix4-teste-samsung-music-studio-7-20261230-122907"
-    },
-    {
-     "titulo": "Alterações climáticas trazem mais secas. E isso ameaça a sobrevivência dos cactos",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2027/01/02/azul/noticia/alteracoes-climaticas-trazem-secas-ameaca-sobrevivencia-cactos-2199680"
-    },
-    {
-     "titulo": "O que vamos comer em 2027: cozinha tailandesa, bife com batatas fritas e leguminosas",
-     "motivo": "secção do jornal: gastronomia",
-     "link": "https://www.publico.pt/2027/01/02/fugas/noticia/vamos-comer-2027-cozinha-tailandesa-bife-batatas-fritas-leguminosas-2199719"
-    },
-    {
-     "titulo": "Na véspera de assumir o Congresso, democratas atacam Trump pela guerra no Irão",
-     "motivo": "secção do jornal: estados unidos",
-     "link": "https://www.publico.pt/2027/01/02/mundo/noticia/vespera-assumir-congresso-democratas-atacam-trump-guerra-irao-2199979"
-    },
-    {
-     "titulo": "Xiaomi 18 Pro tem um segundo ecrã onde podemos criar as nossas próprias apps",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2027/01/02/video/xiaomi-18-pro-segundo-ecra-onde-podemos-correr-proprias-apps-20261231-095804"
     }
    ]
   },
@@ -92,15 +93,30 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 27,
-   "aceites": 23,
-   "mais_recente": "2027-01-02T10:49+00:00",
+   "sem_categoria": 29,
+   "aceites": 21,
+   "mais_recente": "2027-01-02T13:22+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 5,
-    "secção do jornal": 15,
-    "outro país": 7
+    "secção do jornal": 17,
+    "outro país": 8,
+    "sem palavras de nenhuma categoria": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Quem é Mojtaba Khamenei, o líder supremo do Irão cuja morte Teerão desmente?",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/conflito/2027-01-02-quem-e-mojtaba-khamenei-o-lider-supremo-do-irao-cuja-morte-teerao-desmente--9786e05f"
+    },
+    {
+     "titulo": "Novos ataques ao Irão pesam na carteira: petróleo pode voltar aos 100 dólares, inflação pode acelerar mais do que o esperado",
+     "motivo": "outro país: irao",
+     "link": "https://expresso.pt/economia/economia_energia/2027-01-02-novos-ataques-ao-irao-pesam-na-carteira-petroleo-pode-voltar-aos-100-dolares-inflacao-pode-acelerar-mais-do-que-o-esperado-f718e19c"
+    },
+    {
+     "titulo": "Democratas apresentam pedido de destituição de Trump já este domingo",
+     "motivo": "secção do jornal: estados unidos",
+     "link": "https://expresso.pt/eua/2027-01-02-democratas-avancam-este-domingo-com-pedido-de-destituicao-de-trump-apos-ataques-a-cuba-e-ao-irao-fa7f99c2"
+    },
     {
      "titulo": "Lana Del Rey anuncia não um, mas dois novos álbuns: veja as capas e alinhamentos",
      "motivo": "sem palavras de nenhuma categoria",
@@ -110,21 +126,6 @@
      "titulo": "\"Isto está longe de terminar\": Trump garante que nova ofensiva contra Irão \"vai durar muito tempo\"",
      "motivo": "secção do jornal: medio oriente",
      "link": "https://expresso.pt/medio-oriente/conflito/2027-01-02-isto-esta-longe-de-terminar-trump-garante-que-nova-ofensiva-contra-irao-vai-durar-muito-tempo-951ed6f1"
-    },
-    {
-     "titulo": "Emirates suspende check-in no Dubai e pede a passageiros que não vão para o aeroporto",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/conflito/2027-01-02-emirates-suspende-check-in-no-dubai-e-pede-a-passageiros-que-nao-vao-para-o-aeroporto-01425918"
-    },
-    {
-     "titulo": "Trump vê \"50-50, talvez 70-30\" de hipóteses de o líder supremo do Irão ter morrido",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/conflito/2027-01-02-trump-ve-50-50-talvez-70-30-de-hipoteses-de-o-lider-supremo-do-irao-ter-morrido-f97494c5"
-    },
-    {
-     "titulo": "EUA lançaram a \"mãe de todas as bombas\" numa ilha do Irão. Que arma é esta?",
-     "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/conflito/2027-01-02-eua-lancaram-a-mae-de-todas-as-bombas-numa-ilha-do-irao.-que-arma-e-esta--7b4f8e08"
     }
    ]
   },
@@ -139,10 +140,10 @@
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 38,
+   "antigas": 41,
    "sem_categoria": 2,
-   "aceites": 10,
-   "mais_recente": "2027-01-01T17:56+00:00",
+   "aceites": 7,
+   "mais_recente": "2027-01-02T13:39+00:00",
    "motivos": {
     "outro país": 2
    },
@@ -162,9 +163,9 @@
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 19,
+   "antigas": 26,
    "sem_categoria": 0,
-   "aceites": 31,
+   "aceites": 24,
    "mais_recente": "2027-01-02T11:39+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
@@ -175,123 +176,100 @@
    "aceites": 1,
    "mais_recente": "2027-01-01T14:29+00:00"
   },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 8,
-   "aceites": 12,
-   "mais_recente": "2027-01-02T11:36+00:00",
-   "motivos": {
-    "secção do jornal": 4,
-    "outro país": 4
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Irão: Portugueses estão bem e nenhum pediu ajuda",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/irao-portugueses-estao-bem-e-nenhum-pediu-ajuda"
-    },
-    {
-     "titulo": "Trump admite “50-50” de hipóteses de o líder supremo do Irão ter morrido, Teerão garante que “está vivo”",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/trump-admite-50-50-de-hipoteses-de-o-lider-supremo-do-irao-ter-morrido-teerao-garante-que-esta-vivo"
-    },
-    {
-     "titulo": "Embaixada dos EUA em Riade atingida por drones",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/embaixada-dos-eua-em-riade-atingida-por-drones"
-    },
-    {
-     "titulo": "Marcas chinesas continuam a expandir-se nos EUA apesar das tensões comerciais",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/marcas-chinesas-continuam-a-expandir-se-nos-eua-apesar-das-tensoes-comerciais"
-    },
-    {
-     "titulo": "EUA prometem “força avassaladora” contra ameaça iraniana",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/eua-prometem-forca-avassaladora-contra-ameaca-iraniana"
-    }
-   ]
-  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2027-01-02T11:41+00:00",
+   "sem_categoria": 7,
+   "aceites": 3,
+   "mais_recente": "2027-01-02T13:33+00:00",
    "motivos": {
-    "secção do jornal": 5
+    "secção do jornal": 6,
+    "outro país": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Israel diz que ofensiva é uma das maiores operações aéreas da sua história",
+     "titulo": "Luís Montenegro: “Portugal acompanha com profunda preocupação a situação no Médio Oriente”",
      "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/israel-diz-que-ofensiva-e-uma-das-maiores-operacoes-aereas-da-sua-historia/"
+     "link": "https://jornaleconomico.sapo.pt/noticias/luis-montenegro-portugal-acompanha-com-profunda-preocupacao-a-situacao-no-medio-oriente/"
+    },
+    {
+     "titulo": "Doze mortos e 13 feridos em ataques iranianos na Arábia Saudita",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/doze-mortos-e-13-feridos-em-ataques-iranianos-na-arabia-saudita/"
+    },
+    {
+     "titulo": "Teerão anuncia ataques de retaliação contra instalações petrolíferas",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/teerao-anuncia-ataques-de-retaliacao-contra-instalacoes-petroliferas/"
+    },
+    {
+     "titulo": "Quase 100 mortos e 400 feridos nos ataques dos EUA e Israel, diz Teerão",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://jornaleconomico.sapo.pt/noticias/quase-100-mortos-e-400-feridos-nos-ataques-dos-eua-e-israel-diz-teerao/"
     },
     {
      "titulo": "Portugueses no Irão estão bem e nenhum pediu ajuda, diz MNE",
      "motivo": "secção do jornal: mundo",
      "link": "https://jornaleconomico.sapo.pt/noticias/portugueses-no-irao-estao-bem-e-nenhum-pediu-ajuda-diz-mne/"
-    },
-    {
-     "titulo": "Irão: Pelo menos 58 mortos nos bombardeamentos de hoje",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/irao-pelo-menos-58-mortos-nos-bombardeamentos-de-hoje/"
-    },
-    {
-     "titulo": "Passagem de ano em Angola com homicídios, afogamentos fatais e acidentes rodoviários",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/passagem-de-ano-em-angola-com-homicidios-afogamentos-fatais-e-acidentes-rodoviarios/"
-    },
-    {
-     "titulo": "Papa pede respeito pela vida e pela liberdade religiosa em Moçambique",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://jornaleconomico.sapo.pt/noticias/papa-pede-respeito-pela-vida-e-pela-liberdade-religiosa-em-mocambique/"
     }
    ]
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 4,
+   "recebidas": 11,
    "antigas": 0,
-   "sem_categoria": 3,
-   "aceites": 1,
-   "mais_recente": "2027-01-02T11:26+00:00",
+   "sem_categoria": 5,
+   "aceites": 6,
+   "mais_recente": "2027-01-02T14:34+00:00",
    "motivos": {
-    "secção do jornal": 2,
-    "sem palavras de nenhuma categoria": 1
+    "secção do jornal": 4,
+    "endereço": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "Pelo menos 58 mortos nos bombardeamentos contra o Irão. Central nuclear de Fordow atingida",
+     "titulo": "Trump: \"Irão está a atacar cinco países, o que considero modesto. Esperança é a maior arma que eles têm\"",
      "motivo": "secção do jornal: internacional",
      "link": "https://www.dn.pt/internacional/guerra-no-mdio-oriente-pelo-menos-58-mortos-nos-bombardeamentos-contra-o-iro"
     },
     {
-     "titulo": "Trump confirma novos ataques contra o Irão numa operação que deve prolongar-se por \"vários dias\"",
+     "titulo": "Mojtaba Khamenei. O líder na sombra que o pai não queria como sucessor",
      "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/eua-e-israel-lanam-novos-ataques-contra-o-iro-exploses-ouvidas-em-vrias-cidades"
+     "link": "https://www.dn.pt/internacional/mojtaba-khamenei-o-lder-na-sombra-que-o-pai-no-queria-como-sucessor"
     },
     {
-     "titulo": "Pergunte ao Advogado. Posso pedir residência pela via sefardita?",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://dnbrasil.dn.pt/pergunte-ao-advogado/pergunte-ao-advogado-posso-pedir-residncia-pela-via-sefardita"
+     "titulo": "EUA divulgam vídeo do lançamento da \"Mãe de Todas as Bombas\" contra ilha iraniana",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/eua-divulgam-vdeo-do-lanamento-da-me-de-todas-as-bombas-contra-ilha-iraniana"
+    },
+    {
+     "titulo": "Futebol só tem três nomeadas entre as 50 equipas mais ricas",
+     "motivo": "endereço: /desporto/",
+     "link": "https://www.dn.pt/desporto/futebol-s-tem-trs-nomeadas-entre-as-50-equipas-mais-ricas"
+    },
+    {
+     "titulo": "Trump admite ter matado Khamenei, mas só confirma \"quando o corpo for revelado\"",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/trump-admite-ter-matado-khamenei-mas-s-confirma-quando-o-corpo-for-revelado"
     }
    ]
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 679,
-   "sem_categoria": 3,
-   "aceites": 18,
-   "mais_recente": "2027-01-02T11:33+00:00",
+   "antigas": 682,
+   "sem_categoria": 4,
+   "aceites": 14,
+   "mais_recente": "2027-01-02T14:54+00:00",
    "motivos": {
-    "outro país": 3
+    "outro país": 4
    },
    "exemplos_fora": [
+    {
+     "titulo": "Irão. PS condena intervenção militar \"à margem do direito internacional\"",
+     "motivo": "outro país: irao",
+     "link": "https://www.noticiasaominuto.com/pais/3107781/ps-condena-intervencao-militar-no-irao-e-apoia-iniciativas-de-portugal-para-retomar-diplomacia#utm_source=rss-politica&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "BE desafia Governo a condenar \"sem reservas\" novos ataques no Irão",
      "motivo": "outro país: irao",
@@ -312,12 +290,12 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 668,
-   "sem_categoria": 9,
-   "aceites": 23,
-   "mais_recente": "2027-01-02T10:46+00:00",
+   "antigas": 674,
+   "sem_categoria": 8,
+   "aceites": 18,
+   "mais_recente": "2027-01-02T14:49+00:00",
    "motivos": {
-    "outro país": 9
+    "outro país": 8
    },
    "exemplos_fora": [
     {
@@ -351,40 +329,44 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 43,
-   "aceites": 7,
-   "mais_recente": "2027-01-02T12:00+00:00",
+   "sem_categoria": 47,
+   "aceites": 3,
+   "mais_recente": "2027-01-02T14:27+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 15,
-    "outro país": 28
+    "outro país": 31,
+    "sem palavras de nenhuma categoria": 16
    },
    "exemplos_fora": [
     {
-     "titulo": "Dois dias depois de sair do coma, chamou três dos seus seis filhos: \"Há uma razão para eu ter sobrevivido a isto\"",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/cirurgia-cardiaca/aneurisma-da-aorta/dois-dias-depois-de-sair-do-coma-chamou-tres-dos-seus-seis-filhos-ha-uma-razao-para-eu-ter-sobrevivido-a-isto/20270102/6b3385e00cf2bb75e800eec8"
-    },
-    {
-     "titulo": "\"Mesmo que o Senado já tivesse tomado posse, Trump tem poderes para atuar desta forma\". E não foi o primeiro presidente a fazê-lo",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/mesmo-que-o-senado-ja-tivesse-tomado-posse-trump-tem-poderes-para-atuar-desta-forma-e-nao-foi-o-primeiro-presidente-a-faze-lo/6b38dd960cf2176bbb413710"
-    },
-    {
-     "titulo": "Centenas de pessoas detidas na última semana nas operações de fiscalização rodoviária",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/fiscalizacao-rodoviaria/gnr/centenas-de-pessoas-detidas-na-ultima-semana-nas-operacoes-de-fiscalizacao-rodoviaria/20270102/6b38dfd30cf26fcef58ba748"
-    },
-    {
-     "titulo": "Irão garante que Mojtaba Khamenei está vivo",
-     "motivo": "outro país: irao",
-     "link": "https://cnnportugal.iol.pt/videos/irao-garante-que-mojtaba-khamenei-esta-vivo/6b38d6480cf2176bbb41370a"
-    },
-    {
-     "titulo": "Teerão nega acusações dos EUA sobre planos de assassínios e armas químicas",
+     "titulo": "Carrega 11 mil toneladas de TNT e provoca um choque semelhante a uma bomba nuclear. Como funciona a ‘mãe de todas bombas’ usada pelos EUA",
      "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/guarda-revolucionaria-islamica/teerao/teerao-nega-acusacoes-dos-eua-sobre-planos-de-assassinios-e-armas-quimicas/20270102/6b38db750cf2c49bb0c8fcee"
+     "link": "https://cnnportugal.iol.pt/videos/carrega-11-mil-toneladas-de-tnt-e-provoca-um-choque-semelhante-a-uma-bomba-nuclear-como-funciona-a-mae-de-todas-bombas-usada-pelos-eua/6b3905a20cf26fcef58ba76c"
+    },
+    {
+     "titulo": "Gadi Eisenkot diz que ataques fazem parte de \"campanha limitada\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/medio-oriente/gadi-eisenkot/gadi-eisenkot-diz-que-ataques-fazem-parte-de-campanha-limitada/20270102/6b39094f0cf2c49bb0c8fd21"
+    },
+    {
+     "titulo": "\"Sou viciado em resoluções de Ano Novo - e cumpro metade\". Eis como ter sucesso nesta tradição anual de autoaperfeiçoamento",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/resolucoes-anuais/mudanca-de-habitos/sou-viciado-em-resolucoes-de-ano-novo-e-cumpro-metade-eis-como-ter-sucesso-nesta-tradicao-anual-de-autoaperfeicoamento/20270102/6b38fe5a0cf2176bbb413733"
+    },
+    {
+     "titulo": "Ataque ao Irão já matou quase 100 pessoas",
+     "motivo": "outro país: irao",
+     "link": "https://cnnportugal.iol.pt/videos/ataque-ao-irao-ja-matou-quase-100-pessoas/6b38f70a0cf26fcef58ba755"
+    },
+    {
+     "titulo": "Irão ameaça com \"guerra transfronteiriça\". Já foram atingidos vários países do Médio Oriente",
+     "motivo": "outro país: irao",
+     "link": "https://cnnportugal.iol.pt/videos/irao-ameaca-com-guerra-transfronteirica-ja-foram-atingidos-varios-paises-do-medio-oriente/6b38f6fa0cf2c49bb0c8fd0a"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
