@@ -1,8 +1,7 @@
 {
- "atualizado": "2027-01-01T22:01+00:00",
- "hoje": "2027-01-01",
+ "atualizado": "2027-01-02T09:01+00:00",
+ "hoje": "2027-01-02",
  "dias": [
-  "2026-12-02",
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
@@ -32,7 +31,8 @@
   "2026-12-29",
   "2026-12-30",
   "2026-12-31",
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-02"
  ],
  "fontes": {
   "https://feeds.feedburner.com/PublicoRSS": 10,
@@ -43,7 +43,7 @@
   "https://www.rtp.pt/noticias/rss/cultura": 50,
   "https://www.jornaldenegocios.pt/rss": 20,
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 15,
+  "https://www.dn.pt/feed": 0,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,39 +53,23 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 6,
-   "aceites": 4,
-   "mais_recente": "2027-01-01T21:30+00:00",
+   "sem_categoria": 2,
+   "aceites": 8,
+   "mais_recente": "2027-01-02T08:18+00:00",
    "motivos": {
-    "secção do jornal": 1,
-    "outro país": 4,
+    "outro país": 1,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
     {
-     "titulo": "“Sobre o essencial, Portugal pode e deve entender-se”, defende Seguro na mensagem de Ano Novo",
-     "motivo": "secção do jornal: video",
-     "link": "https://www.publico.pt/2027/01/01/video/essencial-portugal-entenderse-mensagem-ano-novo-seguro-20270101-205548"
+     "titulo": "EUA e Israel atacam Irão e Trump avisa que “ofensiva vai durar muito tempo”",
+     "motivo": "outro país: eua",
+     "link": "https://www.publico.pt/2027/01/02/mundo/noticia/eua-israel-atacam-irao-trump-avisa-ofensiva-vai-durar-tempo-2199976"
     },
     {
-     "titulo": "Supremo recusa pedido de governador da Califórnia para tirar 549 pessoas do corredor da morte",
-     "motivo": "outro país: california",
-     "link": "https://www.publico.pt/2027/01/01/mundo/noticia/supremo-recusa-pedido-governador-california-tirar-549-pessoas-corredor-morte-2199962"
-    },
-    {
-     "titulo": "Trump tenta ressuscitar lei anti-comunista de 1954 para perseguir pessoas ligadas ao regime de Cuba",
-     "motivo": "outro país: trump",
-     "link": "https://www.publico.pt/2027/01/01/mundo/noticia/trump-tenta-ressuscitar-lei-anticomunista-1954-perseguir-pessoas-ligadas-regime-cuba-2199957"
-    },
-    {
-     "titulo": "A razão de Damásio (1944-2026)",
+     "titulo": "Valor das gorjetas sobe, declarações ao fisco crescem ainda mais",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://www.publico.pt/2027/01/01/ciencia/noticia/razao-damasio-19442026-2199955"
-    },
-    {
-     "titulo": "Tráfico humano do Reino Unido e rituais com crianças: mais alegações sobre Epstein surgem em novo relatório",
-     "motivo": "outro país: reino unido",
-     "link": "https://www.publico.pt/2027/01/01/mundo/noticia/trafico-humano-reino-unido-rituais-criancas-alegacoes-epstein-surgem-novo-relatorio-2199958"
+     "link": "https://www.publico.pt/2027/01/02/economia/noticia/valor-gorjetas-sobe-declaracoes-fisco-crescem-2199956"
     }
    ]
   },
@@ -93,59 +77,59 @@
    "fonte": "Expresso",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 25,
-   "aceites": 25,
-   "mais_recente": "2027-01-01T21:10+00:00",
+   "sem_categoria": 28,
+   "aceites": 22,
+   "mais_recente": "2027-01-02T08:20+00:00",
    "motivos": {
-    "secção do jornal": 14,
-    "outro país": 8,
-    "sem palavras de nenhuma categoria": 3
+    "secção do jornal": 16,
+    "sem palavras de nenhuma categoria": 4,
+    "outro país": 8
    },
    "exemplos_fora": [
     {
-     "titulo": "O regresso do Macartismo? Trump recupera lei da Guerra Fria e a esquerda norte-americana teme perseguição política",
-     "motivo": "secção do jornal: estados unidos",
-     "link": "https://expresso.pt/eua/2027-01-01-o-regresso-do-macartismo--trump-recupera-lei-da-guerra-fria-e-a-esquerda-norte-americana-teme-perseguicao-politica-8fe89d97"
-    },
-    {
-     "titulo": "Trump faz escalar conflito comercial com Canadá: os norte-americanos também poderão pagar a fatura",
-     "motivo": "outro país: trump",
-     "link": "https://expresso.pt/internacional/america-do-norte/2027-01-01-trump-faz-escalar-conflito-comercial-com-canada-os-norte-americanos-tambem-poderao-pagar-a-fatura-d4e46354"
-    },
-    {
-     "titulo": "Ataques israelitas causam 19 mortos em Gaza: é o número mais alto desde a mudança de Governo em Israel",
+     "titulo": "\"Isto está longe de terminar\": Trump garante que nova ofensiva contra Irão \"vai durar muito tempo\"",
      "motivo": "secção do jornal: medio oriente",
-     "link": "https://expresso.pt/medio-oriente/2027-01-01-ataques-israelitas-causam-19-mortos-em-gaza-e-o-numero-mais-alto-desde-a-mudanca-de-governo-em-israel-740ce431"
+     "link": "https://expresso.pt/medio-oriente/conflito/2027-01-02-isto-esta-longe-de-terminar-trump-garante-que-nova-ofensiva-contra-irao-vai-durar-muito-tempo-951ed6f1"
     },
     {
-     "titulo": "Ano novo, a mesma falta de confiança: Ucrânia e Rússia acusam-se de violar a trégua e Zelensky denuncia “traição” de parceiros",
-     "motivo": "secção do jornal: ucrania",
-     "link": "https://expresso.pt/guerra-ucrania/2027-01-01-ano-novo-a-mesma-falta-de-confianca-ucrania-e-russia-acusam-se-de-violar-a-tregua-e-zelensky-denuncia-traicao-de-parceiros-a6b1034b"
+     "titulo": "Emirates suspende check-in no Dubai e pede a passageiros que não vão para o aeroporto",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/conflito/2027-01-02-emirates-suspende-check-in-no-dubai-e-pede-a-passageiros-que-nao-vao-para-o-aeroporto-01425918"
     },
     {
-     "titulo": "Somos nós: Portugal visto do espaço na hora da chegada do ano novo (veja as imagens)",
-     "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://expresso.pt/curtas/2027-01-01-video-somos-nos-portugal-visto-do-espaco-na-hora-da-chegada-do-ano-novo--veja-as-imagens--2baca3a6"
+     "titulo": "Trump vê \"50-50, talvez 70-30\" de hipóteses de o líder supremo do Irão ter morrido",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/conflito/2027-01-02-trump-ve-50-50-talvez-70-30-de-hipoteses-de-o-lider-supremo-do-irao-ter-morrido-f97494c5"
+    },
+    {
+     "titulo": "EUA lançaram a \"mãe de todas as bombas\" numa ilha do Irão. Que arma é esta?",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/conflito/2027-01-02-eua-lancaram-a-mae-de-todas-as-bombas-numa-ilha-do-irao.-que-arma-e-esta--7b4f8e08"
+    },
+    {
+     "titulo": "Saeed Jalili, conselheiro de Khamenei e ex-negociador nuclear, morto em ataque ao Irão",
+     "motivo": "secção do jornal: medio oriente",
+     "link": "https://expresso.pt/medio-oriente/conflito/2027-01-02-saeed-jalili-conselheiro-de-khamenei-e-ex-negociador-nuclear-morto-em-ataque-ao-irao-9636c3a8"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/politica": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 48,
+   "antigas": 46,
    "sem_categoria": 0,
-   "aceites": 2,
-   "mais_recente": "2027-01-01T08:41+00:00"
+   "aceites": 4,
+   "mais_recente": "2027-01-02T08:25+00:00"
   },
   "https://www.rtp.pt/noticias/rss/economia": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 22,
-   "sem_categoria": 8,
-   "aceites": 20,
+   "antigas": 34,
+   "sem_categoria": 3,
+   "aceites": 13,
    "mais_recente": "2027-01-01T17:56+00:00",
    "motivos": {
-    "outro país": 8
+    "outro país": 3
    },
    "exemplos_fora": [
     {
@@ -162,44 +146,24 @@
      "titulo": "EUA travam veículos com tecnologia chinesa",
      "motivo": "outro país: eua",
      "link": "https://www.rtp.pt/noticias/economia/eua-travam-veiculos-com-tecnologia-chinesa_v1788750"
-    },
-    {
-     "titulo": "China prolonga por dois anos suspensão de tarifas adicionais sobre produtos canadianos",
-     "motivo": "outro país: china",
-     "link": "https://www.rtp.pt/noticias/economia/china-prolonga-por-dois-anos-suspensao-de-tarifas-adicionais-sobre-produtos-canadianos_n1788713"
-    },
-    {
-     "titulo": "Atividade da indústria transformadora chinesa contrai-se pelo terceiro mês consecutivo",
-     "motivo": "outro país: chinesa",
-     "link": "https://www.rtp.pt/noticias/economia/atividade-da-industria-transformadora-chinesa-contrai-se-pelo-terceiro-mes-consecutivo_n1788705"
     }
    ]
   },
   "https://www.rtp.pt/noticias/rss/pais": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 16,
+   "antigas": 18,
    "sem_categoria": 0,
-   "aceites": 34,
+   "aceites": 32,
    "mais_recente": "2027-01-01T21:29+00:00"
   },
   "https://www.rtp.pt/noticias/rss/cultura": {
    "fonte": "RTP",
    "recebidas": 50,
-   "antigas": 48,
-   "sem_categoria": 1,
+   "antigas": 49,
+   "sem_categoria": 0,
    "aceites": 1,
-   "mais_recente": "2027-01-01T14:29+00:00",
-   "motivos": {
-    "outro país": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Polémica marca Concerto de Ano Novo após boicote ucraniano ao maestro russo Sokhiev",
-     "motivo": "outro país: russo",
-     "link": "https://www.rtp.pt/noticias/cultura/polemica-marca-concerto-de-ano-novo-apos-boicote-ucraniano-ao-maestro-russo-sokhiev_n1788685"
-    }
-   ]
+   "mais_recente": "2027-01-01T14:29+00:00"
   },
   "https://www.jornaldenegocios.pt/rss": {
    "fonte": "Jornal de Negócios",
@@ -207,11 +171,22 @@
    "antigas": 0,
    "sem_categoria": 9,
    "aceites": 11,
-   "mais_recente": "2027-01-01T21:38+00:00",
+   "mais_recente": "2027-01-02T09:00+00:00",
    "motivos": {
-    "outro país": 9
+    "secção do jornal": 1,
+    "outro país": 8
    },
    "exemplos_fora": [
+    {
+     "titulo": "EUA prometem “força avassaladora” contra ameaça iraniana",
+     "motivo": "secção do jornal: mundo",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/eua-prometem-forca-avassaladora-contra-ameaca-iraniana"
+    },
+    {
+     "titulo": "EUA e Israel lançam novo ataque contra o Irão",
+     "motivo": "outro país: eua",
+     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/eua-e-israel-lancam-novo-ataque-contra-o-irao"
+    },
     {
      "titulo": "Havana reconhece fabrico de drones “defensivos” em instalações bombardeadas pelos EUA",
      "motivo": "outro país: eua",
@@ -226,16 +201,6 @@
      "titulo": "Bolsa da Coreia do Sul chegou a duplicar de valor. Depois, o medo tomou conta dos investidores",
      "motivo": "outro país: coreia",
      "link": "https://www.jornaldenegocios.pt/mercados/bolsa/detalhe/bolsa-da-coreia-do-sul-chegou-a-duplicar-de-valor-depois-o-medo-tomou-conta-dos-investidores"
-    },
-    {
-     "titulo": "BMW, Toyota e mais 3 marcas chamam para revisão 900 mil carros na China",
-     "motivo": "outro país: china",
-     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/bmw-toyota-e-mais-3-marcas-chamam-para-revisao-900-mil-carros-na-china"
-    },
-    {
-     "titulo": "Exportações da Coreia do Sul atingem valor recorde em 2026 com impulso dos chips",
-     "motivo": "outro país: coreia",
-     "link": "https://www.jornaldenegocios.pt/empresas/detalhe/exportacoes-da-coreia-do-sul-atingem-valor-recorde-em-2026-com-impulso-dos-chips"
     }
    ]
   },
@@ -245,7 +210,7 @@
    "antigas": 0,
    "sem_categoria": 4,
    "aceites": 6,
-   "mais_recente": "2027-01-01T21:10+00:00",
+   "mais_recente": "2027-01-02T08:24+00:00",
    "motivos": {
     "secção do jornal": 3,
     "outro país": 1
@@ -275,50 +240,19 @@
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 15,
-   "antigas": 4,
-   "sem_categoria": 5,
-   "aceites": 6,
-   "mais_recente": "2027-01-01T21:15+00:00",
-   "motivos": {
-    "secção do jornal": 4,
-    "endereço": 1
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Depressão Eric deixa 550 mil sem luz em França e traz chuva para Portugal",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/depresso-eric-deixa-550-mil-sem-luz-em-frana-e-traz-chuva-para-portugal"
-    },
-    {
-     "titulo": "Ronaldo arranca 25.º ano da carreira em branco. Al Nassr perde com Al Hilal e vê rival fugir na liderança",
-     "motivo": "endereço: /desporto/",
-     "link": "https://www.dn.pt/desporto/ronaldo-arranca-25-ano-da-carreira-em-branco-al-nassr-perde-com-al-hilal-e-v-rival-fugir-na-liderana"
-    },
-    {
-     "titulo": "Após uma noite a caminhar na neve, exército indiano chega a aldeia de Caxemira soterrada. Autoridades estimam mais de 70 mortos",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/aps-uma-noite-a-caminhar-na-neve-exrcito-indiano-chega-a-aldeia-de-caxemira-soterrada-autoridades-estimam-mais-de-65-mortos"
-    },
-    {
-     "titulo": "Havana reconhece fabrico de drones “defensivos” em instalações bombardeadas pelos EUA",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/havana-reconhece-fabrico-de-drones-defensivos-em-instalaes-bombardeadas-pelos-eua"
-    },
-    {
-     "titulo": "P&R. Defesa, orçamento e as eleições em França: o que está em jogo na presidência lituana da UE",
-     "motivo": "secção do jornal: internacional",
-     "link": "https://www.dn.pt/internacional/pr-defesa-oramento-e-as-eleies-em-frana-o-que-est-em-jogo-na-presidncia-lituana-da-ue"
-    }
-   ]
+   "recebidas": 0,
+   "antigas": 0,
+   "sem_categoria": 0,
+   "aceites": 0,
+   "mais_recente": null
   },
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 684,
+   "antigas": 678,
    "sem_categoria": 1,
-   "aceites": 15,
-   "mais_recente": "2027-01-01T20:56+00:00",
+   "aceites": 21,
+   "mais_recente": "2027-01-01T23:30+00:00",
    "motivos": {
     "outro país": 1
    },
@@ -333,10 +267,10 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 659,
+   "antigas": 663,
    "sem_categoria": 8,
-   "aceites": 33,
-   "mais_recente": "2027-01-01T19:57+00:00",
+   "aceites": 29,
+   "mais_recente": "2027-01-02T01:00+00:00",
    "motivos": {
     "outro país": 8
    },
@@ -372,39 +306,38 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 29,
-   "aceites": 21,
-   "mais_recente": "2027-01-01T21:47+00:00",
+   "sem_categoria": 37,
+   "aceites": 13,
+   "mais_recente": "2027-01-02T08:59+00:00",
    "motivos": {
-    "sem palavras de nenhuma categoria": 16,
-    "outro país": 11,
-    "título": 2
+    "sem palavras de nenhuma categoria": 12,
+    "outro país": 25
    },
    "exemplos_fora": [
     {
-     "titulo": "Euromilhões: conheça a chave desta sexta-feira",
+     "titulo": "Porque é que o ataque dos EUA e Israel ao Irão \"é um problema\" para os bolsos dos portugueses",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/euromilhoes/chave-euromilhoes/euromilhoes-conheca-a-chave-desta-sexta-feira/20270101/6b380d3a0cf2c49bb0c8fc3f"
+     "link": "https://cnnportugal.iol.pt/videos/porque-e-que-o-ataque-dos-eua-e-israel-ao-irao-e-um-problema-para-os-bolsos-dos-portugueses/6b38baef0cf2bb75e800f5f2"
     },
     {
-     "titulo": "Congresso vai \"tentar desgastar\" Trump \"o máximo que puder\" e \"interferir na sua política\". O objetivo será \"enfraquecê-lo o mais possível\"",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/congresso-vai-tentar-desgastar-trump-o-maximo-que-puder-e-interferir-na-sua-politica-o-objetivo-sera-enfraquece-lo-o-mais-possivel/6b37fb790cf26fcef58ba686"
+     "titulo": "EUA e Israel atacam Irão \"numa escala muito maior do que vimos em fevereiro\"",
+     "motivo": "outro país: eua",
+     "link": "https://cnnportugal.iol.pt/videos/eua-e-israel-atacam-irao-numa-escala-muito-maior-do-que-vimos-em-fevereiro/6b38b7190cf2bb75e800f5ef"
     },
     {
-     "titulo": "Donald Trump \"pode ficar ainda mais agressivo e imprudente nas suas ações\" nos próximos tempos",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/donald-trump-pode-ficar-ainda-mais-agressivo-e-imprudente-nas-suas-acoes-nos-proximos-tempos/6b37fbe50cf2176bbb41362a"
+     "titulo": "Arábia Saudita suspende voos após ataque ao Irão",
+     "motivo": "outro país: irao",
+     "link": "https://cnnportugal.iol.pt/videos/arabia-saudita-suspende-voos-apos-ataque-ao-irao/6b38b2520cf2bb75e800f5e8"
     },
     {
-     "titulo": "\"Uma guerra entre o congresso e a Casa Branca mais forte\" e um Trump \"a fazer-se de vítima\": o que esperar da política norte-americana em 20",
-     "motivo": "outro país: trump",
-     "link": "https://cnnportugal.iol.pt/videos/uma-guerra-entre-o-congresso-e-a-casa-branca-mais-forte-e-um-trump-a-fazer-se-de-vitima-o-que-esperar-da-politica-norte-americana-em-2027/6b37f7420cf2bb75e800f53a"
+     "titulo": "IDF explica \"campanha conjunta e coordenada\" contra programa nuclear do Irão",
+     "motivo": "outro país: irao",
+     "link": "https://cnnportugal.iol.pt/videos/idf-explica-campanha-conjunta-e-coordenada-contra-programa-nuclear-do-irao/6b38b0fc0cf2bb75e800f5e6"
     },
     {
-     "titulo": "Depressão Éric provoca dois feridos graves, rajadas de 177 km/h e deixa 550 mil sem luz em França",
-     "motivo": "outro país: franca",
-     "link": "https://cnnportugal.iol.pt/depressao-eric/550-mil-clientes/depressao-eric-provoca-dois-feridos-graves-rajadas-de-177-km-h-e-deixa-550-mil-sem-luz-em-franca/20270101/6b37fae50cf2bb75e800f53c"
+     "titulo": "Eisenkot sobre ataque ao Irão: \"Pode ser um esforço prolongado\"",
+     "motivo": "outro país: irao",
+     "link": "https://cnnportugal.iol.pt/videos/eisenkot-sobre-ataque-ao-irao-pode-ser-um-esforco-prolongado/6b38b0e50cf2c49bb0c8fcb4"
     }
    ]
   }
