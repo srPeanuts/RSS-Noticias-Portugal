@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T10:01+00:00",
+ "atualizado": "2027-01-02T11:01+00:00",
  "hoje": "2027-01-02",
  "dias": [
   "2026-12-03",
@@ -41,9 +41,9 @@
   "https://www.rtp.pt/noticias/rss/economia": 50,
   "https://www.rtp.pt/noticias/rss/pais": 50,
   "https://www.rtp.pt/noticias/rss/cultura": 50,
-  "https://www.jornaldenegocios.pt/rss": 20,
+  "https://www.jornaldenegocios.pt/rss": "erro: ConnectTimeout",
   "https://jornaleconomico.sapo.pt/feed": 10,
-  "https://www.dn.pt/feed": 1,
+  "https://www.dn.pt/feed": 2,
   "https://www.noticiasaominuto.com/rss/politica": 700,
   "https://www.noticiasaominuto.com/rss/economia": 700,
   "https://cnnportugal.iol.pt/rss.xml": 50
@@ -53,15 +53,20 @@
    "fonte": "Público",
    "recebidas": 10,
    "antigas": 0,
-   "sem_categoria": 5,
-   "aceites": 5,
-   "mais_recente": "2027-01-02T09:54+00:00",
+   "sem_categoria": 6,
+   "aceites": 4,
+   "mais_recente": "2027-01-02T10:10+00:00",
    "motivos": {
-    "secção do jornal": 2,
+    "secção do jornal": 3,
     "sem palavras de nenhuma categoria": 1,
     "outro país": 2
    },
    "exemplos_fora": [
+    {
+     "titulo": "Na véspera de assumir o Congresso, democratas atacam Trump pela guerra no Irão",
+     "motivo": "secção do jornal: estados unidos",
+     "link": "https://www.publico.pt/2027/01/02/mundo/noticia/vespera-assumir-congresso-democratas-atacam-trump-guerra-irao-2199979"
+    },
     {
      "titulo": "Xiaomi 18 Pro tem um segundo ecrã onde podemos criar as nossas próprias apps",
      "motivo": "secção do jornal: video",
@@ -81,11 +86,6 @@
      "titulo": "Doze figuras para seguir em 2027: de Marine Le Pen a Sam Altman e Luís Neves",
      "motivo": "outro país: le pen",
      "link": "https://www.publico.pt/2027/01/02/sociedade/noticia/doze-figuras-seguir-2027-marine-le-pen-sam-altman-luis-neves-2199003"
-    },
-    {
-     "titulo": "EUA e Israel atacam Irão e Trump avisa que “ofensiva vai durar muito tempo”",
-     "motivo": "outro país: eua",
-     "link": "https://www.publico.pt/2027/01/02/mundo/noticia/eua-israel-atacam-irao-trump-avisa-ofensiva-vai-durar-tempo-2199976"
     }
    ]
   },
@@ -181,45 +181,6 @@
    "aceites": 1,
    "mais_recente": "2027-01-01T14:29+00:00"
   },
-  "https://www.jornaldenegocios.pt/rss": {
-   "fonte": "Jornal de Negócios",
-   "recebidas": 20,
-   "antigas": 0,
-   "sem_categoria": 8,
-   "aceites": 12,
-   "mais_recente": "2027-01-02T10:00+00:00",
-   "motivos": {
-    "secção do jornal": 2,
-    "outro país": 6
-   },
-   "exemplos_fora": [
-    {
-     "titulo": "Embaixada dos EUA em Riade atingida por drones",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/embaixada-dos-eua-em-riade-atingida-por-drones"
-    },
-    {
-     "titulo": "Marcas chinesas continuam a expandir-se nos EUA apesar das tensões comerciais",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/marcas-chinesas-continuam-a-expandir-se-nos-eua-apesar-das-tensoes-comerciais"
-    },
-    {
-     "titulo": "EUA prometem “força avassaladora” contra ameaça iraniana",
-     "motivo": "secção do jornal: mundo",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/detalhe/eua-prometem-forca-avassaladora-contra-ameaca-iraniana"
-    },
-    {
-     "titulo": "EUA e Israel lançam novo ataque contra o Irão",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/asia/detalhe/eua-e-israel-lancam-novo-ataque-contra-o-irao"
-    },
-    {
-     "titulo": "Havana reconhece fabrico de drones “defensivos” em instalações bombardeadas pelos EUA",
-     "motivo": "outro país: eua",
-     "link": "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/havana-reconhece-fabrico-de-drones-defensivos-em-instalacoes-bombardeadas-pelos-eua"
-    }
-   ]
-  },
   "https://jornaleconomico.sapo.pt/feed": {
    "fonte": "Jornal Económico",
    "recebidas": 10,
@@ -256,15 +217,21 @@
   },
   "https://www.dn.pt/feed": {
    "fonte": "Diário de Notícias",
-   "recebidas": 1,
+   "recebidas": 2,
    "antigas": 0,
-   "sem_categoria": 1,
+   "sem_categoria": 2,
    "aceites": 0,
    "mais_recente": "2027-01-02T09:00+00:00",
    "motivos": {
+    "secção do jornal": 1,
     "sem palavras de nenhuma categoria": 1
    },
    "exemplos_fora": [
+    {
+     "titulo": "Trump confirma novos ataques contra o Irão numa operação que deve prolongar-se por \"vários dias\"",
+     "motivo": "secção do jornal: internacional",
+     "link": "https://www.dn.pt/internacional/eua-e-israel-lanam-novos-ataques-contra-o-iro-exploses-ouvidas-em-vrias-cidades"
+    },
     {
      "titulo": "Pergunte ao Advogado. Posso pedir residência pela via sefardita?",
      "motivo": "sem palavras de nenhuma categoria",
@@ -275,9 +242,9 @@
   "https://www.noticiasaominuto.com/rss/politica": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 678,
+   "antigas": 680,
    "sem_categoria": 1,
-   "aceites": 21,
+   "aceites": 19,
    "mais_recente": "2027-01-01T23:30+00:00",
    "motivos": {
     "outro país": 1
@@ -293,14 +260,19 @@
   "https://www.noticiasaominuto.com/rss/economia": {
    "fonte": "Notícias ao Minuto",
    "recebidas": 700,
-   "antigas": 662,
-   "sem_categoria": 9,
-   "aceites": 29,
-   "mais_recente": "2027-01-02T09:56+00:00",
+   "antigas": 663,
+   "sem_categoria": 10,
+   "aceites": 27,
+   "mais_recente": "2027-01-02T10:46+00:00",
    "motivos": {
-    "outro país": 9
+    "outro país": 10
    },
    "exemplos_fora": [
+    {
+     "titulo": "Nova ofensiva EUA-Israel causa transtornos ao tráfego aéreo internacional",
+     "motivo": "outro país: eua",
+     "link": "https://www.noticiasaominuto.com/mundo/3107708/irao-nova-ofensiva-eua-israel-causa-transtornos-ao-trafego-aereo-internacional#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
+    },
     {
      "titulo": "Marcas chinesas continuam a expandir-se nos EUA apesar de tensões",
      "motivo": "outro país: eua",
@@ -320,11 +292,6 @@
      "titulo": "Proibição da UE de importar gás natural liquefeito da Rússia começa hoje",
      "motivo": "outro país: russia",
      "link": "https://www.noticiasaominuto.com/economia/3107405/proibicao-da-ue-de-importar-gas-natural-liquefeito-da-russia-entra-hoje#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
-    },
-    {
-     "titulo": "Casinos em Macau fecham 2026 com sete meses consecutivos de quebras",
-     "motivo": "outro país: macau",
-     "link": "https://www.noticiasaominuto.com/economia/3107390/casinos-em-macau-fecham-2026-com-sete-meses-consecutivos-de-quebras-nas-receitas#utm_source=rss-economia&utm_medium=rss&utm_campaign=rssfeed"
     }
    ]
   },
@@ -332,40 +299,44 @@
    "fonte": "CNN Portugal",
    "recebidas": 50,
    "antigas": 0,
-   "sem_categoria": 38,
-   "aceites": 12,
-   "mais_recente": "2027-01-02T09:50+00:00",
+   "sem_categoria": 40,
+   "aceites": 10,
+   "mais_recente": "2027-01-02T10:48+00:00",
    "motivos": {
-    "outro país": 28,
-    "sem palavras de nenhuma categoria": 10
+    "sem palavras de nenhuma categoria": 12,
+    "outro país": 28
    },
    "exemplos_fora": [
     {
-     "titulo": "\"Há uma grande probabilidade\" de Mojtaba Khamenei ter morrido no ataque ao Irão",
-     "motivo": "outro país: irao",
-     "link": "https://cnnportugal.iol.pt/videos/ha-uma-grande-probabilidade-de-mojtaba-khamenei-ter-morrido-no-ataque-ao-irao/6b38c0bd0cf2c49bb0c8fcc1"
-    },
-    {
-     "titulo": "Serviços de informação dos EUA reportam aumento de planos de Teerão para matar Trump",
-     "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/donald-trump/planos-de-assassinato/servicos-de-informacao-dos-eua-reportam-aumento-de-planos-de-teerao-para-matar-trump/20270102/6b38c54f0cf2c49bb0c8fcca"
-    },
-    {
-     "titulo": "\"Desde 1979 que a República Islâmica do Irão tem nas mãos sangue de milhares de pessoas\"",
-     "motivo": "outro país: irao",
-     "link": "https://cnnportugal.iol.pt/videos/desde-1979-que-a-republica-islamica-do-irao-tem-nas-maos-sangue-de-milhares-de-pessoas/6b38bc010cf2bb75e800f5f3"
-    },
-    {
-     "titulo": "Porque é que o ataque dos EUA e Israel ao Irão \"é um problema\" para os bolsos dos portugueses",
+     "titulo": "Explosão interrompe direto de televisão durante ataque aéreo na província iraquiana de Karbala",
      "motivo": "sem palavras de nenhuma categoria",
-     "link": "https://cnnportugal.iol.pt/videos/porque-e-que-o-ataque-dos-eua-e-israel-ao-irao-e-um-problema-para-os-bolsos-dos-portugueses/6b38baef0cf2bb75e800f5f2"
+     "link": "https://cnnportugal.iol.pt/videos/explosao-interrompe-direto-de-televisao-durante-ataque-aereo-na-provincia-iraquiana-de-karbala/6b38d0af0cf2c49bb0c8fcdf"
     },
     {
-     "titulo": "EUA e Israel atacam Irão \"numa escala muito maior do que vimos em fevereiro\"",
+     "titulo": "Teerão classifica ataque como \"crime contra a paz e a humanidade\"",
+     "motivo": "outro país: teerao",
+     "link": "https://cnnportugal.iol.pt/irao/teerao/teerao-classifica-ataque-como-crime-contra-a-paz-e-a-humanidade/20270102/6b38d0ac0cf26fcef58ba736"
+    },
+    {
+     "titulo": "Trump avisa que ofensiva contra o Irão \"longe de terminar\"",
+     "motivo": "outro país: trump",
+     "link": "https://cnnportugal.iol.pt/videos/trump-avisa-que-ofensiva-contra-o-irao-longe-de-terminar/6b38c4960cf26fcef58ba725"
+    },
+    {
+     "titulo": "\"Acordei durante a noite com um alerta\". Empresário português no Dubai diz que ataque \"não é normal\"",
+     "motivo": "sem palavras de nenhuma categoria",
+     "link": "https://cnnportugal.iol.pt/videos/acordei-durante-a-noite-com-um-alerta-empresario-portugues-no-dubai-diz-que-ataque-nao-e-normal/6b38c4320cf2176bbb4136eb"
+    },
+    {
+     "titulo": "Israel diz que ataques com EUA visaram líder supremo iraniano",
      "motivo": "outro país: eua",
-     "link": "https://cnnportugal.iol.pt/videos/eua-e-israel-atacam-irao-numa-escala-muito-maior-do-que-vimos-em-fevereiro/6b38b7190cf2bb75e800f5ef"
+     "link": "https://cnnportugal.iol.pt/mojtaba-khamenei/lider-supremo-iraniano/israel-diz-que-ataques-com-eua-visaram-lider-supremo-iraniano/20270102/6b38cc2f0cf2176bbb4136ff"
     }
    ]
+  },
+  "https://www.jornaldenegocios.pt/rss": {
+   "fonte": "Jornal de Negócios",
+   "erro": "erro: ConnectTimeout"
   }
  },
  "n_capas": 11,
